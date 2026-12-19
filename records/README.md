@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/patrick-hudson/pu
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-19-gnome-51-extension](2026-12-19-gnome-51-extension/README.md) | — | GNOME 51 extension support: live proof on f44 (GNOME Shell 51.2) |
 | [2026-12-19-scroll-2708-masked-depth-parked](2026-12-19-scroll-2708-masked-depth-parked/README.md) | #2708 | #2708 masked depth curve: parked, findings and pictures |
 | [2026-12-19-scroll-notice-setting](2026-12-19-scroll-notice-setting/README.md) | — | Scroll capture warnings follow Show desktop notifications |
 | [2026-12-19-scroll-bar-lost-advice-2708](2026-12-19-scroll-bar-lost-advice-2708/README.md) | #2708 | Scrolling capture bar while the page is lost (#2708) |
