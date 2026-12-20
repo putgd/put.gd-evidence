@@ -4,4 +4,4 @@ These pictures show Kubuntu 26.04 running Plasma on Wayland. The before build ha
 
 - **Settings** shows how to choose a service for clipboard links independently of uploads.
 - **Hotkeys** shows the action in Copy to clipboard. I assigned a shortcut for this check. It starts unbound.
-- **History** shows a real TinyURL for a synthetic address on the public put.gd guide. The link redirected to the original. TinyURL declined deletion on this account. The entry stayed available.
+- **History** shows a real Kutt link for a synthetic address on the public put.gd guide. The link returned a 302 to the original. I saved its QR code, deleted the short link and removed the local entry.
