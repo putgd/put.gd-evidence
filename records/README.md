@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-20-clipboard-shorteners](2026-12-20-clipboard-shorteners/README.md) | — | Shorten the link on the clipboard |
 | [2026-12-20-link-shorteners](2026-12-20-link-shorteners/README.md) | — | Choose a shortener for each public destination |
 | [2026-12-19-nixos-waybar](2026-12-19-nixos-waybar/README.md) | — | NixOS Hyprland tray menu |
 | [2026-12-19-proton-locked-keychain](2026-12-19-proton-locked-keychain/README.md) | #2770, #2772 | Proton upload with a locked oo7 keychain (#2772), and the GNOME 51 v28 to v29 upgrade (#2770) |
