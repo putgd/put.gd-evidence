@@ -2,8 +2,8 @@
 
 The records in this repository certify the source identities and workloads written
 inside them, not every later commit. See
-[retention and restoration](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/testing/evidence-retention.md)
-for local bulk artifacts and [verification](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/testing/verification.md) for limitations.
+[retention and restoration](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/testing/evidence-retention.md)
+for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/testing/verification.md) for limitations.
 
 ## December 2026
 
@@ -761,19 +761,19 @@ matrix and release documentation for new work.
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
-| [Proton experimental integration recovery and resources](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/user/proton-drive.md#release-gates) | — | Release gates |
-| [Integrated process split and memory strategy](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/design/memory-strategy.md) | — | Memory strategy |
-| [S3 transport failure diagnosis and corrected regression](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/history/testing-live-s3-transport.md) | — | Transport report |
-| [Earlier KDE optimization and cumulative local-memory changes](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/history/testing-kde-memory.md) | — | KDE report |
-| [Earlier GNOME boundary and Cinnamon regressions](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/history/testing-gnome-memory.md) | — | GNOME report |
-| [Earlier native-listener/capture experiments](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/history/testing-native-listener.md) | — | Native listener testing |
-| [Release package evidence and acceptance classes](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/release/release.md) | — | Release runbook |
-| [CI coverage and runtime](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/release/ci.md) | — | CI coverage |
+| [Proton experimental integration recovery and resources](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/user/proton-drive.md#release-gates) | — | Release gates |
+| [Integrated process split and memory strategy](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/design/memory-strategy.md) | — | Memory strategy |
+| [S3 transport failure diagnosis and corrected regression](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/history/testing-live-s3-transport.md) | — | Transport report |
+| [Earlier KDE optimization and cumulative local-memory changes](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/history/testing-kde-memory.md) | — | KDE report |
+| [Earlier GNOME boundary and Cinnamon regressions](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/history/testing-gnome-memory.md) | — | GNOME report |
+| [Earlier native-listener/capture experiments](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/history/testing-native-listener.md) | — | Native listener testing |
+| [Release package evidence and acceptance classes](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/release/release.md) | — | Release runbook |
+| [CI coverage and runtime](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/release/ci.md) | — | CI coverage |
 
 ## Retired experiment records
 
 These records describe app versions that no longer exist and are kept per
-[evidence retention](https://github.com/patrick-hudson/put.gd-desktop/blob/nightly/docs/testing/evidence-retention.md).
+[evidence retention](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/testing/evidence-retention.md).
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
