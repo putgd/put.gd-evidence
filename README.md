@@ -1,7 +1,7 @@
 # put.gd evidence
 
 Test receipts, screenshots and raw logs behind put.gd releases. The app lives in
-[put.gd-desktop](https://github.com/patrick-hudson/put.gd-desktop).
+[put.gd-desktop](https://github.com/putgd/put.gd-desktop).
 
 Each record certifies the source identities and workloads written inside it, not
 every later commit.
@@ -49,8 +49,8 @@ links.
 Always pin links to a commit, because `main` keeps moving:
 
 ```
-https://github.com/patrick-hudson/put.gd-evidence/blob/<sha>/records/<name>/...
-https://raw.githubusercontent.com/patrick-hudson/put.gd-evidence/<sha>/records/<name>/<file>
+https://github.com/putgd/put.gd-evidence/blob/<sha>/records/<name>/...
+https://raw.githubusercontent.com/putgd/put.gd-evidence/<sha>/records/<name>/<file>
 ```
 
 Use the `raw.githubusercontent.com` form for images.
