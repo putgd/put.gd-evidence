@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-21-surface-map-stable-results](2026-12-21-surface-map-stable-results/README.md) | — | Surface map with the results of stable v26.1221.9027 |
 | [2026-12-21-chromium-scroll-repeated-rows](2026-12-21-chromium-scroll-repeated-rows/README.md) | — | Chromium manual scroll capture can repeat rows |
 | [2026-12-21-mint-gtk-tail-strokes](2026-12-21-mint-gtk-tail-strokes/README.md) | — | Missing strokes at the end of a Mint GTK scrolling capture |
 | [2026-12-21-dolphin-numbered-scroll-warning](2026-12-21-dolphin-numbered-scroll-warning/README.md) | — | Dolphin numbered-folder scrolling warning |
