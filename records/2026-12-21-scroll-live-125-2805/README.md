@@ -22,9 +22,27 @@ The GTK ruler scrolled by hand is the only case where #2805 did worse than 8716.
 
 ![The three builds side by side](ruler-three-builds.png)
 
-The last saved row on #2805 is cut through the middle. 8716 also saves part of a 31st row. 8990 ran only this case.
+The last saved row on #2805 is cut through the middle. 8716 also saves part of a 31st row.
 
-The other cases ran twice by auto-scroll and twice by hand on 8716 and #2805: a Firefox row page, a Chromium row page, Papers, and a list with a fixed sidebar. The heights match in every pair and the scorer found no wrong row. The ruler by auto-scroll stops at 996 px on both builds.
+8990 follows the ruler and is worse on the other pages. Heights in px, two runs each:
+
+| Page | How | 8716 | #2805 | 8990 |
+| --- | --- | --- | --- | --- |
+| Ruler | auto-scroll | 996, 996 | 996, 996 | 6,005, 6,005 |
+| Firefox rows | auto-scroll | 14,375, 14,375 | 14,375, 14,375 | 14,375, 14,375 |
+| Firefox rows | by hand | 14,375, 14,375 | 14,375, 14,375 | **5,429, 2,837** |
+| Chromium rows | auto-scroll | 14,375, 14,375 | 14,375, 14,375 | 14,375, 14,375 |
+| Chromium rows | by hand | 14,375, 14,375 | 14,375, 14,375 | **11,255**, 14,375 |
+| Papers | auto-scroll | 19,754, 19,754 | 19,754, 19,754 | **965, 965** |
+| Papers | by hand | 14,803, 14,803 | 14,803, 14,803 | **965, 965** |
+| Sidebar list | auto-scroll | 14,375, 14,375 | 14,375, 14,375 | 14,375, 14,375 |
+| Sidebar list | by hand | 14,375, 14,375 | 14,375, 14,375 | 14,375, **2,837** |
+
+A whole page is 14,375 px for the three browser pages and 19,754 px for Papers. Papers by hand stops at 14,803 px because the wheel input ends first. In each bold run 8990 lost the page, never found it again, and showed the "Scrolling capture incomplete" notification.
+
+No image has a row out of place. One has missing content: the last 88 px of 8990's first Chromium run by hand are blank where rows 279 to 281 should be.
+
+![8990 on Papers and Chromium](8990-papers-and-chromium.png)
 
 ## How it was run
 
@@ -42,4 +60,4 @@ The other cases ran twice by auto-scroll and twice by hand on 8716 and #2805: a 
 
 `score_ruler.py` reads the ruler's barcodes from the first position that works, which is the edge of the cells. That made it count 56 to 79 rows of 8990's images as missing although they are there. `rescore.py` reads the middle of the cells instead and was run on all 15 images; its output is in `ruler-by-hand-rescored.txt` and is what the table shows. `results-*.json` and `all-runs.txt` hold the original scores.
 
-For the other pages the scorer reads text, so it checks only the rows it can read.
+For the other pages the scorer reads text, so it checks only the rows it can read. It missed the blank strip above. `compare_lines.py` therefore compares every saved image, line by line and full width, with a complete #2805 capture of the same page; `line-by-line-against-reference.txt` is its output. Besides the blank strip it lists two harmless differences. A Fedora update notification covers the top of one 8716 Chromium image. In Papers, the area under put.gd's own bar stays blank on the last screen on all three builds, and Papers' zoom buttons and scroll bar show at the edge.
