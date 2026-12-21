@@ -1,0 +1,39 @@
+B broken JSON: refused? 26.1221.8994-nightly
+  loaded False config_invalid  | destinations [] | hotkeys {'desktop': 'Ctrl+Shift+3', 'region': 'Ctrl+Shift+1', 'window': 'Ctrl+Shift+2'} | shorteners [] | recentActivityLimit 100 | history 32 59fffa4c
+  file 600 config.json 91662e08a136 not JSON
+  patch {"preferences": {"notifications": false}} -> ok
+  copy identical: True mode 0o600
+B unknown root key: refused? 26.1221.8994-nightly
+  loaded False config_invalid / | destinations [] | hotkeys {'desktop': 'Ctrl+Shift+3', 'region': 'Ctrl+Shift+1', 'window': 'Ctrl+Shift+2'} | shorteners [] | recentActivityLimit 100 | history 32 59fffa4c
+  file 600 config.json ecd9a28fd2c2 destinations=6 shorten=False shorteners=False
+  file 600 config.unreadable-20261221-030429-211.json 91662e08a136 not JSON
+  patch {"preferences": {"notifications": false}} -> ok
+  copy identical: True mode 0o600
+B unknown preference: refused? 26.1221.8994-nightly
+  loaded False config_invalid /preferences | destinations [] | hotkeys {'desktop': 'Ctrl+Shift+3', 'region': 'Ctrl+Shift+1', 'window': 'Ctrl+Shift+2'} | shorteners [] | recentActivityLimit 100 | history 32 59fffa4c
+  file 600 config.json ce40d987f731 destinations=6 shorten=False shorteners=False
+  file 600 config.unreadable-20261221-030429-211.json 91662e08a136 not JSON
+  file 600 config.unreadable-20261221-030431-762.json ecd9a28fd2c2 destinations=6 shorten=False shorteners=False
+  patch {"preferences": {"notifications": false}} -> ok
+  copy identical: True mode 0o600
+B unknown action: refused? 26.1221.8994-nightly
+  loaded False config_invalid /actions | destinations [] | hotkeys {'desktop': 'Ctrl+Shift+3', 'region': 'Ctrl+Shift+1', 'window': 'Ctrl+Shift+2'} | shorteners [] | recentActivityLimit 100 | history 32 59fffa4c
+  file 600 config.json 13f78a949342 destinations=6 shorten=False shorteners=False
+  file 600 config.unreadable-20261221-030429-211.json 91662e08a136 not JSON
+  file 600 config.unreadable-20261221-030431-762.json ecd9a28fd2c2 destinations=6 shorten=False shorteners=False
+  file 600 config.unreadable-20261221-030434-207.json ce40d987f731 destinations=6 shorten=False shorteners=False
+  patch {"preferences": {"notifications": false}} -> ok
+  copy identical: True mode 0o600
+B end 26.1221.8994-nightly
+  loaded True   | destinations [] | hotkeys {'desktop': 'Ctrl+Shift+3', 'region': 'Ctrl+Shift+1', 'window': 'Ctrl+Shift+2'} | shorteners [] | recentActivityLimit 100 | history 32 59fffa4c
+  unreadableCopy /home/lab/.config/putgd/config.unreadable-20261221-030436-792.json
+  file 600 config.json 3bde24daefa7 destinations=0 shorten=False shorteners=False
+  file 600 config.unreadable-20261221-030429-211.json 91662e08a136 not JSON
+  file 600 config.unreadable-20261221-030431-762.json ecd9a28fd2c2 destinations=6 shorten=False shorteners=False
+  file 600 config.unreadable-20261221-030434-207.json ce40d987f731 destinations=6 shorten=False shorteners=False
+  file 600 config.unreadable-20261221-030436-792.json 13f78a949342 destinations=6 shorten=False shorteners=False
+  bundle {'bytes': 36551, 'defaultFolder': False, 'droppedLogRecords': 0, 'falseAlarmReports': {'bytes': 0, 'eligible': 0, 'included': 0, 'invalid': 0, 'maximumBytes': 67108864, 'names': [], 'omitted': 0, 'req
+copies hold: {'futureextra': 2, 'futureaction': 1, 'nonsecret-placeholder': 0, 'Loopback localtest': 3, '127.0.0.1:28703': 3}
+bundle files 7 config files in it: ['config.redacted.json']
+in bundle: {'futureextra': [], 'futureaction': [], 'nonsecret-placeholder': [], 'Loopback localtest': [], '127.0.0.1:28703': []}
+in 42 logs: {'futureextra': 0, 'futureaction': 0, 'nonsecret-placeholder': 0, 'Loopback localtest': 0, '127.0.0.1:28703': 0}
