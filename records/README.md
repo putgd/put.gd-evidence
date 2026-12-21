@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-21-pr2817-back-to-default](2026-12-21-pr2817-back-to-default/README.md) | #2817 | Going back to Match the desktop and turning off debug logs (PR #2817) |
 | [2026-12-21-settings-copy-2803](2026-12-21-settings-copy-2803/README.md) | #2803, #2807 | Settings copies before put.gd replaces a file it can't load (#2803, PR #2807) |
 | [2026-12-21-scroll-live-125-2805](2026-12-21-scroll-live-125-2805/README.md) | #2805 | Live scrolling capture at 125%: #2805 against stable 8716 |
 | [2026-12-21-scroll-lost-page-probe-2708](2026-12-21-scroll-lost-page-probe-2708/README.md) | #2708 | Finding a lost page again at a fractional scale (#2708) |
