@@ -1,0 +1,11 @@
++ cd ship
++ python3 tools/strings/generate.py --catalog src/strings/en --headers gen --catalog-cpp gen/catalog.cpp --cat share/putgd/strings/en.cat --js gen/strings.js --sh gen/strings.sh --c-header gen/strings.h --python gen/strings.py
++ defs=-DOLD
++ src=
++ test -e src/core/ScrollSubpixel.cpp
++ src=src/core/ScrollSubpixel.cpp
++ defs=
+++ pkg-config --cflags Qt6Core
++ g++ -O2 -std=c++20 -Isrc -Igen -ffunction-sections -fdata-sections -I/usr/include/x86_64-linux-gnu/qt6/QtCore -I/usr/include/x86_64-linux-gnu/qt6 -DQT_CORE_LIB -I/usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -c src/core/ScrollTracker.cpp src/record/ScrollSession.cpp src/core/Log.cpp src/core/Strings.cpp gen/catalog.cpp src/core/ScrollSubpixel.cpp
+++ pkg-config --libs Qt6Core
++ g++ -include algorithm -std=c++20 -O2 -Isrc ../evidence/sim.cpp catalog.o Log.o ScrollSession.o ScrollSubpixel.o ScrollTracker.o Strings.o -Wl,--gc-sections -lQt6Core -o sim
