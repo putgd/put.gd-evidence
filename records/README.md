@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-21-scroll-2747-replay](2026-12-21-scroll-2747-replay/README.md) | #2747 | Fractional scroll capture before and after #2747 |
 | [2026-12-20-clipboard-shorteners](2026-12-20-clipboard-shorteners/README.md) | — | Shorten the link on the clipboard |
 | [2026-12-20-link-shorteners](2026-12-20-link-shorteners/README.md) | — | Choose a shortener for each public destination |
 | [2026-12-19-nixos-waybar](2026-12-19-nixos-waybar/README.md) | — | NixOS Hyprland tray menu |
