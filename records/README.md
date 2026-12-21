@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-21-settings-copy-2803](2026-12-21-settings-copy-2803/README.md) | #2803, #2807 | Settings copies before put.gd replaces a file it can't load (#2803, PR #2807) |
 | [2026-12-21-scroll-live-125-2805](2026-12-21-scroll-live-125-2805/README.md) | #2805 | Live scrolling capture at 125%: #2805 against stable 8716 |
 | [2026-12-21-scroll-lost-page-probe-2708](2026-12-21-scroll-lost-page-probe-2708/README.md) | #2708 | Finding a lost page again at a fractional scale (#2708) |
 | [2026-12-21-scroll-2805-revert](2026-12-21-scroll-2805-revert/README.md) | #2805 | Scroll capture revert #2805 matches the pre-merge tracker in 648 of 648 replays |
