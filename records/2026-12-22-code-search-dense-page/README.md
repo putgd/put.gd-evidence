@@ -2,7 +2,7 @@
 
 `dense-4k-13px.png` is 3840×2160 pixels of random dictionary words in 13 px DejaVu Sans Mono, made for this measurement. It holds no code and nothing private.
 
-The search for QR, Micro QR, Data Matrix and Aztec codes alone, with the options `src/ocr/CodeReader.cpp` uses, one run each on Aurora (Ryzen, ZXing 3.x):
+The search for QR, Micro QR, Data Matrix and Aztec codes alone, with the options `src/ocr/CodeReader.cpp` uses, one run each on a 12-thread Ryzen 5 PRO 8500GE with ZXing 2.2.1:
 
 | Page | Time |
 | --- | ---: |
