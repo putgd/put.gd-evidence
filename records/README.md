@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-crop-fields](2026-12-22-crop-fields/README.md) | — | Crop fields do not follow a dragged crop |
 | [2026-12-22-map-interactions-keep-history](2026-12-22-map-interactions-keep-history/README.md) | — | Keep history marks a choice from its list as wrong, 2026-12-22 |
 | [2026-12-22-issue-2851-small-text-redaction](2026-12-22-issue-2851-small-text-redaction/README.md) | — | Small text left readable by the default text engine (issue 2851) |
 | [2026-12-22-map-suite-about](2026-12-22-map-suite-about/README.md) | — | Map suite: About window on KDE |
