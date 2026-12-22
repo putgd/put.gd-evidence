@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-scroll-half-drawn-firefox-frames](2026-12-22-scroll-half-drawn-firefox-frames/README.md) | — | Half-drawn Firefox frames after a fast drag of the scrollbar |
 | [2026-12-22-recording-controls-freeze](2026-12-22-recording-controls-freeze/README.md) | — | The GNOME screen stands still when the recording controls appear |
 | [2026-12-22-recording-review-gif-limit](2026-12-22-recording-review-gif-limit/README.md) | — | Recording review: the GIF length warning is missing or hidden |
 | [2026-12-22-tray-menu-counts-mint](2026-12-22-tray-menu-counts-mint/README.md) | — | How often put.gd's tray menu is in a saved capture (Mint, X11) |
