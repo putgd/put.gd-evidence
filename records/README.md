@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-destination-remove-not-saved](2026-12-22-destination-remove-not-saved/README.md) | — | Removing the only destination while settings can't be saved |
 | [2026-12-22-review-cover-jumps](2026-12-22-review-cover-jumps/README.md) | — | A click on a cover moves it in the recording review |
 | [2026-12-22-issue-copy-text-large-page](2026-12-22-issue-copy-text-large-page/README.md) | — | Copy text on a 24-megapixel page |
 | [2026-12-22-pr-map-23-proven-passes](2026-12-22-pr-map-23-proven-passes/README.md) | — | The test map says how many app actions its proven passes cover |
