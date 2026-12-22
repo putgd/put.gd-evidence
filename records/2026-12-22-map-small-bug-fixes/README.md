@@ -56,3 +56,9 @@ reopened window saved the package 0 of 6 and 2 of 12 times before, 12 of 12 time
 2956-check-now-before-after.png (putgd/put.gd-desktop#2956): Settings, General, Updates on Ubuntu 26.04 GNOME (Wayland, virtual
 machine) with Orca 50.2, after Check now was pressed with the keyboard. Nightly 26.1222.9395 and an unpublished test build,
 26.1222.9518, with the fix of putgd/put.gd-desktop#2974. The update feed is a local one, so the offered version doesn't exist.
+
+## Soft shadow
+
+soft-shadow-today-and-fixed.png and soft-shadow-whole-screenshots.png (putgd/put.gd-desktop#3030): drawn by put.gd's own
+renderer (`putgd::style::render`), once with nightly's code at 5632f808a5 ("today") and once with the fix ("fixed"). The
+screenshot in them is `docs/readme/shots/edit-light.webp`, scaled to 1280 and 720 pixels wide. The backdrops are Paper and Amber.
