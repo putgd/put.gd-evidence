@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-tray-menu-in-picture-mint](2026-12-22-tray-menu-in-picture-mint/README.md) | — | The tray menu in a saved picture (Mint, X11) |
 | [2026-12-22-issue-3025-copy-all-text](2026-12-22-issue-3025-copy-all-text/README.md) | #3025, #3038 | Copy all text in the editor on a tall page with two columns (issue #3025, PR #3038) |
 | [2026-12-22-windows-fit-small-screens](2026-12-22-windows-fit-small-screens/README.md) | — | put.gd's windows on small screens |
 | [2026-12-22-scroll-sticky-header-breaks-off](2026-12-22-scroll-sticky-header-breaks-off/README.md) | — | Scrolling capture: an MDN page breaks off when its header starts to stick |
