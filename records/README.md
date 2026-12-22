@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-results-93a19466ee](2026-12-22-map-results-93a19466ee/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-hyprland-light-bar-icon](2026-12-22-hyprland-light-bar-icon/README.md) | — | put.gd's tray icon on Omarchy's light bar |
 | [2026-12-22-map-update-checks-9186](2026-12-22-map-update-checks-9186/README.md) | #9186 | The map's update checks on Ubuntu GNOME |
 | [2026-12-22-region-enter-plasma](2026-12-22-region-enter-plasma/README.md) | — | The region selector's hint on the wrong monitor, on KDE Plasma |
 | [2026-12-22-map-results-af4e17c1ea](2026-12-22-map-results-af4e17c1ea/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
