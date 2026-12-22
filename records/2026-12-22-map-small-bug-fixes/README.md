@@ -19,3 +19,9 @@ What a screen reader is given in Settings (putgd/put.gd-desktop#2862), same desk
 | The update result | "Status" | the text on screen |
 | "None recorded." | "Last unclean exit" | "None recorded." |
 | "3 files · 0.03 MB · oldest record …" | "Log folder size, file count and oldest record" | the text on screen |
+
+## Second batch
+
+gnome-controls-shown-again.png (putgd/put.gd-desktop#2896): a headless GNOME Shell 50.1 session on Ubuntu 26.04 in a
+container, with test build 26.1222.9267-dev. Before is the GNOME extension of that build, after is the same extension with the
+fix of putgd/put.gd-desktop#2929. In a clip of the same steps the controls are in 98 of 220 frames before and in 0 of 214 after.
