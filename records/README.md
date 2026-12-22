@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-issue-2852-two-columns](2026-12-22-issue-2852-two-columns/README.md) | — | Two columns copied line by line with the default text engine (issue 2852) |
 | [2026-12-22-map-front-page](2026-12-22-map-front-page/README.md) | — | The front page of map.put.gd: towers of checks |
 | [2026-12-22-hyprland-window-recording](2026-12-22-hyprland-window-recording/README.md) | — | Recording a window on Hyprland |
 | [2026-12-22-map-results-4176f10059](2026-12-22-map-results-4176f10059/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
