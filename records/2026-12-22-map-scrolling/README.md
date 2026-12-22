@@ -1,0 +1,13 @@
+# Scrolling capture checks on a real desktop
+
+What was tested: the driver recipes in `tools/lab/surface_driver/recipes/scroll.py`.
+
+- Build: 26.1221.9027 (`0dddb5d091ae16a0d9a7a04959e8435c7e762d68`), the published AppImage, checked against the release's SHA256SUMS.
+- Desktop: Kubuntu 26.04, Plasma on Wayland, a physical lab machine at 100% scale, with a real mouse wheel and pointer.
+- Date: 2026-12-22 (UTC).
+
+`by-hand.png` shows one check: put.gd following the wheel, part of the picture it saved, and the same part of a red run in which the page itself lost three rows.
+
+`full-screen-stripe.png` shows a failure. With a region that fills the screen, put.gd saved one row's colour as a 16 px wide stripe from 1,720 to 2,167 px (yellow frame). The page is redrawn on the left for comparison.
+
+The page is made up: numbered rows, a bar code per row, and coloured squares.
