@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-scrolling-bar-height](2026-12-22-scrolling-bar-height/README.md) | — | The scrolling bar's height and what a screen reader gets for it |
 | [2026-12-22-scrolling-with-2963](2026-12-22-scrolling-with-2963/README.md) | #2963 | Four scrolling capture faults with the test build of #2963 |
 | [2026-12-22-quick-redact-misread-names](2026-12-22-quick-redact-misread-names/README.md) | — | Quick redact covers names, addresses and passwords the text engine misreads |
 | [2026-12-22-moved-recording-controls](2026-12-22-moved-recording-controls/README.md) | — | Moved recording controls go back to the corner on Pause (GNOME) |
