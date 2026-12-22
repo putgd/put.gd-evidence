@@ -74,3 +74,17 @@ screenshot in them is `docs/readme/shots/edit-light.webp`, scaled to 1280 and 72
 `locked-keyring-gnome-unlocked.png`, `locked-keyring-kde-unlocked.png` (#3058): the same S3 login with the test build. The desktop asks for the keyring's password after Unlock saved credentials was pressed, and the next upload works.
 
 `own-window-and-menu-mint.png` (#2081, #3076): pictures saved by Capture monitor on Linux Mint 22.3 (virtual machine, window effects on). Above and middle, nightly 26.1222.9554, started from the window's menu and from the tray menu (Cinnamon was kept busy at the click for the tray one); below, test build 26.1222.9762 (5f6ed1b37) with the fix in #3083, started from the window's menu with Cinnamon kept busy for 150 ms. The red boxes were added. Mint's own Update Manager was open in the last one. The names in the window are made-up test captures.
+
+## Kubuntu 26.04, KDE Plasma, Wayland (virtual machine), 19:05 to 19:30 UTC
+
+Logins, server and buckets are made up. Before is the nightly 26.1222.9760.
+
+| Picture | Issue | After |
+| --- | --- | --- |
+| half-typed-bucket-kubuntu.png | putgd/put.gd-desktop#3105 | 26.1222.9791-dev+g0c635d8ae2f2, the package of putgd/put.gd-desktop#3108's own CI run |
+| sign-out-locked-kubuntu.png | putgd/put.gd-desktop#3080 | 26.1222.9785, a test build with putgd/put.gd-desktop#3089 and #3091 |
+| remove-destination-locked-kubuntu.png | putgd/put.gd-desktop#3080 | the same test build |
+| last-destination-removed-kubuntu.png | putgd/put.gd-desktop#3091 | the same test build |
+
+What was in the wallet, by the names of its entries only: on 26.1222.9760 both Nextcloud logins were still there after "Signed
+out" and after the removal. On the test build the login was gone after the wallet was unlocked and Sign out pressed again.
