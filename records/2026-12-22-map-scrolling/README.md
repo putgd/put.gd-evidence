@@ -22,4 +22,6 @@ What was tested: the driver recipes in `tools/lab/surface_driver/recipes/scroll.
 
 `pause-sign.png` shows put.gd's bar on Kubuntu: auto-scroll is on, its pause sign is clicked, and a moment later auto-scroll is on again.
 
+`lost-at-start-tray.png` shows the same start with the published 26.1222.9395 AppImage on Kubuntu, this time from the tray menu: the bar says it lost the page, and nothing has been scrolled.
+
 The page is made up: numbered rows, a bar code per row, and coloured squares.
