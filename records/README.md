@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-hyprland-window-recording](2026-12-22-hyprland-window-recording/README.md) | — | Recording a window on Hyprland |
 | [2026-12-22-map-results-4176f10059](2026-12-22-map-results-4176f10059/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-gnome-region-hint](2026-12-22-gnome-region-hint/README.md) | — | GNOME region selector without its hint when animations are off |
 | [2026-12-22-region-enter-monitor](2026-12-22-region-enter-monitor/README.md) | — | Region selector starts on monitor 1 while the pointer is on monitor 2 |
