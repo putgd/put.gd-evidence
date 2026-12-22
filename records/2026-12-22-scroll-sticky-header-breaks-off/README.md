@@ -32,3 +32,13 @@ Build it like `replay.cpp` above, then:
 ```
 ./live-replay page.raw live-steps.txt 0 29
 ```
+
+## Frames dropped after the wrong step
+
+`replay-late.cpp` is `replay.cpp` with two changes. It prints every frame (lines with `F`: number, page row, what the tracker did, offset, position, confidence). And one more argument says how many frames are lost after a frame that matched under 0.95. `late-nightly-0.txt`, `-1` and `-2` are the 150 runs on nightly 5632f808a with 0, 1 and 2 lost frames, without the `F` lines.
+
+```
+./replay-late page.raw steps.txt 0 150 110 1
+```
+
+The wrong step itself is fixed separately. To see what happens after it, use the tracker of 5632f808a.
