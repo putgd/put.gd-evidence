@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-gnome-login-warning-fixed](2026-12-22-gnome-login-warning-fixed/README.md) | #2879 | The false "couldn't start the put.gd extension" warning on GNOME, before and after the fix (#2879) |
 | [2026-12-22-map-results-a136625343](2026-12-22-map-results-a136625343/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-appimage-dock-icon-fixed](2026-12-22-appimage-dock-icon-fixed/README.md) | #2932 | The AppImage's dock icon on GNOME, before and after #2932 |
 | [2026-12-22-quick-redact-second-desktop](2026-12-22-quick-redact-second-desktop/README.md) | — | Quick redact on a second picture of a whole desktop |
