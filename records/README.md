@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-capture-style-soft-shadow](2026-12-22-capture-style-soft-shadow/README.md) | — | Capture style: the soft shadow with rounded and with square corners |
 | [2026-12-22-issue-2852-copy-columns](2026-12-22-issue-2852-copy-columns/README.md) | #2852, #3007 | Copy text on a tall page with two columns (issue #2852, PR #3007) |
 | [2026-12-22-orca-skips-status-line-mint](2026-12-22-orca-skips-status-line-mint/README.md) | — | Orca skips the message at the bottom of Settings and Destinations on Linux Mint |
 | [2026-12-22-quick-redact-underscore](2026-12-22-quick-redact-underscore/README.md) | — | Quick redact covers the first name of an address whose underscore is read as a space |
