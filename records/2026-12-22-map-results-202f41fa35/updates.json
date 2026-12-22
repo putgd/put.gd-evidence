@@ -1,0 +1,10 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {"key": "update.appimage-in-app", "recipe": "update.appimage-in-app", "desktop": "ubuntu-gnome-wayland", "package": "appimage", "placement": "guest", "result": "passed", "build": "v26.1222.9066-nightly", "commit": "2c5d9ff7fe775b8069912badd54da7a19076bf84", "at": "2026-12-22T02:28:34Z", "sentence": "Download and install, then Restart put.gd took 26.1221.9025-nightly to the published 26.1222.9066-nightly with 1.0 MB, and again as a whole file; settings and History stayed."},
+  {"key": "update.appimage-in-app", "recipe": "update.appimage-in-app", "desktop": "ubuntu-gnome-wayland", "package": "appimage", "placement": "guest", "result": "failed", "build": "v26.1222.9066-nightly", "commit": "2c5d9ff7fe775b8069912badd54da7a19076bf84", "at": "2026-12-22T02:33:54Z", "sentence": "the file is not the published AppImage", "red": true},
+  {"key": "update.zsync-check", "recipe": "update.zsync-check", "desktop": "ubuntu-gnome-wayland", "package": "appimage", "placement": "guest", "result": "passed", "build": "v26.1222.9066-nightly", "commit": "2c5d9ff7fe775b8069912badd54da7a19076bf84", "at": "2026-12-22T02:02:45Z", "sentence": "appimageupdatetool finds an update for 26.1221.9025-nightly and none for 26.1222.9066-nightly, as the server has it."},
+  {"key": "update.zsync-check", "recipe": "update.zsync-check", "desktop": "ubuntu-gnome-wayland", "package": "appimage", "placement": "guest", "result": "failed", "build": "v26.1222.9066-nightly", "commit": "2c5d9ff7fe775b8069912badd54da7a19076bf84", "at": "2026-12-22T02:34:16Z", "sentence": "appimageupdatetool offers an update for the newest build", "red": true}
+ ]
+}

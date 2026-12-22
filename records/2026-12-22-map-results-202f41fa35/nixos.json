@@ -1,0 +1,12 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {"key": "nixos.appimage", "interactions": [], "recipe": "nixos.appimage", "desktop": "nixos-hyprland-wayland", "package": "appimage", "placement": "guest", "result": "passed", "build": "v26.1221.9027", "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68", "at": "2026-12-22T03:13:53Z", "sentence": "With nix-ld, the AppImage started at login, and a capture, a recording and an upload were right."},
+  {"key": "nixos.appimage", "interactions": [], "recipe": "nixos.appimage", "desktop": "nixos-hyprland-wayland", "package": "appimage", "placement": "guest", "result": "failed", "build": "v26.1221.9027", "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68", "at": "2026-12-22T02:46:07Z", "sentence": "put.gd did not start at login", "red": true},
+  {"key": "nixos.appimage-run", "interactions": [], "recipe": "nixos.appimage-run", "desktop": "nixos-hyprland-wayland", "package": "appimage", "placement": "guest", "result": "passed", "build": "v26.1221.9027", "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68", "at": "2026-12-22T03:15:32Z", "sentence": "With appimage-run alone, the AppImage started at login, and a capture, a recording and an upload were right."},
+  {"key": "nixos.appimage-run", "interactions": [], "recipe": "nixos.appimage-run", "desktop": "nixos-hyprland-wayland", "package": "appimage", "placement": "guest", "result": "failed", "build": "v26.1221.9027", "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68", "at": "2026-12-22T02:47:59Z", "sentence": "put.gd did not start at login", "red": true},
+  {"key": "nixos.flake", "interactions": [], "recipe": "nixos.flake", "desktop": "nixos-hyprland-wayland", "package": "nix", "placement": "guest", "result": "passed", "build": "v26.1221.9027", "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68", "at": "2026-12-22T03:06:51Z", "sentence": "The flake build of this release names its commit in About and on the command line, leaves updates to Nix, and started at login."},
+  {"key": "nixos.flake", "interactions": [], "recipe": "nixos.flake", "desktop": "nixos-hyprland-wayland", "package": "nix", "placement": "guest", "result": "failed", "build": "v26.1221.9027", "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68", "at": "2026-12-22T03:10:19Z", "sentence": "put.gd did not start at login", "red": true}
+ ]
+}
