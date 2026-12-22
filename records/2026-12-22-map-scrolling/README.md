@@ -18,4 +18,8 @@ What was tested: the driver recipes in `tools/lab/surface_driver/recipes/scroll.
 
 `touchpad-end-strip.png` shows the end of a picture on Kubuntu after two fingers on a touchpad scrolled to the page's end in Firefox. The browser bounces past the end, and the strip it shows then is in the picture.
 
+`own-notifications.png` shows two of put.gd's notifications over the page on Kubuntu (left), and the same place just after the next capture started (right). put.gd took them off the page.
+
+`pause-sign.png` shows put.gd's bar on Kubuntu: auto-scroll is on, its pause sign is clicked, and a moment later auto-scroll is on again.
+
 The page is made up: numbered rows, a bar code per row, and coloured squares.
