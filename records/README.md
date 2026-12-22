@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-region-enter-plasma](2026-12-22-region-enter-plasma/README.md) | — | The region selector's hint on the wrong monitor, on KDE Plasma |
+| [2026-12-22-map-results-af4e17c1ea](2026-12-22-map-results-af4e17c1ea/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-small-bug-fixes](2026-12-22-map-small-bug-fixes/README.md) | — | Small bugs from the map tests: before and after |
 | [2026-12-22-pr-map-unproven-passes](2026-12-22-pr-map-unproven-passes/README.md) | — | Map: automated passes that were never seen to fail |
 | [2026-12-22-quick-redact-says-it-stopped-early](2026-12-22-quick-redact-says-it-stopped-early/README.md) | — | Quick redact says when it stopped before checking every line |
