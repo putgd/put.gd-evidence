@@ -66,3 +66,5 @@ screenshot in them is `docs/readme/shots/edit-light.webp`, scaled to 1280 and 72
 `link-domain-before-after.png` (#3033): an S3 destination in put.gd on a virtual screen, with `http://cdn.example.com` typed as Link domain. Above, nightly at 5632f808a; below, the PR at 4ddad57e6. The page is cropped to the field and the message.
 
 `refused-message-before-after.png` (#3041): the same destination and virtual screen. A refused Link domain was typed first and then the saved one again. Above, the code of #3033 at 4ddad57e6, which doesn't have this fix; below, the PR at 0538c5fe7.
+
+`numbered-copy-first-login.png` (#3018): Ubuntu 26.04, GNOME, virtual machine, the first login after the known AppImage was deleted and the same file came back as "… (1).AppImage" (Chrome's name, above) or "…(1).AppImage" (Firefox's name, below). Left, nightly 26.1222.9554; right, test build 26.1222.9571 (9215036c6) with #3017 and #3018.
