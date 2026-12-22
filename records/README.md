@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-scroll-to-top-look-alike](2026-12-22-scroll-to-top-look-alike/README.md) | — | Rows left out after the mouse stops the way to the top |
 | [2026-12-22-scroll-pause-pointer](2026-12-22-scroll-pause-pointer/README.md) | — | Auto-scroll: the pause sign, pages that redraw once per step, and false pauses at the start |
 | [2026-12-22-scroll-jump-small-text](2026-12-22-scroll-jump-small-text/README.md) | — | Scrolling capture: jumps on a page with very small text |
 | [2026-12-22-scroll-end-glow](2026-12-22-scroll-end-glow/README.md) | — | Auto-scroll breaks the last lines of a GTK 4 page |
