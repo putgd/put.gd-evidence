@@ -68,3 +68,7 @@ screenshot in them is `docs/readme/shots/edit-light.webp`, scaled to 1280 and 72
 `refused-message-before-after.png` (#3041): the same destination and virtual screen. A refused Link domain was typed first and then the saved one again. Above, the code of #3033 at 4ddad57e6, which doesn't have this fix; below, the PR at 0538c5fe7.
 
 `numbered-copy-first-login.png` (#3018): Ubuntu 26.04, GNOME, virtual machine, the first login after the known AppImage was deleted and the same file came back as "… (1).AppImage" (Chrome's name, above) or "…(1).AppImage" (Firefox's name, below). Left, nightly 26.1222.9554; right, test build 26.1222.9571 (9215036c6) with #3017 and #3018.
+
+`locked-keyring-gnome.png`, `locked-keyring-kde.png` (#3057, #3058): the notification after an upload while the keyring is locked, on Ubuntu 26.04 GNOME and Kubuntu 26.04 KDE Plasma (virtual machines). Left, nightly 26.1222.9554; right, test build 26.1222.9737 (14f04f95c). The S3 login belongs to a test server on the same machine and is made up, as is the Proton account.
+
+`locked-keyring-gnome-unlocked.png`, `locked-keyring-kde-unlocked.png` (#3058): the same S3 login with the test build. The desktop asks for the keyring's password after Unlock saved credentials was pressed, and the next upload works.
