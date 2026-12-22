@@ -64,3 +64,5 @@ renderer (`putgd::style::render`), once with nightly's code at 5632f808a5 ("toda
 screenshot in them is `docs/readme/shots/edit-light.webp`, scaled to 1280 and 720 pixels wide. The backdrops are Paper and Amber.
 
 `link-domain-before-after.png` (#3033): an S3 destination in put.gd on a virtual screen, with `http://cdn.example.com` typed as Link domain. Above, nightly at 5632f808a; below, the PR at 4ddad57e6. The page is cropped to the field and the message.
+
+`refused-message-before-after.png` (#3041): the same destination and virtual screen. A refused Link domain was typed first and then the saved one again. Above, the code of #3033 at 4ddad57e6, which doesn't have this fix; below, the PR at 0538c5fe7.
