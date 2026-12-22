@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-check-now-orca](2026-12-22-check-now-orca/README.md) | — | Orca says nothing about the result of Check now |
 | [2026-12-22-quick-redact-desktop](2026-12-22-quick-redact-desktop/README.md) | — | Quick redact on a picture of a whole desktop |
 | [2026-12-22-help-buttons-orca](2026-12-22-help-buttons-orca/README.md) | — | Orca says "not checked" before Settings' help buttons |
 | [2026-12-22-pr-map-being-run-again](2026-12-22-pr-map-being-run-again/README.md) | — | The map says how many results are being run again |
