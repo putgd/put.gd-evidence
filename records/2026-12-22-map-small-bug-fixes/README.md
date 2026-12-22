@@ -47,3 +47,12 @@ putgd/put.gd-desktop#2936. The fault came in 4 of 12 tries before and in 0 of 6 
 gnome-paused-controls-whole.png (putgd/put.gd-desktop#2965): Fedora 44, GNOME, Wayland (virtual machine), one screen of 1280 by
 800, a paused recording of the whole screen, with test build 26.1222.9515 (6102f871e94a) and the fix of
 putgd/put.gd-desktop#2968. Stop was whole after 30 of 30 pauses. With the nightly 26.1222.9395 it was cut off after 23 of 30.
+
+2970-aurora-9395.png, 2970-aurora-9516.png, 2970-mint-9395.png, 2970-mint-9516.png (putgd/put.gd-desktop#2970): the diagnostics
+package window opened, closed and opened again on Fedora 45 KDE Plasma (Wayland) and Linux Mint 22.3 Cinnamon (X11, virtual
+machine), with the nightly 26.1222.9395 and test build 26.1222.9516 with the fix of putgd/put.gd-desktop#2972. Return on a
+reopened window saved the package 0 of 6 and 2 of 12 times before, 12 of 12 times on each after.
+
+2956-check-now-before-after.png (putgd/put.gd-desktop#2956): Settings, General, Updates on Ubuntu 26.04 GNOME (Wayland, virtual
+machine) with Orca 50.2, after Check now was pressed with the keyboard. Nightly 26.1222.9395 and an unpublished test build,
+26.1222.9518, with the fix of putgd/put.gd-desktop#2974. The update feed is a local one, so the offered version doesn't exist.
