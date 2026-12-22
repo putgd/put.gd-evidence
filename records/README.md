@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-help-buttons-orca](2026-12-22-help-buttons-orca/README.md) | — | Orca says "not checked" before Settings' help buttons |
 | [2026-12-22-pr-map-being-run-again](2026-12-22-pr-map-being-run-again/README.md) | — | The map says how many results are being run again |
 | [2026-12-22-map-guest-desktops](2026-12-22-map-guest-desktops/README.md) | — | The map's checks in the Budgie and Ubuntu guests |
 | [2026-12-22-omarchy-file-menu-check](2026-12-22-omarchy-file-menu-check/README.md) | — | Omarchy: the file manager's menu and put.gd's folder dialog, read by a check |
