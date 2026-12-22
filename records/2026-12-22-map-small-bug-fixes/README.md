@@ -32,3 +32,6 @@ with the fix of putgd/put.gd-desktop#2925.
 
 plasma-recording-slip.png (putgd/put.gd-desktop#2891): Aurora, KDE Plasma, Wayland, after a drag of 3 pixels in the recording area
 picker. Left is the nightly 26.1222.9395, right is test build 26.1222.9466 (19124e02a9ec) with the fix of putgd/put.gd-desktop#2926.
+
+gnome-recording-slip.png (putgd/put.gd-desktop#2878): Fedora 44, GNOME, Wayland (virtual machine), the same drag of 3 pixels and
+the same two builds.
