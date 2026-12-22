@@ -1,0 +1,1751 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-22 batch 2.6",
+ "checks": [
+  {
+   "interactions": [
+    "region.drag"
+   ],
+   "recipe": "selectors.region_capture",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:16:01Z",
+   "sentence": "the picture is that part of the screen; the picture is from this moment, not an older one; zero-size region cancelled; zero-size region creates no image; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@1eabf49050beefe82d561e16cd9ff945ea7b6313",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Dragging marks an area, and letting go saves exactly that part of the screen as it was then. A click without dragging cancels. That the click saves nothing passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "region.drag",
+     "shown_by": "local capture completed",
+     "sha256": "04f71b23702135b3ef77f1c6f9a690ccd1cb0789b0fe022da6299fd4f190ae0c"
+    },
+    {
+     "name": "region.drag",
+     "shown_by": "the picture is that part of the screen",
+     "sha256": "04f71b23702135b3ef77f1c6f9a690ccd1cb0789b0fe022da6299fd4f190ae0c"
+    },
+    {
+     "name": "region.drag",
+     "shown_by": "zero-size region cancelled",
+     "sha256": "04f71b23702135b3ef77f1c6f9a690ccd1cb0789b0fe022da6299fd4f190ae0c"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is from this moment, not an older one"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.drag"
+   ],
+   "recipe": "selectors.region_capture",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:17:05Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: local capture completed; the picture is that part of the screen; the picture is from this moment, not an older one; zero-size region cancelled",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@1eabf49050beefe82d561e16cd9ff945ea7b6313",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.drag",
+     "shown_by": "local capture completed",
+     "sha256": "7026993b94c6fd505c4aaa7578adad0b7b10e3861caf2517c768e7eb071298bf"
+    },
+    {
+     "name": "region.drag",
+     "shown_by": "the picture is that part of the screen",
+     "sha256": "7026993b94c6fd505c4aaa7578adad0b7b10e3861caf2517c768e7eb071298bf"
+    },
+    {
+     "name": "region.drag",
+     "shown_by": "zero-size region cancelled",
+     "sha256": "7026993b94c6fd505c4aaa7578adad0b7b10e3861caf2517c768e7eb071298bf"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is from this moment, not an older one"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.header-drag"
+   ],
+   "recipe": "history.header_drag",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:11:13Z",
+   "sentence": "real header drag moves window; drag preserves size; header drag restores original rectangle; a double click on the header maximizes the window; another double click restores it",
+   "code": "tools/lab/surface_driver/recipes/history.py@24873ae308c16570c134e1e20ee705abfe724670",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Shows dragging only, not the double click.",
+   "proof": [
+    {
+     "name": "shell.header-drag",
+     "shown_by": "real header drag moves window",
+     "sha256": "643412a9281182a2172ad0d7101ef969b5e1a4df74b50e771e0540192819c92d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.header-drag"
+   ],
+   "recipe": "history.header_drag",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:11:52Z",
+   "sentence": "Expected: real header drag moves window",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@24873ae308c16570c134e1e20ee705abfe724670",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.header-drag",
+     "shown_by": "real header drag moves window",
+     "sha256": "2ec0be2c494315cf4ca1ab45031ed5814492056c99e66a1e71edc4aba62d5359"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.window-close"
+   ],
+   "recipe": "review.window_close",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:26:55Z",
+   "sentence": "Maximize fills the screen; Maximize brings the old size back; window close asks before discard; Escape keeps the recording; the question goes; the window is on the screen; Minimize takes it away",
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.window-close",
+     "shown_by": "Maximize fills the screen",
+     "sha256": "79df5ff1e1d22eb98f0bc007129d163e0e81682d7b22d90a5affe89572df27f4"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "Minimize takes it away",
+     "sha256": "79df5ff1e1d22eb98f0bc007129d163e0e81682d7b22d90a5affe89572df27f4"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "window close asks before discard",
+     "sha256": "79df5ff1e1d22eb98f0bc007129d163e0e81682d7b22d90a5affe89572df27f4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.window-close"
+   ],
+   "recipe": "review.window_close",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:27:45Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: Maximize fills the screen; Maximize brings the old size back; window close asks before discard; Minimize takes it away",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.window-close",
+     "shown_by": "Maximize fills the screen",
+     "sha256": "f720f3748fac450dffde51f61fc1eeab3990497319957254c5b6d09e9c97d5c9"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "Minimize takes it away",
+     "sha256": "f720f3748fac450dffde51f61fc1eeab3990497319957254c5b6d09e9c97d5c9"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "window close asks before discard",
+     "sha256": "f720f3748fac450dffde51f61fc1eeab3990497319957254c5b6d09e9c97d5c9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.to-upload"
+   ],
+   "recipe": "selectors.region_upload",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:30:27Z",
+   "sentence": "the picture covers the compared part of the screen; the link serves that part of the screen; the outside check ran; the link works; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@4b1c9229e7261fa474454c99f30791309569f8c0",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "shows": "Letting go uploads at once: a message says so, and the link on the clipboard works.",
+   "proof": [
+    {
+     "name": "region.to-upload",
+     "shown_by": "desktop notification: Upload complete",
+     "sha256": "ee828233c6bf28fd3f9d921f081fcc4026147e042f508476687e78b225556a61"
+    },
+    {
+     "name": "region.to-upload",
+     "shown_by": "synthetic region upload completed",
+     "sha256": "ee828233c6bf28fd3f9d921f081fcc4026147e042f508476687e78b225556a61"
+    },
+    {
+     "name": "region.to-upload",
+     "shown_by": "the clipboard has the link",
+     "sha256": "ee828233c6bf28fd3f9d921f081fcc4026147e042f508476687e78b225556a61"
+    },
+    {
+     "name": "region.to-upload",
+     "shown_by": "the link works",
+     "sha256": "ee828233c6bf28fd3f9d921f081fcc4026147e042f508476687e78b225556a61"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.to-upload"
+   ],
+   "recipe": "selectors.region_upload",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:31:04Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: desktop notification: Upload complete; synthetic region upload completed; the clipboard has the link; the link works",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@4b1c9229e7261fa474454c99f30791309569f8c0",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.to-upload",
+     "shown_by": "desktop notification: Upload complete",
+     "sha256": "c5e607f8c78dff0634d9d788263906615d11ec7c9d7c86614b3aa3f8d29fb868"
+    },
+    {
+     "name": "region.to-upload",
+     "shown_by": "synthetic region upload completed",
+     "sha256": "c5e607f8c78dff0634d9d788263906615d11ec7c9d7c86614b3aa3f8d29fb868"
+    },
+    {
+     "name": "region.to-upload",
+     "shown_by": "the clipboard has the link",
+     "sha256": "c5e607f8c78dff0634d9d788263906615d11ec7c9d7c86614b3aa3f8d29fb868"
+    },
+    {
+     "name": "region.to-upload",
+     "shown_by": "the link works",
+     "sha256": "c5e607f8c78dff0634d9d788263906615d11ec7c9d7c86614b3aa3f8d29fb868"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.clipboard"
+   ],
+   "recipe": "tray.shortcut_clipboard",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:50:01Z",
+   "sentence": "notification has an observable body or title; drawn shell popup: Upload complete; the outside check ran; the server has the text that was copied; the clipboard has the link",
+   "code": "tools/lab/surface_driver/recipes/tray.py@36c7a6bb200dd96e90d6e4a0764b40df6cdd12c9",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "shows": "The hotkey, once it is set, uploads a copied text. A picture or files on the clipboard are not tried, and that no hotkey is set by default is not part of this check.",
+   "proof": [
+    {
+     "name": "shortcut.clipboard",
+     "shown_by": "the server has the text that was copied",
+     "sha256": "4b52013a5dd0d3ba39e41087eeb859c273f326ab7a6f721b1f01b18ff5a5b945"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.clipboard"
+   ],
+   "recipe": "tray.shortcut_clipboard",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:50:25Z",
+   "sentence": "Expected: the server has the text that was copied",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@36c7a6bb200dd96e90d6e4a0764b40df6cdd12c9",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcut.clipboard",
+     "shown_by": "the server has the text that was copied",
+     "sha256": "4758de67cf51aa084adca1ba7d66c7dbf0b6710fea776a4e993eeecbc65caf1c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-record"
+   ],
+   "recipe": "tray.tray_menu_record",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:45:07Z",
+   "sentence": "new record operation; selector opened without an error; the selector is on the screen; recsel owned selector geometry; operation settled; selector cancelled through real Escape input",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Record screen in the tray menu opens the selector for the area. Nothing is recorded here, and closing the selector with Esc is checked too, but no failure was tried for that.",
+   "proof": [
+    {
+     "name": "tray.menu-record",
+     "shown_by": "the selector is on the screen",
+     "sha256": "d9f4ca021e935c8d742a563d0f26688e467213a821c847e8e518a1aab78a5f48"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-record"
+   ],
+   "recipe": "tray.tray_menu_record",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:45:44Z",
+   "sentence": "Expected: the selector is on the screen",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-record",
+     "shown_by": "the selector is on the screen",
+     "sha256": "191a7a82bac58a9b549634058d69848da1acc57928eca351b8674210349363d8"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-upload-clipboard"
+   ],
+   "recipe": "tray.tray_menu_upload_clipboard",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:49:01Z",
+   "sentence": "notification has an observable body or title; drawn shell popup: Upload complete; the outside check ran; the server has the text that was copied; the clipboard has the link",
+   "code": "tools/lab/surface_driver/recipes/tray.py@36c7a6bb200dd96e90d6e4a0764b40df6cdd12c9",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "shows": "A copied text is uploaded. A picture or files on the clipboard are not tried here.",
+   "proof": [
+    {
+     "name": "tray.menu-upload-clipboard",
+     "shown_by": "the server has the text that was copied",
+     "sha256": "83a89d3800d07c8232de72664c21bb8115a5392a35a98dc7f8b2dc662eeb07dd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-upload-clipboard"
+   ],
+   "recipe": "tray.tray_menu_upload_clipboard",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:49:35Z",
+   "sentence": "Expected: the server has the text that was copied",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@36c7a6bb200dd96e90d6e4a0764b40df6cdd12c9",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-upload-clipboard",
+     "shown_by": "the server has the text that was copied",
+     "sha256": "578bf1ad86a22d970ca4c8b2607df3fd5b98d66034e5a1ce0ce032efc64c359c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:40:35Z",
+   "sentence": "one mask was placed; the window has its small size; the list is closed; Edits opens the list, and it holds the one cover; Edits closes the list; the window has its wide size",
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The Edits button opens the list of edits and closes it again, in a small and in a wide window, with one cover in the list. Nothing in the list itself is used here.",
+   "proof": [
+    {
+     "name": "review.mask-options",
+     "shown_by": "Edits closes the list",
+     "sha256": "53f87b3188f3d24edc986e24a62c922791a072ff5cddb6d6fb608143fe3e0373"
+    },
+    {
+     "name": "review.mask-options",
+     "shown_by": "Edits opens the list, and it holds the one cover",
+     "sha256": "53f87b3188f3d24edc986e24a62c922791a072ff5cddb6d6fb608143fe3e0373"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:43:19Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: Edits opens the list, and it holds the one cover; Edits closes the list; Edits opens the list, and it holds the one cover; Edits closes the list",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.mask-options",
+     "shown_by": "Edits closes the list",
+     "sha256": "7c78d35640a8962389d263fdb9a0343ab7687dda017b89432f9e2da8fcc4c699"
+    },
+    {
+     "name": "review.mask-options",
+     "shown_by": "Edits opens the list, and it holds the one cover",
+     "sha256": "7c78d35640a8962389d263fdb9a0343ab7687dda017b89432f9e2da8fcc4c699"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.copy-image"
+   ],
+   "recipe": "editor.copy_image",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:25:54Z",
+   "sentence": "the clipboard gets a picture; every mask pixel is black and untouched fixture pixels match; the edit is still open; nothing was uploaded or stored; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@0e851ef4f67b6bba5985ad6f3b6c56c80a3c3286",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The Copy image button puts the picture on the clipboard, with the redacted area black. Ctrl+Shift+C goes through the same test. That nothing is uploaded is looked at. No failure was made for these two.",
+   "proof": [
+    {
+     "name": "editor.copy-image",
+     "shown_by": "every mask pixel is black and untouched fixture pixels match",
+     "sha256": "598977f49cc85d23d18c32d89856e0dc65262f783444680b31641d5364c06c47"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.copy-image"
+   ],
+   "recipe": "editor.copy_image",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:26:27Z",
+   "sentence": "Expected: every mask pixel is black and untouched fixture pixels match",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@0e851ef4f67b6bba5985ad6f3b6c56c80a3c3286",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.copy-image",
+     "shown_by": "every mask pixel is black and untouched fixture pixels match",
+     "sha256": "73e679d9154990b83d3c142d08bc38ad94cc4737d1862305cc5efccafacfacd4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.colours"
+   ],
+   "recipe": "editor.palette",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:18:55Z",
+   "sentence": "the edited picture keeps its size; the saved picture shows the rectangle; the rest of the picture is untouched; the saved picture has the last chosen colour; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@0e851ef4f67b6bba5985ad6f3b6c56c80a3c3286",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Each of the seven swatches and two recent colours changes the colour of the selected mark, and the saved picture has the last one chosen.",
+   "proof": [
+    {
+     "name": "editor.colours",
+     "shown_by": "the saved picture has the last chosen colour",
+     "sha256": "4a6b9573a122ec42a4055330e73ba27228b56178d0e0049e7aa753471b3fc70a"
+    },
+    {
+     "name": "editor.colours",
+     "shown_by": "the swatch changes the style and the selected mark",
+     "sha256": "c4e1113d431bb6fe60e165cc476e16cac0e6d8f4d2cca88a913dc885431e97c8"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.colours"
+   ],
+   "recipe": "editor.palette",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:20:14Z",
+   "sentence": "Expected: 10 left out or broken in turn, each one missed: the swatch changes the style and the selected mark; the swatch changes the style and the selected mark; the swatch changes the style and the selected mark; the swatch changes the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@0e851ef4f67b6bba5985ad6f3b6c56c80a3c3286",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.colours",
+     "shown_by": "the saved picture has the last chosen colour",
+     "sha256": "cf5089d5275093f9c071265e0ed8b25a5aad264d86609f78ee88cb394d6c9586"
+    },
+    {
+     "name": "editor.colours",
+     "shown_by": "the swatch changes the style and the selected mark",
+     "sha256": "fcdd58c7b4011d4ecf5159316a27ae431b166a725b4933ac722bb6ed1fbb1ae9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.perform-action"
+   ],
+   "recipe": "history.mcp_actions",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:14:35Z",
+   "sentence": "new window operation; the picture is one window, not the whole screen; the picture has the size of the window; new edit operation; new record operation; recsel owned selector geometry",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "perform_action with clipboard, region, desktop, window, edit and record. monitor, scroll, repeat, text, copyimage, scrolledit and shorten are not tried, and after region, edit and record only the selector is seen.",
+   "proof": [
+    {
+     "name": "mcp.perform-action",
+     "shown_by": "the saved file has the text that was copied",
+     "sha256": "6842fcee412ecf9232d07555c41f1727194a1bf9f7b16eebffac3b0e28048059"
+    },
+    {
+     "name": "mcp.perform-action",
+     "shown_by": "the command opens the selector",
+     "sha256": "6afb8570b4426de90a7a129bb3acf0a380830f230cc5baadd1f3f7022b7e4f1b"
+    },
+    {
+     "name": "mcp.perform-action",
+     "shown_by": "the saved picture is what was on the screen",
+     "sha256": "c85da84af42c12dd93c4c4a3161de21274fe65752467bc1531d746aa41d2c2cb"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the saved picture is what was on the screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.perform-action"
+   ],
+   "recipe": "history.mcp_actions",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:17:31Z",
+   "sentence": "Expected: 6 broken in turn, each one missed: the saved file has the text that was copied; the command opens the selector; the saved picture is what was on the screen; the saved picture is what was on the screen; the command opens the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.perform-action",
+     "shown_by": "the saved file has the text that was copied",
+     "sha256": "3290363f07d74fad4de773bba19a1047b2da0750bc510a5551cc57348e60194e"
+    },
+    {
+     "name": "mcp.perform-action",
+     "shown_by": "the command opens the selector"
+    },
+    {
+     "name": "mcp.perform-action",
+     "shown_by": "the saved picture is what was on the screen",
+     "sha256": "83c778fc7fcd02f88c533824cfab9c889cf459d4935fe88679c317cabca036d6"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the saved picture is what was on the screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll"
+   ],
+   "recipe": "scroll.from_the_window",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:44:57Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "shows": "The menu row asks for a scrolling capture of the region that is dragged. The saved picture is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "the capture has the dragged region",
+     "sha256": "804c500527ccc46fd59eec10e9029f6f113ebe7c1137c136942cac9a1a650896"
+    },
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "804c500527ccc46fd59eec10e9029f6f113ebe7c1137c136942cac9a1a650896"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll"
+   ],
+   "recipe": "scroll.from_the_window",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:47:13Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the scrolling capture is asked for; the capture has the dragged region ([200, 38, 960, 720]); the saved picture is right: it is 3880 px tall instead of 4000; rows 50-52 missing",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "the capture has the dragged region",
+     "sha256": "94dda2eb5c8861c817337d816faa246a3f09fb3ab45f4b77e4fae2e170170138"
+    },
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "94dda2eb5c8861c817337d816faa246a3f09fb3ab45f4b77e4fae2e170170138"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.scrolledit"
+   ],
+   "recipe": "scroll.hotkey_edit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:23:31Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "shows": "The hotkey, once it is set, asks for a scrolling capture, and put.gd opens the editor for this very capture, with a picture of the right size. That every row of it is right is checked, but no failure on purpose reached that test.",
+   "proof": [
+    {
+     "name": "shortcut.scrolledit",
+     "shown_by": "the editor has the whole picture",
+     "sha256": "52cb667cb3d2d525de1b238a1b3d7d7143e363491986d59ede5c4e49b9ff63fc"
+    },
+    {
+     "name": "shortcut.scrolledit",
+     "shown_by": "the picture opens in the editor",
+     "sha256": "52cb667cb3d2d525de1b238a1b3d7d7143e363491986d59ede5c4e49b9ff63fc"
+    },
+    {
+     "name": "shortcut.scrolledit",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "ebd94508b9a21eed838620f81a9c2183f6be8ae8bc346c889e4840eaf982f2a2"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the editor was opened by this capture"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.scrolledit"
+   ],
+   "recipe": "scroll.hotkey_edit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:27:37Z",
+   "sentence": "Expected: 6 broken in turn, each one missed: the scrolling capture is asked for; the picture opens in the editor; the editor has the whole picture, 1000 by 2790 px (expected 1000 by 2376); the editor was opened by this capture (it has…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcut.scrolledit",
+     "shown_by": "the editor has the whole picture"
+    },
+    {
+     "name": "shortcut.scrolledit",
+     "shown_by": "the picture opens in the editor"
+    },
+    {
+     "name": "shortcut.scrolledit",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "c365c63856cf2c21ac909b1bfab10d4df0d90b8f1fd96a9103535870902d7548"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the editor was opened by this capture"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "scroll.window_edit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:07:10Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "The menu row asks for a scrolling capture of the dragged region, and put.gd opens the editor for this very capture. That every row of it is right is checked, but no failure on purpose reached that test.",
+   "proof": [
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the capture has the dragged region",
+     "sha256": "b831ca6f912c31ace509e80639044498ff1b5c121bc0dcd52e3adb062b30affc"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the picture opens in the editor",
+     "sha256": "8f0aee025500e0fbe3babd37fa427fe23dcf00ce415939975fcf981b30dd9ee4"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "b831ca6f912c31ace509e80639044498ff1b5c121bc0dcd52e3adb062b30affc"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the editor was opened by this capture"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "scroll.window_edit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:11:35Z",
+   "sentence": "Expected: 5 broken in turn, each one missed: the scrolling capture is asked for; the capture has the dragged region ([200, 38, 960, 720]); the picture opens in the editor; the editor was opened by this capture (it has the picture of…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the capture has the dragged region",
+     "sha256": "5e8454acc867ffe8c819ef9e7a4a80491ebc196a42aebc7fcd79ea04928e982f"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the picture opens in the editor"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "5e8454acc867ffe8c819ef9e7a4a80491ebc196a42aebc7fcd79ea04928e982f"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the editor was opened by this capture"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.remove"
+   ],
+   "recipe": "destinations.remove",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:15:37Z",
+   "sentence": "owned destination confirmation is visible: confirmDestinationRemove; cancel removal retains destination; confirm removal leaves no profiles; empty destination state visible",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Remove destination takes it out of the settings file. The words of the question before it and the empty page are not part of what is signed here.",
+   "proof": [
+    {
+     "name": "destinations.remove",
+     "shown_by": "confirm removal leaves no profiles",
+     "sha256": "99b859309edc23c24e0dc58aec4d8296ff10e0ffe92055610b8ffdd44749f3ac"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.remove",
+    "confirm.remove-destination",
+    "destinations.empty"
+   ],
+   "recipe": "destinations.remove",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:16:52Z",
+   "sentence": "Expected: confirm removal leaves no profiles",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.remove",
+     "shown_by": "confirm removal leaves no profiles",
+     "sha256": "297f0a762ec4772f335e583e9a69e8e649950395cbdf370b72943ad861212a32"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.delete-remote"
+   ],
+   "recipe": "history.delete_remote",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:42:55Z",
+   "sentence": "Cancel preserves remote state; recorded loopback object deleted; deletion preserves history and local copy; the loopback server answers for the object; the object is gone from the server",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "After Delete from destination and Delete 1 file, the picture is gone from an S3 server; the server itself was asked. That Cancel deletes nothing, and that the item and its local copy stay, was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "history.delete-remote",
+     "shown_by": "the object is gone from the server",
+     "sha256": "45f7e06ff0d9173a4982352e4ea8ca04d5f5bc120ae60edc77b6e3e5f2b3a64f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.delete-remote",
+    "confirm.history-delete"
+   ],
+   "recipe": "history.delete_remote",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:43:43Z",
+   "sentence": "Expected: the object is gone from the server",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.delete-remote",
+     "shown_by": "the object is gone from the server",
+     "sha256": "8b3e28e7d4e1d0adb1fd0ccb42780cfb1318044b5309382dd90f664ffd2add0c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-scroll"
+   ],
+   "recipe": "scroll.from_the_tray",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:03:34Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "shows": "The menu row asks for a scrolling capture of the region that is dragged. The saved picture is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "tray.menu-capture-scroll",
+     "shown_by": "the capture has the dragged region",
+     "sha256": "3fb1479d53e0322143a878110504d0cef0a79fcbbddd35c51478e2e3a2c63518"
+    },
+    {
+     "name": "tray.menu-capture-scroll",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "3fb1479d53e0322143a878110504d0cef0a79fcbbddd35c51478e2e3a2c63518"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-scroll"
+   ],
+   "recipe": "scroll.from_the_tray",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:04:53Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the scrolling capture is asked for; the capture has the dragged region ([210, 24, 960, 720]); the saved picture is right: it is 3880 px tall instead of 4000; rows 50-52 missing",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-capture-scroll",
+     "shown_by": "the capture has the dragged region",
+     "sha256": "821550b641d544f227001e74bf1d8ac6aa61337719a62ab0399a806510d22a49"
+    },
+    {
+     "name": "tray.menu-capture-scroll",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "821550b641d544f227001e74bf1d8ac6aa61337719a62ab0399a806510d22a49"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.destination"
+   ],
+   "recipe": "editor.destination",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:31:32Z",
+   "sentence": "a click opens the line in full; Escape closes the full line; agent local output completes; explicit agent submit saves exactly one output; the picture is in the local archive and was not uploaded",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "shows": "After a server is chosen the line names it and says that the link is shared, and a click opens the line in full. With the local archive chosen, Upload saves the picture there. That nothing is sent is put.gd's own answer; no failure broke that. Upload to the server isn't tried.",
+   "proof": [
+    {
+     "name": "editor.destination",
+     "shown_by": "the line names the server and says that the link is shared",
+     "sha256": "744cd9986645c9a9d2612ea069d952a37ac44dd9cff6db67e142fa7bf3eaaac9"
+    },
+    {
+     "name": "editor.destination",
+     "shown_by": "a click opens the line in full",
+     "sha256": "f8747042faa41bdf91d2b81fb66a2603e6bc686d0ee7516fb1643c1efda97832"
+    },
+    {
+     "name": "editor.destination",
+     "shown_by": "the picture is in the local archive and was not uploaded",
+     "sha256": "5e6fec851f09d3405e3ad3466ece60ca06b10c9b39be8e7c0990159e50eee070"
+    },
+    {
+     "name": "editor.destination",
+     "shown_by": "agent local output completes",
+     "sha256": "bb509969968c3d53d53847e78ad77b5e5bb794a71bd3fd7d9d78e1e178ffb03a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.destination"
+   ],
+   "recipe": "editor.destination",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:32:03Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the line names the server and says that the link is shared; a click opens the line in full; agent local output completes; the picture is in the local archive and was not uploaded",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.destination",
+     "shown_by": "the line names the server and says that the link is shared",
+     "sha256": "b746e9729e52c3599583ae8ce466242ffb0458692ec6559cba62194757191759"
+    },
+    {
+     "name": "editor.destination",
+     "shown_by": "a click opens the line in full",
+     "sha256": "4816de6f0344021b4a3b03438f52fd706ec79fc3bcdffa2eb8cd6e1c93ad33e8"
+    },
+    {
+     "name": "editor.destination",
+     "shown_by": "the picture is in the local archive and was not uploaded",
+     "sha256": "743273373e2969a448ef053af352031291e5aff1207c0218b30c94ac783d01c6"
+    },
+    {
+     "name": "editor.destination",
+     "shown_by": "the picture is in the local archive and was not uploaded",
+     "sha256": "1d7c6529b69dd5e0085bf2dfab9f9f94a78b9f603cc8d03eb7d9676428cb7f29"
+    },
+    {
+     "name": "editor.destination",
+     "shown_by": "agent local output completes",
+     "sha256": "827f6bab544abc36c4feb345063c301414f113e95123d3ba0846e7766d1e490c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.key-edit-text"
+   ],
+   "recipe": "editor.edit_text_key",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:46:43Z",
+   "sentence": "nothing is selected; the edit is still open; nothing was uploaded or stored; redact tool selected by real input; Enter leaves the redaction alone; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@e5015a6ceb1f8da8a865aff2ae6493be269b5989",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "shows": "Enter edits the selected label, and the saved picture has another label. That Enter never uploads is looked at too, but no failure shows that an upload would be noticed.",
+   "proof": [
+    {
+     "name": "editor.key-edit-text",
+     "shown_by": "the saved picture has the new words in the label, not the old ones",
+     "sha256": "bdd0cc3c2f00c24c0d03cc9b6d0d5a06a1e86f18c971f9fa079210e10fd65224"
+    },
+    {
+     "name": "editor.key-edit-text",
+     "shown_by": "Enter edits the selected label",
+     "sha256": "ec409362aecebbf9ca82d722e5d084cd31f8d2cebb7500741c86b01deec8a7c4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.key-edit-text"
+   ],
+   "recipe": "editor.edit_text_key",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:47:05Z",
+   "sentence": "Expected: 2 left out or broken in turn, each one missed: Enter edits the selected label; the label in the picture has [redacted] than before",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@e5015a6ceb1f8da8a865aff2ae6493be269b5989",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.key-edit-text",
+     "shown_by": "the saved picture has the new words in the label, not the old ones",
+     "sha256": "0dcc4e81e1209be68c4e1aafa45883e2a1de553f3924b56f3a69e5cf5b808a7f"
+    },
+    {
+     "name": "editor.key-edit-text",
+     "shown_by": "Enter edits the selected label",
+     "sha256": "c0ce6bf247d47aa56e6db5f956eb55947c361e2ecb34dab2ee6c17082c084804"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.editor-discard"
+   ],
+   "recipe": "editor.discard",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:00:27Z",
+   "sentence": "the discarded edit has ended; the discarded edit is cancelled and has no picture; the discarded edit has no window any more; the discarded edit leaves nothing in History or in the archive",
+   "code": "tools/lab/surface_driver/recipes/editor.py@ada61162f9b6bfdd5985e3bbfc46d8176f196cf8",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "With an edit, Cancel asks first. Escape and Keep editing close the question, and after Keep editing the mark is still there. Discard edits ends the edit. The question and the mark are read from put.gd's own answer.",
+   "proof": [
+    {
+     "name": "confirm.editor-discard",
+     "shown_by": "Cancel asks before the edit is lost",
+     "sha256": "33048170d9dd6a0d7524be1498ebc937e9269503cb04d5c0d365283b073087ca"
+    },
+    {
+     "name": "confirm.editor-discard",
+     "shown_by": "Escape closes the question",
+     "sha256": "33048170d9dd6a0d7524be1498ebc937e9269503cb04d5c0d365283b073087ca"
+    },
+    {
+     "name": "confirm.editor-discard",
+     "shown_by": "Keep editing closes the question",
+     "sha256": "33048170d9dd6a0d7524be1498ebc937e9269503cb04d5c0d365283b073087ca"
+    },
+    {
+     "name": "confirm.editor-discard",
+     "shown_by": "Keep editing keeps the mark",
+     "sha256": "33048170d9dd6a0d7524be1498ebc937e9269503cb04d5c0d365283b073087ca"
+    },
+    {
+     "name": "confirm.editor-discard",
+     "shown_by": "the discarded edit has ended",
+     "sha256": "33048170d9dd6a0d7524be1498ebc937e9269503cb04d5c0d365283b073087ca"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.editor-discard"
+   ],
+   "recipe": "editor.discard",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:02:07Z",
+   "sentence": "Expected: 7 left out or broken in turn, each one missed: Cancel asks before the edit is lost; Escape closes the question; Cancel asks before the edit is lost; Keep editing closes the question; Keep editing keeps the mark; Cancel asks…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@ada61162f9b6bfdd5985e3bbfc46d8176f196cf8",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.editor-discard",
+     "shown_by": "Cancel asks before the edit is lost",
+     "sha256": "80107f2782c2278e5c234a780ceccc1d295a498860c4fdbdbb9e470ed604a6d9"
+    },
+    {
+     "name": "confirm.editor-discard",
+     "shown_by": "Escape closes the question",
+     "sha256": "80107f2782c2278e5c234a780ceccc1d295a498860c4fdbdbb9e470ed604a6d9"
+    },
+    {
+     "name": "confirm.editor-discard",
+     "shown_by": "Keep editing closes the question",
+     "sha256": "80107f2782c2278e5c234a780ceccc1d295a498860c4fdbdbb9e470ed604a6d9"
+    },
+    {
+     "name": "confirm.editor-discard",
+     "shown_by": "Keep editing keeps the mark",
+     "sha256": "80107f2782c2278e5c234a780ceccc1d295a498860c4fdbdbb9e470ed604a6d9"
+    },
+    {
+     "name": "confirm.editor-discard",
+     "shown_by": "the discarded edit has ended",
+     "sha256": "80107f2782c2278e5c234a780ceccc1d295a498860c4fdbdbb9e470ed604a6d9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.marks-stay-on-image"
+   ],
+   "recipe": "editor.marks_on_image",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:26:29Z",
+   "sentence": "a drag to the inside moves it, and it keeps its size; the mark is still partly outside the crop; the resized corner stops at the edges, and the edge outside the crop stays where it was",
+   "code": "tools/lab/surface_driver/recipes/editor.py@ada61162f9b6bfdd5985e3bbfc46d8176f196cf8",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "A redaction dragged or resized past the edge, and a rectangle drawn past it, stop there. A redaction partly outside a crop goes no farther out, comes back in, and keeps its outer edge when resized. The places are put.gd's own answer; the saved picture shows the redaction.",
+   "proof": [
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "a drag to the inside moves it, and it keeps its size",
+     "sha256": "d4d8e5fa82ec23aab7c46794851ab3b7b99953569dbf4b2bdc1eaf68c28fd9fa"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "a drag to the outside leaves the mark where it was",
+     "sha256": "d4d8e5fa82ec23aab7c46794851ab3b7b99953569dbf4b2bdc1eaf68c28fd9fa"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the dragged mark stops in the corner",
+     "sha256": "d4d8e5fa82ec23aab7c46794851ab3b7b99953569dbf4b2bdc1eaf68c28fd9fa"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the drawn mark stops at the edges",
+     "sha256": "d4d8e5fa82ec23aab7c46794851ab3b7b99953569dbf4b2bdc1eaf68c28fd9fa"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the resized corner stops at the edges, and the edge outside the crop stays where it was",
+     "sha256": "d4d8e5fa82ec23aab7c46794851ab3b7b99953569dbf4b2bdc1eaf68c28fd9fa"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the resized mark stops at the edges",
+     "sha256": "d4d8e5fa82ec23aab7c46794851ab3b7b99953569dbf4b2bdc1eaf68c28fd9fa"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "27c63eb04427555731bc64f255ca2a3587b9aaafb07d472c8a237805d08c5dc5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.marks-stay-on-image"
+   ],
+   "recipe": "editor.marks_on_image",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:29:41Z",
+   "sentence": "Expected: 8 left out or broken in turn, each one missed: the dragged mark stops in the corner; the resized mark stops at the edges; the drawn mark stops at the edges; the saved picture shows the redact; a drag to the outside leaves the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@ada61162f9b6bfdd5985e3bbfc46d8176f196cf8",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "a drag to the inside moves it, and it keeps its size",
+     "sha256": "58a4f62b8f701a808ca06c5b95ad7d2645be58ad62f15b90bff6f592a99f3147"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "a drag to the outside leaves the mark where it was",
+     "sha256": "58a4f62b8f701a808ca06c5b95ad7d2645be58ad62f15b90bff6f592a99f3147"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the dragged mark stops in the corner",
+     "sha256": "58a4f62b8f701a808ca06c5b95ad7d2645be58ad62f15b90bff6f592a99f3147"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the drawn mark stops at the edges",
+     "sha256": "58a4f62b8f701a808ca06c5b95ad7d2645be58ad62f15b90bff6f592a99f3147"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the resized corner stops at the edges, and the edge outside the crop stays where it was",
+     "sha256": "58a4f62b8f701a808ca06c5b95ad7d2645be58ad62f15b90bff6f592a99f3147"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the resized mark stops at the edges",
+     "sha256": "58a4f62b8f701a808ca06c5b95ad7d2645be58ad62f15b90bff6f592a99f3147"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.list"
+   ],
+   "recipe": "history.list_gestures",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:43:44Z",
+   "sentence": "extended selection contains every independent fixture receipt; owned runtime menu actions are visible: Copy details; keyboard row menu copies selected receipt; right-click menu acts on exact row",
+   "code": "tools/lab/surface_driver/recipes/history.py@c2813ec268bd908954a0cc9b7d97ae0b4be3f690",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "A right click on a row opens its menu, and Copy details there copies that item. Enter, double click and Ctrl+A worked too, but have no failure of their own.",
+   "proof": [
+    {
+     "name": "history.list",
+     "shown_by": "keyboard row menu copies selected receipt",
+     "sha256": "1cbfc536ff5f4838f37aba1cd0a225dfe0a6ff33e9910a1b9e55e626b5b69e3d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.list"
+   ],
+   "recipe": "history.list_gestures",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:44:44Z",
+   "sentence": "Expected: keyboard row menu copies selected receipt",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@c2813ec268bd908954a0cc9b7d97ae0b4be3f690",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.list",
+     "shown_by": "keyboard row menu copies selected receipt",
+     "sha256": "c5f9af37b12ad97266d79410cf4dca1be9c0910a9fe4e2abf00e25a74a7df646"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.ignored-while-recording"
+   ],
+   "recipe": "tray.recorder_ignores_shortcut",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:28:26Z",
+   "sentence": "Shortcuts page; native shortcut recording ready; the row being recorded says the hotkey is taken; recorded chord admitted no operation; native shortcut recorder leaves operations and history unchanged",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "While Settings waits for a new hotkey, pressing the hotkey that uploads the clipboard starts nothing. The hotkeys of other actions are not pressed.",
+   "proof": [
+    {
+     "name": "shortcut.ignored-while-recording",
+     "shown_by": "recorded chord admitted no operation",
+     "sha256": "3cb32082bba7495ac7ab8c7c9ac853d70d88a5105e23e7e16d632e407343aa98"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.ignored-while-recording"
+   ],
+   "recipe": "tray.recorder_ignores_shortcut",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:28:46Z",
+   "sentence": "Expected: recorded chord admitted no operation",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcut.ignored-while-recording",
+     "shown_by": "recorded chord admitted no operation",
+     "sha256": "0918fd2020d63a13c6a67bba9e3339d4f114656e9f3e172bbf4dc1d48f14df76"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.paused-while-settings-records"
+   ],
+   "recipe": "tray.recorder_releases_grabs",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:41:47Z",
+   "sentence": "the desktop holds none of put.gd's hotkeys during recording; Settings still records the hotkey; put.gd says its hotkeys are back; the desktop holds put.gd's hotkeys again after recording",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "While Settings records a hotkey, Hyprland itself has none of put.gd's hotkeys. That it has all of them again afterwards is checked too, but no failure was tried for that.",
+   "proof": [
+    {
+     "name": "shortcut.paused-while-settings-records",
+     "shown_by": "the desktop holds none of put.gd's hotkeys during recording",
+     "sha256": "48f9107ed734ff00f754e24a305a8a70d029e237a865baead03746ff0a02d975"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.paused-while-settings-records"
+   ],
+   "recipe": "tray.recorder_releases_grabs",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:42:27Z",
+   "sentence": "Expected: the desktop holds none of put.gd's hotkeys during recording",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcut.paused-while-settings-records",
+     "shown_by": "the desktop holds none of put.gd's hotkeys during recording",
+     "sha256": "e09fa398d4fe9498be05218a496e3c28284e312ceef500ee9181ce97ed7e9476"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-region"
+   ],
+   "recipe": "tray.tray_menu_capture_region",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:45:40Z",
+   "sentence": "the picture was saved here only; the picture is on disk; the picture has the size of the drag; the picture covers the compared part of the screen; the picture is that part of the screen",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Capture region in the tray menu opens the region selector. The saved picture is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "tray.menu-capture-region",
+     "shown_by": "the selector is on the screen",
+     "sha256": "89a995e391b4b25f6dcf11f2d4cfa594bee713648211c685997d9dc19a555030"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-region"
+   ],
+   "recipe": "tray.tray_menu_capture_region",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:46:22Z",
+   "sentence": "Expected: the selector is on the screen",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-capture-region",
+     "shown_by": "the selector is on the screen",
+     "sha256": "1ce644ffa1902a4402728618d2986e9e06e0812c4ed574161f04a5bdfb51240c"
+    }
+   ]
+  }
+ ]
+}
