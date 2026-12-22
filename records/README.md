@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-double-click](2026-12-22-double-click/README.md) | — | A double-click whose two clicks came too far apart |
+| [2026-12-22-code-search-dense-page](2026-12-22-code-search-dense-page/README.md) | — | A 4K page of dense text on which the search for QR codes takes all the time |
 | [2026-12-22-map-package-checks](2026-12-22-map-package-checks/README.md) | — | Package checks of the map: first runs in a disposable Ubuntu desktop |
 | [2026-12-22-issue-2852-two-columns](2026-12-22-issue-2852-two-columns/README.md) | — | Two columns copied line by line with the default text engine (issue 2852) |
 | [2026-12-22-map-front-page](2026-12-22-map-front-page/README.md) | — | The front page of map.put.gd: towers of checks |
