@@ -1,0 +1,907 @@
+{
+ "schemaVersion": 2,
+ "campaign": "scrolling",
+ "checks": [
+  {
+   "recipe": "scroll.back_and_forth",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:04:01Z",
+   "sentence": "truncated is False; scrolledBy is user; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.back-and-down",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.back_and_forth",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:28:01Z",
+   "sentence": "the saved picture is right: it is 4160 px tall instead of 4000; rows 41-44 there more than once; rows are out of order",
+   "red": true,
+   "key": "scroll.back-and-down",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.browsers",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:56:02Z",
+   "sentence": "the capture kept an image; History has the saved picture; every row is there once and in order: firefox by hand, firefox auto-scroll, chromium by hand, chromium auto-scroll",
+   "key": "scroll.browsers",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.browsers",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:37:58Z",
+   "sentence": "Expected: firefox by hand: it is 3880 px tall instead of 4000; rows 23-25 missing; firefox auto-scroll: it is 3880 px tall instead of 4000; rows 23-25 missing",
+   "red": true,
+   "key": "scroll.browsers",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.by_hand",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:09:16Z",
+   "sentence": "scrolledBy is user; put.gd turned no wheel itself; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.by-hand",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.by_hand",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:10:29Z",
+   "sentence": "Expected: the saved picture is right: it is 3880 px tall instead of 4000; rows 23-25 missing",
+   "red": true,
+   "key": "scroll.by-hand",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.by_itself",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T00:30:15Z",
+   "sentence": "private resident releases socket; private resident releases socket before relaunch; private fixture resident ready; scrolling capture is available here (None: None); state is done (it is done, done, end_of_content); endReason is…",
+   "key": "scroll.auto",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.by_itself",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:26:51Z",
+   "sentence": "state is done (it is capturing; capturing, paused)",
+   "red": true,
+   "key": "scroll.auto",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.cancel",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T00:49:05Z",
+   "sentence": "scrolling capture is available; auto-scroll moves the page past 500 px; Cancel left no picture and no files when waiting, following, autoScrolling, paused, lost, scrollingToTop",
+   "interactions": [
+    "scrollbar.cancel"
+   ]
+  },
+  {
+   "recipe": "scroll.cancel",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:34:19Z",
+   "sentence": "waiting: it ended done, done; History has 1 pictures; following: History has 1 pictures; autoScrolling: History has 1 pictures; paused: History has 1 pictures; lost: History has 1 pictures; scrollingToTop: History has 1 pictures",
+   "red": true,
+   "interactions": [
+    "scrollbar.cancel"
+   ]
+  },
+  {
+   "recipe": "scroll.done_halfway",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:08:08Z",
+   "sentence": "auto-scroll moves the page past 500 px; every row is there once and in order: waiting, following, autoScrolling, paused, lost, scrollingToTop, resuming; the bar named each of these states",
+   "interactions": [
+    "scrollbar.done"
+   ]
+  },
+  {
+   "recipe": "scroll.done_halfway",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:06:52Z",
+   "sentence": "Expected: autoScrolling: it does not end at row 54; rows 44-46 missing; rows 54-57 not the height of a row",
+   "red": true,
+   "interactions": [
+    "scrollbar.done"
+   ]
+  },
+  {
+   "recipe": "scroll.finish_keys",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:01:57Z",
+   "sentence": "the hotkey is bound on this desktop; scrolling capture is available; the capture kept an image; History has the saved picture; every row is there once and in order: Ctrl+Alt+7",
+   "key": "scroll.finish-key",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.finish_keys",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:07:45Z",
+   "sentence": "Expected: Ctrl+Alt+7: it does not end at row 59; rows 23-25 missing; rows 59-62 not the height of a row",
+   "red": true,
+   "key": "scroll.finish-key",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.from_an_agent",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:27:35Z",
+   "sentence": "the page stands still while paused; resume is accepted; auto-scroll moves the page past 2263 px; cancel is accepted; every row is there once and in order: auto-scroll, a page that scrolls itself",
+   "key": "scroll.agent",
+   "interactions": [
+    "mcp.scroll"
+   ]
+  },
+  {
+   "recipe": "scroll.from_an_agent",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:47:35Z",
+   "sentence": "Expected: auto-scroll: it is 3880 px tall instead of 4000; rows 23-25 missing; a page that scrolls itself: it is 3880 px tall instead of 4000; rows 23-25 missing",
+   "red": true,
+   "key": "scroll.agent",
+   "interactions": [
+    "mcp.scroll"
+   ]
+  },
+  {
+   "recipe": "scroll.from_the_top",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T00:43:42Z",
+   "sentence": "scrolling capture is available; state is done; endReason is end_of_content; topReached is None; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000…",
+   "key": "scroll.from-halfway",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.from_the_top",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:29:03Z",
+   "sentence": "the saved picture is right: it is 3880 px tall instead of 4000; rows 64-66 missing",
+   "red": true,
+   "key": "scroll.from-halfway",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.from_the_tray",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:01:06Z",
+   "sentence": "state is done; endReason is done; scrolledBy is user; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "interactions": [
+    "tray.menu-capture-scroll"
+   ]
+  },
+  {
+   "recipe": "scroll.from_the_tray",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:43:16Z",
+   "sentence": "Expected: the saved picture is right: it is 3880 px tall instead of 4000; rows 23-25 missing",
+   "red": true,
+   "interactions": [
+    "tray.menu-capture-scroll"
+   ]
+  },
+  {
+   "recipe": "scroll.from_the_window",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:16:15Z",
+   "sentence": "state is done; endReason is done; scrolledBy is user; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "interactions": [
+    "shell.command-capture-scroll"
+   ]
+  },
+  {
+   "recipe": "scroll.from_the_window",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:13:15Z",
+   "sentence": "Expected: the saved picture is right: it is 3880 px tall instead of 4000; rows 23-25 missing",
+   "red": true,
+   "interactions": [
+    "shell.command-capture-scroll"
+   ]
+  },
+  {
+   "recipe": "scroll.full_screen",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:44:28Z",
+   "sentence": "Expected: the saved picture is right: something else is painted at 1696,1720 to 1712,2168 px",
+   "issue": 2821,
+   "key": "scroll.full-region",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.handoff",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T00:37:30Z",
+   "sentence": "scrolling capture is available; auto-scroll moves the page past 1000 px; nothing scrolls until Auto-scroll is pressed again; state is done; endReason is end_of_content; scrolledBy is both; the capture kept an image; History has the…",
+   "key": "scroll.auto-midway",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.handoff",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:30:14Z",
+   "sentence": "the saved picture is right: it is 3880 px tall instead of 4000; rows 23-25 missing",
+   "red": true,
+   "key": "scroll.auto-midway",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.height_limit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T00:45:30Z",
+   "sentence": "scrolling capture is available; state is done; endReason is height_cap; truncated is True; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-49 are there once, in order, in an image 2000 px…",
+   "key": "scroll.height-cap"
+  },
+  {
+   "recipe": "scroll.height_limit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:32:44Z",
+   "sentence": "the saved picture is right: it does not end at row 49; rows 23-25 missing; rows 50-52 not the height of a row",
+   "red": true,
+   "key": "scroll.height-cap"
+  },
+  {
+   "recipe": "scroll.hotkey_and_drag",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:06:02Z",
+   "sentence": "state is done; endReason is done; scrolledBy is user; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.hotkey-drag",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.hotkey_and_drag",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:35:21Z",
+   "sentence": "the saved picture is right: it is 3880 px tall instead of 4000; rows 23-25 missing",
+   "red": true,
+   "key": "scroll.hotkey-drag",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.hotkey_edit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:06:56Z",
+   "sentence": "the scrolling capture is asked for; the capture has the dragged region; the capture is kept; the picture opens in the editor; the editor has the whole picture, 1000 by 2376 px",
+   "interactions": [
+    "shortcut.scrolledit"
+   ]
+  },
+  {
+   "recipe": "scroll.hotkey_edit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:08:43Z",
+   "sentence": "Expected: a copy saved from the editor is right: it does not end at row 59; rows 23-25 missing; rows 59-62 not the height of a row",
+   "red": true,
+   "interactions": [
+    "shortcut.scrolledit"
+   ]
+  },
+  {
+   "recipe": "scroll.lost_and_found",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T00:41:31Z",
+   "sentence": "scrolling capture is available; state is done; endReason is done; truncated is False; foundAgain is 1; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image…",
+   "key": "scroll.lose-and-find",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.lost_and_found",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:31:56Z",
+   "sentence": "the saved picture is right: it is 3880 px tall instead of 4000; rows 23-25 missing",
+   "red": true,
+   "key": "scroll.lose-and-find",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.rearranging_page",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:45:55Z",
+   "sentence": "History has the saved picture; above row 0 the image has only the paragraphs that are there on the page; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.rearranging-page",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.rearranging_page",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:10:09Z",
+   "sentence": "Expected: above row 0 the image has only the paragraphs that are there on the page",
+   "red": true,
+   "key": "scroll.rearranging-page",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.scrollbar_jump",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:52:13Z",
+   "sentence": "Expected: a jump far down loses the page (it kept following; the saved picture: it is 1548 px tall instead of 4000; it does not end at row 99; rows 23-26, 40-99 missing; rows 34-38 there more than once; rows are out of order; 5 rows…",
+   "issue": 2829,
+   "key": "scroll.jump-and-return",
+   "interactions": [
+    "scrollbar.user-scrolls"
+   ]
+  },
+  {
+   "recipe": "scroll.sticky",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T00:36:19Z",
+   "sentence": "by hand: it is 3920 px tall instead of 4080; 310 px cannot be read, first at 1241 px; the footer is there 0 times; it ends at row 8059 instead of row 99; rows 27, 31-54, 56-80, 82-94, 96-99 missing; rows 0-16, 19, 23, 26, 28-30, 114,…",
+   "key": "scroll.sticky",
+   "issue": 2819,
+   "interactions": [
+    "scrollbar.user-scrolls"
+   ]
+  },
+  {
+   "recipe": "scroll.text_views",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:59:58Z",
+   "sentence": "scrolling capture is available; the capture kept an image; History has the saved picture; every row is there once and in order: GTK wide, GTK narrow, Qt wide, Qt narrow",
+   "key": "scroll.toolkits"
+  },
+  {
+   "recipe": "scroll.text_views",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:42:04Z",
+   "sentence": "Expected: GTK wide: it is 25449 px tall instead of 25500; rows 47-49 missing",
+   "red": true,
+   "key": "scroll.toolkits"
+  },
+  {
+   "recipe": "scroll.tray_edit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:02:15Z",
+   "sentence": "the picture opens in the editor; the editor has the whole picture, 1000 by 4000 px; a copy saved from the editor is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "interactions": [
+    "tray.menu-scroll-edit"
+   ]
+  },
+  {
+   "recipe": "scroll.tray_edit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:20:00Z",
+   "sentence": "Expected: the editor has the whole picture, 1000 by 3880 px (expected 1000 by 4000)",
+   "red": true,
+   "interactions": [
+    "tray.menu-scroll-edit"
+   ]
+  },
+  {
+   "recipe": "scroll.window_edit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:17:21Z",
+   "sentence": "the picture opens in the editor; the editor has the whole picture, 1000 by 4000 px; a copy saved from the editor is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "interactions": [
+    "shell.edit-menu-scroll"
+   ]
+  },
+  {
+   "recipe": "scroll.window_edit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:21:05Z",
+   "sentence": "Expected: the editor has the whole picture, 1000 by 3880 px (expected 1000 by 4000)",
+   "red": true,
+   "interactions": [
+    "shell.edit-menu-scroll"
+   ]
+  },
+  {
+   "recipe": "scroll.back_and_forth",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:56:25Z",
+   "sentence": "truncated is False; scrolledBy is user; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.back-and-down",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.by_hand",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:36:11Z",
+   "sentence": "scrolledBy is user; put.gd turned no wheel itself; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.by-hand",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.by_hand",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:04:54Z",
+   "sentence": "Expected: the saved picture is right: it is 3880 px tall instead of 4000; rows 23-25 missing",
+   "red": true,
+   "key": "scroll.by-hand",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.by_itself",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:36:59Z",
+   "sentence": "truncated is False; scrolledBy is putgd; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.auto",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.by_itself",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:43:23Z",
+   "sentence": "Expected: state is done (it is capturing; capturing, paused)",
+   "red": true,
+   "key": "scroll.auto",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.cancel",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:04:43Z",
+   "sentence": "scrolling capture is available; auto-scroll moves the page past 500 px; Cancel left no picture and no files when waiting, following, autoScrolling, paused, lost, scrollingToTop",
+   "interactions": [
+    "scrollbar.cancel"
+   ]
+  },
+  {
+   "recipe": "scroll.done_halfway",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:03:04Z",
+   "sentence": "auto-scroll moves the page past 500 px; every row is there once and in order: waiting, following, autoScrolling, paused, lost, scrollingToTop; the bar named each of these states",
+   "interactions": [
+    "scrollbar.done"
+   ]
+  },
+  {
+   "recipe": "scroll.esc",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:08:41Z",
+   "sentence": "the bar says Esc; state is done; endReason is done; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-59 are there once, in order, in an image 2376 px tall",
+   "interactions": [
+    "scrollbar.esc"
+   ]
+  },
+  {
+   "recipe": "scroll.esc",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:45:00Z",
+   "sentence": "Expected: the saved picture is right: it does not end at row 59; rows 23-25 missing; rows 59-62 not the height of a row",
+   "red": true,
+   "interactions": [
+    "scrollbar.esc"
+   ]
+  },
+  {
+   "recipe": "scroll.finish_keys",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:37:53Z",
+   "sentence": "the hotkey is bound on this desktop; scrolling capture is available; the capture kept an image; History has the saved picture; every row is there once and in order: Ctrl+Alt+7, Esc",
+   "key": "scroll.finish-key",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.finish_keys",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:44:18Z",
+   "sentence": "Expected: Ctrl+Alt+7: it does not end at row 59; rows 23-25 missing; rows 59-62 not the height of a row; Esc: it does not end at row 59; rows 23-25 missing; rows 59-62 not the height of a row",
+   "red": true,
+   "key": "scroll.finish-key",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.from_the_top",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:57:17Z",
+   "sentence": "endReason is end_of_content; topReached is None; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.from-halfway",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.full_screen",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:14:58Z",
+   "sentence": "Expected: the saved picture is right: something else is painted at 1288,1960 to 1712,3994 px",
+   "issue": 2821,
+   "key": "scroll.full-region",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.handoff",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:58:18Z",
+   "sentence": "endReason is end_of_content; scrolledBy is both; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.auto-midway",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.height_limit",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:01:28Z",
+   "sentence": "History has the saved picture; the saved picture is right: rows 0-49 are there once, in order, in an image 2000 px tall; the capture says where it stopped; a notification says the capture stopped",
+   "key": "scroll.height-cap"
+  },
+  {
+   "recipe": "scroll.hotkey_and_drag",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:06:08Z",
+   "sentence": "state is done; endReason is done; scrolledBy is user; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.hotkey-drag",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.hotkey_edit",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:17:00Z",
+   "sentence": "the picture opens in the editor; the editor has the whole picture, 1000 by 2652 px; a copy saved from the editor is right: rows 0-66 are there once, in order, in an image 2652 px tall",
+   "interactions": [
+    "shortcut.scrolledit"
+   ]
+  },
+  {
+   "recipe": "scroll.lost_and_found",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:59:49Z",
+   "sentence": "the capture notes it lost the page once; a notification says it lost the page once; foundAgain is 3; the capture notes it lost the page 3 times; a notification says it lost the page 3 times",
+   "key": "scroll.lose-and-find",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.rearranging_page",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:48:10Z",
+   "sentence": "History has the saved picture; above row 0 the image has only the paragraphs that are there on the page; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.rearranging-page",
+   "interactions": []
+  },
+  {
+   "recipe": "scroll.scrollbar_jump",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:00:49Z",
+   "sentence": "Expected: the saved picture is right: it is 3402 px tall instead of 4000; it does not start at row 0; 23 rows (first 0) missing; 18 rows (first 14) there more than once; rows are out of order; 17 rows (first 1) not the height of a row",
+   "key": "scroll.jump-and-return",
+   "issue": 2872,
+   "interactions": [
+    "scrollbar.user-scrolls"
+   ]
+  },
+  {
+   "recipe": "scroll.sticky",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:13:38Z",
+   "sentence": "Expected: by hand: 705 px cannot be read, first at 920 px; the footer is there 0 times; it does not end at row 99; 80 rows (first 16) missing; rows 0-14, 92 there more than once; rows are out of order; auto-scroll: 238 px cannot be…",
+   "issue": 2819,
+   "key": "scroll.sticky",
+   "interactions": [
+    "scrollbar.user-scrolls"
+   ]
+  },
+  {
+   "recipe": "scroll.by_itself",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:28:13Z",
+   "sentence": "truncated is False; scrolledBy is putgd; the capture kept an image; History has the saved picture; the saved picture is right: rows 0-99 are there once, in order, in an image 4000 px tall",
+   "key": "scroll.auto",
+   "interactions": []
+  }
+ ]
+}

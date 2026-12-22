@@ -1,0 +1,1052 @@
+{
+ "schemaVersion": 2,
+ "campaign": "editor-tray",
+ "checks": [
+  {
+   "recipe": "editor.blur",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:04:18Z",
+   "sentence": "put.gd wrote the edited picture; the edited picture is on disk; the edited picture keeps its size; the saved picture shows the blur; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.tool-blur"
+   ]
+  },
+  {
+   "recipe": "editor.blur",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:47:03Z",
+   "sentence": "the saved picture shows the blur",
+   "red": true,
+   "interactions": [
+    "editor.tool-blur"
+   ]
+  },
+  {
+   "recipe": "editor.blur_warning",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:04:49Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.blur-warning"
+   ]
+  },
+  {
+   "recipe": "editor.blur_warning",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:47:32Z",
+   "sentence": "drag creates the chosen kind",
+   "red": true,
+   "interactions": [
+    "editor.blur-warning"
+   ]
+  },
+  {
+   "recipe": "editor.cancel_crop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:14:40Z",
+   "sentence": "put.gd wrote the edited picture; the edited picture is on disk; the edited picture keeps its size; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.cancel-crop"
+   ]
+  },
+  {
+   "recipe": "editor.cancel_crop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:55:42Z",
+   "sentence": "the edited picture keeps its size",
+   "red": true,
+   "interactions": [
+    "editor.cancel-crop"
+   ]
+  },
+  {
+   "recipe": "editor.crop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:28:08Z",
+   "sentence": "Expected: the four Crop fields show the dragged area",
+   "issue": 2857,
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ]
+  },
+  {
+   "recipe": "editor.deselect",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:12:31Z",
+   "sentence": "the saved picture shows the redact; every redacted pixel is black; the saved picture shows the highlight; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.key-deselect"
+   ]
+  },
+  {
+   "recipe": "editor.deselect",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:53:53Z",
+   "sentence": "nothing is selected, so Delete removes nothing",
+   "red": true,
+   "interactions": [
+    "editor.key-deselect"
+   ]
+  },
+  {
+   "recipe": "editor.discard",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:05:01Z",
+   "sentence": "dirty Cancel asks before discard; discard confirmation mapped by the window manager; Escape keeps edits; Keep editing preserves marks; discard completes; discard stores no artifact",
+   "interactions": [
+    "confirm.editor-discard"
+   ]
+  },
+  {
+   "recipe": "editor.discard",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:08:17Z",
+   "sentence": "Escape keeps edits",
+   "red": true,
+   "interactions": [
+    "confirm.editor-discard"
+   ]
+  },
+  {
+   "recipe": "editor.keyboard_help",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T00:56:56Z",
+   "sentence": "editor opens fitted; geometry disclosure opens; geometry disclosure collapses; keyboard help expands; the list of keys is on the screen; keyboard help collapses; editor cleanup cancelled",
+   "interactions": [
+    "editor.keyboard-help"
+   ]
+  },
+  {
+   "recipe": "editor.keyboard_help",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:37:19Z",
+   "sentence": "Expected: the list of keys is on the screen",
+   "red": true,
+   "interactions": [
+    "editor.keyboard-help"
+   ]
+  },
+  {
+   "recipe": "editor.move_by_mouse",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:09:19Z",
+   "sentence": "the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the saved picture shows the text; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.mouse-move-mark"
+   ]
+  },
+  {
+   "recipe": "editor.move_by_mouse",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:51:25Z",
+   "sentence": "every redacted pixel is black",
+   "red": true,
+   "interactions": [
+    "editor.mouse-move-mark"
+   ]
+  },
+  {
+   "recipe": "editor.place_mark",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:07:58Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.place-mark"
+   ]
+  },
+  {
+   "recipe": "editor.place_mark",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:50:06Z",
+   "sentence": "the saved picture shows the redact",
+   "red": true,
+   "interactions": [
+    "editor.place-mark"
+   ]
+  },
+  {
+   "recipe": "editor.redact",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:59:50Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.tool-redact"
+   ]
+  },
+  {
+   "recipe": "editor.redact",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T00:45:42Z",
+   "sentence": "the saved picture shows the redact",
+   "red": true,
+   "interactions": [
+    "editor.tool-redact"
+   ]
+  },
+  {
+   "recipe": "editor.redo",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:07:28Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.redo"
+   ]
+  },
+  {
+   "recipe": "editor.redo",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:49:34Z",
+   "sentence": "the saved picture shows the redact",
+   "red": true,
+   "interactions": [
+    "editor.redo"
+   ]
+  },
+  {
+   "recipe": "editor.remove_mark",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:08:27Z",
+   "sentence": "put.gd wrote the edited picture; the edited picture is on disk; the edited picture keeps its size; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.remove-mark"
+   ]
+  },
+  {
+   "recipe": "editor.remove_mark",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:50:36Z",
+   "sentence": "the rest of the picture is untouched",
+   "red": true,
+   "interactions": [
+    "editor.remove-mark"
+   ]
+  },
+  {
+   "recipe": "editor.select_tool",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:01:25Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.tool-select"
+   ]
+  },
+  {
+   "recipe": "editor.select_tool",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:44:38Z",
+   "sentence": "a drag with Select draws nothing",
+   "red": true,
+   "interactions": [
+    "editor.tool-select"
+   ]
+  },
+  {
+   "recipe": "editor.step_numbers",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:03:18Z",
+   "sentence": "put.gd wrote the edited picture; the edited picture is on disk; the edited picture keeps its size; the saved picture shows the step; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.step-number"
+   ]
+  },
+  {
+   "recipe": "editor.step_numbers",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:46:04Z",
+   "sentence": "timeout: the field changes the selected step to 47",
+   "red": true,
+   "interactions": [
+    "editor.step-number"
+   ]
+  },
+  {
+   "recipe": "editor.step_tool",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:02:47Z",
+   "sentence": "put.gd wrote the edited picture; the edited picture is on disk; the edited picture keeps its size; the saved picture shows the step; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.tool-step"
+   ]
+  },
+  {
+   "recipe": "editor.step_tool",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:35:14Z",
+   "sentence": "Expected: the saved picture shows the step",
+   "red": true,
+   "interactions": [
+    "editor.tool-step"
+   ]
+  },
+  {
+   "recipe": "editor.style_image",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:22:23Z",
+   "sentence": "the saved picture has 16 pixels of backdrop; the saved picture has 40 pixels of backdrop; the saved picture has 0 pixels of backdrop; editor cleanup cancelled",
+   "interactions": [
+    "editor.tool-style"
+   ]
+  },
+  {
+   "recipe": "editor.style_image",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:22:56Z",
+   "sentence": "Expected: the saved picture has 40 pixels of backdrop",
+   "red": true,
+   "interactions": [
+    "editor.tool-style"
+   ]
+  },
+  {
+   "recipe": "editor.text_entry",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:05:27Z",
+   "sentence": "put.gd wrote the edited picture; the edited picture is on disk; the edited picture keeps its size; the saved picture shows the text; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.tool-text",
+    "editor.text-typing"
+   ]
+  },
+  {
+   "recipe": "editor.text_entry",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:48:08Z",
+   "sentence": "the saved picture shows the text",
+   "red": true,
+   "interactions": [
+    "editor.tool-text",
+    "editor.text-typing"
+   ]
+  },
+  {
+   "recipe": "editor.undo",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:06:57Z",
+   "sentence": "put.gd wrote the edited picture; the edited picture is on disk; the edited picture keeps its size; the rest of the picture is untouched; editor cleanup cancelled",
+   "interactions": [
+    "editor.undo"
+   ]
+  },
+  {
+   "recipe": "editor.undo",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:49:04Z",
+   "sentence": "the rest of the picture is untouched",
+   "red": true,
+   "interactions": [
+    "editor.undo"
+   ]
+  },
+  {
+   "recipe": "selectors.region_capture",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:06:02Z",
+   "sentence": "the picture covers the compared part of the screen; the picture is that part of the screen; zero-size region cancelled; zero-size region creates no image; selector consent monitor cleanup: []",
+   "interactions": [
+    "region.drag"
+   ]
+  },
+  {
+   "recipe": "selectors.region_capture",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:09:10Z",
+   "sentence": "the picture is that part of the screen",
+   "red": true,
+   "interactions": [
+    "region.drag"
+   ]
+  },
+  {
+   "recipe": "selectors.region_capture",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:38:19Z",
+   "sentence": "the picture covers the compared part of the screen; the picture is that part of the screen; zero-size region cancelled; zero-size region creates no image; selector consent monitor cleanup: []",
+   "interactions": [
+    "region.drag"
+   ]
+  },
+  {
+   "recipe": "selectors.region_editor",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:37:20Z",
+   "sentence": "the picture is on disk; the picture covers the compared part of the screen; the editor has that part of the screen; editor.cancel succeeded; selector consent monitor cleanup: []",
+   "interactions": [
+    "region.to-editor"
+   ]
+  },
+  {
+   "recipe": "selectors.region_editor",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:13:14Z",
+   "sentence": "the editor has that part of the screen",
+   "red": true,
+   "interactions": [
+    "region.to-editor"
+   ]
+  },
+  {
+   "recipe": "tray.context_menu",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:21:24Z",
+   "sentence": "visible desktop node: Settings; visible desktop node: Quit put.gd; tray menu has no row: History; tray menu has no row: Destinations; tray menu has no row: About put.gd",
+   "interactions": [
+    "tray.context-menu"
+   ]
+  },
+  {
+   "recipe": "tray.context_menu",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:38:47Z",
+   "sentence": "visible desktop node: Settings; visible desktop node: Quit put.gd; tray menu has no row: History; tray menu has no row: Destinations; tray menu has no row: About put.gd",
+   "interactions": [
+    "tray.context-menu"
+   ]
+  },
+  {
+   "recipe": "tray.context_menu",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:42:38Z",
+   "sentence": "Expected: visible desktop node: Capture region",
+   "red": true,
+   "interactions": [
+    "tray.context-menu"
+   ]
+  },
+  {
+   "recipe": "tray.edit_clipboard",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:27:56Z",
+   "sentence": "one operation admitted for one real input; new edit operation; clipboard image editor; the picture is on disk; the editor has the picture that was on the clipboard",
+   "interactions": [
+    "tray.menu-edit-clipboard"
+   ]
+  },
+  {
+   "recipe": "tray.edit_clipboard",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:51:31Z",
+   "sentence": "Expected: the editor has the picture that was on the clipboard",
+   "red": true,
+   "interactions": [
+    "tray.menu-edit-clipboard"
+   ]
+  },
+  {
+   "recipe": "tray.incomplete_uploads",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:30:39Z",
+   "sentence": "desktop notification: Incomplete uploads left; synthetic tray setup command succeeded; drawn shell popup (read on screen): Incomplete uploads left; multipart failure retained its exact operation",
+   "interactions": [
+    "notification.incomplete-uploads"
+   ]
+  },
+  {
+   "recipe": "tray.incomplete_uploads",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:04:59Z",
+   "sentence": "timeout: drawn shell popup (read on screen): Incomplete uploads left",
+   "red": true,
+   "interactions": [
+    "notification.incomplete-uploads"
+   ]
+  },
+  {
+   "recipe": "tray.local_save_failed_notice",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:24:58Z",
+   "sentence": "new clipboard operation; operation settled; genuine local obstruction failed the operation; failed local copies were not published; native failure banner offers diagnostics",
+   "interactions": [
+    "notification.local-save-failed"
+   ]
+  },
+  {
+   "recipe": "tray.local_save_failed_notice",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:58:49Z",
+   "sentence": "timeout: drawn shell popup (read on screen): Local save failed",
+   "red": true,
+   "interactions": [
+    "notification.local-save-failed"
+   ]
+  },
+  {
+   "recipe": "tray.notifications_off",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:26:02Z",
+   "sentence": "new clipboard operation; operation settled; operation still completes with notifications disabled; synthetic tray setup command succeeded; operation toast suppressed",
+   "interactions": [
+    "notification.preference-off"
+   ]
+  },
+  {
+   "recipe": "tray.notifications_off",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:59:42Z",
+   "sentence": "operation toast suppressed",
+   "red": true,
+   "interactions": [
+    "notification.preference-off"
+   ]
+  },
+  {
+   "recipe": "tray.quit_resident",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:34:59Z",
+   "sentence": "synthetic tray setup command succeeded; no process of put.gd is left; private resident releases socket before relaunch; private fixture resident ready; fresh authenticated resident PID/start identity",
+   "interactions": [
+    "tray.menu-quit"
+   ]
+  },
+  {
+   "key": "lifecycle.quit",
+   "recipe": "tray.quit_resident",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:40:30Z",
+   "sentence": "synthetic tray setup command succeeded; no process of put.gd is left; private resident releases socket before relaunch; private fixture resident ready; fresh authenticated resident PID/start identity",
+   "interactions": [
+    "tray.menu-quit"
+   ]
+  },
+  {
+   "key": "lifecycle.quit",
+   "recipe": "tray.quit_resident",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:31:44Z",
+   "sentence": "Expected: no process of put.gd is left",
+   "red": true,
+   "interactions": [
+    "tray.menu-quit"
+   ]
+  },
+  {
+   "recipe": "tray.recording_stopped",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:29:03Z",
+   "sentence": "desktop notification: Recording stopped; synthetic tray setup command succeeded; drawn shell popup (read on screen): Recording stopped; budget stop retains the exact recording for private review",
+   "interactions": [
+    "notification.recording-stopped"
+   ]
+  },
+  {
+   "recipe": "tray.recording_stopped",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:03:22Z",
+   "sentence": "timeout: drawn shell popup (read on screen): Recording stopped",
+   "red": true,
+   "interactions": [
+    "notification.recording-stopped"
+   ]
+  },
+  {
+   "recipe": "tray.resident_close",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:27:33Z",
+   "sentence": "mako reports the action save-diagnostics; ActionInvoked belongs to the exact notification ID and action; the used banner is closed; desktop notification: Diagnostics saved",
+   "interactions": [
+    "notification.resident-close"
+   ]
+  },
+  {
+   "recipe": "tray.resident_close",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:20:58Z",
+   "sentence": "Expected: the used banner is closed",
+   "red": true,
+   "interactions": [
+    "notification.resident-close"
+   ]
+  },
+  {
+   "recipe": "tray.shortcut_desktop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:24:55Z",
+   "sentence": "every output saved locally without publication; the picture is on disk; the picture has the screen's size; the picture covers the compared part of the screen; the picture shows the screen",
+   "interactions": [
+    "shortcut.desktop"
+   ]
+  },
+  {
+   "recipe": "tray.shortcut_desktop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:39:39Z",
+   "sentence": "every output saved locally without publication; the picture is on disk; the picture has the screen's size; the picture covers the compared part of the screen; the picture shows the screen",
+   "interactions": [
+    "shortcut.desktop"
+   ]
+  },
+  {
+   "recipe": "tray.shortcut_window",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:24:37Z",
+   "sentence": "every output saved locally without publication; the picture is on disk; the picture has the window's size; the picture covers the compared part of the screen; the picture shows the window",
+   "interactions": [
+    "shortcut.window"
+   ]
+  },
+  {
+   "recipe": "tray.shortcut_window",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:39:16Z",
+   "sentence": "every output saved locally without publication; the picture is on disk; the picture has the window's size; the picture covers the compared part of the screen; the picture shows the window",
+   "interactions": [
+    "shortcut.window"
+   ]
+  },
+  {
+   "recipe": "tray.show_in_folder",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:27:07Z",
+   "sentence": "operation settled; local obstruction produced the diagnostic source operation; package was saved without publication; one valid diagnostics package exists in the selected private folder",
+   "interactions": [
+    "notification.show-in-folder"
+   ]
+  },
+  {
+   "recipe": "tray.show_in_folder",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:01:22Z",
+   "sentence": "timeout: accepted host open: diagnostics-folder",
+   "red": true,
+   "interactions": [
+    "notification.show-in-folder"
+   ]
+  },
+  {
+   "recipe": "tray.some_files_refused",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:43:12Z",
+   "sentence": "operation settled; desktop notification: Finished with errors; one file was uploaded and one was not; the banner counts them; drawn shell popup (read on screen): Finished with errors",
+   "interactions": [
+    "notification.completed-with-problem"
+   ]
+  },
+  {
+   "recipe": "tray.some_files_refused",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:20:43Z",
+   "sentence": "Expected: desktop notification: Finished with errors",
+   "red": true,
+   "interactions": [
+    "notification.completed-with-problem"
+   ]
+  },
+  {
+   "recipe": "tray.tray_menu_capture_desktop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:06:24Z",
+   "sentence": "every output saved locally without publication; the picture is on disk; the picture has the screen's size; the picture covers the compared part of the screen; the picture shows the screen",
+   "interactions": [
+    "tray.menu-capture-desktop"
+   ]
+  },
+  {
+   "recipe": "tray.tray_menu_capture_desktop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:09:32Z",
+   "sentence": "the picture shows the screen",
+   "red": true,
+   "interactions": [
+    "tray.menu-capture-desktop"
+   ]
+  },
+  {
+   "recipe": "tray.tray_menu_change_output",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:22:24Z",
+   "sentence": "visible desktop node: Change output…; desktop control is enabled: Change output…; visible desktop node: Settings; selected main page: Settings; Settings Save & share section",
+   "interactions": [
+    "tray.menu-change-output"
+   ]
+  },
+  {
+   "recipe": "tray.tray_menu_change_output",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:44:38Z",
+   "sentence": "Expected: selected main page: Settings",
+   "red": true,
+   "interactions": [
+    "tray.menu-change-output"
+   ]
+  },
+  {
+   "recipe": "tray.tray_menu_settings",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:22:04Z",
+   "sentence": "resident journal is ready; uniquely drawn desktop tray icon; visible desktop node: Open put.gd; visible desktop node: Settings; desktop control is enabled: Settings; selected main page: Settings",
+   "interactions": [
+    "tray.menu-settings"
+   ]
+  },
+  {
+   "recipe": "tray.tray_menu_settings",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:43:56Z",
+   "sentence": "Expected: selected main page: Settings",
+   "red": true,
+   "interactions": [
+    "tray.menu-settings"
+   ]
+  }
+ ]
+}
