@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-scroll-sticky-header-breaks-off](2026-12-22-scroll-sticky-header-breaks-off/README.md) | — | Scrolling capture: an MDN page breaks off when its header starts to stick |
 | [2026-12-22-window-wider-than-monitor](2026-12-22-window-wider-than-monitor/README.md) | — | put.gd's window is wider than a 1280 pixel monitor (Mint, X11) |
 | [2026-12-22-window-on-a-1366-screen](2026-12-22-window-on-a-1366-screen/README.md) | — | put.gd's window on a single 1366×768 screen (Mint, X11) |
 | [2026-12-22-scroll-jump-look-alike-rows](2026-12-22-scroll-jump-look-alike-rows/README.md) | — | Scrolling capture: a scrollbar jump down a page of rows that look alike |
