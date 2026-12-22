@@ -1,0 +1,106 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "key": "update.appimage-channel",
+   "recipe": "update.appimage-channel",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9186-nightly",
+   "commit": "b796375a267e342720bb2147e35a7eda29f7a819",
+   "at": "2026-12-22T03:44:39Z",
+   "sentence": "The switch from 26.1222.9186-nightly to stable 26.1221.9027 and back put the published file of that channel in place each time."
+  },
+  {
+   "key": "update.appimage-channel",
+   "recipe": "update.appimage-channel",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9186-nightly",
+   "commit": "b796375a267e342720bb2147e35a7eda29f7a819",
+   "at": "2026-12-22T03:54:13Z",
+   "sentence": "the file is not the published AppImage",
+   "red": true
+  },
+  {
+   "key": "update.appimage-in-app",
+   "recipe": "update.appimage-in-app",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9186-nightly",
+   "commit": "b796375a267e342720bb2147e35a7eda29f7a819",
+   "at": "2026-12-22T03:34:25Z",
+   "sentence": "Download and install put the published 26.1222.9186-nightly in place of 26.1222.9066-nightly, byte for byte."
+  },
+  {
+   "key": "update.appimage-in-app",
+   "recipe": "update.appimage-in-app",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9186-nightly",
+   "commit": "b796375a267e342720bb2147e35a7eda29f7a819",
+   "at": "2026-12-22T03:48:39Z",
+   "sentence": "the file is not the published AppImage",
+   "red": true
+  },
+  {
+   "key": "update.appimageupdatetool",
+   "recipe": "update.appimageupdatetool",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9186-nightly",
+   "commit": "b796375a267e342720bb2147e35a7eda29f7a819",
+   "at": "2026-12-22T03:40:12Z",
+   "sentence": "The command line tool appimageupdatetool wrote the published 26.1222.9186-nightly beside 26.1222.9066-nightly. The AppImageUpdate window was not opened."
+  },
+  {
+   "key": "update.appimageupdatetool",
+   "recipe": "update.appimageupdatetool",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9186-nightly",
+   "commit": "b796375a267e342720bb2147e35a7eda29f7a819",
+   "at": "2026-12-22T03:50:47Z",
+   "sentence": "the updated file is not the published AppImage",
+   "red": true
+  },
+  {
+   "key": "update.zsync-check",
+   "recipe": "update.zsync-check",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9395-nightly",
+   "commit": "8e84091b328a76efe9a3d12876bed54a5269509b",
+   "at": "2026-12-22T06:43:48Z",
+   "sentence": "appimageupdatetool finds an update for 26.1222.9186-nightly and none for 26.1222.9395-nightly, as the server has it."
+  },
+  {
+   "key": "update.zsync-check",
+   "recipe": "update.zsync-check",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9395-nightly",
+   "commit": "8e84091b328a76efe9a3d12876bed54a5269509b",
+   "at": "2026-12-22T06:46:30Z",
+   "sentence": "appimageupdatetool offers an update for the newest build and finds no update for 26.1222.9186-nightly",
+   "red": true
+  }
+ ]
+}

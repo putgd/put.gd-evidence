@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 2,
+ "campaign": "install",
+ "checks": [
+  {
+   "key": "package.remove-autostart",
+   "recipe": "package.remove-autostart",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:42:21Z",
+   "sentence": "Both start-up files are gone after an uninstall while signed in and while signed out, and the saved choice stays on."
+  },
+  {
+   "key": "package.remove-autostart",
+   "recipe": "package.remove-autostart",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:58:29Z",
+   "sentence": "the start-up entry is still there after the uninstall",
+   "red": true
+  },
+  {
+   "key": "update.package-manager-view",
+   "recipe": "update.package-manager-view",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:43:05Z",
+   "sentence": "The repository and the package manager have 26.1221.9027, and Settings says it is the newest."
+  },
+  {
+   "key": "update.package-manager-view",
+   "recipe": "update.package-manager-view",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:59:14Z",
+   "sentence": "Settings calls 26.1221.9027 the newest, and the package manager offers 26.1216.8716",
+   "red": true
+  },
+  {
+   "key": "package.upgrade-old-nightly",
+   "recipe": "package.upgrade-old-nightly",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1222.9066-nightly",
+   "commit": "2c5d9ff7fe775b8069912badd54da7a19076bf84",
+   "at": "2026-12-22T05:29:52Z",
+   "sentence": "No nightly from before the calendar versions is offered any more: the oldest published one is 26.1221.9018-nightly, and the package repository holds only the newest."
+  }
+ ]
+}

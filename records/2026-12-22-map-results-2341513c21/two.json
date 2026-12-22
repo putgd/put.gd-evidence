@@ -1,0 +1,136 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:09:32Z",
+   "sentence": "the whole of monitor 2, where the pointer is is 1024x768; saved 1280x800",
+   "issue": 2860,
+   "interactions": [
+    "region.key-enter"
+   ]
+  },
+  {
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T01:12:42Z",
+   "sentence": "the whole of monitor 2, where the pointer is is 1024x768; saved 1280x800",
+   "issue": 2860,
+   "interactions": [
+    "region.key-enter"
+   ]
+  },
+  {
+   "key": "two.capture-monitor",
+   "recipe": "monitors.capture_monitor",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9395-nightly",
+   "commit": "8e84091b328a76efe9a3d12876bed54a5269509b",
+   "at": "2026-12-22T05:48:54Z",
+   "sentence": "Capture monitor saved the monitor under the pointer, on each of the two monitors, pixel for pixel."
+  },
+  {
+   "key": "two.capture-monitor",
+   "recipe": "monitors.capture_monitor",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9395-nightly",
+   "commit": "8e84091b328a76efe9a3d12876bed54a5269509b",
+   "at": "2026-12-22T05:49:07Z",
+   "sentence": "every pixel of the picture of monitor 1 is what the screen showed; it differs inside (0, 0, 1280, 800)",
+   "red": true
+  },
+  {
+   "key": "two.repeat-region",
+   "recipe": "monitors.repeat_region",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9395-nightly",
+   "commit": "8e84091b328a76efe9a3d12876bed54a5269509b",
+   "at": "2026-12-22T05:51:57Z",
+   "sentence": "A region on monitor 2 was saved again pixel for pixel, with the pointer on the other monitor and also after the screen changed."
+  },
+  {
+   "key": "two.repeat-region",
+   "recipe": "monitors.repeat_region",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9395-nightly",
+   "commit": "8e84091b328a76efe9a3d12876bed54a5269509b",
+   "at": "2026-12-22T05:52:16Z",
+   "sentence": "every pixel of the repeated region is what the screen showed; it differs inside (0, 0, 413, 307)",
+   "red": true
+  },
+  {
+   "key": "two.capture-monitor",
+   "recipe": "monitors.capture_monitor",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:54:04Z",
+   "sentence": "Capture monitor saved the monitor under the pointer, on each of the two monitors, pixel for pixel."
+  },
+  {
+   "key": "two.capture-monitor",
+   "recipe": "monitors.capture_monitor",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:54:19Z",
+   "sentence": "every pixel of the picture of monitor 1 is what the screen showed; it differs inside (0, 0, 1280, 800)",
+   "red": true
+  },
+  {
+   "key": "two.repeat-region",
+   "recipe": "monitors.repeat_region",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:57:54Z",
+   "sentence": "A region on monitor 2 was saved again pixel for pixel, with the pointer on the other monitor and also after the screen changed."
+  },
+  {
+   "key": "two.repeat-region",
+   "recipe": "monitors.repeat_region",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:58:25Z",
+   "sentence": "every pixel of the repeated region is what the screen showed; it differs inside (0, 0, 413, 307)",
+   "red": true
+  }
+ ]
+}
