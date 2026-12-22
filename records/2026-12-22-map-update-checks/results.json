@@ -1,0 +1,51 @@
+[
+ {
+  "check": "update.zsync-check",
+  "result": "passed",
+  "at": "2026-12-22T02:02:45Z",
+  "reason": "appimageupdatetool finds an update for 26.1221.9025-nightly and none for 26.1222.9066-nightly.",
+  "brokenOnPurpose": false
+ },
+ {
+  "check": "update.zsync-check",
+  "result": "failed",
+  "at": "2026-12-22T02:34:16Z",
+  "reason": "The older file was put under the same name: appimageupdatetool offers an update for the newest build.",
+  "brokenOnPurpose": true
+ },
+ {
+  "check": "update.appimage-in-app",
+  "result": "passed",
+  "at": "2026-12-22T02:28:34Z",
+  "reason": "Download and install, then Restart put.gd took 26.1221.9025-nightly to the published 26.1222.9066-nightly with 1.0 MB, and again as a whole file.",
+  "brokenOnPurpose": false
+ },
+ {
+  "check": "update.appimage-in-app",
+  "result": "failed",
+  "at": "2026-12-22T02:33:54Z",
+  "reason": "The last byte of the new file was cut off: the file is not the published AppImage.",
+  "brokenOnPurpose": true
+ },
+ {
+  "check": "update.appimageupdatetool",
+  "result": "passed",
+  "at": "2026-12-22T03:02:51Z",
+  "reason": "appimageupdatetool wrote the published 26.1222.9066-nightly beside 26.1221.9025-nightly, and the next login started it.",
+  "brokenOnPurpose": false
+ },
+ {
+  "check": "update.login",
+  "result": "passed",
+  "at": "2026-12-22T03:10:56Z",
+  "reason": "Updated from 26.1221.9025-nightly and never restarted by hand, the next login started 26.1222.9066-nightly from the same file.",
+  "brokenOnPurpose": false
+ },
+ {
+  "check": "update.refusals",
+  "result": "passed",
+  "at": "2026-12-22T03:15:02Z",
+  "reason": "The button said why for all 8 reasons and left the file as it was.",
+  "brokenOnPurpose": false
+ }
+]
