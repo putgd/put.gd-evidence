@@ -9,6 +9,9 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-quick-redact-stopped-early](2026-12-22-quick-redact-stopped-early/README.md) | — | Quick redact doesn't say when it stopped before the end of the picture |
+| [2026-12-22-map-recording](2026-12-22-map-recording/README.md) | — | Screen recording checks for map.put.gd on Fedora GNOME |
+| [2026-12-22-gnome-login-extension-warning](2026-12-22-gnome-login-extension-warning/README.md) | — | GNOME login: put.gd says the extension couldn't start, although it did |
 | [2026-12-22-double-click](2026-12-22-double-click/README.md) | — | A double-click whose two clicks came too far apart |
 | [2026-12-22-code-search-dense-page](2026-12-22-code-search-dense-page/README.md) | — | A 4K page of dense text on which the search for QR codes takes all the time |
 | [2026-12-22-map-package-checks](2026-12-22-map-package-checks/README.md) | — | Package checks of the map: first runs in a disposable Ubuntu desktop |
