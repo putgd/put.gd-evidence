@@ -48,4 +48,4 @@ Hyprland sends a picture only when something on the screen changes. In the trace
 | Complete | 30 of 144; most stop early | 144 of 144 |
 | Lost rows without a warning | 4 of 144 | 0 of 144 |
 
-With answers inside 250 ms, 1 of 48 captures with all three changes lost rows, on the repeating page. That weakness doesn't depend on late answers and is #3121.
+With answers inside 250 ms, 1 of 48 captures with all three changes lost rows without a warning, on page 3. The middle of that page repeats exactly. One frame couldn't be placed, and after the next step the screen was pixel for pixel the same as at the last placed frame, 400 px earlier. put.gd took that for no movement. It doesn't depend on late answers; it is noted in #3121.
