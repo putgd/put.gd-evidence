@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-quick-redact-underscore](2026-12-22-quick-redact-underscore/README.md) | — | Quick redact covers the first name of an address whose underscore is read as a space |
 | [2026-12-22-quick-redact-address-pieces](2026-12-22-quick-redact-address-pieces/README.md) | — | Quick redact covers an email address whose domain is read in pieces |
 | [2026-12-22-quick-redact-recovery-codes](2026-12-22-quick-redact-recovery-codes/README.md) | — | Quick redact covers recovery codes below a sentence |
 | [2026-12-22-scrolling-bar-height](2026-12-22-scrolling-bar-height/README.md) | — | The scrolling bar's height and what a screen reader gets for it |
