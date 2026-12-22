@@ -35,3 +35,11 @@ picker. Left is the nightly 26.1222.9395, right is test build 26.1222.9466 (1912
 
 gnome-recording-slip.png (putgd/put.gd-desktop#2878): Fedora 44, GNOME, Wayland (virtual machine), the same drag of 3 pixels and
 the same two builds.
+
+omarchy-tray-icon-pale-bar.png (putgd/put.gd-desktop#2928): put.gd's tray icon, first from the left, on Omarchy's bar with a dark
+theme, a light theme and a pale bar from the user's own shell.toml. Left 26.1222.9395, right test build 26.1222.9466 with the fix
+of putgd/put.gd-desktop#2938. Contrast against the bar: 11.7, 2.1 and 2.1 before; 11.7, 10.6 and 10.9 after.
+
+omarchy-countdown-monitor.png (putgd/put.gd-desktop#2934): Omarchy with two monitors, Capture monitor from the tray menu with a
+delay of 5 seconds, pointer on the left monitor, active window on the right one. Same two builds, fix of
+putgd/put.gd-desktop#2936. The fault came in 4 of 12 tries before and in 0 of 6 after.
