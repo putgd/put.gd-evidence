@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-pr-map-covered-actions](2026-12-22-pr-map-covered-actions/README.md) | — | The test map says how many app actions its proven passes cover |
 | [2026-12-22-scroll-three-fixes-omarchy](2026-12-22-scroll-three-fixes-omarchy/README.md) | — | Three scrolling capture fixes on a slowed Omarchy desktop, next to nightly |
 | [2026-12-22-own-pattern-missed-by-tesseract](2026-12-22-own-pattern-missed-by-tesseract/README.md) | — | A saved Quick redact pattern misses a host name that Tesseract misreads |
 | [2026-12-22-backdrop-color-name](2026-12-22-backdrop-color-name/README.md) | — | Settings names the backdrop color button "Colors" |
