@@ -43,3 +43,7 @@ of putgd/put.gd-desktop#2938. Contrast against the bar: 11.7, 2.1 and 2.1 before
 omarchy-countdown-monitor.png (putgd/put.gd-desktop#2934): Omarchy with two monitors, Capture monitor from the tray menu with a
 delay of 5 seconds, pointer on the left monitor, active window on the right one. Same two builds, fix of
 putgd/put.gd-desktop#2936. The fault came in 4 of 12 tries before and in 0 of 6 after.
+
+gnome-paused-controls-whole.png (putgd/put.gd-desktop#2965): Fedora 44, GNOME, Wayland (virtual machine), one screen of 1280 by
+800, a paused recording of the whole screen, with test build 26.1222.9515 (6102f871e94a) and the fix of
+putgd/put.gd-desktop#2968. Stop was whole after 30 of 30 pauses. With the nightly 26.1222.9395 it was cut off after 23 of 30.
