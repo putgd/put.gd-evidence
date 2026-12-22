@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-upload-check-tesseract-leftovers](2026-12-22-upload-check-tesseract-leftovers/README.md) | — | What the check before an upload leaves readable with Tesseract |
 | [2026-12-22-auto-scroll-still-moving-after-the-step](2026-12-22-auto-scroll-still-moving-after-the-step/README.md) | — | Auto-scroll lost 80 px because the page still moved after the wheel step should have been over |
 | [2026-12-22-scroll-warning-desktops](2026-12-22-scroll-warning-desktops/README.md) | — | The warning that a scrolling capture may not match the page, on Kubuntu and Aurora |
 | [2026-12-22-quick-redact-dash-ends](2026-12-22-quick-redact-dash-ends/README.md) | — | Quick redact leaves the outer dash ends of a private key's marker line |
