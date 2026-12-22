@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-recording-handle](2026-12-22-map-recording-handle/README.md) | — | The paused recording handle on Fedora GNOME |
 | [2026-12-22-quick-redact-ordinary-windows](2026-12-22-quick-redact-ordinary-windows/README.md) | — | Quick redact on ordinary windows |
 | [2026-12-22-map-results-c8f83b3f51](2026-12-22-map-results-c8f83b3f51/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-gnome-login-warning-fixed](2026-12-22-gnome-login-warning-fixed/README.md) | #2879 | The false "couldn't start the put.gd extension" warning on GNOME, before and after the fix (#2879) |
