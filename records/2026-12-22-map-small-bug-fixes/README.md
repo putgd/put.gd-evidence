@@ -90,3 +90,13 @@ What was in the wallet, by the names of its entries only: on 26.1222.9760 both N
 out" and after the removal. On the test build the login was gone after the wallet was unlocked and Sign out pressed again.
 
 `menu-capture-kubuntu.png`, `menu-capture-contrast-kubuntu.png` (#3076): Kubuntu 26.04, KDE Plasma with animations on (virtual machine), Capture monitor chosen from the menu in put.gd's window, 50 times with each build. Before is nightly 26.1222.9760. The first version of the fix is test build 26.1222.9785, the fix as it is now is test build 26.1222.9806. In the second picture every pixel that differs from a capture taken with no window open is white. The part above the panel was compared.
+
+## Notification clicks and a locked keychain on GNOME, 19:50 to 20:30 UTC
+
+Virtual machines, made-up logins and made-up captures. Before is the nightly 26.1222.9658.
+
+| Picture | Issue | Desktop | After |
+| --- | --- | --- | --- |
+| remove-destination-locked-gnome.png | putgd/put.gd-desktop#3080 | Fedora 44 GNOME, Wayland | test build 26.1222.9837 with putgd/put.gd-desktop#3089, #3091 and #3124 |
+| notification-click-gnome.png | putgd/put.gd-desktop#3109 | Fedora 44 GNOME, Wayland | test build 26.1222.9828 with putgd/put.gd-desktop#3126 |
+| notification-click-kubuntu.png | putgd/put.gd-desktop#3109 | Kubuntu 26.04, KDE Plasma, Wayland | the same test build |
