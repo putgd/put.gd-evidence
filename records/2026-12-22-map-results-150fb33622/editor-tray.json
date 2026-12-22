@@ -1,0 +1,22 @@
+{
+ "schemaVersion": 2,
+ "campaign": "editor-tray",
+ "checks": [
+  {
+   "recipe": "editor.crop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T03:28:08Z",
+   "sentence": "Expected: the four Crop fields show the dragged area",
+   "issue": 2857,
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ]
+  }
+ ]
+}
