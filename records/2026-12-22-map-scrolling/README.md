@@ -10,4 +10,6 @@ What was tested: the driver recipes in `tools/lab/surface_driver/recipes/scroll.
 
 `full-screen-stripe.png` shows a failure. With a region that fills the screen, put.gd saved one row's colour as a 16 px wide stripe from 1,720 to 2,167 px (yellow frame). The page is redrawn on the left for comparison.
 
+`scrollbar-jump-back.png` shows another failure, on Linux Mint 22.3 (Cinnamon, X11) and on Kubuntu. The page's scrollbar was dragged far down until put.gd said it had lost the page, then dragged back. The saved pictures have rows in the wrong place.
+
 The page is made up: numbered rows, a bar code per row, and coloured squares.
