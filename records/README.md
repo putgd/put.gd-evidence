@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-repository-checks](2026-12-22-map-repository-checks/README.md) | — | Repository checks of the map: first runs in a disposable Fedora desktop |
+| [2026-12-22-issue-2851-ordinary-capture-waits](2026-12-22-issue-2851-ordinary-capture-waits/README.md) | — | The wait on ordinary captures before and after full-size reading |
 | [2026-12-22-map-results-c02bc0f618](2026-12-22-map-results-c02bc0f618/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-guest-mode](2026-12-22-map-guest-mode/README.md) | — | Map checks in a virtual machine: first red run on Ubuntu GNOME |
 | [2026-12-22-issue-2851-full-size-reading](2026-12-22-issue-2851-full-size-reading/README.md) | — | Quick redact and the check before an upload read small text at full size |
