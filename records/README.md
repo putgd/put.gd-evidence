@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-style-look-blank](2026-12-22-style-look-blank/README.md) | — | The editor's Look field goes blank after choosing a padding |
 | [2026-12-22-quick-redact-stopped-early](2026-12-22-quick-redact-stopped-early/README.md) | — | Quick redact doesn't say when it stopped before the end of the picture |
 | [2026-12-22-map-recording](2026-12-22-map-recording/README.md) | — | Screen recording checks for map.put.gd on Fedora GNOME |
 | [2026-12-22-gnome-login-extension-warning](2026-12-22-gnome-login-extension-warning/README.md) | — | GNOME login: put.gd says the extension couldn't start, although it did |
