@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-results-ec126d44a9](2026-12-22-map-results-ec126d44a9/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-editor-checks-hyprland](2026-12-22-editor-checks-hyprland/README.md) | — | Image editor checks on a real Hyprland desktop, 2026-12-22 |
 | [2026-12-22-nixos-checks](2026-12-22-nixos-checks/README.md) | — | put.gd on NixOS with Hyprland |
 | [2026-12-22-map-results-202f41fa35](2026-12-22-map-results-202f41fa35/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-appimage-dock-icon-blank](2026-12-22-appimage-dock-icon-blank/README.md) | — | The AppImage's dock icon goes blank after put.gd is started again |
