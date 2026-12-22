@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-results-150fb33622](2026-12-22-map-results-150fb33622/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-results-9a9f18b6da](2026-12-22-map-results-9a9f18b6da/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-recording-handle](2026-12-22-map-recording-handle/README.md) | — | The paused recording handle on Fedora GNOME |
 | [2026-12-22-quick-redact-ordinary-windows](2026-12-22-quick-redact-ordinary-windows/README.md) | — | Quick redact on ordinary windows |
