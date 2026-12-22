@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-locked-keyring-notice-mint](2026-12-22-locked-keyring-notice-mint/README.md) | — | The notice after an upload with a locked keyring (Mint, X11) |
 | [2026-12-22-pr-map-proven-passes](2026-12-22-pr-map-proven-passes/README.md) | — | Map: only proven passes count |
 | [2026-12-22-scroll-to-top-look-alike-replay](2026-12-22-scroll-to-top-look-alike-replay/README.md) | — | Scrolling capture: the jump on the way to the top, replayed |
 | [2026-12-22-scroll-to-top-look-alike](2026-12-22-scroll-to-top-look-alike/README.md) | — | Rows left out after the mouse stops the way to the top |
