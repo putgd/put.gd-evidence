@@ -1,0 +1,100 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite-text",
+ "checks": [
+  {
+   "recipe": "text.redact_known",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:07:04Z",
+   "sentence": "Quick redact with the default engine covered 255 of 439 private items in the published pages; the rest stayed readable. Tesseract covered 434.",
+   "issue": 2851,
+   "key": "text.redact-known"
+  },
+  {
+   "recipe": "text.redact_known",
+   "desktop": "fedora-gnome-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:21:37Z",
+   "sentence": "Quick redact with the default engine covered 255 of 439 private items in the published pages; the rest stayed readable. Tesseract covered 432.",
+   "issue": 2851,
+   "key": "text.redact-known"
+  },
+  {
+   "recipe": "text.redact_known",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:23:57Z",
+   "sentence": "Quick redact with the default engine covered 255 of 439 private items in the published pages; the rest stayed readable. Tesseract covered 432.",
+   "issue": 2851,
+   "key": "text.redact-known"
+  },
+  {
+   "recipe": "albums.known_pages",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:22:39Z",
+   "sentence": "With the default engine the check before an upload covered 224 of 408 private items on 2200x1400 pages and 311 on 1920x1080 pages.",
+   "issue": 2851,
+   "interactions": [
+    "sensitive.redact"
+   ]
+  },
+  {
+   "recipe": "albums.one_private_item",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:34:30Z",
+   "sentence": "With the default engine 9 of 40 pages with one private item were uploaded without a question.",
+   "issue": 2851,
+   "interactions": [
+    "capture.sensitive-check"
+   ]
+  },
+  {
+   "recipe": "text.x11_hotkey",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T04:51:24Z",
+   "sentence": "The hotkey opened the selector and another application pasted exactly the two lines on screen.",
+   "key": "text.x11"
+  },
+  {
+   "recipe": "text.x11_hotkey",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T04:52:18Z",
+   "sentence": "One digit on screen was changed after the check wrote it down, and the check noticed.",
+   "red": true,
+   "key": "text.x11"
+  }
+ ]
+}
