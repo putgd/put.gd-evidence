@@ -16,4 +16,6 @@ What was tested: the driver recipes in `tools/lab/surface_driver/recipes/scroll.
 
 `black-first-frame.png` shows a capture on Kubuntu, started with the hotkey and a drag, that said it had lost the page before anything scrolled. The saved picture is black.
 
+`touchpad-end-strip.png` shows the end of a picture on Kubuntu after two fingers on a touchpad scrolled to the page's end in Firefox. The browser bounces past the end, and the strip it shows then is in the picture.
+
 The page is made up: numbered rows, a bar code per row, and coloured squares.
