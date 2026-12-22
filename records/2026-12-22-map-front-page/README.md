@@ -11,3 +11,6 @@ the phone 390 × 844.
 - `failed-phone-dark.png`: the list of failed checks.
 - `check-*.png`: one failed check, fixed since the release.
 - `automated-laptop-dark.png`: the results of the automated runs.
+
+The `live-*.png` pictures show the Automated runs tab of https://map.put.gd on 22 December 2026 at
+03:20 UTC, after nightly v26.1222.9186 published it.
