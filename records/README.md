@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-appimage-put-back-kde](2026-12-22-appimage-put-back-kde/README.md) | — | An AppImage deleted and put back while put.gd runs, on Kubuntu 26.04 |
 | [2026-12-22-windows-fit-real-desktops](2026-12-22-windows-fit-real-desktops/README.md) | — | Windows fit small screens: real desktops |
 | [2026-12-22-locked-s3-login-notice-aurora](2026-12-22-locked-s3-login-notice-aurora/README.md) | — | The notice after an upload with a locked S3 login (Aurora, KDE Plasma on Wayland) |
 | [2026-12-22-locked-keyring-notice-mint](2026-12-22-locked-keyring-notice-mint/README.md) | — | The notice after an upload with a locked keyring (Mint, X11) |
