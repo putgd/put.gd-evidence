@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-late-pointer-answers](2026-12-22-late-pointer-answers/README.md) | #3110, #3119 | Auto-scroll with late pointer answers on Omarchy (#3110, #3119) |
 | [2026-12-22-redact-cover-cuts-neighbour-line](2026-12-22-redact-cover-cuts-neighbour-line/README.md) | — | A cover cuts into the letters of the lines next to it |
 | [2026-12-22-pr-map-how-it-was-made-to-fail](2026-12-22-pr-map-how-it-was-made-to-fail/README.md) | — | An opened pass on the test map says how its check was made to fail |
 | [2026-12-22-scroll-no-movement-3121](2026-12-22-scroll-no-movement-3121/README.md) | #3121 | Scrolling capture: whole wheel steps taken for no movement, with a damaged picture |
