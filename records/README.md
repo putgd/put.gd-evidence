@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-omarchy-file-menu-check](2026-12-22-omarchy-file-menu-check/README.md) | — | Omarchy: the file manager's menu and put.gd's folder dialog, read by a check |
 | [2026-12-22-default-engine-small-text-and-hostnames](2026-12-22-default-engine-small-text-and-hostnames/README.md) | — | What Copy text reads from a 3 px line and from hostnames |
 | [2026-12-22-map-results-5c22dfcbe8](2026-12-22-map-results-5c22dfcbe8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-results-152e2060a8](2026-12-22-map-results-152e2060a8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
