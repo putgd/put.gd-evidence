@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-results-a136625343](2026-12-22-map-results-a136625343/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-appimage-dock-icon-fixed](2026-12-22-appimage-dock-icon-fixed/README.md) | #2932 | The AppImage's dock icon on GNOME, before and after #2932 |
 | [2026-12-22-quick-redact-second-desktop](2026-12-22-quick-redact-second-desktop/README.md) | — | Quick redact on a second picture of a whole desktop |
 | [2026-12-22-check-now-orca](2026-12-22-check-now-orca/README.md) | — | Orca says nothing about the result of Check now |
 | [2026-12-22-quick-redact-desktop](2026-12-22-quick-redact-desktop/README.md) | — | Quick redact on a picture of a whole desktop |
