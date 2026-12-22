@@ -1,0 +1,50 @@
+2026-12-22T14:01:34.110 scroll command prepare
+2026-12-22T14:01:34.111 scroll: prepare frames image-copy injector wlr-virtual-pointer maxHeight 30000 fromTop 0 autoStart 0 driver putgd
+2026-12-22T14:01:34.142 scroll: bar at 0,218 584x52 outside; autoScroll 291,226 128x36, done 427,226 64x36, cancel 499,226 73x36
+2026-12-22T14:01:34.142 scroll result prepare ok
+2026-12-22T14:01:34.630 scroll command start
+2026-12-22T14:01:34.631 scroll tap: appsrc name=src is-live=true format=time do-timestamp=false leaky-type=downstream max-buffers=2 caps="video/x-raw,format=BGRx,width=1920,height=1080,framerate=0/1" ! queue name=cq leaky=downstream max-size-buffers=2 max-size-bytes=0 max-size-time=0 ! videocrop left=0 top=280 right=640 bottom=0 ! videoconvert ! video/x-raw,format=BGRx ! appsink name=tap max-buffers=2 drop=true sync=false emit-signals=true enable-last-sample=false
+2026-12-22T14:01:34.639 scroll: capturing 0,280 1280x800 with wlr-virtual-pointer
+2026-12-22T14:01:34.639 scroll result start ok
+2026-12-22T14:01:34.792 scroll tap buffer: t=54116 sum=62529
+2026-12-22T14:01:34.793 scroll: frames 1280x800 for 1280x800, cap 30000 rows, excluded none, driver putgd
+2026-12-22T14:01:34.796 scroll: rest on the bar at 16,246 (local 16,28)
+2026-12-22T14:01:34.796 scroll: watch over Virtual-1 with holes at 48.0,328.0 640.0,546.0 1120.0,546.0 640.0,813.0
+2026-12-22T14:01:34.889 scroll tap buffer: t=54213 sum=62529
+2026-12-22T14:01:34.949 scroll tap buffer: t=54273 sum=62529
+2026-12-22T14:01:34.959 scroll inject: t=54283 pointer 16,-34 sent
+2026-12-22T14:01:34.959 scroll frame: t=54273 changed
+2026-12-22T14:01:34.962 scroll: pointer at rest, watching from t=54286
+2026-12-22T14:01:35.047 scroll tap buffer: t=54370 sum=42011
+2026-12-22T14:01:35.047 scroll frame: t=54370 changed
+2026-12-22T14:01:35.686 scroll tap buffer: t=55010 sum=42011
+2026-12-22T14:01:35.686 scroll fresh frame: t=55010
+2026-12-22T14:01:35.713 scroll track: t=55010 placed offset 0 position 0 added 0/800 confidence 1.00 hint none state following
+2026-12-22T14:01:35.713 scroll inject: t=55037 pointer 46,48 sent
+2026-12-22T14:01:35.830 scroll tap buffer: t=55154 sum=43089
+2026-12-22T14:01:35.830 scroll frame: t=55154 changed
+2026-12-22T14:01:35.967 scroll tap buffer: t=55291 sum=43089
+2026-12-22T14:01:35.967 scroll frame: t=55291 same
+2026-12-22T14:01:36.024 scroll: auto-scroll handed the wheel back (pointer_unavailable)
+2026-12-22T14:01:36.084 scroll tap buffer: t=55408 sum=43089
+2026-12-22T14:01:36.084 scroll frame: t=55408 same
+2026-12-22T14:01:36.085 scroll track: t=55408 no_movement offset 0 position 0 added 0/0 confidence 1.00 hint none state following
+2026-12-22T14:01:37.086 scroll tap buffer: t=56410 sum=43089
+2026-12-22T14:01:37.086 scroll frame: t=56410 same
+2026-12-22T14:01:37.088 scroll track: t=56410 no_movement offset 0 position 0 added 0/0 confidence 1.00 hint none state following
+2026-12-22T14:01:38.088 scroll tap buffer: t=57412 sum=43089
+2026-12-22T14:01:38.088 scroll frame: t=57412 same
+2026-12-22T14:01:38.090 scroll track: t=57412 no_movement offset 0 position 0 added 0/0 confidence 1.00 hint none state following
+2026-12-22T14:01:39.091 scroll tap buffer: t=58414 sum=43089
+2026-12-22T14:01:39.091 scroll frame: t=58414 same
+2026-12-22T14:01:39.092 scroll track: t=58414 no_movement offset 0 position 0 added 0/0 confidence 1.00 hint none state following
+2026-12-22T14:01:39.303 scroll command stop
+2026-12-22T14:01:39.388 scroll tap buffer: t=58711 sum=43089
+2026-12-22T14:01:39.388 scroll fresh frame: t=58711
+2026-12-22T14:01:39.389 scroll track: t=58711 no_movement offset 0 position 0 added 0/0 confidence 1.00 hint none state following
+2026-12-22T14:01:39.463 scroll tap: stopped after 11 frames
+2026-12-22T14:01:39.464 scroll: ended Finished, 800 rows, placed 1, skipped 0, recovered 0, moved by user 0 by put.gd 0, 0 wheel steps, 0.0 px per notch, 4593 ms
+2026-12-22T14:01:39.464 scroll: 0 frames do not show what the image holds at their place, 0 cells of the image no frame gave
+2026-12-22T14:01:39.464 scroll: Done's fresh frame added 0 rows
+2026-12-22T14:01:39.464 scroll: source 8 frames in 3701 ms (1.9 per second), slowest response 0 ms
+2026-12-22T14:01:39.465 scroll result stop ok

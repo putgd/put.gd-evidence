@@ -1,0 +1,287 @@
+2026-12-22T14:09:39.200 scroll command prepare
+2026-12-22T14:09:39.201 scroll: prepare frames image-copy injector wlr-virtual-pointer maxHeight 30000 fromTop 0 autoStart 0 driver putgd
+2026-12-22T14:09:39.221 scroll: bar at 0,218 584x52 outside; autoScroll 291,226 128x36, done 427,226 64x36, cancel 499,226 73x36
+2026-12-22T14:09:39.221 scroll result prepare ok
+2026-12-22T14:09:39.390 scroll command start
+2026-12-22T14:09:39.391 scroll tap: appsrc name=src is-live=true format=time do-timestamp=false leaky-type=downstream max-buffers=2 caps="video/x-raw,format=BGRx,width=1920,height=1080,framerate=0/1" ! queue name=cq leaky=downstream max-size-buffers=2 max-size-bytes=0 max-size-time=0 ! videocrop left=0 top=280 right=640 bottom=0 ! videoconvert ! video/x-raw,format=BGRx ! appsink name=tap max-buffers=2 drop=true sync=false emit-signals=true enable-last-sample=false
+2026-12-22T14:09:39.396 scroll: capturing 0,280 1280x800 with wlr-virtual-pointer
+2026-12-22T14:09:39.396 scroll result start ok
+2026-12-22T14:09:39.470 scroll tap buffer: t=538793 sum=42011
+2026-12-22T14:09:39.470 scroll: frames 1280x800 for 1280x800, cap 30000 rows, excluded none, driver putgd
+2026-12-22T14:09:39.478 scroll: rest on the bar at 16,246 (local 16,28)
+2026-12-22T14:09:39.478 scroll: watch over Virtual-1 with holes at 48.0,328.0 640.0,546.0 1120.0,546.0 640.0,813.0
+2026-12-22T14:09:39.574 scroll tap buffer: t=538898 sum=42011
+2026-12-22T14:09:39.640 scroll inject: t=538963 pointer 16,-34 sent
+2026-12-22T14:09:39.640 scroll frame: t=538898 changed
+2026-12-22T14:09:39.691 scroll tap buffer: t=539015 sum=42011
+2026-12-22T14:09:39.691 scroll frame: t=539015 same
+2026-12-22T14:09:40.345 scroll tap buffer: t=539669 sum=42011
+2026-12-22T14:09:40.345 scroll fresh frame: t=539669
+2026-12-22T14:09:40.370 scroll track: t=539669 placed offset 0 position 0 added 0/800 confidence 1.00 hint none state following
+2026-12-22T14:09:40.371 scroll inject: t=539695 pointer 46,48 sent
+2026-12-22T14:09:40.429 scroll tap buffer: t=539752 sum=43089
+2026-12-22T14:09:40.429 scroll frame: t=539752 changed
+2026-12-22T14:09:40.457 scroll inject: t=539781 pointer 48,48 sent
+2026-12-22T14:09:40.504 scroll inject: t=539828 wheel 1 sent
+2026-12-22T14:09:40.504 scroll step: 1 notches at 48,48
+2026-12-22T14:09:40.506 scroll tap buffer: t=539829 sum=52660
+2026-12-22T14:09:40.506 scroll frame: t=539829 changed
+2026-12-22T14:09:40.565 scroll tap buffer: t=539889 sum=10728
+2026-12-22T14:09:40.565 scroll frame: t=539889 changed
+2026-12-22T14:09:40.651 scroll tap buffer: t=539975 sum=93837
+2026-12-22T14:09:40.698 scroll inject: t=540022 pointer 16,-34 sent
+2026-12-22T14:09:40.698 scroll frame: t=539975 changed
+2026-12-22T14:09:40.698 scroll: pointer at rest, watching from t=540022
+2026-12-22T14:09:40.709 scroll tap buffer: t=540033 sum=76275
+2026-12-22T14:09:40.709 scroll frame: t=540033 changed
+2026-12-22T14:09:40.760 scroll tap buffer: t=540084 sum=30747
+2026-12-22T14:09:40.760 scroll frame: t=540084 changed
+2026-12-22T14:09:40.791 scroll track: t=540084 placed offset 16 position 16 added 0/16 confidence 1.00 hint none state following
+2026-12-22T14:09:40.830 scroll tap buffer: t=540154 sum=20691
+2026-12-22T14:09:40.831 scroll frame: t=540154 changed
+2026-12-22T14:09:40.839 scroll track: t=540154 placed offset 28 position 44 added 0/28 confidence 1.00 hint 8±12 state following
+2026-12-22T14:09:40.915 scroll tap buffer: t=540239 sum=57636
+2026-12-22T14:09:40.915 scroll frame: t=540239 changed
+2026-12-22T14:09:40.925 scroll track: t=540239 placed offset 70 position 114 added 0/70 confidence 1.00 hint 14±18 state following
+2026-12-22T14:09:40.981 scroll tap buffer: t=540305 sum=48212
+2026-12-22T14:09:40.984 scroll frame: t=540305 changed
+2026-12-22T14:09:40.998 scroll track: t=540305 placed offset 6 position 120 added 0/6 confidence 1.00 hint 35±39 state following
+2026-12-22T14:09:41.084 scroll tap buffer: t=540408 sum=48212
+2026-12-22T14:09:41.084 scroll frame: t=540408 same
+2026-12-22T14:09:41.088 scroll track: t=540408 no_movement offset 0 position 120 added 0/0 confidence 1.00 hint 3±7 state following
+2026-12-22T14:09:41.218 scroll inject: t=540542 pointer 46,48 sent
+2026-12-22T14:09:41.228 scroll tap buffer: t=540551 sum=48212
+2026-12-22T14:09:41.231 scroll frame: t=540551 same
+2026-12-22T14:09:41.289 scroll inject: t=540613 pointer 48,48 sent
+2026-12-22T14:09:41.341 scroll inject: t=540663 wheel 2 sent
+2026-12-22T14:09:41.341 scroll step: 2 notches at 48,48
+2026-12-22T14:09:41.342 scroll tap buffer: t=540666 sum=51533
+2026-12-22T14:09:41.342 scroll frame: t=540666 changed
+2026-12-22T14:09:41.401 scroll tap buffer: t=540724 sum=30941
+2026-12-22T14:09:41.401 scroll frame: t=540724 changed
+2026-12-22T14:09:41.445 scroll tap buffer: t=540769 sum=33872
+2026-12-22T14:09:41.481 scroll inject: t=540805 pointer 16,-34 sent
+2026-12-22T14:09:41.481 scroll frame: t=540769 changed
+2026-12-22T14:09:41.575 scroll tap buffer: t=540899 sum=80996
+2026-12-22T14:09:41.575 scroll frame: t=540899 changed
+2026-12-22T14:09:41.592 scroll track: t=540899 placed offset 18 position 138 added 0/18 confidence 1.00 hint 159±60 state following
+2026-12-22T14:09:41.638 scroll tap buffer: t=540962 sum=49405
+2026-12-22T14:09:41.638 scroll frame: t=540962 changed
+2026-12-22T14:09:41.647 scroll track: t=540962 placed offset 47 position 185 added 0/47 confidence 1.00 hint 71±29 state following
+2026-12-22T14:09:41.733 scroll tap buffer: t=541057 sum=59777
+2026-12-22T14:09:41.733 scroll frame: t=541057 changed
+2026-12-22T14:09:41.739 scroll track: t=541057 placed offset 108 position 293 added 0/108 confidence 1.00 hint 125±48 state following
+2026-12-22T14:09:41.782 scroll tap buffer: t=541106 sum=73549
+2026-12-22T14:09:41.783 scroll frame: t=541106 changed
+2026-12-22T14:09:41.787 scroll track: t=541106 placed offset 67 position 360 added 0/67 confidence 1.00 hint 67±27 state following
+2026-12-22T14:09:41.877 scroll tap buffer: t=541201 sum=73549
+2026-12-22T14:09:41.877 scroll frame: t=541201 same
+2026-12-22T14:09:41.879 scroll track: t=541201 no_movement offset 0 position 360 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T14:09:41.985 scroll inject: t=541309 pointer 46,48 sent
+2026-12-22T14:09:42.036 scroll tap buffer: t=541360 sum=44547
+2026-12-22T14:09:42.036 scroll frame: t=541360 changed
+2026-12-22T14:09:42.051 scroll inject: t=541375 pointer 48,48 sent
+2026-12-22T14:09:42.074 scroll tap buffer: t=541398 sum=25254
+2026-12-22T14:09:42.074 scroll frame: t=541398 changed
+2026-12-22T14:09:42.077 scroll inject: t=541401 wheel 2 sent
+2026-12-22T14:09:42.077 scroll step: 2 notches at 48,48
+2026-12-22T14:09:42.183 scroll tap buffer: t=541507 sum=34194
+2026-12-22T14:09:42.183 scroll frame: t=541507 changed
+2026-12-22T14:09:42.260 scroll tap buffer: t=541584 sum=46136
+2026-12-22T14:09:42.287 scroll inject: t=541611 pointer 16,-34 sent
+2026-12-22T14:09:42.288 scroll frame: t=541584 changed
+2026-12-22T14:09:42.372 scroll tap buffer: t=541696 sum=4158
+2026-12-22T14:09:42.372 scroll frame: t=541696 changed
+2026-12-22T14:09:42.379 scroll track: t=541696 placed offset 55 position 415 added 0/55 confidence 1.00 hint 145±55 state following
+2026-12-22T14:09:42.426 scroll tap buffer: t=541750 sum=50531
+2026-12-22T14:09:42.426 scroll frame: t=541750 changed
+2026-12-22T14:09:42.433 scroll track: t=541750 placed offset 86 position 501 added 0/86 confidence 1.00 hint 43±19 state following
+2026-12-22T14:09:42.570 scroll tap buffer: t=541894 sum=46524
+2026-12-22T14:09:42.570 scroll frame: t=541894 changed
+2026-12-22T14:09:42.599 scroll track: t=541894 placed offset 99 position 600 added 0/99 confidence 1.00 hint 0±4 state following
+2026-12-22T14:09:42.626 scroll inject: t=541949 pointer 46,48 sent
+2026-12-22T14:09:42.629 scroll tap buffer: t=541953 sum=46524
+2026-12-22T14:09:42.630 scroll frame: t=541953 same
+2026-12-22T14:09:42.707 scroll tap buffer: t=542030 sum=17522
+2026-12-22T14:09:42.707 scroll frame: t=542030 changed
+2026-12-22T14:09:42.707 scroll inject: t=542031 pointer 48,48 sent
+2026-12-22T14:09:42.762 scroll tap buffer: t=542085 sum=49845
+2026-12-22T14:09:42.762 scroll frame: t=542085 changed
+2026-12-22T14:09:42.765 scroll inject: t=542089 wheel 2 sent
+2026-12-22T14:09:42.765 scroll step: 2 notches at 48,48
+2026-12-22T14:09:42.897 scroll tap buffer: t=542221 sum=75366
+2026-12-22T14:09:42.950 scroll inject: t=542274 pointer 16,-34 sent
+2026-12-22T14:09:42.954 scroll frame: t=542221 changed
+2026-12-22T14:09:43.050 scroll tap buffer: t=542373 sum=96120
+2026-12-22T14:09:43.050 scroll frame: t=542373 changed
+2026-12-22T14:09:43.069 scroll track: t=542373 placed offset 45 position 645 added 0/45 confidence 1.00 hint 217±80 state following
+2026-12-22T14:09:43.134 scroll tap buffer: t=542456 sum=75951
+2026-12-22T14:09:43.134 scroll frame: t=542456 changed
+2026-12-22T14:09:43.145 scroll track: t=542456 placed offset 142 position 787 added 0/142 confidence 1.00 hint 195±72 state following
+2026-12-22T14:09:43.257 scroll tap buffer: t=542581 sum=12931
+2026-12-22T14:09:43.257 scroll frame: t=542581 changed
+2026-12-22T14:09:43.267 scroll track: t=542581 placed offset 53 position 840 added 0/53 confidence 1.00 hint 0±4 state following
+2026-12-22T14:09:43.345 scroll tap buffer: t=542669 sum=12931
+2026-12-22T14:09:43.375 scroll inject: t=542699 pointer 46,48 sent
+2026-12-22T14:09:43.375 scroll frame: t=542669 same
+2026-12-22T14:09:43.429 scroll tap buffer: t=542752 sum=83929
+2026-12-22T14:09:43.429 scroll frame: t=542752 changed
+2026-12-22T14:09:43.440 scroll inject: t=542764 pointer 48,48 sent
+2026-12-22T14:09:43.494 scroll tap buffer: t=542818 sum=64636
+2026-12-22T14:09:43.494 scroll frame: t=542818 changed
+2026-12-22T14:09:43.497 scroll inject: t=542821 wheel 3 sent
+2026-12-22T14:09:43.497 scroll step: 3 notches at 48,48
+2026-12-22T14:09:43.581 scroll tap buffer: t=542893 sum=84942
+2026-12-22T14:09:43.581 scroll frame: t=542893 changed
+2026-12-22T14:09:43.647 scroll tap buffer: t=542971 sum=76406
+2026-12-22T14:09:43.672 scroll inject: t=542996 pointer 16,-34 sent
+2026-12-22T14:09:43.675 scroll frame: t=542971 changed
+2026-12-22T14:09:43.735 scroll tap buffer: t=543058 sum=26479
+2026-12-22T14:09:43.735 scroll frame: t=543058 changed
+2026-12-22T14:09:43.783 scroll tap buffer: t=543107 sum=49760
+2026-12-22T14:09:43.783 scroll frame: t=543107 changed
+2026-12-22T14:09:43.789 scroll track: t=543107 placed offset 256 position 1096 added 0/256 confidence 1.00 hint 268±98 state following
+2026-12-22T14:09:43.847 scroll tap buffer: t=543171 sum=22374
+2026-12-22T14:09:43.847 scroll frame: t=543171 changed
+2026-12-22T14:09:43.862 scroll track: t=543171 placed offset 104 position 1200 added 0/104 confidence 1.00 hint 24±13 state following
+2026-12-22T14:09:43.976 scroll tap buffer: t=543300 sum=22374
+2026-12-22T14:09:43.976 scroll frame: t=543300 same
+2026-12-22T14:09:43.979 scroll track: t=543300 no_movement offset 0 position 1200 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T14:09:44.033 scroll inject: t=543357 pointer 46,48 sent
+2026-12-22T14:09:44.039 scroll tap buffer: t=543363 sum=22374
+2026-12-22T14:09:44.039 scroll frame: t=543363 same
+2026-12-22T14:09:44.097 scroll tap buffer: t=543421 sum=23452
+2026-12-22T14:09:44.098 scroll frame: t=543421 changed
+2026-12-22T14:09:44.100 scroll inject: t=543424 pointer 48,48 sent
+2026-12-22T14:09:44.123 scroll tap buffer: t=543447 sum=81407
+2026-12-22T14:09:44.124 scroll frame: t=543447 changed
+2026-12-22T14:09:44.127 scroll inject: t=543451 wheel 2 sent
+2026-12-22T14:09:44.127 scroll step: 2 notches at 48,48
+2026-12-22T14:09:44.219 scroll tap buffer: t=543543 sum=45733
+2026-12-22T14:09:44.220 scroll frame: t=543543 changed
+2026-12-22T14:09:44.299 scroll tap buffer: t=543623 sum=49994
+2026-12-22T14:09:44.319 scroll inject: t=543643 pointer 16,-34 sent
+2026-12-22T14:09:44.319 scroll frame: t=543623 changed
+2026-12-22T14:09:44.381 scroll tap buffer: t=543704 sum=11619
+2026-12-22T14:09:44.382 scroll frame: t=543704 changed
+2026-12-22T14:09:44.397 scroll track: t=543704 placed offset 27 position 1227 added 0/27 confidence 1.00 hint 169±63 state following
+2026-12-22T14:09:44.434 scroll tap buffer: t=543757 sum=16811
+2026-12-22T14:09:44.434 scroll frame: t=543757 changed
+2026-12-22T14:09:44.449 scroll track: t=543757 placed offset 101 position 1328 added 0/101 confidence 1.00 hint 76±31 state following
+2026-12-22T14:09:44.511 scroll tap buffer: t=543834 sum=16284
+2026-12-22T14:09:44.511 scroll frame: t=543834 changed
+2026-12-22T14:09:44.520 scroll track: t=543834 placed offset 108 position 1436 added 0/108 confidence 1.00 hint 91±36 state following
+2026-12-22T14:09:44.576 scroll tap buffer: t=543900 sum=10492
+2026-12-22T14:09:44.576 scroll frame: t=543900 changed
+2026-12-22T14:09:44.584 scroll track: t=543900 placed offset 4 position 1440 added 0/4 confidence 1.00 hint 4±5 state following
+2026-12-22T14:09:44.629 scroll tap buffer: t=543953 sum=10492
+2026-12-22T14:09:44.629 scroll frame: t=543953 same
+2026-12-22T14:09:44.630 scroll track: t=543953 no_movement offset 0 position 1440 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T14:09:44.724 scroll tap buffer: t=544047 sum=10492
+2026-12-22T14:09:44.724 scroll frame: t=544047 same
+2026-12-22T14:09:44.725 scroll track: t=544047 no_movement offset 0 position 1440 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T14:09:44.787 scroll inject: t=544111 pointer 46,48 sent
+2026-12-22T14:09:44.820 scroll tap buffer: t=544143 sum=11570
+2026-12-22T14:09:44.820 scroll frame: t=544143 changed
+2026-12-22T14:09:44.853 scroll inject: t=544176 pointer 48,48 sent
+2026-12-22T14:09:44.872 scroll tap buffer: t=544196 sum=69525
+2026-12-22T14:09:44.872 scroll frame: t=544196 changed
+2026-12-22T14:09:44.874 scroll inject: t=544198 wheel 2 sent
+2026-12-22T14:09:44.874 scroll step: 2 notches at 48,48
+2026-12-22T14:09:44.936 scroll tap buffer: t=544260 sum=11328
+2026-12-22T14:09:44.936 scroll frame: t=544260 changed
+2026-12-22T14:09:44.992 scroll tap buffer: t=544315 sum=65867
+2026-12-22T14:09:45.010 scroll inject: t=544334 pointer 16,-34 sent
+2026-12-22T14:09:45.011 scroll frame: t=544315 changed
+2026-12-22T14:09:45.088 scroll tap buffer: t=544411 sum=47426
+2026-12-22T14:09:45.095 scroll frame: t=544411 changed
+2026-12-22T14:09:45.116 scroll track: t=544411 placed offset 46 position 1486 added 0/46 confidence 1.00 hint 121±46 state following
+2026-12-22T14:09:45.213 scroll tap buffer: t=544537 sum=95021
+2026-12-22T14:09:45.213 scroll frame: t=544537 changed
+2026-12-22T14:09:45.219 scroll track: t=544537 placed offset 151 position 1637 added 0/151 confidence 1.00 hint 0±4 state following
+2026-12-22T14:09:45.266 scroll tap buffer: t=544590 sum=55297
+2026-12-22T14:09:45.288 scroll inject: t=544612 pointer 46,48 sent
+2026-12-22T14:09:45.288 scroll frame: t=544590 changed
+2026-12-22T14:09:45.333 scroll tap buffer: t=544657 sum=56375
+2026-12-22T14:09:45.333 scroll frame: t=544657 changed
+2026-12-22T14:09:45.354 scroll inject: t=544678 pointer 48,48 sent
+2026-12-22T14:09:45.411 scroll tap buffer: t=544735 sum=65946
+2026-12-22T14:09:45.411 scroll frame: t=544735 changed
+2026-12-22T14:09:45.412 scroll inject: t=544736 wheel 2 sent
+2026-12-22T14:09:45.412 scroll step: 2 notches at 48,48
+2026-12-22T14:09:45.508 scroll tap buffer: t=544832 sum=77322
+2026-12-22T14:09:45.508 scroll frame: t=544832 changed
+2026-12-22T14:09:45.565 scroll tap buffer: t=544889 sum=6871
+2026-12-22T14:09:45.568 scroll inject: t=544892 pointer 16,-34 sent
+2026-12-22T14:09:45.568 scroll frame: t=544889 changed
+2026-12-22T14:09:45.626 scroll tap buffer: t=544950 sum=18615
+2026-12-22T14:09:45.627 scroll frame: t=544950 changed
+2026-12-22T14:09:45.676 scroll tap buffer: t=544999 sum=7550
+2026-12-22T14:09:45.676 scroll frame: t=544999 changed
+2026-12-22T14:09:45.709 scroll track: t=544999 placed offset 224 position 1861 added 0/224 confidence 1.00 hint 227±84 state following
+2026-12-22T14:09:45.760 scroll tap buffer: t=545083 sum=32752
+2026-12-22T14:09:45.762 scroll frame: t=545083 changed
+2026-12-22T14:09:45.787 scroll track: t=545083 placed offset 59 position 1920 added 0/59 confidence 1.00 hint 16±9 state following
+2026-12-22T14:09:45.877 scroll tap buffer: t=545201 sum=32752
+2026-12-22T14:09:45.877 scroll frame: t=545201 same
+2026-12-22T14:09:45.878 scroll track: t=545201 no_movement offset 0 position 1920 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T14:09:45.922 scroll tap buffer: t=545245 sum=32752
+2026-12-22T14:09:45.964 scroll inject: t=545288 pointer 46,48 sent
+2026-12-22T14:09:45.964 scroll frame: t=545245 same
+2026-12-22T14:09:45.965 scroll tap buffer: t=545289 sum=33830
+2026-12-22T14:09:45.965 scroll frame: t=545289 changed
+2026-12-22T14:09:46.030 scroll inject: t=545354 pointer 48,48 sent
+2026-12-22T14:09:46.056 scroll tap buffer: t=545380 sum=43401
+2026-12-22T14:09:46.056 scroll frame: t=545380 changed
+2026-12-22T14:09:46.058 scroll inject: t=545381 wheel 2 sent
+2026-12-22T14:09:46.058 scroll step: 2 notches at 48,48
+2026-12-22T14:09:46.138 scroll tap buffer: t=545457 sum=87694
+2026-12-22T14:09:46.138 scroll frame: t=545457 changed
+2026-12-22T14:09:46.177 scroll tap buffer: t=545501 sum=98183
+2026-12-22T14:09:46.223 scroll inject: t=545547 pointer 16,-34 sent
+2026-12-22T14:09:46.226 scroll frame: t=545501 changed
+2026-12-22T14:09:46.228 scroll tap buffer: t=545551 sum=41438
+2026-12-22T14:09:46.228 scroll frame: t=545551 changed
+2026-12-22T14:09:46.283 scroll tap buffer: t=545606 sum=58198
+2026-12-22T14:09:46.284 scroll frame: t=545606 changed
+2026-12-22T14:09:46.348 scroll tap buffer: t=545672 sum=90039
+2026-12-22T14:09:46.348 scroll frame: t=545672 changed
+2026-12-22T14:09:46.359 scroll track: t=545672 placed offset 196 position 2116 added 0/196 confidence 1.00 hint 258±94 state following
+2026-12-22T14:09:46.430 scroll tap buffer: t=545754 sum=36435
+2026-12-22T14:09:46.430 scroll frame: t=545754 changed
+2026-12-22T14:09:46.445 scroll track: t=545754 placed offset 44 position 2160 added 0/44 confidence 1.00 hint 87±34 state following
+2026-12-22T14:09:46.515 scroll tap buffer: t=545839 sum=36435
+2026-12-22T14:09:46.515 scroll frame: t=545839 same
+2026-12-22T14:09:46.519 scroll track: t=545839 no_movement offset 0 position 2160 added 0/0 confidence 1.00 hint 43±19 state following
+2026-12-22T14:09:46.587 scroll tap buffer: t=545910 sum=36435
+2026-12-22T14:09:46.587 scroll frame: t=545910 same
+2026-12-22T14:09:46.590 scroll track: t=545910 no_movement offset 0 position 2160 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T14:09:46.636 scroll inject: t=545960 pointer 46,48 sent
+2026-12-22T14:09:46.701 scroll tap buffer: t=546024 sum=89129
+2026-12-22T14:09:46.701 scroll frame: t=546024 changed
+2026-12-22T14:09:47.707 scroll tap buffer: t=547031 sum=89129
+2026-12-22T14:09:47.707 scroll frame: t=547031 same
+2026-12-22T14:09:48.697 scroll: auto-scroll handed the wheel back (pointer_unavailable)
+2026-12-22T14:09:48.708 scroll tap buffer: t=548032 sum=89129
+2026-12-22T14:09:48.709 scroll frame: t=548032 same
+2026-12-22T14:09:48.741 scroll tap buffer: t=548065 sum=89129
+2026-12-22T14:09:48.741 scroll frame: t=548065 same
+2026-12-22T14:09:49.743 scroll tap buffer: t=549067 sum=89129
+2026-12-22T14:09:49.743 scroll frame: t=549067 same
+2026-12-22T14:09:49.744 scroll track: t=549067 no_movement offset 0 position 2160 added 0/0 confidence 1.00 hint none state following
+2026-12-22T14:09:50.744 scroll tap buffer: t=550068 sum=89129
+2026-12-22T14:09:50.745 scroll frame: t=550068 same
+2026-12-22T14:09:50.746 scroll track: t=550068 no_movement offset 0 position 2160 added 0/0 confidence 1.00 hint none state following
+2026-12-22T14:09:51.746 scroll tap buffer: t=551070 sum=89129
+2026-12-22T14:09:51.746 scroll frame: t=551070 same
+2026-12-22T14:09:51.747 scroll track: t=551070 no_movement offset 0 position 2160 added 0/0 confidence 1.00 hint none state following
+2026-12-22T14:09:51.894 scroll command stop
+2026-12-22T14:09:51.974 scroll tap buffer: t=551297 sum=89129
+2026-12-22T14:09:51.974 scroll fresh frame: t=551297
+2026-12-22T14:09:51.975 scroll track: t=551297 no_movement offset 0 position 2160 added 0/0 confidence 1.00 hint none state following
+2026-12-22T14:09:52.058 scroll tap: stopped after 91 frames
+2026-12-22T14:09:52.058 scroll: ended Finished, 2960 rows, placed 27, skipped 0, recovered 0, moved by user 0 by put.gd 26, 9 wheel steps, 120.0 px per notch, 12498 ms
+2026-12-22T14:09:52.058 scroll: 0 frames do not show what the image holds at their place, 0 cells of the image no frame gave
+2026-12-22T14:09:52.058 scroll: Done's fresh frame added 0 rows
+2026-12-22T14:09:52.058 scroll: source 88 frames in 11628 ms (7.5 per second), slowest response 436 ms
+2026-12-22T14:09:52.060 scroll result stop ok

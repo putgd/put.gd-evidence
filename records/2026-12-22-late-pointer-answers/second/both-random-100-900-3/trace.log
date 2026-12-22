@@ -1,0 +1,687 @@
+2026-12-22T15:08:30.414 scroll command prepare
+2026-12-22T15:08:30.415 scroll: prepare frames image-copy injector wlr-virtual-pointer maxHeight 30000 fromTop 0 autoStart 0 driver putgd
+2026-12-22T15:08:30.434 scroll: bar at 0,218 584x52 outside; autoScroll 291,226 128x36, done 427,226 64x36, cancel 499,226 73x36
+2026-12-22T15:08:30.434 scroll result prepare ok
+2026-12-22T15:08:30.600 scroll command start
+2026-12-22T15:08:30.601 scroll tap: appsrc name=src is-live=true format=time do-timestamp=false leaky-type=downstream max-buffers=2 caps="video/x-raw,format=BGRx,width=1920,height=1080,framerate=0/1" ! queue name=cq leaky=downstream max-size-buffers=2 max-size-bytes=0 max-size-time=0 ! videocrop left=0 top=280 right=640 bottom=0 ! videoconvert ! video/x-raw,format=BGRx ! appsink name=tap max-buffers=2 drop=true sync=false emit-signals=true enable-last-sample=false
+2026-12-22T15:08:30.605 scroll: capturing 0,280 1280x800 with wlr-virtual-pointer
+2026-12-22T15:08:30.606 scroll result start ok
+2026-12-22T15:08:30.671 scroll tap buffer: t=173197 sum=26447
+2026-12-22T15:08:30.672 scroll: frames 1280x800 for 1280x800, cap 30000 rows, excluded none, driver putgd
+2026-12-22T15:08:30.677 scroll: rest on the bar at 16,246 (local 16,28)
+2026-12-22T15:08:30.677 scroll: watch over Virtual-1 with holes at 48.0,328.0 640.0,546.0 1120.0,546.0 640.0,813.0
+2026-12-22T15:08:30.776 scroll tap buffer: t=173302 sum=26447
+2026-12-22T15:08:30.838 scroll inject: t=173365 pointer 16,-34 sent
+2026-12-22T15:08:30.838 scroll: pointer at rest, watching from t=173365
+2026-12-22T15:08:30.838 scroll frame: t=173302 changed
+2026-12-22T15:08:30.911 scroll tap buffer: t=173437 sum=42011
+2026-12-22T15:08:30.911 scroll frame: t=173437 changed
+2026-12-22T15:08:31.006 scroll tap buffer: t=173532 sum=42011
+2026-12-22T15:08:31.006 scroll frame: t=173532 same
+2026-12-22T15:08:31.020 scroll track: t=173532 placed offset 0 position 0 added 0/800 confidence 1.00 hint none state following
+2026-12-22T15:08:31.078 scroll tap buffer: t=173604 sum=42011
+2026-12-22T15:08:31.103 scroll inject: t=173629 pointer 46,48 sent
+2026-12-22T15:08:31.103 scroll frame: t=173604 same
+2026-12-22T15:08:31.156 scroll tap buffer: t=173682 sum=43089
+2026-12-22T15:08:31.156 scroll frame: t=173682 changed
+2026-12-22T15:08:31.306 scroll inject: t=173833 pointer 48,48 sent
+2026-12-22T15:08:31.366 scroll tap buffer: t=173893 sum=52660
+2026-12-22T15:08:31.366 scroll frame: t=173893 changed
+2026-12-22T15:08:31.825 scroll: the pointer check took 519 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:31.826 scroll inject: t=174353 wheel 1 sent
+2026-12-22T15:08:31.826 scroll step: 1 notches at 48,48
+2026-12-22T15:08:31.898 scroll tap buffer: t=174424 sum=10728
+2026-12-22T15:08:31.898 scroll frame: t=174424 changed
+2026-12-22T15:08:31.965 scroll tap buffer: t=174492 sum=93837
+2026-12-22T15:08:31.966 scroll frame: t=174492 changed
+2026-12-22T15:08:32.045 scroll tap buffer: t=174571 sum=16491
+2026-12-22T15:08:32.045 scroll frame: t=174571 changed
+2026-12-22T15:08:32.082 scroll inject: t=174608 pointer 16,-34 sent
+2026-12-22T15:08:32.083 scroll tap buffer: t=174608 sum=70313
+2026-12-22T15:08:32.083 scroll frame: t=174608 changed
+2026-12-22T15:08:32.146 scroll tap buffer: t=174672 sum=77958
+2026-12-22T15:08:32.146 scroll frame: t=174672 changed
+2026-12-22T15:08:32.185 scroll track: t=174672 placed offset 119 position 119 added 0/119 confidence 1.00 hint none state following
+2026-12-22T15:08:32.224 scroll tap buffer: t=174745 sum=48212
+2026-12-22T15:08:32.224 scroll frame: t=174745 changed
+2026-12-22T15:08:32.246 scroll track: t=174745 placed offset 1 position 120 added 0/1 confidence 1.00 hint 59±63 state following
+2026-12-22T15:08:32.315 scroll tap buffer: t=174842 sum=48212
+2026-12-22T15:08:32.315 scroll frame: t=174842 same
+2026-12-22T15:08:32.316 scroll track: t=174842 no_movement offset 0 position 120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:32.366 scroll tap buffer: t=174892 sum=48212
+2026-12-22T15:08:32.366 scroll frame: t=174892 same
+2026-12-22T15:08:32.367 scroll track: t=174892 no_movement offset 0 position 120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:32.428 scroll inject: t=174955 pointer 46,48 sent
+2026-12-22T15:08:32.474 scroll tap buffer: t=175000 sum=19210
+2026-12-22T15:08:32.474 scroll frame: t=175000 changed
+2026-12-22T15:08:33.161 scroll: the pointer check took 673 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:33.167 scroll inject: t=175693 pointer 48,48 sent
+2026-12-22T15:08:33.188 scroll tap buffer: t=175714 sum=51533
+2026-12-22T15:08:33.188 scroll frame: t=175714 changed
+2026-12-22T15:08:33.845 scroll: the pointer check took 679 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:33.848 scroll inject: t=176374 wheel 2 sent
+2026-12-22T15:08:33.848 scroll step: 2 notches at 48,48
+2026-12-22T15:08:33.925 scroll tap buffer: t=176451 sum=19481
+2026-12-22T15:08:33.925 scroll frame: t=176451 changed
+2026-12-22T15:08:33.975 scroll tap buffer: t=176498 sum=63121
+2026-12-22T15:08:33.975 scroll frame: t=176498 changed
+2026-12-22T15:08:34.022 scroll tap buffer: t=176546 sum=80938
+2026-12-22T15:08:34.022 scroll frame: t=176546 changed
+2026-12-22T15:08:34.080 scroll tap buffer: t=176606 sum=63607
+2026-12-22T15:08:34.088 scroll frame: t=176606 changed
+2026-12-22T15:08:34.159 scroll tap buffer: t=176685 sum=48970
+2026-12-22T15:08:34.160 scroll frame: t=176685 changed
+2026-12-22T15:08:34.204 scroll tap buffer: t=176730 sum=25254
+2026-12-22T15:08:34.204 scroll frame: t=176730 changed
+2026-12-22T15:08:34.656 scroll: the pointer check took 777 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:34.659 scroll inject: t=177186 pointer 16,-34 sent
+2026-12-22T15:08:34.718 scroll tap buffer: t=177244 sum=73549
+2026-12-22T15:08:34.718 scroll frame: t=177244 changed
+2026-12-22T15:08:35.779 scroll tap buffer: t=178306 sum=73549
+2026-12-22T15:08:35.780 scroll fresh frame: t=178306
+2026-12-22T15:08:35.790 scroll track: t=178306 placed offset 240 position 360 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:08:35.873 scroll tap buffer: t=178399 sum=73549
+2026-12-22T15:08:35.873 scroll frame: t=178399 same
+2026-12-22T15:08:35.874 scroll track: t=178399 no_movement offset 0 position 360 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:35.920 scroll inject: t=178447 pointer 46,48 sent
+2026-12-22T15:08:35.992 scroll tap buffer: t=178518 sum=44547
+2026-12-22T15:08:35.992 scroll frame: t=178518 changed
+2026-12-22T15:08:36.151 scroll inject: t=178677 pointer 48,48 sent
+2026-12-22T15:08:36.175 scroll tap buffer: t=178701 sum=25254
+2026-12-22T15:08:36.175 scroll frame: t=178701 changed
+2026-12-22T15:08:36.284 scroll inject: t=178811 wheel 2 sent
+2026-12-22T15:08:36.284 scroll step: 2 notches at 48,48
+2026-12-22T15:08:36.354 scroll tap buffer: t=178880 sum=38416
+2026-12-22T15:08:36.354 scroll frame: t=178880 changed
+2026-12-22T15:08:36.400 scroll tap buffer: t=178926 sum=25412
+2026-12-22T15:08:36.402 scroll frame: t=178926 changed
+2026-12-22T15:08:36.449 scroll tap buffer: t=178976 sum=50417
+2026-12-22T15:08:36.450 scroll frame: t=178976 changed
+2026-12-22T15:08:36.498 scroll tap buffer: t=179024 sum=56071
+2026-12-22T15:08:36.498 scroll frame: t=179024 changed
+2026-12-22T15:08:36.544 scroll tap buffer: t=179070 sum=82445
+2026-12-22T15:08:36.544 scroll frame: t=179070 changed
+2026-12-22T15:08:36.617 scroll tap buffer: t=179144 sum=49845
+2026-12-22T15:08:36.618 scroll frame: t=179144 changed
+2026-12-22T15:08:36.657 scroll: the pointer check took 341 ms, 4 of them before Hyprland was asked
+2026-12-22T15:08:36.659 scroll tap buffer: t=179185 sum=49845
+2026-12-22T15:08:36.659 scroll frame: t=179185 same
+2026-12-22T15:08:36.660 scroll inject: t=179187 pointer 16,-34 sent
+2026-12-22T15:08:36.709 scroll tap buffer: t=179236 sum=46524
+2026-12-22T15:08:36.710 scroll frame: t=179236 changed
+2026-12-22T15:08:37.753 scroll tap buffer: t=180279 sum=46524
+2026-12-22T15:08:37.753 scroll fresh frame: t=180279
+2026-12-22T15:08:37.764 scroll track: t=180279 placed offset 240 position 600 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:08:37.851 scroll tap buffer: t=180377 sum=46524
+2026-12-22T15:08:37.851 scroll frame: t=180377 same
+2026-12-22T15:08:37.852 scroll track: t=180377 no_movement offset 0 position 600 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:37.898 scroll inject: t=180424 pointer 46,48 sent
+2026-12-22T15:08:37.976 scroll tap buffer: t=180502 sum=17522
+2026-12-22T15:08:37.976 scroll frame: t=180502 changed
+2026-12-22T15:08:38.793 scroll: the pointer check took 835 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:38.796 scroll inject: t=181323 pointer 48,48 sent
+2026-12-22T15:08:38.825 scroll tap buffer: t=181351 sum=49845
+2026-12-22T15:08:38.825 scroll frame: t=181351 changed
+2026-12-22T15:08:38.922 scroll inject: t=181448 wheel 2 sent
+2026-12-22T15:08:38.922 scroll step: 2 notches at 48,48
+2026-12-22T15:08:38.976 scroll tap buffer: t=181503 sum=75366
+2026-12-22T15:08:38.977 scroll frame: t=181503 changed
+2026-12-22T15:08:39.056 scroll tap buffer: t=181583 sum=64848
+2026-12-22T15:08:39.057 scroll frame: t=181583 changed
+2026-12-22T15:08:39.128 scroll tap buffer: t=181654 sum=61640
+2026-12-22T15:08:39.128 scroll frame: t=181654 changed
+2026-12-22T15:08:39.194 scroll tap buffer: t=181717 sum=52293
+2026-12-22T15:08:39.194 scroll frame: t=181717 changed
+2026-12-22T15:08:39.245 scroll tap buffer: t=181771 sum=9289
+2026-12-22T15:08:39.246 scroll frame: t=181771 changed
+2026-12-22T15:08:39.313 scroll tap buffer: t=181839 sum=64636
+2026-12-22T15:08:39.313 scroll frame: t=181839 changed
+2026-12-22T15:08:39.615 scroll: the pointer check took 664 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:39.617 scroll inject: t=182144 pointer 16,-34 sent
+2026-12-22T15:08:39.681 scroll tap buffer: t=182207 sum=12931
+2026-12-22T15:08:39.681 scroll frame: t=182207 changed
+2026-12-22T15:08:39.703 scroll track: t=182207 placed offset 240 position 840 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:08:39.791 scroll tap buffer: t=182318 sum=12931
+2026-12-22T15:08:39.791 scroll frame: t=182318 same
+2026-12-22T15:08:39.792 scroll track: t=182318 no_movement offset 0 position 840 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:39.883 scroll inject: t=182410 pointer 46,48 sent
+2026-12-22T15:08:39.905 scroll tap buffer: t=182432 sum=83929
+2026-12-22T15:08:39.906 scroll frame: t=182432 changed
+2026-12-22T15:08:40.804 scroll: the pointer check took 860 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:40.807 scroll inject: t=183333 pointer 48,48 sent
+2026-12-22T15:08:40.823 scroll tap buffer: t=183349 sum=64636
+2026-12-22T15:08:40.823 scroll frame: t=183349 changed
+2026-12-22T15:08:41.556 scroll: the pointer check took 750 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:41.562 scroll inject: t=184088 wheel 2 sent
+2026-12-22T15:08:41.562 scroll step: 2 notches at 48,48
+2026-12-22T15:08:41.631 scroll tap buffer: t=184157 sum=64582
+2026-12-22T15:08:41.631 scroll frame: t=184157 changed
+2026-12-22T15:08:41.669 scroll tap buffer: t=184195 sum=3612
+2026-12-22T15:08:41.669 scroll frame: t=184195 changed
+2026-12-22T15:08:41.714 scroll tap buffer: t=184240 sum=92144
+2026-12-22T15:08:41.714 scroll frame: t=184240 changed
+2026-12-22T15:08:41.754 scroll tap buffer: t=184281 sum=84777
+2026-12-22T15:08:41.802 scroll inject: t=184328 pointer 16,-34 sent
+2026-12-22T15:08:41.802 scroll frame: t=184281 changed
+2026-12-22T15:08:41.809 scroll tap buffer: t=184336 sum=80758
+2026-12-22T15:08:41.814 scroll frame: t=184336 changed
+2026-12-22T15:08:41.864 scroll tap buffer: t=184390 sum=83064
+2026-12-22T15:08:41.864 scroll frame: t=184390 changed
+2026-12-22T15:08:41.888 scroll track: t=184390 placed offset 236 position 1076 added 0/236 confidence 1.00 hint 163±61 state following
+2026-12-22T15:08:41.925 scroll tap buffer: t=184452 sum=93920
+2026-12-22T15:08:41.925 scroll frame: t=184452 changed
+2026-12-22T15:08:41.935 scroll track: t=184452 placed offset 4 position 1080 added 0/4 confidence 1.00 hint 2±5 state following
+2026-12-22T15:08:41.964 scroll tap buffer: t=184491 sum=93920
+2026-12-22T15:08:41.965 scroll frame: t=184491 same
+2026-12-22T15:08:41.965 scroll track: t=184491 no_movement offset 0 position 1080 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:42.055 scroll tap buffer: t=184581 sum=93920
+2026-12-22T15:08:42.055 scroll frame: t=184581 same
+2026-12-22T15:08:42.055 scroll track: t=184581 no_movement offset 0 position 1080 added 0/0 confidence 1.00 hint 1±4 state following
+2026-12-22T15:08:42.132 scroll inject: t=184658 pointer 46,48 sent
+2026-12-22T15:08:42.159 scroll tap buffer: t=184685 sum=64918
+2026-12-22T15:08:42.159 scroll frame: t=184685 changed
+2026-12-22T15:08:42.784 scroll: the pointer check took 592 ms, 1 of them before Hyprland was asked
+2026-12-22T15:08:42.789 scroll inject: t=185316 pointer 48,48 sent
+2026-12-22T15:08:42.813 scroll tap buffer: t=185339 sum=45625
+2026-12-22T15:08:42.813 scroll frame: t=185339 changed
+2026-12-22T15:08:43.092 scroll: the pointer check took 302 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:43.095 scroll inject: t=185622 wheel 2 sent
+2026-12-22T15:08:43.095 scroll step: 2 notches at 48,48
+2026-12-22T15:08:43.159 scroll tap buffer: t=185686 sum=3136
+2026-12-22T15:08:43.160 scroll frame: t=185686 changed
+2026-12-22T15:08:43.216 scroll tap buffer: t=185743 sum=7536
+2026-12-22T15:08:43.217 scroll frame: t=185743 changed
+2026-12-22T15:08:43.280 scroll tap buffer: t=185806 sum=83764
+2026-12-22T15:08:43.280 scroll frame: t=185806 changed
+2026-12-22T15:08:43.322 scroll tap buffer: t=185849 sum=54865
+2026-12-22T15:08:43.323 scroll frame: t=185849 changed
+2026-12-22T15:08:43.374 scroll tap buffer: t=185900 sum=77094
+2026-12-22T15:08:43.376 scroll frame: t=185900 changed
+2026-12-22T15:08:43.427 scroll inject: t=185953 pointer 16,-34 sent
+2026-12-22T15:08:43.428 scroll tap buffer: t=185954 sum=56001
+2026-12-22T15:08:43.428 scroll frame: t=185954 changed
+2026-12-22T15:08:43.489 scroll tap buffer: t=186016 sum=52680
+2026-12-22T15:08:43.489 scroll frame: t=186016 changed
+2026-12-22T15:08:43.499 scroll track: t=186016 placed offset 240 position 1320 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:08:43.591 scroll tap buffer: t=186117 sum=52680
+2026-12-22T15:08:43.591 scroll frame: t=186117 same
+2026-12-22T15:08:43.593 scroll track: t=186117 no_movement offset 0 position 1320 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:43.699 scroll inject: t=186225 pointer 46,48 sent
+2026-12-22T15:08:43.718 scroll tap buffer: t=186244 sum=23678
+2026-12-22T15:08:43.718 scroll frame: t=186244 changed
+2026-12-22T15:08:44.163 scroll: the pointer check took 405 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:44.168 scroll inject: t=186694 pointer 48,48 sent
+2026-12-22T15:08:44.189 scroll tap buffer: t=186715 sum=56001
+2026-12-22T15:08:44.189 scroll frame: t=186715 changed
+2026-12-22T15:08:44.398 scroll inject: t=186924 wheel 2 sent
+2026-12-22T15:08:44.398 scroll step: 2 notches at 48,48
+2026-12-22T15:08:44.450 scroll tap buffer: t=186976 sum=69672
+2026-12-22T15:08:44.450 scroll frame: t=186976 changed
+2026-12-22T15:08:44.495 scroll tap buffer: t=187021 sum=56580
+2026-12-22T15:08:44.495 scroll frame: t=187021 changed
+2026-12-22T15:08:44.543 scroll tap buffer: t=187069 sum=81137
+2026-12-22T15:08:44.543 scroll frame: t=187069 changed
+2026-12-22T15:08:44.624 scroll tap buffer: t=187151 sum=47227
+2026-12-22T15:08:44.624 scroll frame: t=187151 changed
+2026-12-22T15:08:44.669 scroll tap buffer: t=187196 sum=85694
+2026-12-22T15:08:44.670 scroll frame: t=187196 changed
+2026-12-22T15:08:44.736 scroll: the pointer check took 309 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:44.738 scroll tap buffer: t=187264 sum=3663
+2026-12-22T15:08:44.738 scroll frame: t=187264 changed
+2026-12-22T15:08:44.738 scroll inject: t=187265 pointer 16,-34 sent
+2026-12-22T15:08:44.788 scroll tap buffer: t=187314 sum=342
+2026-12-22T15:08:44.788 scroll frame: t=187314 changed
+2026-12-22T15:08:45.840 scroll tap buffer: t=188366 sum=342
+2026-12-22T15:08:45.840 scroll fresh frame: t=188366
+2026-12-22T15:08:45.850 scroll track: t=188366 placed offset 240 position 1560 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:08:45.938 scroll tap buffer: t=188464 sum=342
+2026-12-22T15:08:45.938 scroll frame: t=188464 same
+2026-12-22T15:08:45.939 scroll track: t=188464 no_movement offset 0 position 1560 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:45.990 scroll inject: t=188517 pointer 46,48 sent
+2026-12-22T15:08:46.053 scroll tap buffer: t=188579 sum=71340
+2026-12-22T15:08:46.053 scroll frame: t=188579 changed
+2026-12-22T15:08:46.275 scroll inject: t=188802 pointer 48,48 sent
+2026-12-22T15:08:46.295 scroll tap buffer: t=188821 sum=3663
+2026-12-22T15:08:46.295 scroll frame: t=188821 changed
+2026-12-22T15:08:47.012 scroll: the pointer check took 737 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:47.016 scroll inject: t=189542 wheel 2 sent
+2026-12-22T15:08:47.016 scroll step: 2 notches at 48,48
+2026-12-22T15:08:47.096 scroll tap buffer: t=189622 sum=56968
+2026-12-22T15:08:47.096 scroll frame: t=189622 changed
+2026-12-22T15:08:47.148 scroll tap buffer: t=189669 sum=88726
+2026-12-22T15:08:47.148 scroll frame: t=189669 changed
+2026-12-22T15:08:47.188 scroll tap buffer: t=189714 sum=62396
+2026-12-22T15:08:47.188 scroll frame: t=189714 changed
+2026-12-22T15:08:47.229 scroll tap buffer: t=189755 sum=87209
+2026-12-22T15:08:47.229 scroll frame: t=189755 changed
+2026-12-22T15:08:47.281 scroll tap buffer: t=189807 sum=46001
+2026-12-22T15:08:47.281 scroll frame: t=189807 changed
+2026-12-22T15:08:47.340 scroll tap buffer: t=189866 sum=14868
+2026-12-22T15:08:47.340 scroll frame: t=189866 changed
+2026-12-22T15:08:47.397 scroll tap buffer: t=189924 sum=14868
+2026-12-22T15:08:47.398 scroll frame: t=189924 same
+2026-12-22T15:08:47.742 scroll: the pointer check took 696 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:47.744 scroll inject: t=190271 pointer 16,-34 sent
+2026-12-22T15:08:47.790 scroll tap buffer: t=190316 sum=63163
+2026-12-22T15:08:47.790 scroll frame: t=190316 changed
+2026-12-22T15:08:48.852 scroll tap buffer: t=191378 sum=63163
+2026-12-22T15:08:48.852 scroll fresh frame: t=191378
+2026-12-22T15:08:48.865 scroll track: t=191378 placed offset 240 position 1800 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:08:48.949 scroll tap buffer: t=191475 sum=63163
+2026-12-22T15:08:48.949 scroll frame: t=191475 same
+2026-12-22T15:08:48.951 scroll track: t=191475 no_movement offset 0 position 1800 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:48.996 scroll inject: t=191523 pointer 46,48 sent
+2026-12-22T15:08:49.047 scroll tap buffer: t=191574 sum=34161
+2026-12-22T15:08:49.048 scroll frame: t=191574 changed
+2026-12-22T15:08:49.340 scroll: the pointer check took 284 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:49.342 scroll inject: t=191868 pointer 48,48 sent
+2026-12-22T15:08:49.357 scroll tap buffer: t=191883 sum=14868
+2026-12-22T15:08:49.357 scroll frame: t=191883 changed
+2026-12-22T15:08:49.656 scroll: the pointer check took 314 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:49.659 scroll inject: t=192186 wheel 2 sent
+2026-12-22T15:08:49.659 scroll step: 2 notches at 48,48
+2026-12-22T15:08:49.766 scroll tap buffer: t=192292 sum=11779
+2026-12-22T15:08:49.766 scroll frame: t=192292 changed
+2026-12-22T15:08:49.810 scroll tap buffer: t=192337 sum=53643
+2026-12-22T15:08:49.810 scroll frame: t=192337 changed
+2026-12-22T15:08:49.858 scroll tap buffer: t=192385 sum=63301
+2026-12-22T15:08:49.859 scroll frame: t=192385 changed
+2026-12-22T15:08:49.906 scroll tap buffer: t=192433 sum=98183
+2026-12-22T15:08:49.906 scroll frame: t=192433 changed
+2026-12-22T15:08:49.951 scroll tap buffer: t=192477 sum=31520
+2026-12-22T15:08:49.951 scroll frame: t=192477 changed
+2026-12-22T15:08:49.995 scroll tap buffer: t=192521 sum=62855
+2026-12-22T15:08:49.995 scroll frame: t=192521 changed
+2026-12-22T15:08:50.184 scroll: the pointer check took 494 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:50.186 scroll inject: t=192712 pointer 16,-34 sent
+2026-12-22T15:08:50.232 scroll tap buffer: t=192758 sum=59534
+2026-12-22T15:08:50.232 scroll frame: t=192758 changed
+2026-12-22T15:08:51.278 scroll tap buffer: t=193805 sum=59534
+2026-12-22T15:08:51.279 scroll fresh frame: t=193805
+2026-12-22T15:08:51.289 scroll track: t=193805 placed offset 240 position 2040 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:08:51.353 scroll tap buffer: t=193880 sum=59534
+2026-12-22T15:08:51.353 scroll frame: t=193880 same
+2026-12-22T15:08:51.354 scroll track: t=193880 no_movement offset 0 position 2040 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:51.400 scroll inject: t=193927 pointer 46,48 sent
+2026-12-22T15:08:51.447 scroll tap buffer: t=193973 sum=30532
+2026-12-22T15:08:51.447 scroll frame: t=193973 changed
+2026-12-22T15:08:52.283 scroll: the pointer check took 823 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:52.284 scroll inject: t=194810 pointer 48,48 sent
+2026-12-22T15:08:52.301 scroll tap buffer: t=194828 sum=62855
+2026-12-22T15:08:52.302 scroll frame: t=194828 changed
+2026-12-22T15:08:52.841 scroll: the pointer check took 557 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:52.844 scroll inject: t=195370 wheel 2 sent
+2026-12-22T15:08:52.844 scroll step: 2 notches at 48,48
+2026-12-22T15:08:52.889 scroll tap buffer: t=195416 sum=1860
+2026-12-22T15:08:52.890 scroll frame: t=195416 changed
+2026-12-22T15:08:52.956 scroll tap buffer: t=195483 sum=84216
+2026-12-22T15:08:52.957 scroll frame: t=195483 changed
+2026-12-22T15:08:53.002 scroll tap buffer: t=195528 sum=95787
+2026-12-22T15:08:53.002 scroll frame: t=195528 changed
+2026-12-22T15:08:53.040 scroll tap buffer: t=195566 sum=98588
+2026-12-22T15:08:53.042 scroll frame: t=195566 changed
+2026-12-22T15:08:53.085 scroll tap buffer: t=195611 sum=94413
+2026-12-22T15:08:53.085 scroll frame: t=195611 changed
+2026-12-22T15:08:53.126 scroll tap buffer: t=195653 sum=3473
+2026-12-22T15:08:53.127 scroll frame: t=195653 changed
+2026-12-22T15:08:53.127 scroll: the pointer check took 253 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:53.169 scroll inject: t=195696 pointer 16,-34 sent
+2026-12-22T15:08:53.173 scroll tap buffer: t=195699 sum=25232
+2026-12-22T15:08:53.173 scroll frame: t=195699 changed
+2026-12-22T15:08:53.285 scroll tap buffer: t=195811 sum=21911
+2026-12-22T15:08:53.285 scroll frame: t=195811 changed
+2026-12-22T15:08:53.291 scroll track: t=195811 placed offset 240 position 2280 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:08:53.342 scroll tap buffer: t=195868 sum=21911
+2026-12-22T15:08:53.342 scroll frame: t=195868 same
+2026-12-22T15:08:53.342 scroll track: t=195868 no_movement offset 0 position 2280 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:53.495 scroll inject: t=196021 pointer 46,48 sent
+2026-12-22T15:08:53.551 scroll tap buffer: t=196077 sum=92909
+2026-12-22T15:08:53.551 scroll frame: t=196077 changed
+2026-12-22T15:08:54.062 scroll: the pointer check took 507 ms, 1 of them before Hyprland was asked
+2026-12-22T15:08:54.065 scroll inject: t=196591 pointer 48,48 sent
+2026-12-22T15:08:54.080 scroll tap buffer: t=196606 sum=25232
+2026-12-22T15:08:54.080 scroll frame: t=196606 changed
+2026-12-22T15:08:54.735 scroll: the pointer check took 671 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:54.738 scroll inject: t=197265 wheel 2 sent
+2026-12-22T15:08:54.738 scroll step: 2 notches at 48,48
+2026-12-22T15:08:54.808 scroll tap buffer: t=197334 sum=77281
+2026-12-22T15:08:54.808 scroll frame: t=197334 changed
+2026-12-22T15:08:54.880 scroll tap buffer: t=197406 sum=95677
+2026-12-22T15:08:54.880 scroll frame: t=197406 changed
+2026-12-22T15:08:54.938 scroll tap buffer: t=197464 sum=40125
+2026-12-22T15:08:54.938 scroll frame: t=197464 changed
+2026-12-22T15:08:55.032 scroll tap buffer: t=197558 sum=73705
+2026-12-22T15:08:55.032 scroll frame: t=197558 changed
+2026-12-22T15:08:55.092 scroll tap buffer: t=197619 sum=45428
+2026-12-22T15:08:55.092 scroll frame: t=197619 changed
+2026-12-22T15:08:55.247 scroll: the pointer check took 478 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:55.248 scroll inject: t=197774 pointer 16,-34 sent
+2026-12-22T15:08:55.301 scroll tap buffer: t=197827 sum=42107
+2026-12-22T15:08:55.301 scroll frame: t=197827 changed
+2026-12-22T15:08:56.303 scroll tap buffer: t=198829 sum=42107
+2026-12-22T15:08:56.303 scroll frame: t=198829 same
+2026-12-22T15:08:56.320 scroll track: t=198829 placed offset 240 position 2520 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:08:56.399 scroll tap buffer: t=198925 sum=42107
+2026-12-22T15:08:56.399 scroll frame: t=198925 same
+2026-12-22T15:08:56.400 scroll track: t=198925 no_movement offset 0 position 2520 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:56.507 scroll inject: t=199033 pointer 46,48 sent
+2026-12-22T15:08:56.524 scroll tap buffer: t=199051 sum=13105
+2026-12-22T15:08:56.525 scroll frame: t=199051 changed
+2026-12-22T15:08:56.868 scroll: the pointer check took 301 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:56.870 scroll inject: t=199396 pointer 48,48 sent
+2026-12-22T15:08:56.893 scroll tap buffer: t=199419 sum=45428
+2026-12-22T15:08:56.893 scroll frame: t=199419 changed
+2026-12-22T15:08:57.112 scroll inject: t=199638 wheel 2 sent
+2026-12-22T15:08:57.112 scroll step: 2 notches at 48,48
+2026-12-22T15:08:57.179 scroll tap buffer: t=199705 sum=80521
+2026-12-22T15:08:57.180 scroll frame: t=199705 changed
+2026-12-22T15:08:57.239 scroll tap buffer: t=199765 sum=48150
+2026-12-22T15:08:57.239 scroll frame: t=199765 changed
+2026-12-22T15:08:57.320 scroll tap buffer: t=199846 sum=80705
+2026-12-22T15:08:57.320 scroll frame: t=199846 changed
+2026-12-22T15:08:57.365 scroll tap buffer: t=199892 sum=21586
+2026-12-22T15:08:57.366 scroll frame: t=199892 changed
+2026-12-22T15:08:57.423 scroll tap buffer: t=199949 sum=54171
+2026-12-22T15:08:57.424 scroll frame: t=199949 changed
+2026-12-22T15:08:57.424 scroll: the pointer check took 282 ms, 2 of them before Hyprland was asked
+2026-12-22T15:08:57.470 scroll tap buffer: t=199996 sum=46522
+2026-12-22T15:08:57.493 scroll inject: t=200020 pointer 16,-34 sent
+2026-12-22T15:08:57.494 scroll frame: t=199996 changed
+2026-12-22T15:08:57.557 scroll tap buffer: t=200084 sum=43201
+2026-12-22T15:08:57.558 scroll frame: t=200084 changed
+2026-12-22T15:08:57.570 scroll track: t=200084 placed offset 240 position 2760 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:08:57.665 scroll tap buffer: t=200191 sum=43201
+2026-12-22T15:08:57.665 scroll frame: t=200191 same
+2026-12-22T15:08:57.666 scroll track: t=200191 no_movement offset 0 position 2760 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:08:57.712 scroll inject: t=200239 pointer 46,48 sent
+2026-12-22T15:08:57.760 scroll tap buffer: t=200286 sum=14199
+2026-12-22T15:08:57.760 scroll frame: t=200286 changed
+2026-12-22T15:08:58.270 scroll: the pointer check took 498 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:58.273 scroll inject: t=200800 pointer 48,48 sent
+2026-12-22T15:08:58.295 scroll tap buffer: t=200821 sum=46522
+2026-12-22T15:08:58.295 scroll frame: t=200821 changed
+2026-12-22T15:08:59.080 scroll: the pointer check took 806 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:59.082 scroll inject: t=201608 wheel 2 sent
+2026-12-22T15:08:59.082 scroll step: 2 notches at 48,48
+2026-12-22T15:08:59.181 scroll tap buffer: t=201708 sum=72924
+2026-12-22T15:08:59.182 scroll frame: t=201708 changed
+2026-12-22T15:08:59.253 scroll tap buffer: t=201779 sum=88476
+2026-12-22T15:08:59.253 scroll frame: t=201779 changed
+2026-12-22T15:08:59.298 scroll tap buffer: t=201824 sum=32932
+2026-12-22T15:08:59.298 scroll frame: t=201824 changed
+2026-12-22T15:08:59.360 scroll tap buffer: t=201886 sum=7804
+2026-12-22T15:08:59.361 scroll frame: t=201886 changed
+2026-12-22T15:08:59.403 scroll: the pointer check took 291 ms, 0 of them before Hyprland was asked
+2026-12-22T15:08:59.404 scroll tap buffer: t=201930 sum=44737
+2026-12-22T15:08:59.404 scroll frame: t=201930 changed
+2026-12-22T15:08:59.407 scroll inject: t=201933 pointer 16,-34 sent
+2026-12-22T15:08:59.459 scroll tap buffer: t=201985 sum=93032
+2026-12-22T15:08:59.459 scroll frame: t=201985 changed
+2026-12-22T15:09:00.461 scroll tap buffer: t=202988 sum=93032
+2026-12-22T15:09:00.462 scroll frame: t=202988 same
+2026-12-22T15:09:00.473 scroll track: t=202988 placed offset 240 position 3000 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:09:00.550 scroll tap buffer: t=203077 sum=93032
+2026-12-22T15:09:00.550 scroll frame: t=203077 same
+2026-12-22T15:09:00.551 scroll track: t=203077 no_movement offset 0 position 3000 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:00.658 scroll inject: t=203185 pointer 46,48 sent
+2026-12-22T15:09:00.680 scroll tap buffer: t=203207 sum=64030
+2026-12-22T15:09:00.681 scroll frame: t=203207 changed
+2026-12-22T15:09:01.407 scroll: the pointer check took 688 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:01.410 scroll inject: t=203937 pointer 48,48 sent
+2026-12-22T15:09:01.438 scroll tap buffer: t=203964 sum=44737
+2026-12-22T15:09:01.438 scroll frame: t=203964 changed
+2026-12-22T15:09:01.942 scroll: the pointer check took 531 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:01.944 scroll inject: t=204470 wheel 2 sent
+2026-12-22T15:09:01.944 scroll step: 2 notches at 48,48
+2026-12-22T15:09:02.019 scroll tap buffer: t=204545 sum=46843
+2026-12-22T15:09:02.019 scroll frame: t=204545 changed
+2026-12-22T15:09:02.069 scroll tap buffer: t=204595 sum=32528
+2026-12-22T15:09:02.069 scroll frame: t=204595 changed
+2026-12-22T15:09:02.114 scroll tap buffer: t=204641 sum=67434
+2026-12-22T15:09:02.115 scroll frame: t=204641 changed
+2026-12-22T15:09:02.165 scroll tap buffer: t=204691 sum=56797
+2026-12-22T15:09:02.165 scroll frame: t=204691 changed
+2026-12-22T15:09:02.216 scroll tap buffer: t=204742 sum=3234
+2026-12-22T15:09:02.216 scroll frame: t=204742 changed
+2026-12-22T15:09:02.277 scroll tap buffer: t=204803 sum=21802
+2026-12-22T15:09:02.277 scroll frame: t=204803 changed
+2026-12-22T15:09:02.346 scroll tap buffer: t=204872 sum=21802
+2026-12-22T15:09:02.346 scroll frame: t=204872 same
+2026-12-22T15:09:02.621 scroll: the pointer check took 646 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:02.623 scroll inject: t=205150 pointer 16,-34 sent
+2026-12-22T15:09:02.676 scroll tap buffer: t=205202 sum=70097
+2026-12-22T15:09:02.676 scroll frame: t=205202 changed
+2026-12-22T15:09:03.679 scroll tap buffer: t=206205 sum=70097
+2026-12-22T15:09:03.679 scroll frame: t=206205 same
+2026-12-22T15:09:03.697 scroll track: t=206205 placed offset 240 position 3240 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:09:03.757 scroll tap buffer: t=206283 sum=70097
+2026-12-22T15:09:03.757 scroll frame: t=206283 same
+2026-12-22T15:09:03.759 scroll track: t=206283 no_movement offset 0 position 3240 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:03.882 scroll inject: t=206408 pointer 46,48 sent
+2026-12-22T15:09:03.906 scroll tap buffer: t=206432 sum=41095
+2026-12-22T15:09:03.906 scroll frame: t=206432 changed
+2026-12-22T15:09:04.201 scroll: the pointer check took 259 ms, 1 of them before Hyprland was asked
+2026-12-22T15:09:04.205 scroll inject: t=206731 pointer 48,48 sent
+2026-12-22T15:09:04.221 scroll tap buffer: t=206747 sum=21802
+2026-12-22T15:09:04.221 scroll frame: t=206747 changed
+2026-12-22T15:09:04.897 scroll: the pointer check took 692 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:04.900 scroll inject: t=207427 wheel 2 sent
+2026-12-22T15:09:04.901 scroll step: 2 notches at 48,48
+2026-12-22T15:09:04.970 scroll tap buffer: t=207497 sum=98493
+2026-12-22T15:09:04.971 scroll frame: t=207497 changed
+2026-12-22T15:09:05.048 scroll tap buffer: t=207574 sum=30641
+2026-12-22T15:09:05.049 scroll frame: t=207574 changed
+2026-12-22T15:09:05.102 scroll tap buffer: t=207628 sum=10514
+2026-12-22T15:09:05.102 scroll frame: t=207628 changed
+2026-12-22T15:09:05.151 scroll tap buffer: t=207677 sum=10577
+2026-12-22T15:09:05.151 scroll frame: t=207677 changed
+2026-12-22T15:09:05.193 scroll tap buffer: t=207720 sum=99290
+2026-12-22T15:09:05.194 scroll frame: t=207720 changed
+2026-12-22T15:09:05.393 scroll: the pointer check took 462 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:05.396 scroll inject: t=207923 pointer 16,-34 sent
+2026-12-22T15:09:05.472 scroll tap buffer: t=207998 sum=95969
+2026-12-22T15:09:05.472 scroll frame: t=207998 changed
+2026-12-22T15:09:05.480 scroll track: t=207998 placed offset 240 position 3480 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:09:05.587 scroll tap buffer: t=208113 sum=95969
+2026-12-22T15:09:05.587 scroll frame: t=208113 same
+2026-12-22T15:09:05.588 scroll track: t=208113 no_movement offset 0 position 3480 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:05.633 scroll inject: t=208160 pointer 46,48 sent
+2026-12-22T15:09:05.649 scroll tap buffer: t=208175 sum=66967
+2026-12-22T15:09:05.649 scroll frame: t=208175 changed
+2026-12-22T15:09:06.070 scroll: the pointer check took 377 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:06.076 scroll inject: t=208602 pointer 48,48 sent
+2026-12-22T15:09:06.099 scroll tap buffer: t=208625 sum=99290
+2026-12-22T15:09:06.099 scroll frame: t=208625 changed
+2026-12-22T15:09:06.761 scroll: the pointer check took 686 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:06.766 scroll inject: t=209292 wheel 2 sent
+2026-12-22T15:09:06.766 scroll step: 2 notches at 48,48
+2026-12-22T15:09:06.847 scroll tap buffer: t=209374 sum=61081
+2026-12-22T15:09:06.847 scroll frame: t=209374 changed
+2026-12-22T15:09:06.926 scroll tap buffer: t=209453 sum=29297
+2026-12-22T15:09:06.927 scroll frame: t=209453 changed
+2026-12-22T15:09:06.980 scroll tap buffer: t=209506 sum=43988
+2026-12-22T15:09:06.980 scroll frame: t=209506 changed
+2026-12-22T15:09:07.041 scroll tap buffer: t=209567 sum=67408
+2026-12-22T15:09:07.041 scroll frame: t=209567 changed
+2026-12-22T15:09:07.086 scroll: the pointer check took 290 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:07.088 scroll tap buffer: t=209614 sum=93325
+2026-12-22T15:09:07.088 scroll frame: t=209614 changed
+2026-12-22T15:09:07.089 scroll inject: t=209616 pointer 16,-34 sent
+2026-12-22T15:09:07.172 scroll tap buffer: t=209698 sum=90004
+2026-12-22T15:09:07.172 scroll frame: t=209698 changed
+2026-12-22T15:09:07.180 scroll track: t=209698 placed offset 240 position 3720 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:09:07.280 scroll tap buffer: t=209807 sum=90004
+2026-12-22T15:09:07.280 scroll frame: t=209807 same
+2026-12-22T15:09:07.281 scroll track: t=209807 no_movement offset 0 position 3720 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:07.327 scroll inject: t=209853 pointer 46,48 sent
+2026-12-22T15:09:07.345 scroll tap buffer: t=209871 sum=61002
+2026-12-22T15:09:07.345 scroll frame: t=209871 changed
+2026-12-22T15:09:07.586 scroll inject: t=210112 pointer 48,48 sent
+2026-12-22T15:09:07.605 scroll tap buffer: t=210132 sum=93325
+2026-12-22T15:09:07.606 scroll frame: t=210132 changed
+2026-12-22T15:09:08.484 scroll: the pointer check took 899 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:08.489 scroll inject: t=211015 wheel 2 sent
+2026-12-22T15:09:08.489 scroll step: 2 notches at 48,48
+2026-12-22T15:09:08.581 scroll tap buffer: t=211108 sum=24259
+2026-12-22T15:09:08.582 scroll frame: t=211108 changed
+2026-12-22T15:09:08.646 scroll tap buffer: t=211172 sum=58827
+2026-12-22T15:09:08.646 scroll frame: t=211172 changed
+2026-12-22T15:09:08.692 scroll tap buffer: t=211218 sum=28946
+2026-12-22T15:09:08.692 scroll frame: t=211218 changed
+2026-12-22T15:09:08.739 scroll tap buffer: t=211265 sum=23707
+2026-12-22T15:09:08.739 scroll frame: t=211265 changed
+2026-12-22T15:09:08.785 scroll tap buffer: t=211311 sum=70888
+2026-12-22T15:09:08.785 scroll frame: t=211311 changed
+2026-12-22T15:09:08.834 scroll tap buffer: t=211360 sum=41921
+2026-12-22T15:09:08.834 scroll frame: t=211360 changed
+2026-12-22T15:09:08.835 scroll: the pointer check took 316 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:08.842 scroll inject: t=211369 pointer 16,-34 sent
+2026-12-22T15:09:08.915 scroll tap buffer: t=211441 sum=38600
+2026-12-22T15:09:08.915 scroll frame: t=211441 changed
+2026-12-22T15:09:08.926 scroll track: t=211441 placed offset 240 position 3960 added 0/240 confidence 1.00 hint 240±88 state following
+2026-12-22T15:09:09.030 scroll tap buffer: t=211557 sum=38600
+2026-12-22T15:09:09.031 scroll frame: t=211557 same
+2026-12-22T15:09:09.032 scroll track: t=211557 no_movement offset 0 position 3960 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:09.063 scroll inject: t=211589 pointer 46,48 sent
+2026-12-22T15:09:09.079 scroll tap buffer: t=211605 sum=9598
+2026-12-22T15:09:09.079 scroll frame: t=211605 changed
+2026-12-22T15:09:09.261 scroll inject: t=211788 pointer 48,48 sent
+2026-12-22T15:09:09.279 scroll tap buffer: t=211805 sum=41921
+2026-12-22T15:09:09.279 scroll frame: t=211805 changed
+2026-12-22T15:09:09.815 scroll: the pointer check took 553 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:09.818 scroll inject: t=212344 wheel 2 sent
+2026-12-22T15:09:09.818 scroll step: 2 notches at 48,48
+2026-12-22T15:09:09.871 scroll tap buffer: t=212397 sum=66371
+2026-12-22T15:09:09.871 scroll frame: t=212397 changed
+2026-12-22T15:09:09.927 scroll tap buffer: t=212452 sum=53074
+2026-12-22T15:09:09.928 scroll frame: t=212452 changed
+2026-12-22T15:09:09.996 scroll tap buffer: t=212522 sum=76976
+2026-12-22T15:09:09.996 scroll frame: t=212522 changed
+2026-12-22T15:09:10.056 scroll tap buffer: t=212582 sum=71299
+2026-12-22T15:09:10.056 scroll frame: t=212582 changed
+2026-12-22T15:09:10.101 scroll tap buffer: t=212625 sum=13925
+2026-12-22T15:09:10.101 scroll frame: t=212625 changed
+2026-12-22T15:09:10.144 scroll tap buffer: t=212671 sum=65026
+2026-12-22T15:09:10.145 scroll frame: t=212671 changed
+2026-12-22T15:09:10.191 scroll tap buffer: t=212717 sum=37465
+2026-12-22T15:09:10.191 scroll frame: t=212717 changed
+2026-12-22T15:09:10.635 scroll: the pointer check took 787 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:10.637 scroll inject: t=213163 pointer 16,-34 sent
+2026-12-22T15:09:10.686 scroll tap buffer: t=213212 sum=85760
+2026-12-22T15:09:10.686 scroll frame: t=213212 changed
+2026-12-22T15:09:11.689 scroll tap buffer: t=214215 sum=85760
+2026-12-22T15:09:11.689 scroll frame: t=214215 same
+2026-12-22T15:09:11.703 scroll track: t=214215 placed offset 160 position 4120 added 0/160 confidence 1.00 hint 240±88 state following
+2026-12-22T15:09:11.756 scroll tap buffer: t=214282 sum=85760
+2026-12-22T15:09:11.756 scroll frame: t=214282 same
+2026-12-22T15:09:11.758 scroll track: t=214282 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 80±32 state following
+2026-12-22T15:09:11.895 scroll inject: t=214421 pointer 46,48 sent
+2026-12-22T15:09:11.912 scroll tap buffer: t=214438 sum=56758
+2026-12-22T15:09:11.912 scroll frame: t=214438 changed
+2026-12-22T15:09:12.701 scroll: the pointer check took 745 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:12.704 scroll inject: t=215231 pointer 48,48 sent
+2026-12-22T15:09:12.726 scroll tap buffer: t=215252 sum=37465
+2026-12-22T15:09:12.726 scroll frame: t=215252 changed
+2026-12-22T15:09:13.228 scroll: the pointer check took 523 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:13.232 scroll inject: t=215759 wheel 2 sent
+2026-12-22T15:09:13.232 scroll step: 2 notches at 48,48
+2026-12-22T15:09:13.729 scroll tap buffer: t=216256 sum=37465
+2026-12-22T15:09:13.730 scroll frame: t=216256 same
+2026-12-22T15:09:14.074 scroll: the pointer check took 811 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:14.079 scroll inject: t=216605 pointer 16,-34 sent
+2026-12-22T15:09:14.135 scroll tap buffer: t=216660 sum=85760
+2026-12-22T15:09:14.135 scroll frame: t=216660 changed
+2026-12-22T15:09:15.135 scroll tap buffer: t=217661 sum=85760
+2026-12-22T15:09:15.135 scroll frame: t=217661 same
+2026-12-22T15:09:15.141 scroll track: t=217661 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 240±88 state following
+2026-12-22T15:09:16.137 scroll tap buffer: t=218664 sum=85760
+2026-12-22T15:09:16.138 scroll frame: t=218664 same
+2026-12-22T15:09:16.142 scroll track: t=218664 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:16.794 scroll inject: t=219320 pointer 46,48 sent
+2026-12-22T15:09:16.813 scroll tap buffer: t=219339 sum=56758
+2026-12-22T15:09:16.813 scroll frame: t=219339 changed
+2026-12-22T15:09:16.982 scroll inject: t=219509 pointer 48,48 sent
+2026-12-22T15:09:17.023 scroll tap buffer: t=219550 sum=37465
+2026-12-22T15:09:17.024 scroll frame: t=219550 changed
+2026-12-22T15:09:17.602 scroll: the pointer check took 619 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:17.608 scroll inject: t=220134 wheel 1 sent
+2026-12-22T15:09:17.608 scroll step: 1 notches at 48,48
+2026-12-22T15:09:18.022 scroll tap buffer: t=220548 sum=37465
+2026-12-22T15:09:18.022 scroll frame: t=220548 same
+2026-12-22T15:09:18.161 scroll: the pointer check took 523 ms, 1 of them before Hyprland was asked
+2026-12-22T15:09:18.164 scroll inject: t=220690 pointer 16,-34 sent
+2026-12-22T15:09:18.222 scroll tap buffer: t=220748 sum=85760
+2026-12-22T15:09:18.222 scroll frame: t=220748 changed
+2026-12-22T15:09:19.223 scroll tap buffer: t=221749 sum=85760
+2026-12-22T15:09:19.224 scroll frame: t=221749 same
+2026-12-22T15:09:19.227 scroll track: t=221749 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 120±46 state following
+2026-12-22T15:09:20.226 scroll tap buffer: t=222752 sum=85760
+2026-12-22T15:09:20.226 scroll frame: t=222752 same
+2026-12-22T15:09:20.233 scroll track: t=222752 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:21.227 scroll tap buffer: t=223753 sum=85760
+2026-12-22T15:09:21.227 scroll frame: t=223753 same
+2026-12-22T15:09:21.234 scroll track: t=223753 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:22.230 scroll tap buffer: t=224756 sum=85760
+2026-12-22T15:09:22.230 scroll frame: t=224756 same
+2026-12-22T15:09:22.237 scroll track: t=224756 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:23.230 scroll tap buffer: t=225756 sum=85760
+2026-12-22T15:09:23.230 scroll frame: t=225756 same
+2026-12-22T15:09:23.234 scroll track: t=225756 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:23.871 scroll inject: t=226397 pointer 638,266 sent
+2026-12-22T15:09:23.907 scroll tap buffer: t=226433 sum=83920
+2026-12-22T15:09:23.907 scroll frame: t=226433 changed
+2026-12-22T15:09:24.321 scroll: the pointer check took 390 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:24.325 scroll inject: t=226852 pointer 640,266 sent
+2026-12-22T15:09:24.368 scroll tap buffer: t=226894 sum=97904
+2026-12-22T15:09:24.368 scroll frame: t=226894 changed
+2026-12-22T15:09:25.118 scroll: the pointer check took 792 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:25.120 scroll inject: t=227647 wheel 2 sent
+2026-12-22T15:09:25.120 scroll step: 2 notches at 640,266
+2026-12-22T15:09:25.369 scroll tap buffer: t=227895 sum=97904
+2026-12-22T15:09:25.370 scroll frame: t=227895 same
+2026-12-22T15:09:25.997 scroll: the pointer check took 846 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:25.999 scroll inject: t=228526 pointer 16,-34 sent
+2026-12-22T15:09:26.040 scroll tap buffer: t=228566 sum=85760
+2026-12-22T15:09:26.040 scroll frame: t=228566 changed
+2026-12-22T15:09:27.046 scroll tap buffer: t=229572 sum=85760
+2026-12-22T15:09:27.046 scroll frame: t=229572 same
+2026-12-22T15:09:27.055 scroll track: t=229572 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 240±88 state following
+2026-12-22T15:09:28.044 scroll tap buffer: t=230570 sum=85760
+2026-12-22T15:09:28.044 scroll frame: t=230570 same
+2026-12-22T15:09:28.051 scroll track: t=230570 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:28.703 scroll inject: t=231229 pointer 638,266 sent
+2026-12-22T15:09:28.722 scroll tap buffer: t=231248 sum=83920
+2026-12-22T15:09:28.722 scroll frame: t=231248 changed
+2026-12-22T15:09:29.287 scroll: the pointer check took 524 ms, 1 of them before Hyprland was asked
+2026-12-22T15:09:29.293 scroll inject: t=231819 pointer 640,266 sent
+2026-12-22T15:09:29.314 scroll tap buffer: t=231841 sum=97904
+2026-12-22T15:09:29.314 scroll frame: t=231841 changed
+2026-12-22T15:09:29.581 scroll: the pointer check took 287 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:29.585 scroll inject: t=232112 wheel 1 sent
+2026-12-22T15:09:29.585 scroll step: 1 notches at 640,266
+2026-12-22T15:09:30.212 scroll: the pointer check took 596 ms, 0 of them before Hyprland was asked
+2026-12-22T15:09:30.214 scroll inject: t=232740 pointer 16,-34 sent
+2026-12-22T15:09:30.230 scroll tap buffer: t=232757 sum=85760
+2026-12-22T15:09:30.230 scroll frame: t=232757 changed
+2026-12-22T15:09:31.232 scroll tap buffer: t=233758 sum=85760
+2026-12-22T15:09:31.232 scroll frame: t=233758 same
+2026-12-22T15:09:31.235 scroll track: t=233758 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 120±46 state following
+2026-12-22T15:09:32.234 scroll tap buffer: t=234760 sum=85760
+2026-12-22T15:09:32.234 scroll frame: t=234760 same
+2026-12-22T15:09:32.237 scroll track: t=234760 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:33.236 scroll tap buffer: t=235762 sum=85760
+2026-12-22T15:09:33.236 scroll frame: t=235762 same
+2026-12-22T15:09:33.241 scroll track: t=235762 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:34.239 scroll tap buffer: t=236765 sum=85760
+2026-12-22T15:09:34.239 scroll frame: t=236765 same
+2026-12-22T15:09:34.246 scroll track: t=236765 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:35.241 scroll tap buffer: t=237767 sum=85760
+2026-12-22T15:09:35.241 scroll frame: t=237767 same
+2026-12-22T15:09:35.244 scroll track: t=237767 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:35.955 scroll tap buffer: t=238481 sum=85760
+2026-12-22T15:09:35.955 scroll fresh frame: t=238481
+2026-12-22T15:09:35.956 scroll track: t=238481 no_movement offset 0 position 4120 added 0/0 confidence 1.00 hint 0±4 state following
+2026-12-22T15:09:36.266 scroll tap: stopped after 226 frames
+2026-12-22T15:09:36.268 scroll: ended PageEnd, 4920 rows, placed 21, skipped 0, recovered 0, moved by user 0 by put.gd 20, 22 wheel steps, 120.0 px per notch, 65280 ms
+2026-12-22T15:09:36.268 scroll: 0 frames do not show what the image holds at their place, 0 cells of the image no frame gave
+2026-12-22T15:09:36.268 scroll: source 223 frames in 64949 ms (3.4 per second), slowest response 1399 ms
