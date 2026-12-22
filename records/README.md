@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-install-update-checks](2026-12-22-map-install-update-checks/README.md) | — | The map's check of the update inside the AppImage |
 | [2026-12-22-scroll-end-glow-desktops](2026-12-22-scroll-end-glow-desktops/README.md) | — | The last lines of a GTK 4 page on four desktops, before and after the fix for the glow |
 | [2026-12-22-issue-text-large-page-misread](2026-12-22-issue-text-large-page-misread/README.md) | — | Copy text misreads small text on a 24-megapixel page |
 | [2026-12-22-destination-remove-not-saved](2026-12-22-destination-remove-not-saved/README.md) | — | Removing the only destination while settings can't be saved |
