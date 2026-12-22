@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-small-bug-fixes](2026-12-22-map-small-bug-fixes/README.md) | — | Small bugs from the map tests: before and after |
 | [2026-12-22-pr-map-unproven-passes](2026-12-22-pr-map-unproven-passes/README.md) | — | Map: automated passes that were never seen to fail |
 | [2026-12-22-quick-redact-says-it-stopped-early](2026-12-22-quick-redact-says-it-stopped-early/README.md) | — | Quick redact says when it stopped before checking every line |
 | [2026-12-22-map-update-checks](2026-12-22-map-update-checks/README.md) | — | The map's update checks on Ubuntu GNOME |
