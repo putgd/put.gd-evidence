@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-menu-in-capture-hyprland](2026-12-22-menu-in-capture-hyprland/README.md) | #3076 | put.gd's own menu in a capture on Hyprland (#3076) |
 | [2026-12-22-late-pointer-answers](2026-12-22-late-pointer-answers/README.md) | #3110, #3119 | Auto-scroll with late pointer answers on Omarchy (#3110, #3119) |
 | [2026-12-22-redact-cover-cuts-neighbour-line](2026-12-22-redact-cover-cuts-neighbour-line/README.md) | — | A cover cuts into the letters of the lines next to it |
 | [2026-12-22-pr-map-how-it-was-made-to-fail](2026-12-22-pr-map-how-it-was-made-to-fail/README.md) | — | An opened pass on the test map says how its check was made to fail |
