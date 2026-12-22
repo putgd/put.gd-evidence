@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-issue-copy-text-large-page](2026-12-22-issue-copy-text-large-page/README.md) | — | Copy text on a 24-megapixel page |
 | [2026-12-22-pr-map-23-proven-passes](2026-12-22-pr-map-23-proven-passes/README.md) | — | The test map says how many app actions its proven passes cover |
 | [2026-12-22-review-retry-preview](2026-12-22-review-retry-preview/README.md) | — | Retry preview does not bring the picture back in the recording review |
 | [2026-12-22-review-smallest-window](2026-12-22-review-smallest-window/README.md) | — | The recording review in its smallest window, with a redaction selected |
