@@ -1,0 +1,227 @@
+{
+ "schemaVersion": 2,
+ "campaign": "aurora",
+ "checks": [
+  {
+   "interactions": [
+    "dialog.review-save-copy"
+   ],
+   "recipe": "dialogs.review_save_copy_portal",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T03:09:04Z",
+   "sentence": "Review Save a copy uses the owned Qt chooser. Portal input needs a request-bound window witness.",
+   "issue": 671
+  },
+  {
+   "interactions": [
+    "editor.custom-colour"
+   ],
+   "recipe": "editor.custom_colour",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T02:02:01Z",
+   "sentence": "Custom picker opened/cancelled; choosing a custom colour and recent swatch still needs native QColorDialog selectors",
+   "issue": 663
+  },
+  {
+   "recipe": "editor.discard",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T01:56:03Z",
+   "sentence": "dirty Cancel asks before discard; discard confirmation mapped by the window manager; Escape keeps edits; Keep editing preserves marks; discard completes; discard stores no artifact",
+   "interactions": [
+    "confirm.editor-discard"
+   ]
+  },
+  {
+   "recipe": "editor.keyboard_help",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T01:51:10Z",
+   "sentence": "four-quadrant fixture is 640x320; editor opens fitted; geometry disclosure opens; geometry disclosure collapses; keyboard help expands; keyboard help collapses; editor cleanup cancelled",
+   "interactions": [
+    "editor.keyboard-help"
+   ]
+  },
+  {
+   "interactions": [
+    "editor.preparation-failed"
+   ],
+   "recipe": "editor.preparation_failure",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T01:59:26Z",
+   "sentence": "Needs deterministic output-limit failure fixture; normal small image cannot exercise this banner",
+   "issue": 663
+  },
+  {
+   "interactions": [
+    "editor.save-feedback"
+   ],
+   "recipe": "editor.save_feedback",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T02:06:24Z",
+   "sentence": "geometry: RuntimeError: live window match is missing or ambiguous (0 matches); the app shows: application 'putgd-ui', filler 'Save a copy — put.gd', filler 'Edit image — put.gd', application ''"
+  },
+  {
+   "recipe": "editor.text_entry",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T01:13:47Z",
+   "sentence": "geometry identifies the live editor canvas; typed tool letters committed as text; plain Return never submits; Return edits selected label; Escape discards text draft; editor cleanup cancelled",
+   "interactions": [
+    "editor.tool-text",
+    "editor.text-typing"
+   ]
+  },
+  {
+   "interactions": [
+    "bar.drag",
+    "bar.placement"
+   ],
+   "recipe": "selectors.bar_drag",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T02:39:11Z",
+   "sentence": "Compositor places this recording bar; X11 dragging is unavailable (#664)",
+   "issue": 664
+  },
+  {
+   "interactions": [
+    "bar.key-esc"
+   ],
+   "recipe": "selectors.bar_escape",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T02:38:53Z",
+   "sentence": "desktop input control is missing or ambiguous"
+  },
+  {
+   "interactions": [
+    "bar.format",
+    "bar.system-audio"
+   ],
+   "recipe": "selectors.bar_options",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T02:36:17Z",
+   "sentence": "desktop input control is missing or ambiguous"
+  },
+  {
+   "recipe": "selectors.recording_selection",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T02:25:23Z",
+   "sentence": "Expected: recording cancelled",
+   "issue": 2891,
+   "interactions": [
+    "recsel.drag"
+   ]
+  },
+  {
+   "recipe": "selectors.region_capture",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T02:17:23Z",
+   "sentence": "functional artifact destination is a regular owned file; retained functional artifact hash matches; zero-size region cancelled; zero-size region creates no image; selector consent monitor cleanup: []",
+   "interactions": [
+    "region.drag"
+   ]
+  },
+  {
+   "recipe": "selectors.region_editor",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T02:18:11Z",
+   "sentence": "edit outcome is announced; capture enters editor; editor.inspect succeeded; editor inspects captured image; editor.cancel succeeded; selector consent monitor cleanup: []",
+   "interactions": [
+    "region.to-editor"
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-tab",
+    "region.multi-display"
+   ],
+   "recipe": "selectors.region_heads",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T02:19:35Z",
+   "sentence": "Tab across heads requires exactly two independently sized guest heads (#664)",
+   "issue": 664
+  },
+  {
+   "interactions": [
+    "advanced.debug-logging"
+   ],
+   "recipe": "settings.advanced_debug_logging",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1221.9025-nightly",
+   "commit": "b1a45d2eb0b22da9b4b5c2067f5098c54309cdd2",
+   "at": "2026-12-22T01:35:56Z",
+   "sentence": "Settings control remains clipped or absent after bounded wheel search: debugLogging",
+   "issue": 856
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite-text",
+ "checks": [
+  {
+   "recipe": "text.x11_hotkey",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T00:37:14Z",
+   "sentence": "The hotkey opened the selector and another application pasted exactly the two lines on screen.",
+   "key": "text.x11"
+  },
+  {
+   "recipe": "text.x11_hotkey",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T00:48:41Z",
+   "sentence": "One digit on screen was changed after the check wrote it down, and the check noticed.",
+   "red": true,
+   "key": "text.x11"
+  },
+  {
+   "recipe": "text.three_ways",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:27:34Z",
+   "sentence": "The hotkey, the window's button and the tray menu each copied exactly the text on screen.",
+   "key": "text.three-ways",
+   "interactions": [
+    "tray.menu-copy-text",
+    "shell.command-copy-text"
+   ]
+  },
+  {
+   "recipe": "text.three_ways",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:47:05Z",
+   "sentence": "One digit on screen was changed before each of the three ways, and the check noticed all three.",
+   "red": true,
+   "key": "text.three-ways",
+   "interactions": [
+    "tray.menu-copy-text",
+    "shell.command-copy-text"
+   ]
+  },
+  {
+   "recipe": "text.copy_image",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:48:47Z",
+   "sentence": "The tray menu and the window's button copied the picture, and another application pasted the same pixels.",
+   "interactions": [
+    "tray.menu-copy-image",
+    "shell.region-menu-copy-image"
+   ]
+  },
+  {
+   "recipe": "text.copy_image",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:50:29Z",
+   "sentence": "The picture on screen was changed before each of the two ways, and the check noticed both.",
+   "red": true,
+   "interactions": [
+    "tray.menu-copy-image",
+    "shell.region-menu-copy-image"
+   ]
+  },
+  {
+   "recipe": "text.redact_known",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:07:04Z",
+   "sentence": "Quick redact with the default engine covered 255 of 439 private items in the published pages; the rest stayed readable. Tesseract covered 434.",
+   "issue": 2851,
+   "key": "text.redact-known"
+  },
+  {
+   "recipe": "text.redact_known",
+   "desktop": "fedora-gnome-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:21:37Z",
+   "sentence": "Quick redact with the default engine covered 255 of 439 private items in the published pages; the rest stayed readable. Tesseract covered 432.",
+   "issue": 2851,
+   "key": "text.redact-known"
+  },
+  {
+   "recipe": "text.redact_known",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:23:57Z",
+   "sentence": "Quick redact with the default engine covered 255 of 439 private items in the published pages; the rest stayed readable. Tesseract covered 432.",
+   "issue": 2851,
+   "key": "text.redact-known"
+  },
+  {
+   "recipe": "albums.known_pages",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:22:39Z",
+   "sentence": "With the default engine the check before an upload covered 224 of 408 private items on 2200x1400 pages and 311 on 1920x1080 pages.",
+   "issue": 2851,
+   "interactions": [
+    "sensitive.redact"
+   ]
+  },
+  {
+   "recipe": "albums.redact_and_upload",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T01:54:30Z",
+   "sentence": "Redact and upload covered the private text in the picture that reached the server.",
+   "interactions": [
+    "region.to-sensitive-prompt",
+    "sensitive.redact"
+   ]
+  },
+  {
+   "recipe": "albums.redact_and_upload",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T02:11:00Z",
+   "sentence": "The sensitive text check was switched off, no panel came up, and the check noticed.",
+   "red": true,
+   "interactions": [
+    "region.to-sensitive-prompt",
+    "sensitive.redact"
+   ]
+  },
+  {
+   "recipe": "text.failures",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T02:28:34Z",
+   "sentence": "Fourteen faults in the text helper each ended in the right error, no helper stayed behind, also when put.gd itself was killed, and neither text nor picture was left on disk.",
+   "key": "text.failures"
+  },
+  {
+   "recipe": "text.failures",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T02:27:16Z",
+   "sentence": "Two of the faults were left out, so those jobs succeeded, and the check noticed both.",
+   "red": true,
+   "key": "text.failures"
+  },
+  {
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T02:30:31Z",
+   "sentence": "Upload anyway sent the untouched picture to the server; Cancel sent nothing.",
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ]
+  },
+  {
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T02:35:23Z",
+   "sentence": "The sensitive text check was switched off, no panel came up, and the check noticed.",
+   "red": true,
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ]
+  },
+  {
+   "recipe": "albums.from_history",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T02:45:02Z",
+   "sentence": "Two pictures of the saved album were swapped after the order was written down, and the check noticed on the shared album.",
+   "red": true,
+   "interactions": [
+    "page.title"
+   ]
+  },
+  {
+   "recipe": "albums.from_history",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae",
+   "at": "2026-12-22T02:46:26Z",
+   "sentence": "Three pictures picked in History became an album: the server had its title, captions and pictures in the chosen order, and History lists it.",
+   "interactions": [
+    "page.title"
+   ]
+  }
+ ]
+}
