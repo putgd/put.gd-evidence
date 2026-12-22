@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-tray-menu-counts-mint](2026-12-22-tray-menu-counts-mint/README.md) | — | How often put.gd's tray menu is in a saved capture (Mint, X11) |
 | [2026-12-22-own-window-in-picture-mint](2026-12-22-own-window-in-picture-mint/README.md) | — | put.gd's own window in a saved capture (Mint, X11) |
 | [2026-12-22-scroll-sticky-header-kubuntu](2026-12-22-scroll-sticky-header-kubuntu/README.md) | #3051 | MDN's `position` article on Kubuntu, nightly and #3051 in turns |
 | [2026-12-22-orca-and-link-domain-on-9658](2026-12-22-orca-and-link-domain-on-9658/README.md) | #9658 | Three fixes looked at on Ubuntu, v26.1222.9658-nightly |
