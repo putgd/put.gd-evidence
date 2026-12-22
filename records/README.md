@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-review-retry-preview](2026-12-22-review-retry-preview/README.md) | — | Retry preview does not bring the picture back in the recording review |
 | [2026-12-22-review-smallest-window](2026-12-22-review-smallest-window/README.md) | — | The recording review in its smallest window, with a redaction selected |
 | [2026-12-22-quick-redact-tesseract-leftovers-fix](2026-12-22-quick-redact-tesseract-leftovers-fix/README.md) | #2825 | Quick redact with Tesseract: leftovers before and after the #2825 fix |
 | [2026-12-22-pr-map-covered-actions](2026-12-22-pr-map-covered-actions/README.md) | — | The test map says how many app actions its proven passes cover |
