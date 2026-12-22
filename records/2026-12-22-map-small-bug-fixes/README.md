@@ -62,3 +62,5 @@ machine) with Orca 50.2, after Check now was pressed with the keyboard. Nightly 
 soft-shadow-today-and-fixed.png and soft-shadow-whole-screenshots.png (putgd/put.gd-desktop#3030): drawn by put.gd's own
 renderer (`putgd::style::render`), once with nightly's code at 5632f808a5 ("today") and once with the fix ("fixed"). The
 screenshot in them is `docs/readme/shots/edit-light.webp`, scaled to 1280 and 720 pixels wide. The backdrops are Paper and Amber.
+
+`link-domain-before-after.png` (#3033): an S3 destination in put.gd on a virtual screen, with `http://cdn.example.com` typed as Link domain. Above, nightly at 5632f808a; below, the PR at 4ddad57e6. The page is cropped to the field and the message.
