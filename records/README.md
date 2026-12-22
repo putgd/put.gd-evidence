@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-quick-redact-misread-names](2026-12-22-quick-redact-misread-names/README.md) | — | Quick redact covers names, addresses and passwords the text engine misreads |
 | [2026-12-22-moved-recording-controls](2026-12-22-moved-recording-controls/README.md) | — | Moved recording controls go back to the corner on Pause (GNOME) |
 | [2026-12-22-map-results-2341513c21](2026-12-22-map-results-2341513c21/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-diagnostics-window-return-key](2026-12-22-diagnostics-window-return-key/README.md) | — | Diagnostics package window: Return cancels when the window is opened again |
