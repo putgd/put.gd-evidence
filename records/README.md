@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-issue-2851-small-text-redaction](2026-12-22-issue-2851-small-text-redaction/README.md) | — | Small text left readable by the default text engine (issue 2851) |
 | [2026-12-22-map-suite-about](2026-12-22-map-suite-about/README.md) | — | Map suite: About window on KDE |
 | [2026-12-22-version-count-window-close](2026-12-22-version-count-window-close/README.md) | #2844 | Settings closes after turning off the anonymous version count (#2844) |
 | [2026-12-22-map-copy-text](2026-12-22-map-copy-text/README.md) | — | Copy text and Copy image on a real desktop |
