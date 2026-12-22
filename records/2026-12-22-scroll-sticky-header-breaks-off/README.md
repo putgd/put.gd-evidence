@@ -20,3 +20,15 @@ g++ -std=c++20 -O2 -I$SRC/src replay.cpp $SRC/src/core/ScrollTracker.cpp -o repl
 ```
 
 Arguments: page, steps, first seed, last seed (not included), frames per run. A run is broken off when `image` ends more than 50 rows before `page`. Differences of up to 28 rows are a smaller fault of the same frame: the tracker moves on by a few rows too little.
+
+## The steps of 29 real captures
+
+`live-steps.txt` holds 29 captures of the same page on Kubuntu: 17 with the #3005 build and 12 with nightly 26.1222.9554. For each it has the frames before the one in which the header sticks, from the log. The `#` line says whether the capture then followed the text (with its position) or the header (0, so the log doesn't tell where the page was).
+
+`live-replay.cpp` plays those frames. Where the capture followed the header, it plays the sticking frame at every place from row 92 to 90 rows further down, so there are 623 runs. Three more steps of 20 rows follow. `live-nightly.txt` is the result on nightly 5632f808a. The result on dbe261f86 (#3005) is the same, byte for byte. Of the 21 captures that followed the text, the replay follows it in 20.
+
+Build it like `replay.cpp` above, then:
+
+```
+./live-replay page.raw live-steps.txt 0 29
+```
