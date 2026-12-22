@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-scroll-jump-look-alike-rows](2026-12-22-scroll-jump-look-alike-rows/README.md) | — | Scrolling capture: a scrollbar jump down a page of rows that look alike |
 | [2026-12-22-scroll-rows-missing-busy](2026-12-22-scroll-rows-missing-busy/README.md) | — | Auto-scroll saved a picture with two rows missing |
 | [2026-12-22-capture-style-soft-shadow](2026-12-22-capture-style-soft-shadow/README.md) | — | Capture style: the soft shadow with rounded and with square corners |
 | [2026-12-22-issue-2852-copy-columns](2026-12-22-issue-2852-copy-columns/README.md) | #2852, #3007 | Copy text on a tall page with two columns (issue #2852, PR #3007) |
