@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-copy-text](2026-12-22-map-copy-text/README.md) | — | Copy text and Copy image on a real desktop |
 | [2026-12-22-map-suite-runner](2026-12-22-map-suite-runner/README.md) | — | Map suite runner, first results on Aurora |
 | [2026-12-22-map-redraw-dry-run](2026-12-22-map-redraw-dry-run/README.md) | — | Map results from put.gd-evidence: dry run of the nightly's own steps |
 | [2026-12-22-map-interactions-bugs](2026-12-22-map-interactions-bugs/README.md) | — | App bugs found by the automated map checks on 2026-12-22 |
