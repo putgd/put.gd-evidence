@@ -9,6 +9,9 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-nixos-checks](2026-12-22-nixos-checks/README.md) | — | put.gd on NixOS with Hyprland |
+| [2026-12-22-map-results-202f41fa35](2026-12-22-map-results-202f41fa35/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-appimage-dock-icon-blank](2026-12-22-appimage-dock-icon-blank/README.md) | — | The AppImage's dock icon goes blank after put.gd is started again |
 | [2026-12-22-kde-file-chooser](2026-12-22-kde-file-chooser/README.md) | — | Choosing a file in KDE's file chooser, before and after the test driver was fixed |
 | [2026-12-22-map-repository-checks](2026-12-22-map-repository-checks/README.md) | — | Repository checks of the map: first runs in a disposable Fedora desktop |
 | [2026-12-22-issue-2851-ordinary-capture-waits](2026-12-22-issue-2851-ordinary-capture-waits/README.md) | — | The wait on ordinary captures before and after full-size reading |
