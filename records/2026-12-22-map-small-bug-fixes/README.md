@@ -88,3 +88,5 @@ Logins, server and buckets are made up. Before is the nightly 26.1222.9760.
 
 What was in the wallet, by the names of its entries only: on 26.1222.9760 both Nextcloud logins were still there after "Signed
 out" and after the removal. On the test build the login was gone after the wallet was unlocked and Sign out pressed again.
+
+`menu-capture-kubuntu.png`, `menu-capture-contrast-kubuntu.png` (#3076): Kubuntu 26.04, KDE Plasma with animations on (virtual machine), Capture monitor chosen from the menu in put.gd's window, 50 times with each build. Before is nightly 26.1222.9760. The first version of the fix is test build 26.1222.9785, the fix as it is now is test build 26.1222.9806. In the second picture every pixel that differs from a capture taken with no window open is white. The part above the panel was compared.
