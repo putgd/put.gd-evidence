@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-results-152e2060a8](2026-12-22-map-results-152e2060a8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-issue-2820-budgie-text-views](2026-12-22-issue-2820-budgie-text-views/README.md) | — | Auto-scroll says "Nothing scrolled here" on Budgie after eight working wheel steps |
 | [2026-12-22-countdown-monitor](2026-12-22-countdown-monitor/README.md) | — | The countdown on the wrong monitor, on KDE Plasma |
 | [2026-12-22-album-row-drag-crash](2026-12-22-album-row-drag-crash/README.md) | — | Dragging an album row closes the album window |
