@@ -14,4 +14,6 @@ What was tested: the driver recipes in `tools/lab/surface_driver/recipes/scroll.
 
 `scrollbar-jump-unnoticed.png` shows the same jump when put.gd does not notice it, in two runs on Kubuntu.
 
+`black-first-frame.png` shows a capture on Kubuntu, started with the hotkey and a drag, that said it had lost the page before anything scrolled. The saved picture is black.
+
 The page is made up: numbered rows, a bar code per row, and coloured squares.
