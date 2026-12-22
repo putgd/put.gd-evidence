@@ -1,0 +1,69 @@
+// rec OUT NOTCHES REST_MS [NOTCHES_AT_END] : wheels down the page under the pointer and keeps each frame the output shows.
+// OUT: for each frame int64 ms, int32 w, h, then w*h*4 bytes BGRx. Stops 1.6 s after the page stopped moving for good.
+#define _GNU_SOURCE
+#include <errno.h>
+#include <poll.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <sys/mman.h>
+#include <time.h>
+#include <unistd.h>
+#include <wayland-client.h>
+#include "copy.h"
+#include "source.h"
+#include "vptr.h"
+static struct wl_shm* shm; static struct wl_seat* seat; static struct wl_output* out; static struct zwlr_virtual_pointer_manager_v1* vm;
+static struct ext_output_image_capture_source_manager_v1* sm; static struct ext_image_copy_capture_manager_v1* cm;
+static int W, H, ready, failed, done; static uint32_t fmt = ~0u; static uint8_t* px; static FILE* f; static struct wl_display* d;
+static long long now(void) { struct timespec t; clock_gettime(CLOCK_MONOTONIC, &t); return t.tv_sec * 1000ll + t.tv_nsec / 1000000; }
+static void g(void* u, struct wl_registry* r, uint32_t n, const char* i, uint32_t v) {
+  (void)u; (void)v;
+#define B(var, iface, ver) if (!strcmp(i, iface.name)) var = wl_registry_bind(r, n, &iface, ver)
+  B(shm, wl_shm_interface, 1); B(seat, wl_seat_interface, 1); B(out, wl_output_interface, 1); B(vm, zwlr_virtual_pointer_manager_v1_interface, 1);
+  B(sm, ext_output_image_capture_source_manager_v1_interface, 1); B(cm, ext_image_copy_capture_manager_v1_interface, 1); }
+static void gr(void* u, struct wl_registry* r, uint32_t n) { (void)u; (void)r; (void)n; }
+static const struct wl_registry_listener rl = {g, gr};
+static void s0(void* u, struct ext_image_copy_capture_session_v1* s, uint32_t w, uint32_t h) { (void)u; (void)s; W = w; H = h; }
+static void s1(void* u, struct ext_image_copy_capture_session_v1* s, uint32_t x) { (void)u; (void)s; if (x == WL_SHM_FORMAT_XRGB8888 || fmt == ~0u) fmt = x; }
+static void s2(void* u, struct ext_image_copy_capture_session_v1* s, struct wl_array* a) { (void)u; (void)s; (void)a; }
+static void s3(void* u, struct ext_image_copy_capture_session_v1* s, uint32_t x, struct wl_array* a) { (void)u; (void)s; (void)x; (void)a; }
+static void s4(void* u, struct ext_image_copy_capture_session_v1* s) { (void)u; (void)s; done = 1; }
+static void s5(void* u, struct ext_image_copy_capture_session_v1* s) { (void)u; (void)s; failed = 1; }
+static const struct ext_image_copy_capture_session_v1_listener sl = {s0, s1, s2, s3, s4, s5};
+static void f0(void* u, struct ext_image_copy_capture_frame_v1* s, uint32_t t) { (void)u; (void)s; (void)t; }
+static void f1(void* u, struct ext_image_copy_capture_frame_v1* s, int32_t a, int32_t b, int32_t c, int32_t e) { (void)u; (void)s; (void)a; (void)b; (void)c; (void)e; }
+static void f2(void* u, struct ext_image_copy_capture_frame_v1* s, uint32_t a, uint32_t b, uint32_t c) { (void)u; (void)s; (void)a; (void)b; (void)c; }
+static void f3(void* u, struct ext_image_copy_capture_frame_v1* s) { (void)u; (void)s; ready = 1; }
+static void f4(void* u, struct ext_image_copy_capture_frame_v1* s, uint32_t r) { (void)u; (void)s; (void)r; failed = 1; }
+static const struct ext_image_copy_capture_frame_v1_listener fl = {f0, f1, f2, f3, f4};
+static int turn(int ms) { while (wl_display_prepare_read(d)) wl_display_dispatch_pending(d); wl_display_flush(d); struct pollfd p = {wl_display_get_fd(d), POLLIN, 0};
+  if (poll(&p, 1, ms) > 0) { wl_display_read_events(d); } else wl_display_cancel_read(d); return wl_display_dispatch_pending(d); }
+int main(int argc, char** v) {
+  const int notches = atoi(v[2]), rest = atoi(v[3]), tail = argc > 4 ? atoi(v[4]) : notches; d = wl_display_connect(0); if (!d) return 1; f = fopen(v[1], "wb");
+  wl_registry_add_listener(wl_display_get_registry(d), &rl, 0); wl_display_roundtrip(d);
+  if (!shm || !out || !vm || !sm || !cm) { fprintf(stderr, "missing protocol\n"); return 1; }
+  struct zwlr_virtual_pointer_v1* p = zwlr_virtual_pointer_manager_v1_create_virtual_pointer(vm, seat);
+  struct ext_image_copy_capture_session_v1* s = ext_image_copy_capture_manager_v1_create_session(cm, ext_output_image_capture_source_manager_v1_create_source(sm, out), 0);
+  ext_image_copy_capture_session_v1_add_listener(s, &sl, 0); while (!done) wl_display_dispatch(d);
+  const size_t n = (size_t)W * H * 4; int fd = memfd_create("f", 0); if (ftruncate(fd, n)) return 1; px = mmap(0, n, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
+  struct wl_buffer* b = wl_shm_pool_create_buffer(wl_shm_create_pool(shm, fd, n), 0, W, H, W * 4, fmt);
+  zwlr_virtual_pointer_v1_motion_absolute(p, now(), W / 2, H / 2, W, H); zwlr_virtual_pointer_v1_frame(p); wl_display_roundtrip(d); usleep(300000);
+  long long t0 = now(), seen = t0, wheel = 0; int frames = 0, turns = 0, quiet = 0, moved = 1; uint8_t* prev = malloc(n); struct ext_image_copy_capture_frame_v1* fr = 0;
+  while (now() - t0 < 30000) {
+    if (!fr) { fr = ext_image_copy_capture_session_v1_create_frame(s); ext_image_copy_capture_frame_v1_add_listener(fr, &fl, 0); ext_image_copy_capture_frame_v1_attach_buffer(fr, b);
+      ext_image_copy_capture_frame_v1_damage_buffer(fr, 0, 0, W, H); ready = 0; ext_image_copy_capture_frame_v1_capture(fr); }
+    turn(5); if (failed) { fprintf(stderr, "failed\n"); return 1; }
+    const long long t = now();
+    if (ready) { ext_image_copy_capture_frame_v1_destroy(fr); fr = 0;
+      int up = 0; for (int y = 0; frames && !up && y < H / 3; ++y) up = memcmp(prev + (size_t)y * W * 4, px + (size_t)y * W * 4, (size_t)(W - 16) * 4) != 0;
+      if (!frames || memcmp(prev, px, n)) { const long long at = t - t0; const int32_t q[2] = {W, H}; fwrite(&at, 8, 1, f); fwrite(q, 4, 2, f); fwrite(px, 1, n, f); memcpy(prev, px, n); ++frames; seen = t; if (wheel) moved |= up; } }
+    if (quiet) { if (t - quiet * 1ll - t0 > 2500) break; continue; }
+    if ((t - seen >= rest || t - wheel >= 3 * rest) && t - wheel >= rest) {
+      if (wheel && !moved) { quiet = (int)(t - t0); continue; }
+      moved = 0; ++turns; wheel = t; const int k = (argc > 5 && turns >= atoi(v[5])) ? tail : notches;
+      for (int i = 0; i < k; ++i) { zwlr_virtual_pointer_v1_axis_source(p, 0); zwlr_virtual_pointer_v1_axis_discrete(p, (uint32_t)t, 0, wl_fixed_from_int(15), 1); zwlr_virtual_pointer_v1_frame(p); }
+      wl_display_flush(d); }
+  }
+  { const long long at = now() - t0; const int32_t q[2] = {W, H}; fwrite(&at, 8, 1, f); fwrite(q, 4, 2, f); fwrite(prev, 1, n, f); }
+  fclose(f); printf("%s: %dx%d fmt %u, %d frames, %d turns, %lld ms\n", v[1], W, H, fmt, frames, turns, now() - t0); return 0; }

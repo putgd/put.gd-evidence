@@ -1,0 +1,14 @@
+#!/bin/bash
+# real.sh build | rec KIND W H LINES NOTCHES REST NAME [edit] : records in a headless desktop of its own
+cd /w/sim; P=/w/base/src/platform/wayland/protocols; mkdir -p real
+if [ "$1" = build ]; then
+  mkdir -p prot; for x in ext-image-copy-capture-v1:copy ext-image-capture-source-v1:source wlr-virtual-pointer-unstable-v1:vptr; do wayland-scanner client-header $P/${x%:*}.xml prot/${x#*:}.h; wayland-scanner private-code $P/${x%:*}.xml prot/${x#*:}.c; done
+  wayland-scanner private-code /usr/share/wayland-protocols/staging/ext-foreign-toplevel-list/ext-foreign-toplevel-list-v1.xml prot/top.c
+  gcc -O2 -Wall -Wextra -Iprot rec.c prot/*.c -lwayland-client -o rec
+  for v in base new; do [ $v = new ] && g++ -std=c++20 -O2 -I../new/src -c ../new/src/core/ScrollTracker.cpp -o new.o; [ -f base.o ] || g++ -std=c++20 -O2 -I../base/src -c ../base/src/core/ScrollTracker.cpp -o base.o; g++ -std=c++20 -O2 -Wall -I../$v/src play.cpp $v.o -o play-$v; done; exit; fi
+shift; K=$1 W=$2 H=$3 L=$4 N=$5 R=$6 T=$7 X=$8
+export XDG_RUNTIME_DIR=$(mktemp -d /tmp/rt.XXXX) WLR_BACKENDS=headless WLR_RENDERER=pixman WLR_LIBINPUT_NO_DEVICES=1 GSK_RENDERER=${GSK:-cairo} GDK_BACKEND=wayland QT_QPA_PLATFORM=wayland QTWEBENGINE_DISABLE_SANDBOX=1 QT_QUICK_BACKEND=software LIBGL_ALWAYS_SOFTWARE=1 NO_AT_BRIDGE=1 GTK_A11Y=none
+cat > $XDG_RUNTIME_DIR/in.sh <<I
+wlr-randr --output HEADLESS-1 --custom-mode ${W}x$H --scale ${SCALE:-1}; sleep .3; python3 view.py $K $L $X & V=\$!; sleep ${SETTLE:-2}; ./rec real/$T.raw $N $R; kill \$V; labwc --exit
+I
+timeout 60 labwc -s "bash $XDG_RUNTIME_DIR/in.sh" > real/$T.log 2>&1; grep frames real/$T.log

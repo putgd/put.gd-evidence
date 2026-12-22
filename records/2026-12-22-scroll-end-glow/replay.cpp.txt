@@ -1,0 +1,23 @@
+// play FRAMES TRUTH(frames file, its last frame is the whole page) : plays the real frames, counts the rows that are not the page's
+#include "core/ScrollTracker.h"
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <fstream>
+#include <vector>
+using namespace putgd::scroll;
+struct F { long long at; int w, h; std::vector<uint8_t> px; };
+static std::vector<F> load(const char* n) { std::ifstream in(n, std::ios::binary); std::vector<F> r; F f; int32_t q[2]; while (in.read((char*)&f.at, 8) && in.read((char*)q, 8)) { f.w = q[0]; f.h = q[1]; f.px.resize(size_t(f.w) * f.h * 4); if (!in.read((char*)f.px.data(), f.px.size())) break; for (size_t i = 3; i < f.px.size(); i += 4) f.px[i] = 255; r.push_back(f); } return r; }
+int main(int argc, char** v) {
+  const auto fs = load(v[1]), tr = load(v[2]); const F& page = tr.back(); const int w = fs[0].w, H = fs[0].h; const bool log = argc > 4; MemoryCanvas canvas(w); ScrollTracker t(canvas); long long last = -1;
+  const int bar = argc > 3 ? atoi(v[3]) : 16; int unproved = 0, skipped = 0;
+  for (const F& f : fs) { const auto r = t.addFrame({f.px.data(), w, H, w * 4}, {}, f.at); const std::string s = toString(r.status); unproved += s != "placed" && s != "duplicate" && s != "no_movement"; 
+    if (log) { int tail = 0; const int end = page.h; (void)end; for (int y = 0; y < H; ++y) if (std::memcmp(&f.px[size_t(y) * w * 4], &fs.back().px[size_t(y) * w * 4], size_t(w) * 4)) ++tail; printf("%lld %s pos %lld conf %.3f rows unlike the last frame %d\n", f.at, s.c_str(), (long long)r.position, r.confidence, tail); } last = r.position; }
+  const auto e = t.finish(); std::vector<uint8_t> row(size_t(w) * 4); int tail = 0, rest = 0, bars = 0, lo = -1, worst = 0; (void)skipped;
+  for (long long y = e.top; y < e.bottom && y - e.top < page.h; ++y) { canvas.readRow(y, row.data()); int m = 0, b = 0; for (int x = 0; x < w; ++x) for (int k = 0; k < 3; ++k) { int& q = x < w - bar ? m : b; q = std::max(q, std::abs(int(row[size_t(x) * 4 + k]) - int(page.px[(size_t(y - e.top) * w + x) * 4 + k]))); }
+    bars += b > 0; if (m && y >= e.bottom - H) { ++tail; worst = std::max(worst, m); if (lo < 0) lo = int(e.bottom - y); } else rest += m > 0; }
+  printf("%s frames %zu height %lld last screen %d rows (from %d above the end, worst %d) other %d bar %d unproved %d\n", v[1], fs.size(), (long long)(e.bottom - e.top), tail, lo, worst, rest, bars, unproved);
+  { int off = 0, worst2 = 0; const F& l = fs.back(); for (int y = 0; y < H; ++y) { canvas.readRow(e.bottom - H + y, row.data()); int m = 0; for (int x = 0; x < w - bar; ++x) for (int k = 0; k < 3; ++k) m = std::max(m, std::abs(int(row[size_t(x) * 4 + k]) - int(l.px[(size_t(y) * w + x) * 4 + k]))); off += m > 0; worst2 = std::max(worst2, m); }
+    printf("%s last %d rows against the last frame: %d differ, worst %d\n", v[1], H, off, worst2); }
+  if (argc > 5) { std::ofstream o(v[5], std::ios::binary); const long long at = 0; const int32_t q[2] = {w, int(e.bottom - e.top)}; o.write((const char*)&at, 8); o.write((const char*)q, 8); for (long long y = e.top; y < e.bottom; ++y) { canvas.readRow(y, row.data()); o.write((const char*)row.data(), row.size()); } }
+}
