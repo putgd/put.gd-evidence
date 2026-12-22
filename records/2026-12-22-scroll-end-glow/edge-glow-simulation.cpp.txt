@@ -1,0 +1,43 @@
+// usage: glow PAGE.raw LAST GLOW FRAMES CLEAN_FIRST [HINTED]; PAGE.raw is a correct 1000 px wide picture as BGRx rows
+// A page whose last rows arrive together with an edge glow that then fades: does the picture end right?
+#include "core/ScrollTracker.h"
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <cmath>
+#include <vector>
+#include <fstream>
+#include <map>
+using namespace putgd::scroll;
+int main(int argc, char** argv) {
+  const int w = 1000, H = 720; std::ifstream in(argv[1], std::ios::binary); std::vector<uint8_t> page((std::istreambuf_iterator<char>(in)), {});
+  const int total = int(page.size() / 4 / w);
+  const int last = atoi(argv[2]), glow0 = atoi(argv[3]), frames = atoi(argv[4]); const bool cleanFirst = atoi(argv[5]); const int hinted = argc > 6 ? atoi(argv[6]) : 1;
+  const int steps = 8, top = total - H - last - steps * 241;
+  MemoryCanvas canvas(w); ScrollTracker t(canvas); long long ms = 0;
+  auto shot = [&](int off, int glow) {
+    std::vector<uint8_t> f(page.begin() + size_t(top + off) * w * 4, page.begin() + size_t(top + off + H) * w * 4);
+    for (int y = std::max(0, H - glow); y < H; ++y) for (int x = 0; x < w; ++x) {
+      const double dx = (x - w / 2.) / (w / 2.), dy = double(H - y) / glow;
+      if (dx * dx + dy * dy > 1) continue;
+      const double a = .22; const int c[3] = {0xd0, 0x8a, 0x5a};
+      for (int k = 0; k < 3; ++k) { auto& p = f[(size_t(y) * w + x) * 4 + k]; p = uint8_t(p * (1 - a) + c[k] * a); }
+    }
+    return f;
+  };
+  auto feed = [&](int off, int glow, int expect, int tol) {
+    auto f = shot(off, glow); FrameView v{f.data(), w, H, w * 4}; TrackerHint h; if (hinted) h = TrackerHint{true, expect, tol, 80, expect ? 3 : 0};
+    auto r = t.addFrame(v, h, ms); ms += 17;
+    printf("off %d glow %d -> %s offset %d position %lld conf %.2f\n", off, glow, r.status == TrackStatus::Placed ? "placed" : r.status == TrackStatus::NoMovement ? "still" : "other", r.offset, (long long)r.position, r.confidence);
+  };
+  feed(0, 0, 0, 4); feed(0, 0, 0, 4);
+  for (int i = 1; i <= steps; ++i) { ms += 500; feed(i * 241, 0, 241, 88); feed(i * 241, 0, 0, 4); }
+  const int end = steps * 241 + last; ms += 400;
+  if (cleanFirst) feed(end, 0, 241, 88);
+  for (int i = 0; i < frames; ++i) feed(end, glow0 * (frames - i) / frames, i || cleanFirst ? 0 : 241, i || cleanFirst ? 4 : 88);
+  for (int i = 0; i < 25; ++i) feed(end, 0, 0, 4);
+  auto tot = t.finish(); printf("bottom %lld want %d\n", (long long)tot.bottom, end + H);
+  int bad = 0, firstBad = -1, lastBad = -1; std::vector<uint8_t> row(w * 4);
+  for (int y = 0; y < end + H; ++y) { canvas.readRow(y, row.data()); int d = 0; for (int x = 0; x < w * 4; ++x) if (x % 4 != 3) d = std::max(d, std::abs(int(row[x]) - int(page[size_t(top + y) * w * 4 + x]))); if (d > 0) { ++bad; if (firstBad < 0) firstBad = y; lastBad = y; } }
+  printf("wrong rows %d, from %d to %d of %d\n", bad, firstBad, lastBad, end + H);
+}
