@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-backdrop-color-name](2026-12-22-backdrop-color-name/README.md) | — | Settings names the backdrop color button "Colors" |
 | [2026-12-22-recording-review-later-frame-called-earlier](2026-12-22-recording-review-later-frame-called-earlier/README.md) | — | Recording review calls a later frame an earlier one |
 | [2026-12-22-redact-cover-clips-q](2026-12-22-redact-cover-clips-q/README.md) | — | A redaction cover cuts the tail of a Q in the line above |
 | [2026-12-22-hyprland-recording-start](2026-12-22-hyprland-recording-start/README.md) | — | A recording on Hyprland begins with one picture that stands still for 1.6 s |
