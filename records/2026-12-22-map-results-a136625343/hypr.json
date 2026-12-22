@@ -1,0 +1,346 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "key": "hypr.permission",
+   "recipe": "hyprland.permission",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:13:40Z",
+   "sentence": "Where Hyprland denies put.gd the screen, a capture saves nothing and says which rule allows it."
+  },
+  {
+   "key": "hypr.permission",
+   "recipe": "hyprland.permission",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:15:13Z",
+   "sentence": "Expected: the capture failed for want of the permission; it ended completed",
+   "red": true
+  },
+  {
+   "key": "hypr.record",
+   "recipe": "hyprland.record_window",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T02:06:46Z",
+   "sentence": "Expected: the window keeps its size of 1280x800 while put.gd is ready to record it; it is 621x750 now",
+   "issue": 2866,
+   "interactions": [
+    "cli.recording"
+   ]
+  },
+  {
+   "key": "hypr.menus-and-themes",
+   "recipe": "hyprland.window_theme",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:37:50Z",
+   "sentence": "Expected: put.gd's window is light",
+   "issue": 2816
+  },
+  {
+   "key": "hypr.clipboard-history",
+   "recipe": "hyprland.clipboard_history",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:56:01Z",
+   "sentence": "put.gd takes a picture copied in a GTK window, a GTK window pastes the region put.gd copied, and Omarchy's list only grows."
+  },
+  {
+   "key": "hypr.clipboard-history",
+   "recipe": "hyprland.clipboard_history",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:56:48Z",
+   "sentence": "Expected: the region selector opened",
+   "red": true
+  },
+  {
+   "key": "hypr.drag-after-hotkey",
+   "recipe": "hyprland.drag_after_hotkey",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:50:56Z",
+   "sentence": "A drag that starts right after the hotkey selects exactly what was dragged over, on each monitor and just after one appears.",
+   "interactions": [
+    "shortcut.region"
+   ]
+  },
+  {
+   "key": "hypr.drag-after-hotkey",
+   "recipe": "hyprland.drag_after_hotkey",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:51:29Z",
+   "sentence": "Expected: the input started a capture",
+   "red": true,
+   "interactions": [
+    "shortcut.region"
+   ]
+  },
+  {
+   "key": "hypr.hotkeys",
+   "recipe": "hyprland.hotkeys",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:52:28Z",
+   "sentence": "put.gd's keys work beside Omarchy's: the two it can't have are named and still Omarchy's, and nothing of put.gd's stays after a rebind, an unbind or a quit.",
+   "interactions": [
+    "shortcut.desktop"
+   ]
+  },
+  {
+   "key": "hypr.hotkeys",
+   "recipe": "hyprland.hotkeys",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:53:13Z",
+   "sentence": "Expected: the input started a capture",
+   "red": true,
+   "interactions": [
+    "shortcut.desktop"
+   ]
+  },
+  {
+   "key": "hypr.permission",
+   "recipe": "hyprland.permission_allowed",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T05:08:39Z",
+   "sentence": "With the rule put.gd names, and Hyprland enforcing permissions, captures are exact.",
+   "interactions": [
+    "shortcut.desktop"
+   ]
+  },
+  {
+   "key": "hypr.permission",
+   "recipe": "hyprland.permission_allowed",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T05:07:38Z",
+   "sentence": "Expected: the capture finished with one picture, not failed capture_permission",
+   "red": true,
+   "interactions": [
+    "shortcut.desktop"
+   ]
+  },
+  {
+   "key": "hypr.pixel-exact",
+   "recipe": "hyprland.pixel_exact",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:53:56Z",
+   "sentence": "The screen changes while the selector is open: live saves the new picture, screenshot first the old one. The desktop and a window under a notification are exact too.",
+   "interactions": [
+    "region.live-mode"
+   ]
+  },
+  {
+   "key": "hypr.pixel-exact",
+   "recipe": "hyprland.pixel_exact",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:54:17Z",
+   "sentence": "Expected: the open selector lets the changed screen through, and nothing dims it",
+   "red": true,
+   "interactions": [
+    "region.live-mode"
+   ]
+  },
+  {
+   "key": "hypr.rotated-monitor",
+   "recipe": "hyprland.rotated_monitor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T05:05:45Z",
+   "sentence": "A monitor turned to portrait is captured upright, as grim sees it; turned back, the picture is exact again."
+  },
+  {
+   "key": "hypr.rotated-monitor",
+   "recipe": "hyprland.rotated_monitor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T05:06:12Z",
+   "sentence": "Expected: every pixel of the monitor turned back is what the screen showed; it differs inside (0, 0, 1280, 800)",
+   "red": true
+  },
+  {
+   "key": "hypr.selector-not-in-picture",
+   "recipe": "hyprland.selector_not_in_picture",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:54:53Z",
+   "sentence": "With layers that take three seconds to fade, the selector appears in one step, and neither it nor the countdown is in the picture."
+  },
+  {
+   "key": "hypr.selector-not-in-picture",
+   "recipe": "hyprland.selector_not_in_picture",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T04:55:20Z",
+   "sentence": "Expected: every pixel of the region is what the screen showed; it differs inside (160, 4, 400, 44)",
+   "red": true
+  },
+  {
+   "recipe": "hyprland.upload_capture",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T05:16:26Z",
+   "sentence": "A capture by hotkey arrives on the server byte for byte, and it is what the screen showed.",
+   "interactions": [
+    "shortcut.desktop"
+   ]
+  },
+  {
+   "recipe": "hyprland.upload_capture",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T05:17:07Z",
+   "sentence": "Expected: the input started a capture",
+   "red": true,
+   "interactions": [
+    "shortcut.desktop"
+   ]
+  },
+  {
+   "recipe": "hyprland.upload_files",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T05:14:12Z",
+   "sentence": "Files chosen in the file manager arrive on the server byte for byte.",
+   "interactions": [
+    "event.file-manager-upload"
+   ]
+  },
+  {
+   "recipe": "hyprland.upload_files",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T05:14:55Z",
+   "sentence": "Expected: desktop notification: Upload complete",
+   "red": true,
+   "interactions": [
+    "event.file-manager-upload"
+   ]
+  },
+  {
+   "recipe": "hyprland.window_hotkey",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T05:15:22Z",
+   "sentence": "The window hotkey saves the active window alone, without the notification of another app that is on top of it.",
+   "interactions": [
+    "shortcut.window"
+   ]
+  },
+  {
+   "recipe": "hyprland.window_hotkey",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1221.9027",
+   "commit": "0dddb5d091ae16a0d9a7a04959e8435c7e762d68",
+   "at": "2026-12-22T05:15:54Z",
+   "sentence": "Expected: the input started a capture",
+   "red": true,
+   "interactions": [
+    "shortcut.window"
+   ]
+  }
+ ]
+}
