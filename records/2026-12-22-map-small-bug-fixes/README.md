@@ -7,6 +7,10 @@ Real desktop runs on 2026-12-22. Before is the published nightly 26.1221.9027 (0
 | --- | --- | --- |
 | crop-fields-before-after.png | putgd/put.gd-desktop#2857 | Aurora, KDE Plasma, Wayland (AppImage) |
 | history-30-days-before-after.png | putgd/put.gd-desktop#2855 | Aurora, KDE Plasma, Wayland (AppImage) |
+| gnome-region-hint-without-animations.png | putgd/put.gd-desktop#2861 | Ubuntu, GNOME, animations off (virtual machine) |
+| region-selector-pointer-monitor-budgie.png | putgd/put.gd-desktop#2860 | Fedora Budgie, two monitors (virtual machine) |
+| region-selector-pointer-monitor-omarchy.png | putgd/put.gd-desktop#2860 | Omarchy, Hyprland, two monitors (virtual machine) |
+| hyprland-window-recording-controls.png | putgd/put.gd-desktop#2866 | Omarchy, Hyprland (virtual machine) |
 
 What a screen reader is given in Settings (putgd/put.gd-desktop#2862), same desktop, read over AT-SPI:
 
