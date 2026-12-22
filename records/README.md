@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-zero-read-as-letter-o](2026-12-22-zero-read-as-letter-o/README.md) | — | Copy text reads the digit 0 as the letter O in two rows of a tall page |
+| [2026-12-22-selection-frame-in-scrolling-capture](2026-12-22-selection-frame-in-scrolling-capture/README.md) | — | The selection frame ends up in a scrolling capture (Mint, Cinnamon X11) |
 | [2026-12-22-recording-hidden-controls-strip](2026-12-22-recording-hidden-controls-strip/README.md) | — | GNOME: a bright strip stays where the hidden recording controls were |
 | [2026-12-22-scroll-half-drawn-firefox-frames](2026-12-22-scroll-half-drawn-firefox-frames/README.md) | — | Half-drawn Firefox frames after a fast drag of the scrollbar |
 | [2026-12-22-recording-controls-freeze](2026-12-22-recording-controls-freeze/README.md) | — | The GNOME screen stands still when the recording controls appear |
