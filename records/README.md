@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-redact-cover-clips-q](2026-12-22-redact-cover-clips-q/README.md) | — | A redaction cover cuts the tail of a Q in the line above |
+| [2026-12-22-hyprland-recording-start](2026-12-22-hyprland-recording-start/README.md) | — | A recording on Hyprland begins with one picture that stands still for 1.6 s |
 | [2026-12-22-zero-read-as-letter-o](2026-12-22-zero-read-as-letter-o/README.md) | — | Copy text reads the digit 0 as the letter O in two rows of a tall page |
 | [2026-12-22-selection-frame-in-scrolling-capture](2026-12-22-selection-frame-in-scrolling-capture/README.md) | — | The selection frame ends up in a scrolling capture (Mint, Cinnamon X11) |
 | [2026-12-22-recording-hidden-controls-strip](2026-12-22-recording-hidden-controls-strip/README.md) | — | GNOME: a bright strip stays where the hidden recording controls were |
