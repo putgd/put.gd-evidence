@@ -25,3 +25,7 @@ What a screen reader is given in Settings (putgd/put.gd-desktop#2862), same desk
 gnome-controls-shown-again.png (putgd/put.gd-desktop#2896): a headless GNOME Shell 50.1 session on Ubuntu 26.04 in a
 container, with test build 26.1222.9267-dev. Before is the GNOME extension of that build, after is the same extension with the
 fix of putgd/put.gd-desktop#2929. In a clip of the same steps the controls are in 98 of 220 frames before and in 0 of 214 after.
+
+editor-look-with-another-padding.png (putgd/put.gd-desktop#2887): the editor's Style tool on a Hyprland desktop (NixOS), with
+Paper chosen first and Large padding after it. Left is the nightly 26.1222.9395, right is test build 26.1222.9466 (19124e02a9ec)
+with the fix of putgd/put.gd-desktop#2925.
