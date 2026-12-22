@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-gnome-region-hint](2026-12-22-gnome-region-hint/README.md) | — | GNOME region selector without its hint when animations are off |
 | [2026-12-22-region-enter-monitor](2026-12-22-region-enter-monitor/README.md) | — | Region selector starts on monitor 1 while the pointer is on monitor 2 |
 | [2026-12-22-map-scrolling](2026-12-22-map-scrolling/README.md) | — | Scrolling capture checks on a real desktop |
 | [2026-12-22-crop-fields](2026-12-22-crop-fields/README.md) | — | Crop fields do not follow a dragged crop |
