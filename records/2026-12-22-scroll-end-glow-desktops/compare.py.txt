@@ -1,0 +1,15 @@
+# look6.py DIR OUT : each saved picture's last screen against the screen that followed it, and the last 150 rows of both
+import sys
+from pathlib import Path
+from PIL import Image, ImageChops
+d = Path(sys.argv[1])
+for n in range(1, 21):
+    a, b = d / f"{n:02}-saved.png", d / f"{n+1:02}-screen.png"
+    if not (a.exists() and b.exists()): continue
+    p, s = Image.open(a).convert("RGB"), Image.open(b).convert("RGB"); w = s.width - 24
+    t = p.crop((0, p.height - s.height, w, p.height)); q = s.crop((0, 0, w, s.height))
+    f = ImageChops.difference(t, q); px = f.load()
+    off = [(x, y, t.getpixel((x, y)), q.getpixel((x, y))) for y in range(f.height) for x in range(w) if any(px[x, y])] if f.getbbox() else []
+    print(n, p.size, "pixels unlike the screen", len(off), "rows", len({y for _, y, *_ in off}), off[:3])
+    if n == 1:
+        o = Image.new("RGB", (w, 310), "red"); o.paste(t.crop((0, t.height - 150, w, t.height)), (0, 0)); o.paste(q.crop((0, q.height - 150, w, q.height)), (0, 160)); o.save(sys.argv[2])

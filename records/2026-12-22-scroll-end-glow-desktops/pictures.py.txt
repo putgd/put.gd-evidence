@@ -1,0 +1,15 @@
+# duo.py OUT ROWS WIDTH TITLE BEFORE.png AFTER.png : the last rows of the picture nightly saved and of the one saved with the change; a red frame where nightly's differs
+import sys, glob
+from PIL import Image, ImageChops, ImageDraw, ImageFont
+out, rows, W, title, a, b = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), *sys.argv[4:7]; K = 2
+fonts = glob.glob('/run/current-system/sw/share/X11/fonts/DejaVuSans.ttf') + glob.glob('/usr/share/fonts/**/DejaVuSans.ttf', recursive=True) + glob.glob('/nix/store/*dejavu*/share/fonts/truetype/DejaVuSans.ttf')
+f = ImageFont.truetype(fonts[0], 24) if fonts else ImageFont.load_default(24)
+p, q = (Image.open(x).convert('RGB') for x in (a, b)); assert p.size == q.size, (p.size, q.size)
+cut = lambda i: i.crop((0, i.height - rows, W, i.height)); p, q = cut(p), cut(q)
+far = ImageChops.difference(p, q).convert('L').point(lambda v: 255 if v > 3 else 0).getbbox()
+o = Image.new('RGB', (W * K, 2 * (rows * K + 46) + 12), '#20242a'); d = ImageDraw.Draw(o); y = 0
+for i, t in ((p, title + ', nightly'), (q, title + ', with the change')):
+    d.text((14, y + 8), t, fill='white', font=f); o.paste(i.resize((W * K, rows * K), Image.NEAREST), (0, y + 46))
+    if i is p and far: d.rectangle((2, y + 46 + far[1] * K - 3, W * K - 3, min(y + 46 + far[3] * K + 3, y + 46 + rows * K - 1)), outline='#e02020', width=4)
+    y += rows * K + 58
+o.save(out, optimize=True); print(out, o.size, 'differs in rows', far)
