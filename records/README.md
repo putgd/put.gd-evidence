@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-pr-map-how-it-was-made-to-fail](2026-12-22-pr-map-how-it-was-made-to-fail/README.md) | — | An opened pass on the test map says how its check was made to fail |
 | [2026-12-22-scroll-no-movement-3121](2026-12-22-scroll-no-movement-3121/README.md) | #3121 | Scrolling capture: whole wheel steps taken for no movement, with a damaged picture |
 | [2026-12-22-map-install-update-checks](2026-12-22-map-install-update-checks/README.md) | — | The map's check of the update inside the AppImage |
 | [2026-12-22-scroll-end-glow-desktops](2026-12-22-scroll-end-glow-desktops/README.md) | — | The last lines of a GTK 4 page on four desktops, before and after the fix for the glow |
