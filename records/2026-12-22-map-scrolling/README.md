@@ -12,4 +12,6 @@ What was tested: the driver recipes in `tools/lab/surface_driver/recipes/scroll.
 
 `scrollbar-jump-back.png` shows another failure, on Linux Mint 22.3 (Cinnamon, X11) and on Kubuntu. The page's scrollbar was dragged far down until put.gd said it had lost the page, then dragged back. The saved pictures have rows in the wrong place.
 
+`scrollbar-jump-unnoticed.png` shows the same jump when put.gd does not notice it, in two runs on Kubuntu.
+
 The page is made up: numbered rows, a bar code per row, and coloured squares.
