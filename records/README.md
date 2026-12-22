@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-recording-picker](2026-12-22-recording-picker/README.md) | — | put.gd's recording region picker on KDE Plasma, recognised by the test driver |
 | [2026-12-22-map-two-monitors](2026-12-22-map-two-monitors/README.md) | — | Two-monitor and keyring checks of the map, on Ubuntu GNOME |
 | [2026-12-22-hyprland-checks](2026-12-22-hyprland-checks/README.md) | — | Hyprland checks on Omarchy |
 | [2026-12-22-style-look-blank](2026-12-22-style-look-blank/README.md) | — | The editor's Look field goes blank after choosing a padding |
