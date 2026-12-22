@@ -100,3 +100,7 @@ Virtual machines, made-up logins and made-up captures. Before is the nightly 26.
 | remove-destination-locked-gnome.png | putgd/put.gd-desktop#3080 | Fedora 44 GNOME, Wayland | test build 26.1222.9837 with putgd/put.gd-desktop#3089, #3091 and #3124 |
 | notification-click-gnome.png | putgd/put.gd-desktop#3109 | Fedora 44 GNOME, Wayland | test build 26.1222.9828 with putgd/put.gd-desktop#3126 |
 | notification-click-kubuntu.png | putgd/put.gd-desktop#3109 | Kubuntu 26.04, KDE Plasma, Wayland | the same test build |
+
+recording-start-before-after.png (putgd/put.gd-desktop#3100): one recording each, started with the hotkey on Fedora 45 Budgie
+(Wayland, virtual machine). Before is the nightly 26.1222.9658, after is test build 26.1222.9772 with
+putgd/put.gd-desktop#3107. The number and the stripes come from a test page that changes all the time.
