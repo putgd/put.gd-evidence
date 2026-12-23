@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-about-return-on-mint](2026-12-22-about-return-on-mint/README.md) | — | Return in About opens Build details on Linux Mint |
 | [2026-12-23-map-page](2026-12-23-map-page/README.md) | — | Pictures of the simpler map.put.gd |
 | [2026-12-22-quick-redact-spelling-line](2026-12-22-quick-redact-spelling-line/README.md) | — | Quick redact covers more email addresses under a red spelling line |
 | [2026-12-22-scroll-quick-holes](2026-12-22-scroll-quick-holes/README.md) | — | Scrolling capture: small pictures get holes when only one frame showed them |
