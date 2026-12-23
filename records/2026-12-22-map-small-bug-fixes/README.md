@@ -110,3 +110,11 @@ virtual machine, 1280 × 800), before and after one click on the cover. Before i
 appimage-fresh-ubuntu.png (putgd/put.gd-desktop#2823): a double-click on the AppImage in Files on Ubuntu 26.04 (GNOME, Wayland,
 virtual machine) with the package list of a fresh installation, so without libopengl0. Before is the stable 26.1221.9027, after is
 test build 26.1222.9931 with putgd/put.gd-desktop#3154.
+remove-destination-login-gnome.png and remove-destination-login-kubuntu.png (putgd/put.gd-desktop#3090): removing a made-up
+destination on Ubuntu 26.04 (GNOME) and Kubuntu 26.04 (KDE Plasma), Wayland, virtual machines, with the keychain locked and its
+question cancelled. Test build 26.1222.9923 with putgd/put.gd-desktop#3142.
+recording-waiting-gnome.png and recording-waiting-kubuntu.png (putgd/put.gd-desktop#3156): the record hotkey while Firefox covers
+the review window, on the same two systems. Before is the nightly 26.1222.9658, after is test build 26.1223.9963 with
+putgd/put.gd-desktop#3193.
+history-open-browser-forward.png (putgd/put.gd-desktop#3127): a click on Open in History with Firefox behind put.gd, on the same
+two systems. Before is the nightly 26.1222.9658, after is test build 26.1222.9921 with putgd/put.gd-desktop#3146.
