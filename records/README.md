@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-old-capture-bugs-aurora](2026-12-23-old-capture-bugs-aurora/README.md) | — | Old capture bugs retried on nightly 10101: Dolphin and pinned headers on Aurora |
 | [2026-12-23-map-results-8c1a28827d](2026-12-23-map-results-8c1a28827d/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-five-small-bugs](2026-12-23-five-small-bugs/README.md) | — | Five small bugs, before and after on a real Plasma desktop |
 | [2026-12-23-recording-review-four-fixes](2026-12-23-recording-review-four-fixes/README.md) | — | Four fixes in the recording review, tried on a real desktop |
