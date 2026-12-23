@@ -1,0 +1,1802 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.32",
+ "checks": [
+  {
+   "interactions": [
+    "page.title",
+    "page.caption",
+    "page.reorder"
+   ],
+   "recipe": "albums.arranged",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:04:16Z",
+   "sentence": "the album link on the clipboard; the link opens on the server; the album on the server has the title, captions and order given: ; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The title, the captions, each way to move a row and Remove are kept in the unfinished album. The count under a long caption and the shared album were right too, but no failure broke them.",
+   "proof": [
+    {
+     "name": "page.title",
+     "shown_by": "the unfinished album has the title that was typed",
+     "sha256": "49a26afdef6129fd252ad54af53d629f735e87e4d33dcf4b3c160b7a65be1cdd"
+    },
+    {
+     "name": "page.caption",
+     "shown_by": "the unfinished album has the captions that were typed",
+     "sha256": "49a26afdef6129fd252ad54af53d629f735e87e4d33dcf4b3c160b7a65be1cdd"
+    },
+    {
+     "name": "page.reorder",
+     "shown_by": "the rows of the unfinished album stand where each move put them",
+     "sha256": "49a26afdef6129fd252ad54af53d629f735e87e4d33dcf4b3c160b7a65be1cdd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.title",
+    "page.caption",
+    "page.reorder"
+   ],
+   "recipe": "albums.arranged",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:07:09Z",
+   "sentence": "Expected: the unfinished album has the title that was typed: the title; and: the unfinished album has the captions that were typed: a caption of two lines; a caption of 900 characters; and: the rows of the unfinished album stand where…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.title",
+     "shown_by": "the unfinished album has the title that was typed",
+     "sha256": "1bedfb62014705058eabd7516c564b394fca7740c4f336215fc99e5457b0979a"
+    },
+    {
+     "name": "page.caption",
+     "shown_by": "the unfinished album has the captions that were typed",
+     "sha256": "1bedfb62014705058eabd7516c564b394fca7740c4f336215fc99e5457b0979a"
+    },
+    {
+     "name": "page.reorder",
+     "shown_by": "the rows of the unfinished album stand where each move put them",
+     "sha256": "1bedfb62014705058eabd7516c564b394fca7740c4f336215fc99e5457b0979a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.page-draft",
+    "mcp.page-add-to-draft"
+   ],
+   "recipe": "albums.drafted_by_an_agent",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:19:02Z",
+   "sentence": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "An agent adds two pictures from History and one from this computer, sets a title, one caption and another order, and empties the album again. What the album holds each time is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "mcp.page-add-to-draft",
+     "shown_by": "the unfinished album holds what the agent added, from History and from this computer",
+     "sha256": "d2dbfe888d179c95c5c1b080ff43ea621f1bd9cf9a58be8c1c8f8c21b8803f43"
+    },
+    {
+     "name": "mcp.page-draft",
+     "shown_by": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard",
+     "sha256": "d2dbfe888d179c95c5c1b080ff43ea621f1bd9cf9a58be8c1c8f8c21b8803f43"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.page-draft",
+    "mcp.page-add-to-draft"
+   ],
+   "recipe": "albums.drafted_by_an_agent",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:20:51Z",
+   "sentence": "Expected: the unfinished album holds what the agent added, from History and from this computer: add with history_ids; add with paths; and: the unfinished album has the title, the caption and the order the agent set, and is empty after…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.page-add-to-draft",
+     "shown_by": "the unfinished album holds what the agent added, from History and from this computer",
+     "sha256": "7313591a13750729569a33c8bf605f2191f1fb2d8f471c22b932cc15a5a04c6f"
+    },
+    {
+     "name": "mcp.page-draft",
+     "shown_by": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard",
+     "sha256": "7313591a13750729569a33c8bf605f2191f1fb2d8f471c22b932cc15a5a04c6f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.remove-row",
+    "confirm.page-remove-captioned"
+   ],
+   "recipe": "albums.removed",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:14:24Z",
+   "sentence": "Remove 2 items; a row without a caption is gone at once, by its button and by its menu; rows with captions go or stay as the question was answered; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "A row is removed by its button and by its menu; one with a caption goes or stays as its question was answered. Several rows were removed with Replace the earlier 2, not by marking them. What is left is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "page.remove-row",
+     "shown_by": "a row without a caption is gone at once, by its button and by its menu",
+     "sha256": "4ab1570a1e5f935e86759d9bac08baf0c88a84b1724a9f4324b897eddd7b9dcd"
+    },
+    {
+     "name": "confirm.page-remove-captioned",
+     "shown_by": "rows with captions go or stay as the question was answered",
+     "sha256": "4ab1570a1e5f935e86759d9bac08baf0c88a84b1724a9f4324b897eddd7b9dcd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.remove-row",
+    "confirm.page-remove-captioned"
+   ],
+   "recipe": "albums.removed",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:16:55Z",
+   "sentence": "Expected: a row without a caption is gone at once, by its button and by its menu: the button on a row without a caption; the menu on a row without a caption; and: rows with captions go or stay as the question was answered: Cancel on the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.remove-row",
+     "shown_by": "a row without a caption is gone at once, by its button and by its menu",
+     "sha256": "4bf6cb5bcd2f5a165ed1fff7c64990d881a0e51da98ce5abc198676c33c73909"
+    },
+    {
+     "name": "confirm.page-remove-captioned",
+     "shown_by": "rows with captions go or stay as the question was answered",
+     "sha256": "4bf6cb5bcd2f5a165ed1fff7c64990d881a0e51da98ce5abc198676c33c73909"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.share"
+   ],
+   "recipe": "albums.shared_each_way",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:20:11Z",
+   "sentence": "the album link on the clipboard after Ctrl+Return; the album link on the clipboard after Ctrl+KeypadEnter; each link opens the album that was shared; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An album with one picture is shared with a click, with Ctrl+Return and with Ctrl+Enter on the keypad. Each copied link opens the right picture; a changed one was noticed each time. Only an S3 server was tried.",
+   "proof": [
+    {
+     "name": "page.share",
+     "shown_by": "each link opens the album that was shared",
+     "sha256": "cab85c9bc6716738257b8bbd0321283001e761175ec9d8c1096c5249a6eaf8d4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.share"
+   ],
+   "recipe": "albums.shared_each_way",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:21:45Z",
+   "sentence": "Expected: each link opens the album that was shared: a click: item 1: its content; Ctrl+Return: item 1: its content; Ctrl+KeypadEnter: item 1: its content",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.share",
+     "shown_by": "each link opens the album that was shared",
+     "sha256": "a1243ec773072387fae4ef4d69af5ac611c6f16aaf67a55067a36169fc0be560"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-esc"
+   ],
+   "recipe": "selectors.region_cancel_esc",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:39:43Z",
+   "sentence": "capture cancelled; cancel has no capture result; cancel creates no artifact; the selector is gone from the screen; nothing was added to History; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.key-esc",
+     "shown_by": "the selector is gone from the screen",
+     "sha256": "c54dc3d876fce83fdbb6e5e4320c25ec8aac5eb4c1b19785bf88617c9bba465e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-esc"
+   ],
+   "recipe": "selectors.region_cancel_esc",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:40:26Z",
+   "sentence": "Expected: the selector is gone from the screen",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.key-esc",
+     "shown_by": "the selector is gone from the screen",
+     "sha256": "10c42de9fccf215a0691d748cbb6a1429c9d320018c3e0b718d6e3abca4b5908"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.right-click"
+   ],
+   "recipe": "selectors.region_cancel_right",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:41:01Z",
+   "sentence": "capture cancelled; cancel has no capture result; cancel creates no artifact; the selector is gone from the screen; nothing was added to History; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.right-click",
+     "shown_by": "the selector is gone from the screen",
+     "sha256": "dd7412a9db37cb88fa0fa196a952f618095322248a3f8db27f834cc20b3cf841"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.right-click"
+   ],
+   "recipe": "selectors.region_cancel_right",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:41:42Z",
+   "sentence": "Expected: the selector is gone from the screen",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.right-click",
+     "shown_by": "the selector is gone from the screen",
+     "sha256": "056e011321571238294e57e73ce518f55714efb83d8e6a0e57a4d3cda93347d9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.hint-pill"
+   ],
+   "recipe": "selectors.region_hint",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:46:03Z",
+   "sentence": "the size beside the selection is its size: 950 × 540; capture cancelled; cancel has no capture result; cancel creates no artifact; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "The hint is drawn for more than a second and is gone after three; its exact time isn't measured. The size beside the selection follows it, from 960 × 540 to 950 × 540.",
+   "proof": [
+    {
+     "name": "region.hint-pill",
+     "shown_by": "the hint has faded",
+     "sha256": "bc51183979017769141625f18df19b6be343d513a8be7812e4325dceab92287a"
+    },
+    {
+     "name": "region.hint-pill",
+     "shown_by": "the hint is drawn for more than a second",
+     "sha256": "bc51183979017769141625f18df19b6be343d513a8be7812e4325dceab92287a"
+    },
+    {
+     "name": "region.hint-pill",
+     "shown_by": "the size beside the selection is its size: 950 × 540",
+     "sha256": "bc51183979017769141625f18df19b6be343d513a8be7812e4325dceab92287a"
+    },
+    {
+     "name": "region.hint-pill",
+     "shown_by": "the size beside the selection is its size: 960 × 540",
+     "sha256": "bc51183979017769141625f18df19b6be343d513a8be7812e4325dceab92287a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.hint-pill"
+   ],
+   "recipe": "selectors.region_hint",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:46:50Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the hint is drawn for more than a second; the hint has faded; the size beside the selection is its size: 960 × 540; the size beside the selection is its size: 950 × 540",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.hint-pill",
+     "shown_by": "the hint has faded",
+     "sha256": "5a700bc1c176b559a15cbb7d6a359b1aff3710a802beb04896b32846f2b39513"
+    },
+    {
+     "name": "region.hint-pill",
+     "shown_by": "the hint is drawn for more than a second",
+     "sha256": "5a700bc1c176b559a15cbb7d6a359b1aff3710a802beb04896b32846f2b39513"
+    },
+    {
+     "name": "region.hint-pill",
+     "shown_by": "the size beside the selection is its size: 950 × 540",
+     "sha256": "5a700bc1c176b559a15cbb7d6a359b1aff3710a802beb04896b32846f2b39513"
+    },
+    {
+     "name": "region.hint-pill",
+     "shown_by": "the size beside the selection is its size: 960 × 540",
+     "sha256": "5a700bc1c176b559a15cbb7d6a359b1aff3710a802beb04896b32846f2b39513"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-arrows"
+   ],
+   "recipe": "selectors.region_key_arrows",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:36:38Z",
+   "sentence": "retained functional artifact hash matches; the picture is on disk; the picture covers the compared part of the screen; the picture is that part of the screen; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "The first arrow makes a centred half-screen region, Right moves it by 1 pixel and Ctrl+Right by 10, as put.gd tells a screen reader. The other arrows were pressed too, but no failure left them out.",
+   "proof": [
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [480.0, 270.0, 960.0, 540.0]",
+     "sha256": "9c92438d7f5008a07e2cf8527fca41609a587f0ec1dca9f1970d3672251bb0da"
+    },
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [481.0, 270.0, 960.0, 540.0]",
+     "sha256": "9c92438d7f5008a07e2cf8527fca41609a587f0ec1dca9f1970d3672251bb0da"
+    },
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [491.0, 271.0, 960.0, 540.0]",
+     "sha256": "9c92438d7f5008a07e2cf8527fca41609a587f0ec1dca9f1970d3672251bb0da"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-arrows"
+   ],
+   "recipe": "selectors.region_key_arrows",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:37:33Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: selector rectangle [480.0, 270.0, 960.0, 540.0]; selector rectangle [481.0, 270.0, 960.0, 540.0]; selector rectangle [491.0, 271.0, 960.0, 540.0]",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [480.0, 270.0, 960.0, 540.0]",
+     "sha256": "a5143186b7a0858c3a222f932ca82b58937947cb47291b2afb1126152a498123"
+    },
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [481.0, 270.0, 960.0, 540.0]",
+     "sha256": "a5143186b7a0858c3a222f932ca82b58937947cb47291b2afb1126152a498123"
+    },
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [491.0, 271.0, 960.0, 540.0]",
+     "sha256": "a5143186b7a0858c3a222f932ca82b58937947cb47291b2afb1126152a498123"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-resize"
+   ],
+   "recipe": "selectors.region_key_resize",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:38:17Z",
+   "sentence": "retained functional artifact hash matches; the picture is on disk; the picture covers the compared part of the screen; the picture is that part of the screen; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Shift+Left makes the region 1 pixel narrower and Ctrl+Shift+Left 10, as put.gd tells a screen reader. The other arrows were pressed too, but no failure left them out.",
+   "proof": [
+    {
+     "name": "region.key-resize",
+     "shown_by": "selector rectangle [480.0, 270.0, 949.0, 539.0]",
+     "sha256": "2c8d80dc7b334beb8d275648aa3d775f3fc0ab7906ea67643deac56c037da3f7"
+    },
+    {
+     "name": "region.key-resize",
+     "shown_by": "selector rectangle [480.0, 270.0, 959.0, 540.0]",
+     "sha256": "2c8d80dc7b334beb8d275648aa3d775f3fc0ab7906ea67643deac56c037da3f7"
+    },
+    {
+     "name": "region.key-resize",
+     "shown_by": "selector rectangle [480.0, 270.0, 960.0, 540.0]",
+     "sha256": "2c8d80dc7b334beb8d275648aa3d775f3fc0ab7906ea67643deac56c037da3f7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-resize"
+   ],
+   "recipe": "selectors.region_key_resize",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:39:07Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: selector rectangle [480.0, 270.0, 960.0, 540.0]; selector rectangle [480.0, 270.0, 959.0, 540.0]; selector rectangle [480.0, 270.0, 949.0, 539.0]",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.key-resize",
+     "shown_by": "selector rectangle [480.0, 270.0, 949.0, 539.0]",
+     "sha256": "7790ae9d711489acc4f2e7a81b52686ee50e6aed30862756c389060413b47c7b"
+    },
+    {
+     "name": "region.key-resize",
+     "shown_by": "selector rectangle [480.0, 270.0, 959.0, 540.0]",
+     "sha256": "7790ae9d711489acc4f2e7a81b52686ee50e6aed30862756c389060413b47c7b"
+    },
+    {
+     "name": "region.key-resize",
+     "shown_by": "selector rectangle [480.0, 270.0, 960.0, 540.0]",
+     "sha256": "7790ae9d711489acc4f2e7a81b52686ee50e6aed30862756c389060413b47c7b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "selectors.region_mode_live",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:48:46Z",
+   "sentence": "selector rectangle [480.0, 270.0, 960.0, 540.0]; capture cancelled; cancel has no capture result; cancel creates no artifact; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "While the selector is open, the desktop behind it goes on.",
+   "proof": [
+    {
+     "name": "region.live-mode",
+     "shown_by": "the desktop goes on behind the selector",
+     "sha256": "3d544c27d218e689217aa2f80ecd4182cf019020b6cd234a05cf22bc36b3f027"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "selectors.region_mode_live",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:49:36Z",
+   "sentence": "Expected: the desktop goes on behind the selector",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.live-mode",
+     "shown_by": "the desktop goes on behind the selector",
+     "sha256": "4085956c5ac37049e7cd0c8eec7861b3fed4c106c463667ae5d6f8fbffa910c9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.screenshot-first"
+   ],
+   "recipe": "selectors.region_mode_screenshot_first",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:50:13Z",
+   "sentence": "the picture covers the compared part of the screen; the picture is the moment that stood still; the pattern moves again once the selector is gone; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "While the selector is open, the desktop behind it stands still.",
+   "proof": [
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "the desktop stands still behind the selector",
+     "sha256": "8a0b1040a70e16d74aab2d4b33b2d2dd75e545bc3c3033e900c5a4f5b7f4e3db"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.screenshot-first"
+   ],
+   "recipe": "selectors.region_mode_screenshot_first",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:50:54Z",
+   "sentence": "Expected: the desktop stands still behind the selector",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "the desktop stands still behind the selector",
+     "sha256": "9a8113818f31a2f8db0227d32deff9039021e47a408b2be6e63e2b17ae94390c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.outcome-line"
+   ],
+   "recipe": "selectors.region_outcome",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:44:12Z",
+   "sentence": "capture cancelled; cancel has no capture result; cancel creates no artifact; the selector says: Saves locally; the selector says: Opens the image editor; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "The selector tells a screen reader what will happen: it opens the image editor, uploads right away and where to, or saves locally. The line is not drawn on the screen.",
+   "proof": [
+    {
+     "name": "region.outcome-line",
+     "shown_by": "the selector says: Opens the image editor",
+     "sha256": "de874fb19cc135880a4af82e44ec931edddb7bc31b2443a390ebeb847b5af3ca"
+    },
+    {
+     "name": "region.outcome-line",
+     "shown_by": "the selector says: Saves locally",
+     "sha256": "de874fb19cc135880a4af82e44ec931edddb7bc31b2443a390ebeb847b5af3ca"
+    },
+    {
+     "name": "region.outcome-line",
+     "shown_by": "the selector says: Uploads right away to Synthetic loopback S3",
+     "sha256": "de874fb19cc135880a4af82e44ec931edddb7bc31b2443a390ebeb847b5af3ca"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.outcome-line"
+   ],
+   "recipe": "selectors.region_outcome",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:45:16Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: the selector says: Uploads right away to Synthetic loopback S3; the selector says: Saves locally; the selector says: Opens the image editor",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.outcome-line",
+     "shown_by": "the selector says: Opens the image editor",
+     "sha256": "0726b6ad26ab3cb8ff25de4a9f1752645ba793d248da8b94512047305403af44"
+    },
+    {
+     "name": "region.outcome-line",
+     "shown_by": "the selector says: Saves locally",
+     "sha256": "0726b6ad26ab3cb8ff25de4a9f1752645ba793d248da8b94512047305403af44"
+    },
+    {
+     "name": "region.outcome-line",
+     "shown_by": "the selector says: Uploads right away to Synthetic loopback S3",
+     "sha256": "0726b6ad26ab3cb8ff25de4a9f1752645ba793d248da8b94512047305403af44"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.backends"
+   ],
+   "recipe": "selectors.selector_is_a_layer",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:47:23Z",
+   "sentence": "one surface of put.gd covers the whole screen; capture cancelled; cancel has no capture result; cancel creates no artifact; the surface is gone after Escape; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "On Hyprland the selector is one surface of put.gd's own above all windows, as large as the screen.",
+   "proof": [
+    {
+     "name": "region.backends",
+     "shown_by": "one surface of put.gd covers the whole screen",
+     "sha256": "c321fa5f8cd7caab6d1b02baa153925359d8e3a4fb7ae06e6643531f5ca39f68"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.backends"
+   ],
+   "recipe": "selectors.selector_is_a_layer",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:48:03Z",
+   "sentence": "Expected: one surface of put.gd covers the whole screen",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.backends",
+     "shown_by": "one surface of put.gd covers the whole screen",
+     "sha256": "f23dae24520b08e21211da54fda8a567fc44e3d8cb35fedd5c7411c4b8e2233d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:22:25Z",
+   "sentence": "Capture scrolling region & edit waits for the region to scroll; the scrolling capture starts after the drag; the scrolling capture opens in the editor",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Capture scrolling region and Capture scrolling region & edit each wait for an area to be selected, and with & edit the capture opens in the editor. What the capture shows is not looked at. That Escape cancels passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll",
+     "sha256": "9702f751ec4ee5d87f39c717cb54930d0cd56eb6612cf009cf73d4fa09509fc2"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll",
+     "sha256": "2361777ee24cdf024bf21b5c0b712ec5dd17e58ddacba12b9d7d9a7434c636e0"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor",
+     "sha256": "c2d89963231c30d5a7c93950cff72d365ea3b7fde0dc8ad509a8c6dbbd1b5c01"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:25:07Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: Capture scrolling region waits for the region to scroll; Capture scrolling region & edit waits for the region to scroll; the scrolling capture opens in the editor",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll",
+     "sha256": "1f713f4e8e11e4154373d0eaf72f900f1f04a742e4ea4e85a6abedb137562d87"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.retry-deletion"
+   ],
+   "recipe": "history_copy_delete.retry_deletion",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:11:47Z",
+   "sentence": "History has both files; the outside check ran; the server has both files; Cancel deletion is offered; the deletion has ended; after Cancel deletion the server still has the second file",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@d8fe4d232996a1e4a394de27a8e817c7d46eff8d",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.retry-deletion",
+     "shown_by": "after Retry deletion the server has no such file",
+     "sha256": "d1ba8a3ada0d8526e2c2e3a9ae861417ec95d44959b83c7a892f8500c6982889"
+    },
+    {
+     "name": "history.retry-deletion",
+     "shown_by": "after Cancel deletion the server still has the second file",
+     "sha256": "d1ba8a3ada0d8526e2c2e3a9ae861417ec95d44959b83c7a892f8500c6982889"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.retry-deletion"
+   ],
+   "recipe": "history_copy_delete.retry_deletion",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:13:28Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: after Retry deletion the server has no such file; after Cancel deletion the server still has the second file",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@d8fe4d232996a1e4a394de27a8e817c7d46eff8d",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.retry-deletion",
+     "shown_by": "after Retry deletion the server has no such file",
+     "sha256": "e6306ba1e6477e27a9071c0768b01df4df801b109beecd509e7874892d0962aa"
+    },
+    {
+     "name": "history.retry-deletion",
+     "shown_by": "after Cancel deletion the server still has the second file",
+     "sha256": "e6306ba1e6477e27a9071c0768b01df4df801b109beecd509e7874892d0962aa"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.screenshot-first"
+   ],
+   "recipe": "monitors.frozen_selector",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:45:41Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@160c2b3b1cb758dc26f869ba0dd252447cb9e255",
+   "source": {
+    "files": "79737ecde21dbfb85708d9135b11e443fe76fed6fb87f80ae68e5eed42cd774e",
+    "commit": "4eef9f6cce8f1fec2ec28ae5f6515578b7d42837",
+    "changed": false
+   },
+   "shows": "With Screenshot first, both monitors go on showing the moment of the key press while a region is selected, before the drag and half way through it, although the page behind changes. The saved region shows that moment too. That nothing is dimmed is checked too, but no failure was tried for it.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "monitor 1 shows the desktop as it was at the key press, undimmed, before the drag",
+     "sha256": "d552608dbefc939d00d2212a3be66d959b5a0124f4f1adb467012d85c463f7b5"
+    },
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "monitor 2 shows the desktop as it was at the key press, undimmed, before the drag",
+     "sha256": "d552608dbefc939d00d2212a3be66d959b5a0124f4f1adb467012d85c463f7b5"
+    },
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "monitor 1 shows the desktop as it was at the key press, undimmed, half way through the drag",
+     "sha256": "d552608dbefc939d00d2212a3be66d959b5a0124f4f1adb467012d85c463f7b5"
+    },
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "monitor 2 shows the desktop as it was at the key press, undimmed, half way through the drag",
+     "sha256": "d552608dbefc939d00d2212a3be66d959b5a0124f4f1adb467012d85c463f7b5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.screenshot-first"
+   ],
+   "recipe": "monitors.frozen_selector",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:47:58Z",
+   "sentence": "Expected: 15 behaviours broken in turn, each one caught: the picture is new: it shows marker 3554, but the page showed 4002 when it was due; a drag in the selector does not reach the window below; monitor 1 shows the desktop as it was…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@160c2b3b1cb758dc26f869ba0dd252447cb9e255",
+   "source": {
+    "files": "79737ecde21dbfb85708d9135b11e443fe76fed6fb87f80ae68e5eed42cd774e",
+    "commit": "4eef9f6cce8f1fec2ec28ae5f6515578b7d42837",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "monitor 1 shows the desktop as it was at the key press, undimmed, before the drag",
+     "sha256": "e05e8e33e6998964879d6b3f4f9f508df45d65eba08c51bae9a2fc919109b629"
+    },
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "monitor 2 shows the desktop as it was at the key press, undimmed, before the drag",
+     "sha256": "e05e8e33e6998964879d6b3f4f9f508df45d65eba08c51bae9a2fc919109b629"
+    },
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "monitor 1 shows the desktop as it was at the key press, undimmed, half way through the drag",
+     "sha256": "e05e8e33e6998964879d6b3f4f9f508df45d65eba08c51bae9a2fc919109b629"
+    },
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "monitor 2 shows the desktop as it was at the key press, undimmed, half way through the drag",
+     "sha256": "e05e8e33e6998964879d6b3f4f9f508df45d65eba08c51bae9a2fc919109b629"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.screenshot-first"
+   ],
+   "recipe": "monitors.frozen_selector",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:48:27Z",
+   "sentence": "Expected: the picture is new: it shows marker 663, but the page showed 3421 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@160c2b3b1cb758dc26f869ba0dd252447cb9e255",
+   "source": {
+    "files": "79737ecde21dbfb85708d9135b11e443fe76fed6fb87f80ae68e5eed42cd774e",
+    "commit": "4eef9f6cce8f1fec2ec28ae5f6515578b7d42837",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "monitors.live_selector",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:51:10Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@75d7deaf53bf2c7bd786d8b98876a9d3cae8edf1",
+   "source": {
+    "files": "fae3d924c6328f9ddb5a8b85e046e2e066f7879514d34d0139851740ce9cc73d",
+    "commit": "22a0f43399dcbcdf1e54db1a464e80c1d2ffc1f0",
+    "changed": false
+   },
+   "shows": "While a region is selected live, both monitors go on showing the desktop as it changes, before the drag and half way through it, and the saved region shows it as it is then. Nothing is dimmed; a dimmed desktop was tried only half way through the drag.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 1 shows the desktop as it is now, undimmed, before the drag",
+     "sha256": "b2e8862d829882500dc50dd7fb4caaa2aa8ebe249e151fadab7e9be70e6a60ae"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 2 shows the desktop as it is now, undimmed, before the drag",
+     "sha256": "b2e8862d829882500dc50dd7fb4caaa2aa8ebe249e151fadab7e9be70e6a60ae"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 1 shows the desktop as it is now, undimmed, half way through the drag",
+     "sha256": "b2e8862d829882500dc50dd7fb4caaa2aa8ebe249e151fadab7e9be70e6a60ae"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 2 shows the desktop as it is now, undimmed, half way through the drag",
+     "sha256": "b2e8862d829882500dc50dd7fb4caaa2aa8ebe249e151fadab7e9be70e6a60ae"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "monitors.live_selector",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:54:30Z",
+   "sentence": "Expected: the picture is new: it shows marker 2054, but the page showed 2935 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@75d7deaf53bf2c7bd786d8b98876a9d3cae8edf1",
+   "source": {
+    "files": "fae3d924c6328f9ddb5a8b85e046e2e066f7879514d34d0139851740ce9cc73d",
+    "commit": "22a0f43399dcbcdf1e54db1a464e80c1d2ffc1f0",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "monitors.live_selector",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:53:44Z",
+   "sentence": "Expected: 15 behaviours broken in turn, each one caught: a drag in the selector does not reach the window below; monitor 1 shows the desktop as it is now, undimmed, before the drag; 83% of it differs; monitor 2 shows the desktop as it…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@75d7deaf53bf2c7bd786d8b98876a9d3cae8edf1",
+   "source": {
+    "files": "fae3d924c6328f9ddb5a8b85e046e2e066f7879514d34d0139851740ce9cc73d",
+    "commit": "22a0f43399dcbcdf1e54db1a464e80c1d2ffc1f0",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 1 shows the desktop as it is now, undimmed, before the drag",
+     "sha256": "47ddc2430ef5b7883b171cf2efb042fe114901631ca85477dfbd5dabd9fb3c84"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 2 shows the desktop as it is now, undimmed, before the drag",
+     "sha256": "47ddc2430ef5b7883b171cf2efb042fe114901631ca85477dfbd5dabd9fb3c84"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 1 shows the desktop as it is now, undimmed, half way through the drag",
+     "sha256": "47ddc2430ef5b7883b171cf2efb042fe114901631ca85477dfbd5dabd9fb3c84"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 2 shows the desktop as it is now, undimmed, half way through the drag",
+     "sha256": "47ddc2430ef5b7883b171cf2efb042fe114901631ca85477dfbd5dabd9fb3c84"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.discard-question"
+   ],
+   "recipe": "selectors.bar_discard",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:51:44Z",
+   "sentence": "recording cancelled; no recording is left behind; the bar is gone; the recording discarded while recording is gone from the disk; selector consent monitor cleanup: []; no put.gd window is left open",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@1eabf49050beefe82d561e16cd9ff945ea7b6313",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Keep recording and Keep paused close the question and leave the recording as it was. Discard recording takes the bar off the screen and the file off the disk, asked while recording and while paused.",
+   "proof": [
+    {
+     "name": "bar.discard-question",
+     "shown_by": "Keep recording closes the question",
+     "sha256": "753183eccc62984ddac58fb9c6391b7b6a9daf3db7deb2882d3620d23f923eb0"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "after Keep recording the recording is still recording",
+     "sha256": "3e6c79ad851ccc8f52156845f6cc7da220f02f3da92daac3989088cd6f7c719c"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "Keep paused closes the question",
+     "sha256": "2007e022ef7c58acc83fb0c58eb447ecf867e3f6863dd941a6886a841b527cba"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "after Keep paused the recording is still paused",
+     "sha256": "a84071caca4510c9101966dc0e8fb1b335e6ae0437f81f01fd500530068bbc6d"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the recording discarded while paused is gone from the disk",
+     "sha256": "ce96af1eaafeb173053e9608eb352140fe7d2dbe9d37b363c584d7e727a7ca81"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the bar is gone",
+     "sha256": "1aa84fc8396a8fedf1598d1bd53aa0b9e0c123e85ec703f80e3141b88e6510b3"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the window underneath takes a click where the bar was",
+     "sha256": "1a7aa9dfc5b9e317a48e17a02eb1e2946ec89adb1509b03b2b645f766dd1ac75"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the recording discarded while recording is gone from the disk",
+     "sha256": "ce96af1eaafeb173053e9608eb352140fe7d2dbe9d37b363c584d7e727a7ca81"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "f93d965e37e1da5d20c403e7fa0fd002080879afaa318e19d0fc81d0d96c61e3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.discard-question"
+   ],
+   "recipe": "selectors.bar_discard",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:53:25Z",
+   "sentence": "Expected: 11 left out or broken in turn, each one missed: Keep recording closes the question; the recording is still recording; Keep paused closes the question; the recording is still paused; the bar is gone; the window underneath takes…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@1eabf49050beefe82d561e16cd9ff945ea7b6313",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "bar.discard-question",
+     "shown_by": "Keep recording closes the question",
+     "sha256": "77a1fa023b2676c60b09668767e86c4eb70f93ea786d7d68dd4689263aa257b2"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "after Keep recording the recording is still recording"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "Keep paused closes the question"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "after Keep paused the recording is still paused"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the bar is gone"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the window underneath takes a click where the bar was"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the recording discarded while paused is gone from the disk",
+     "sha256": "1b3febeff39026c15d9fd3c978b005c8286a56159695f3b6de0fa7feb9510651"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the recording discarded while recording is gone from the disk",
+     "sha256": "1b3febeff39026c15d9fd3c978b005c8286a56159695f3b6de0fa7feb9510651"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "put.gd leaves no window open"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-arrows"
+   ],
+   "recipe": "selectors.region_key_arrows",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:55:45Z",
+   "sentence": "retained functional artifact hash matches; the picture is on disk; the picture covers the compared part of the screen; the picture is that part of the screen; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "With nothing marked, Right marks half the screen in the middle. After that, Right moves the area by 1 px, and with Ctrl by 10 px. The other arrows passed without a failure of their own.",
+   "proof": [
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [480.0, 270.0, 960.0, 540.0]",
+     "sha256": "2db40c1eb9a88b05f7fbd84ba890491ba954798d0d9459e932703314bad076c3"
+    },
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [481.0, 270.0, 960.0, 540.0]",
+     "sha256": "2db40c1eb9a88b05f7fbd84ba890491ba954798d0d9459e932703314bad076c3"
+    },
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [491.0, 271.0, 960.0, 540.0]",
+     "sha256": "2db40c1eb9a88b05f7fbd84ba890491ba954798d0d9459e932703314bad076c3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-arrows"
+   ],
+   "recipe": "selectors.region_key_arrows",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:56:20Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: selector rectangle [480.0, 270.0, 960.0, 540.0]; selector rectangle [481.0, 270.0, 960.0, 540.0]; selector rectangle [491.0, 271.0, 960.0, 540.0]",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [480.0, 270.0, 960.0, 540.0]",
+     "sha256": "71e1927dc3294430d8b1f78c88139853cf61d614fdf6c1f5fd9c3c9b8134a93a"
+    },
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [481.0, 270.0, 960.0, 540.0]",
+     "sha256": "71e1927dc3294430d8b1f78c88139853cf61d614fdf6c1f5fd9c3c9b8134a93a"
+    },
+    {
+     "name": "region.key-arrows",
+     "shown_by": "selector rectangle [491.0, 271.0, 960.0, 540.0]",
+     "sha256": "71e1927dc3294430d8b1f78c88139853cf61d614fdf6c1f5fd9c3c9b8134a93a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-resize"
+   ],
+   "recipe": "selectors.region_key_resize",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:56:44Z",
+   "sentence": "retained functional artifact hash matches; the picture is on disk; the picture covers the compared part of the screen; the picture is that part of the screen; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Shift and Left make the marked area 1 px narrower, and with Ctrl as well 10 px. The other arrows passed without a failure of their own.",
+   "proof": [
+    {
+     "name": "region.key-resize",
+     "shown_by": "selector rectangle [480.0, 270.0, 949.0, 539.0]",
+     "sha256": "89a613fc9e0a4ba41250cb1b842c867165979693d3347d14f4db8fe388534280"
+    },
+    {
+     "name": "region.key-resize",
+     "shown_by": "selector rectangle [480.0, 270.0, 959.0, 540.0]",
+     "sha256": "89a613fc9e0a4ba41250cb1b842c867165979693d3347d14f4db8fe388534280"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-resize"
+   ],
+   "recipe": "selectors.region_key_resize",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:57:20Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: selector rectangle [480.0, 270.0, 960.0, 540.0]; selector rectangle [480.0, 270.0, 959.0, 540.0]; selector rectangle [480.0, 270.0, 949.0, 539.0]",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.key-resize",
+     "shown_by": "selector rectangle [480.0, 270.0, 949.0, 539.0]",
+     "sha256": "f864cd5620ba7207dfbbe798692df1730ec99ad64516e40c7a8306a7a6f2e700"
+    },
+    {
+     "name": "region.key-resize",
+     "shown_by": "selector rectangle [480.0, 270.0, 959.0, 540.0]",
+     "sha256": "f864cd5620ba7207dfbbe798692df1730ec99ad64516e40c7a8306a7a6f2e700"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "selectors.region_mode_live",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:49:09Z",
+   "sentence": "selector rectangle [480.0, 270.0, 960.0, 540.0]; capture cancelled; cancel has no capture result; cancel creates no artifact; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@1eabf49050beefe82d561e16cd9ff945ea7b6313",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "While the selector is open, the desktop behind it goes on. That nothing is dimmed passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "region.live-mode",
+     "shown_by": "the desktop goes on behind the selector",
+     "sha256": "eed18ee0802326b105ba8ab6557cfe4e1aa0cee32e143b38369b23e116afaa8b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "selectors.region_mode_live",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:49:33Z",
+   "sentence": "Expected: the desktop goes on behind the selector",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@1eabf49050beefe82d561e16cd9ff945ea7b6313",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.live-mode",
+     "shown_by": "the desktop goes on behind the selector",
+     "sha256": "b227f29b9363397aa82c3a1fd14799a0a14b0d8ddee22b0f90418f6328e7ad65"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.screenshot-first"
+   ],
+   "recipe": "selectors.region_mode_screenshot_first",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:50:09Z",
+   "sentence": "the picture covers the compared part of the screen; the picture is the moment that stood still; the pattern moves again once the selector is gone; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@1eabf49050beefe82d561e16cd9ff945ea7b6313",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "While the selector is open, the desktop behind it stands still.",
+   "proof": [
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "the desktop stands still behind the selector",
+     "sha256": "d0d6d4cf0a16530239f49d49240bd5e6a97741db77efae778fe9db579ee7221a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.screenshot-first"
+   ],
+   "recipe": "selectors.region_mode_screenshot_first",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:50:37Z",
+   "sentence": "Expected: the desktop stands still behind the selector",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@1eabf49050beefe82d561e16cd9ff945ea7b6313",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.screenshot-first",
+     "shown_by": "the desktop stands still behind the selector",
+     "sha256": "d13e23605b1c72b53efd5331bd57123a237ca5bae24cbd0951671eec976eb472"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.capture-delay"
+   ],
+   "recipe": "shell_menus.capture_delay",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:18:45Z",
+   "sentence": "owned runtime menu actions are visible: 10 seconds; the capture waits 10 seconds; owned runtime menu actions are visible: None; the capture waits 0 seconds; without a delay it starts at once",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@1bcf3b12d280e2c28d7484b0803bb8ce333435f2",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "shows": "With a delay of 3 seconds the next capture waits at least that long. 5 and 10 seconds, and None, passed without a failure of their own. Tried with Capture desktop.",
+   "proof": [
+    {
+     "name": "shell.capture-delay",
+     "shown_by": "the capture waits 3 seconds",
+     "sha256": "cc4b019e0521d18ccb1510fce21fd4aa6e9ca4642278bb8ee9accf42867b9bed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.capture-delay"
+   ],
+   "recipe": "shell_menus.capture_delay",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:19:22Z",
+   "sentence": "Expected: the capture waits 3 seconds",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@1bcf3b12d280e2c28d7484b0803bb8ce333435f2",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.capture-delay",
+     "shown_by": "the capture waits 3 seconds",
+     "sha256": "f55059de27b4b0e98730b0d11cef1d5862482eb917d6299262e95c99274c3381"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-copy-text"
+   ],
+   "recipe": "shell_menus.copy_region_text",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:34:13Z",
+   "sentence": "one enabled History child acquires live bounds; region owned selector geometry; live region window settles; the text in the region is on the clipboard; the text stays on the clipboard",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@70163b1951a51c20f8d42d7386baaa20a35101dd",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "Copy text puts the words in the chosen area on the clipboard. The area had two lines of large, clear letters; only the second one was looked for.",
+   "proof": [
+    {
+     "name": "shell.command-copy-text",
+     "shown_by": "the text stays on the clipboard",
+     "sha256": "2cdc11cadd8419c08c64a55e197ffdc83b7b39624d2a64737f28ab09ebdec1ea"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-copy-text"
+   ],
+   "recipe": "shell_menus.copy_region_text",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:34:44Z",
+   "sentence": "Expected: the text stays on the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@70163b1951a51c20f8d42d7386baaa20a35101dd",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-copy-text",
+     "shown_by": "the text stays on the clipboard",
+     "sha256": "233ca8b3f0a2298dcb05e3c6e34a5e8dab37700bf283b230f5c981b3d750c6e1"
+    }
+   ]
+  },
+  {
+   "key": "text.keeps-newer-copy",
+   "interactions": [],
+   "recipe": "text.keeps_newer_copy",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:23:49Z",
+   "sentence": "private resident releases socket before relaunch; private fixture resident ready; another application still pastes the text after put.gd has quit; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/text.py@5c313ac31848224501e09a8ec2bd035bcd59f438",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.keeps-newer-copy",
+     "shown_by": "what a person copied while the text was being read is still on the clipboard",
+     "sha256": "96395bbb1bcec892c2667eae5550cbd4bec0f6fc7155d739a0549849c4e0ac42"
+    }
+   ]
+  },
+  {
+   "key": "text.keeps-newer-copy",
+   "interactions": [],
+   "recipe": "text.keeps_newer_copy",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:24:39Z",
+   "sentence": "Expected: what a person copied while the text was being read is still on the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/text.py@5c313ac31848224501e09a8ec2bd035bcd59f438",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.keeps-newer-copy",
+     "shown_by": "what a person copied while the text was being read is still on the clipboard",
+     "sha256": "036eab962cb913e7ec7fac641ec49d4015713bfc966e033d16d18ab33073f09c"
+    }
+   ]
+  }
+ ]
+}
