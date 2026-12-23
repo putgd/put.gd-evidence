@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-old-capture-bugs-omarchy](2026-12-23-old-capture-bugs-omarchy/README.md) | — | Old capture bug retried on nightly 10101: early drags on Omarchy's second monitor |
+| [2026-12-23-old-capture-bugs-kubuntu](2026-12-23-old-capture-bugs-kubuntu/README.md) | — | Old capture bugs retried on nightly 10101: Firefox at 125% on Kubuntu |
 | [2026-12-23-auto-scroll-lost-steps](2026-12-23-auto-scroll-lost-steps/README.md) | — | Auto-scroll: lost wheel steps at the end and at the top of a page |
 | [2026-12-23-old-capture-bugs-mint](2026-12-23-old-capture-bugs-mint/README.md) | — | Old capture bug retried on nightly 10101: scrolling Firefox by hand on Linux Mint |
 | [2026-12-23-dolphin-9027-and-10101](2026-12-23-dolphin-9027-and-10101/README.md) | #10101 | Dolphin's numbered list: 26.1221.9027 and nightly 26.1223.10101 side by side |
