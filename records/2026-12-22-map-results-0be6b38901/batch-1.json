@@ -1,0 +1,2026 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-22 batch 2.8",
+ "checks": [
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_portal",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:12:42Z",
+   "sentence": "resident received the exact typed path; the package dialog shows the chosen folder; the package is ready to be saved; the package is saved; one readable package is in the chosen folder",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@2acbd8dfaef959570cad46374e1ed691a06f905d",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A diagnostics package is saved in the folder that was chosen in the desktop's own folder dialog. The window for the package was opened by a command.",
+   "proof": [
+    {
+     "name": "dialog.diagnostics-folder",
+     "shown_by": "one readable package is in the chosen folder",
+     "sha256": "56c211d139538e17758118b50f69500377f58ba70986f40cdb1ffbd7c420f5e3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_portal",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:13:39Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: one readable package is in the chosen folder",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@2acbd8dfaef959570cad46374e1ed691a06f905d",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "dialog.diagnostics-folder",
+     "shown_by": "one readable package is in the chosen folder",
+     "sha256": "ed9f86721013939ca6eb170b51a984f99717ac98b35ad268d27cdf37fd4726f1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.format"
+   ],
+   "recipe": "selectors.bar_format",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:03:43Z",
+   "sentence": "the open list offers Animated WebP — silent; the bar takes webp; the clip is saved as webp; the webp file: every frame is right; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@aa81f647385f0aede05e831ff619e38805589d43",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes mp4 h264",
+     "sha256": "b4599054cbfbf7f8046846d1b7622da376c6678e2564f79c0bae07ee377e1a7b"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes mp4 h265",
+     "sha256": "f801d5887f2a89e36f62ffdab0337df6051aac0c30b432b88671ab61ecd1aa42"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes webm vp9",
+     "sha256": "57fd78a6bd31679837187bc3d6c77227f877e1bfb16cac9db6d5c225d0d5582a"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved webm has every picture of the recording",
+     "sha256": "7b1fc47ca9130714022ca68b610d29b9deebe9f067ce8b2546fe785c6e941cf3"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes gif",
+     "sha256": "eb0c42bf28d1aeb5f66a162a25f2950047906356309df4b9ae7c8969ad24d753"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved gif has every picture of the recording",
+     "sha256": "77fce273caf652e42b7e1a1368dec96968d3eb0a9cb395877951255b59c6f811"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes webp",
+     "sha256": "c1beb7053756c5dcfd39194ce01b3a1052632bfbc62716bd19d3cb4f63ddf849"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved webp has every picture of the recording",
+     "sha256": "f2fe8d571102b3d29bb2fbd83fe658998fd552016dca629b9efdb8a349cb7d56"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.format"
+   ],
+   "recipe": "selectors.bar_format",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:07:41Z",
+   "sentence": "Expected: 15 left out or broken in turn, each one missed: the bar takes mp4 h264; the picture is new: the clip runs from 3162 to 3815, but the screen went from 4235 to 4856; the bar takes mp4 h265; the picture is new: the clip runs from…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@aa81f647385f0aede05e831ff619e38805589d43",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes mp4 h264",
+     "sha256": "3de8d5101b78d4186763db64f415bb023857940da33e574b427c92d016028159"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes mp4 h265",
+     "sha256": "5182c2ae54961dea4c86c34365948afbe0e0665a4d8d8638805df0efcf3df4a0"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes webm vp9",
+     "sha256": "f139ca41575b303cbb84597afaeb727d02ef197354d94a899f0d66c407fcec18"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved webm has every picture of the recording",
+     "sha256": "56b0722576988459d9e715c16f894778c98044107d427196d19548a47857f77f"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes gif",
+     "sha256": "1b272456ed3c927e6f10c5ad4a86cd8d02fb54a2799ca802cee4d767162c6725"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved gif has every picture of the recording",
+     "sha256": "fd62293ba6fe9fcc32b0427466155b691d50b8ae1d0b1c5bac0f09312553b68e"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved gif has every picture of the recording",
+     "sha256": "50da818b8d5c23924a5b4bb7f86af588478a7373b5cf202de7e30c2ab4d3e3d1"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes webp",
+     "sha256": "1f19d1659ff5e3e7aeede11836901708e21b0b93e5616c0c30d9a2ed5b9e343b"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved webp has every picture of the recording",
+     "sha256": "bb82e96ddfd95fe99cc9e2028ce96b936d79dd4ad468b89c34db7cce117c9433"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved webp has every picture of the recording",
+     "sha256": "dfa30721ce213de916a7ab46c441983cbfde23ed48e941ed006306317ca752f1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.format"
+   ],
+   "recipe": "selectors.bar_format",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:08:56Z",
+   "sentence": "Expected: the picture is new: the clip runs from 3193 to 3904, but the screen went from 4426 to 5118",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@aa81f647385f0aede05e831ff619e38805589d43",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.remove-row",
+    "confirm.page-remove-captioned"
+   ],
+   "recipe": "albums.removed",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:20:54Z",
+   "sentence": "Remove 2 items; a row without a caption is gone at once, by its button and by its menu; rows with captions go or stay as the question was answered; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@f1b8c98939c16a04bc50eabf8a2531fd7c82025e",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "A row is removed by its button and by its menu; one with a caption goes or stays as its question was answered. Several rows were removed with Replace the earlier 2, not by marking them. What is left is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "page.remove-row",
+     "shown_by": "a row without a caption is gone at once, by its button and by its menu",
+     "sha256": "967baff6b1f603221143ebe18986631c3048b6a2825232dc5414c2931013d899"
+    },
+    {
+     "name": "confirm.page-remove-captioned",
+     "shown_by": "rows with captions go or stay as the question was answered",
+     "sha256": "967baff6b1f603221143ebe18986631c3048b6a2825232dc5414c2931013d899"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.remove-row",
+    "confirm.page-remove-captioned"
+   ],
+   "recipe": "albums.removed",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:22:06Z",
+   "sentence": "Expected: a row without a caption is gone at once, by its button and by its menu: the button on a row without a caption; the menu on a row without a caption; and: rows with captions go or stay as the question was answered: Cancel on the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@f1b8c98939c16a04bc50eabf8a2531fd7c82025e",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.remove-row",
+     "shown_by": "a row without a caption is gone at once, by its button and by its menu",
+     "sha256": "0c497ba1671239f829027bca214af0243743385f6d23d8973d11caa873c842cc"
+    },
+    {
+     "name": "confirm.page-remove-captioned",
+     "shown_by": "rows with captions go or stay as the question was answered",
+     "sha256": "0c497ba1671239f829027bca214af0243743385f6d23d8973d11caa873c842cc"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "selectors.region_mode_live",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:00:08Z",
+   "sentence": "Expected: the desktop goes on behind the selector",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.live-mode",
+     "shown_by": "the desktop goes on behind the selector",
+     "sha256": "559c3e9b8e9f4d1563315a38895b51e2887a02eb9b14a24146fe3f7cfeb9a67e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.after-upload"
+   ],
+   "recipe": "settings_effects.capture_after_upload",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:40:17Z",
+   "sentence": "the clipboard holds one list with both links, in the order of the files; neither link was copied by itself; each of the two links was on the clipboard by itself; the last link stays on the clipboard",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@060b87d59987a58bbf2637ceee1ba9a7478aeb56",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.after-upload",
+     "shown_by": "the clipboard holds one list with both links, in the order of the files",
+     "sha256": "731b434660b0e8a63ad0fc3f0e1ea2651edd239631fd5eff7ed46ea51dc42b6a"
+    },
+    {
+     "name": "capture.after-upload",
+     "shown_by": "each of the two links was on the clipboard by itself",
+     "sha256": "731b434660b0e8a63ad0fc3f0e1ea2651edd239631fd5eff7ed46ea51dc42b6a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.after-upload"
+   ],
+   "recipe": "settings_effects.capture_after_upload",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:42:36Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the clipboard holds one list with both links, in the order of the files; each of the two links was on the clipboard by itself",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@060b87d59987a58bbf2637ceee1ba9a7478aeb56",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.after-upload",
+     "shown_by": "the clipboard holds one list with both links, in the order of the files",
+     "sha256": "eec494f9cc36360efd810a99673ac96c0cb81ec04bf662cebf72bb6cdecd072c"
+    },
+    {
+     "name": "capture.after-upload",
+     "shown_by": "each of the two links was on the clipboard by itself",
+     "sha256": "eec494f9cc36360efd810a99673ac96c0cb81ec04bf662cebf72bb6cdecd072c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-acl"
+   ],
+   "recipe": "destinations_effects.acl",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:35:34Z",
+   "sentence": "it ends; it ends as completed; the server got the file once; the upload asks for no access of its own; the access request is saved as public-read; the upload asks for public-read",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ec131dda061d6762b4c10d9fc8519e73f800aec9",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "With each of the two choices an upload reaches the lab's own server with, or without, the request for public read. Whether a real storage service then lets strangers open the file is not tried.",
+   "proof": [
+    {
+     "name": "destinations.s3-acl",
+     "shown_by": "the upload asks for no access of its own",
+     "sha256": "a276bfe112c7b4255335af49c46bea4890679ecea0b5bb44af09c85315ea785f"
+    },
+    {
+     "name": "destinations.s3-acl",
+     "shown_by": "the upload asks for public-read",
+     "sha256": "a276bfe112c7b4255335af49c46bea4890679ecea0b5bb44af09c85315ea785f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-acl"
+   ],
+   "recipe": "destinations_effects.acl",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:36:46Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the upload asks for no access of its own; the upload asks for public-read",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ec131dda061d6762b4c10d9fc8519e73f800aec9",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.s3-acl",
+     "shown_by": "the upload asks for no access of its own",
+     "sha256": "5ecba3280415a4451e9bc4eac1170932684b12db1548309ac4f1e7fdb7729828"
+    },
+    {
+     "name": "destinations.s3-acl",
+     "shown_by": "the upload asks for public-read",
+     "sha256": "5ecba3280415a4451e9bc4eac1170932684b12db1548309ac4f1e7fdb7729828"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.timeline"
+   ],
+   "recipe": "review.timeline",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:11:33Z",
+   "sentence": "a click on the cover's bar selects it; export finishes at requested path; copy export matches current edit revision; copy export succeeded; the mp4 h264 file: every frame is right; the picture is new",
+   "code": "tools/lab/surface_driver/recipes/review.py@0bd7919ca63549a4f86239233aeb4b1df7c55c65",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "Tried: a click, a resting pointer, both brackets, a drag that selects time, a click on a cut and on a cover's bar, and a drag of a cut's end. The start of a cut and the edges of a cover were not dragged.",
+   "proof": [
+    {
+     "name": "review.timeline",
+     "shown_by": "a resting pointer looks at that moment",
+     "sha256": "fb0acc81e76678c0b52c4c263e306a37ea0eb40dada1c57c37875004514c8a38"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging the bracket moves trimStart",
+     "sha256": "235cc267f8acf618774939b880dce4caa5ae5bcbfb4fc5d10f77b62f7e45a1ad"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging the bracket moves trimEnd",
+     "sha256": "e280938d30682ba15b547ef44568af9bc2c9ae6846b3f9975922598d93e53194"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a drag selects time",
+     "sha256": "8625b0f1f08f4e4282589e9a04595cc7e5f165151bc2f27735471167eb0252fc"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click on the cut selects it",
+     "sha256": "dac5247cc74dc934d9dcff59f53e975a26d658eb64ff9520bbf88afaa6ecf4ff"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging its edge makes it longer",
+     "sha256": "cb2103a907b94e0eb9adb5117de387f396d95a658a47a85d433d528f4f546287"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click on the cover's bar selects it",
+     "sha256": "ab1ffddab5848bb4f55b7ad7c6fa9b2b9380d283acbd368a0003e41b04e4d2c7"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click goes to that moment",
+     "sha256": "f90c2a56d6c9f70fe190ce1495da062bedac924256d2fe8f9c488a73a67f355b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.timeline"
+   ],
+   "recipe": "review.timeline",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:14:33Z",
+   "sentence": "Expected: 9 left out or broken in turn, each one missed: a click goes to that moment; a resting pointer looks at that moment; dragging the bracket moves trimStart; dragging the bracket moves trimEnd; a drag selects time; a click on the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@0bd7919ca63549a4f86239233aeb4b1df7c55c65",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.timeline",
+     "shown_by": "a resting pointer looks at that moment",
+     "sha256": "243f0fb092fca232ea430c358fbf9cb5b038dbae79b4231cc2df38c3dea877f2"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging the bracket moves trimStart",
+     "sha256": "89b22fb99d714aa236750162de6d2c96f91e69634f8f6eec15513eb6b09cee7e"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging the bracket moves trimEnd",
+     "sha256": "5f393d72e44868e35472ae69496989bee51c95b4f920d5601829490b067b2180"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a drag selects time",
+     "sha256": "46d50defce2908f5ba8670736c937537606666ac1e2d21b51cd7abff484fa073"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click on the cut selects it",
+     "sha256": "616990133b45cd87ad91e099682b356b277f3b9a02aeadfcafdefab3acd470fe"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging its edge makes it longer",
+     "sha256": "201153a9d3e9abcd46d9b4c4dcc769eb9f5362fe8f2e96f6e95237e5724202f2"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click on the cover's bar selects it",
+     "sha256": "0a678467fa47c000dd34942a505b2fd6da028ee683d16566fc40a1aa9ab42fbb"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click goes to that moment",
+     "sha256": "559fcf1e6a1a949f04e4d6e0efdcd4d78a9805c0665f33e1c4a40ae280809423"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.timeline"
+   ],
+   "recipe": "review.timeline",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:16:46Z",
+   "sentence": "Expected: the picture is new: the clip runs from 873 to 1786, but the screen went from 11578 to 12458",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@0bd7919ca63549a4f86239233aeb4b1df7c55c65",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.state-text"
+   ],
+   "recipe": "selectors.bar_states",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:43:41Z",
+   "sentence": "the time stands still at 0:05.966; the label is being watched; Stop ends the pause; recording reviewing; the watcher answers; the bar says Stopping…; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "The bar says Ready to record, Recording and Paused, and its dot is red only while recording.",
+   "proof": [
+    {
+     "name": "bar.state-text",
+     "shown_by": "the bar says Paused",
+     "sha256": "9f78e3664df87aab104a58636edacd6ce956c3680eae06528c5ffbc62187bd52"
+    },
+    {
+     "name": "bar.state-text",
+     "shown_by": "the bar says Ready to record",
+     "sha256": "e32a1d7df2e0b32c756757ca135ee96a2d731a551c2174cd44c39005b7beab81"
+    },
+    {
+     "name": "bar.state-text",
+     "shown_by": "the bar says Recording",
+     "sha256": "0aef68b3bc8b835f704bc4a03fcc37e9e4005449b76cd3b6a3e409ba53c965ae"
+    },
+    {
+     "name": "bar.state-text",
+     "shown_by": "the dot is dark again",
+     "sha256": "9f78e3664df87aab104a58636edacd6ce956c3680eae06528c5ffbc62187bd52"
+    },
+    {
+     "name": "bar.state-text",
+     "shown_by": "the dot is red",
+     "sha256": "0aef68b3bc8b835f704bc4a03fcc37e9e4005449b76cd3b6a3e409ba53c965ae"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.state-text"
+   ],
+   "recipe": "selectors.bar_states",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:45:21Z",
+   "sentence": "Expected: 6 left out or broken in turn, each one missed: the dot is red; the bar says Recording; the bar says Ready to record; the dot is dark again; the bar says Paused; Stop ends the pause",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "bar.state-text",
+     "shown_by": "the bar says Paused",
+     "sha256": "f0d584d0f4af8a0f7340c8fcdadb6d2e2dfaf43da7096c9edfd2fec4817ac4f1"
+    },
+    {
+     "name": "bar.state-text",
+     "shown_by": "the bar says Ready to record",
+     "sha256": "36b4287f5da7d297617517a73c9a59f4e6150cb1b689cbe544ef5ad4b096963c"
+    },
+    {
+     "name": "bar.state-text",
+     "shown_by": "the bar says Recording",
+     "sha256": "ce403fade792b102e2027bdb7ca88082b163b5932b9eed6f7c5e77b6b109041f"
+    },
+    {
+     "name": "bar.state-text",
+     "shown_by": "the dot is dark again",
+     "sha256": "f0d584d0f4af8a0f7340c8fcdadb6d2e2dfaf43da7096c9edfd2fec4817ac4f1"
+    },
+    {
+     "name": "bar.state-text",
+     "shown_by": "the dot is red",
+     "sha256": "ce403fade792b102e2027bdb7ca88082b163b5932b9eed6f7c5e77b6b109041f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.share-page",
+    "mcp.inspect-page"
+   ],
+   "recipe": "albums.shared_by_an_agent",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:39:23Z",
+   "sentence": "both albums are on the server with the title, the captions, the order and the encryption the agent gave; inspect_page says what is in the album on the server; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "An agent shares three pictures as an album with a title and two captions, once readable and once encrypted. The albums on an S3 server are as the agent said, and inspect_page tells what is in them.",
+   "proof": [
+    {
+     "name": "mcp.inspect-page",
+     "shown_by": "inspect_page says what is in the album on the server",
+     "sha256": "21f0f8673a8586e3a7efc0ce2f798fdfdbcc5ce3c9551a35b9db2997403f3d84"
+    },
+    {
+     "name": "mcp.share-page",
+     "shown_by": "both albums are on the server with the title, the captions, the order and the encryption the agent gave",
+     "sha256": "21f0f8673a8586e3a7efc0ce2f798fdfdbcc5ce3c9551a35b9db2997403f3d84"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.share-page",
+    "mcp.inspect-page"
+   ],
+   "recipe": "albums.shared_by_an_agent",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:40:56Z",
+   "sentence": "Expected: both albums are on the server with the title, the captions, the order and the encryption the agent gave: readable: the title; readable: 2 items instead of 3; readable: the server has it encrypted; readable: whoever reads the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.inspect-page",
+     "shown_by": "inspect_page says what is in the album on the server",
+     "sha256": "204e86c28e3aab634adbb70def33f09cd08361974f286c7f4cf088b9aa25f429"
+    },
+    {
+     "name": "mcp.share-page",
+     "shown_by": "both albums are on the server with the title, the captions, the order and the encryption the agent gave",
+     "sha256": "585af397d24f98f20c4f164b4db3a5a6ff23f2a4e19666f025be691965649259"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.empty-states"
+   ],
+   "recipe": "history_view.empty_states",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:13:00Z",
+   "sentence": "search is applied by real input; History says that nothing matches; live history window settles; one enabled History child acquires live bounds; Clear search brings the items back",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "After a search without a match, Clear search brings the items back. An empty History and one that can't be loaded are not tried.",
+   "proof": [
+    {
+     "name": "history.empty-states",
+     "shown_by": "Clear search brings the items back",
+     "sha256": "12580c3434f6dc21fcf822b04e9e5897a2079e812e624ec1ea8067edf58cfc1c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.empty-states"
+   ],
+   "recipe": "history_view.empty_states",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:13:59Z",
+   "sentence": "Expected: Clear search brings the items back",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.empty-states",
+     "shown_by": "Clear search brings the items back"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.selection-header"
+   ],
+   "recipe": "history_view.selection_header",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:22:25Z",
+   "sentence": "the header says that two items are selected; live history window settles; one enabled History child acquires live bounds; Clear selection empties it; details open again for the next item",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "With two items selected and details closed, the header says 2 selected. Its size and states, Copy links, Delete and the ⋯ menu are not tried.",
+   "proof": [
+    {
+     "name": "history.selection-header",
+     "shown_by": "the header says that two items are selected",
+     "sha256": "e4f48d4ccd8cb0b203aa8a3aed894db37792c0710ef7664729af265c19173042"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.selection-header"
+   ],
+   "recipe": "history_view.selection_header",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:23:12Z",
+   "sentence": "Expected: the header says that two items are selected",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.selection-header",
+     "shown_by": "the header says that two items are selected"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "selectors.region_mode_live",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:59:54Z",
+   "sentence": "selector rectangle [480.0, 270.0, 960.0, 540.0]; capture cancelled; cancel has no capture result; cancel creates no artifact; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "While the selector is open, the desktop behind it goes on. That nothing is dimmed passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "region.live-mode",
+     "shown_by": "the desktop goes on behind the selector",
+     "sha256": "99b95ed4976f4e9bad7510364257d96899e0d9d0aa2c4da2e6bbc9033da466a3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "selectors.region_mode_live",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:00:36Z",
+   "sentence": "Expected: the desktop goes on behind the selector",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.live-mode",
+     "shown_by": "the desktop goes on behind the selector",
+     "sha256": "263a64c88731bd641a2e2f21bf0552480a75c10d5a34d072fc0ea0d9aaa7774f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.diagnostics"
+   ],
+   "recipe": "agents.cli_diagnostics",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:05:08Z",
+   "sentence": "the link serves the package; the package goes to the destination that is named; a moment for the clipboard; its link is on the clipboard; put.gd has written logs; logs.clear empties the log files",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "4a8fe6dd4a02fe1c758fa6bbdd810574fd07d8cbb2f0dc2e8394073db5854bce",
+    "commit": "57b79f31cabf3b74348501790991b770edc673ce",
+    "changed": false
+   },
+   "shows": "diagnostics.bundle with one upload, with file names, for a day or a minute, uploaded, to a named destination and with the link copied; and logs.clear. diagnostics.reveal is not tried here.",
+   "proof": [
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package on disk opens and is the one the answer names",
+     "sha256": "c8d0f9364504c5f052e4641d4d51c532df7b6a013716d61dd6b39011074a7de6"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package has this upload and hides its file name",
+     "sha256": "c8d0f9364504c5f052e4641d4d51c532df7b6a013716d61dd6b39011074a7de6"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "asked for file names, the package has them",
+     "sha256": "c8d0f9364504c5f052e4641d4d51c532df7b6a013716d61dd6b39011074a7de6"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last day lists the upload",
+     "sha256": "c8d0f9364504c5f052e4641d4d51c532df7b6a013716d61dd6b39011074a7de6"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last minute leaves the older upload out",
+     "sha256": "c8d0f9364504c5f052e4641d4d51c532df7b6a013716d61dd6b39011074a7de6"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the link serves the package",
+     "sha256": "c8d0f9364504c5f052e4641d4d51c532df7b6a013716d61dd6b39011074a7de6"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package goes to the destination that is named",
+     "sha256": "c8d0f9364504c5f052e4641d4d51c532df7b6a013716d61dd6b39011074a7de6"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "c8d0f9364504c5f052e4641d4d51c532df7b6a013716d61dd6b39011074a7de6"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "logs.clear empties the log files",
+     "sha256": "c8d0f9364504c5f052e4641d4d51c532df7b6a013716d61dd6b39011074a7de6"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.diagnostics"
+   ],
+   "recipe": "agents.cli_diagnostics",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:06:47Z",
+   "sentence": "Expected: 9 broken in turn, each one missed: the package on disk opens and is the one the answer names; the package has this upload and hides its file name; asked for file names, the package has them; a package of the last day lists the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "4a8fe6dd4a02fe1c758fa6bbdd810574fd07d8cbb2f0dc2e8394073db5854bce",
+    "commit": "57b79f31cabf3b74348501790991b770edc673ce",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package on disk opens and is the one the answer names",
+     "sha256": "4449d0604ee9cb19172bd2666634a00a3bed812c80138874a39ccddc696f84d2"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package has this upload and hides its file name",
+     "sha256": "4449d0604ee9cb19172bd2666634a00a3bed812c80138874a39ccddc696f84d2"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "asked for file names, the package has them",
+     "sha256": "4449d0604ee9cb19172bd2666634a00a3bed812c80138874a39ccddc696f84d2"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last day lists the upload",
+     "sha256": "4449d0604ee9cb19172bd2666634a00a3bed812c80138874a39ccddc696f84d2"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last minute leaves the older upload out",
+     "sha256": "4449d0604ee9cb19172bd2666634a00a3bed812c80138874a39ccddc696f84d2"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the link serves the package",
+     "sha256": "4449d0604ee9cb19172bd2666634a00a3bed812c80138874a39ccddc696f84d2"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package goes to the destination that is named",
+     "sha256": "4449d0604ee9cb19172bd2666634a00a3bed812c80138874a39ccddc696f84d2"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "4449d0604ee9cb19172bd2666634a00a3bed812c80138874a39ccddc696f84d2"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "logs.clear empties the log files",
+     "sha256": "4449d0604ee9cb19172bd2666634a00a3bed812c80138874a39ccddc696f84d2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:23:15Z",
+   "sentence": "ui.fileDialog closes it; ui.quit ends put.gd; no put.gd window is left; private resident releases socket before relaunch; private fixture resident ready; put.gd starts again",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "ui.show settings puts the page Settings into put.gd's window. ui.show history, ui.viewState, ui.history, ui.fileDialog and ui.quit are checked too, but no failure was tried for them. ui.diagnostics and ui.page are not tried.",
+   "proof": [
+    {
+     "name": "cli.ui",
+     "shown_by": "Settings is what the window shows",
+     "sha256": "f99bcd68e4ae8c5f57113c83e9af9e9be9c6fe96e50cf0bb58ee8ef285fdd57c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:23:31Z",
+   "sentence": "Expected: Settings is what the window shows",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.ui",
+     "shown_by": "Settings is what the window shows"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.page-draft",
+    "mcp.page-add-to-draft"
+   ],
+   "recipe": "albums.drafted_by_an_agent",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:34:44Z",
+   "sentence": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "An agent adds two pictures from History and one from this computer, sets a title, one caption and another order, and empties the album again. What the album holds each time is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "mcp.page-add-to-draft",
+     "shown_by": "the unfinished album holds what the agent added, from History and from this computer",
+     "sha256": "2c795a4d09cc5b6d8094849a624e6e0de7a97fd2969ffb26e094a4bff68cabed"
+    },
+    {
+     "name": "mcp.page-draft",
+     "shown_by": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard",
+     "sha256": "2c795a4d09cc5b6d8094849a624e6e0de7a97fd2969ffb26e094a4bff68cabed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.page-draft",
+    "mcp.page-add-to-draft"
+   ],
+   "recipe": "albums.drafted_by_an_agent",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:36:15Z",
+   "sentence": "Expected: the unfinished album holds what the agent added, from History and from this computer: add with history_ids; add with paths; and: the unfinished album has the title, the caption and the order the agent set, and is empty after…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.page-add-to-draft",
+     "shown_by": "the unfinished album holds what the agent added, from History and from this computer",
+     "sha256": "20e5b3bcbeed491922054067f0f68b88f15d83bc8c20e963af571832e8f3920f"
+    },
+    {
+     "name": "mcp.page-draft",
+     "shown_by": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard",
+     "sha256": "20e5b3bcbeed491922054067f0f68b88f15d83bc8c20e963af571832e8f3920f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.inspector-share-page",
+    "history.page-unavailable"
+   ],
+   "recipe": "albums.from_the_details_menu",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:45:39Z",
+   "sentence": "the album in History; put.gd says why neither the album nor the picture without a copy can go into an album; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Make an album and Add to unfinished album each put a picture into the shared album. With an album and a picture without a copy selected, Make an album is off; the words of the reason have no failure of their own.",
+   "proof": [
+    {
+     "name": "history.inspector-share-page",
+     "shown_by": "the album on the server holds the pictures added from their details",
+     "sha256": "69266e94d8d874b92ce6ec0dde438793e80ee108c2b37190249bf3f2461cc310"
+    },
+    {
+     "name": "history.page-unavailable",
+     "shown_by": "an album and a picture without a copy cannot go into an album, and put.gd says so",
+     "sha256": "1017dd54075203bc00f842823ac5e5593f4c27d50a46424363d4cc1c7f75bf8b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.inspector-share-page",
+    "history.page-unavailable"
+   ],
+   "recipe": "albums.from_the_details_menu",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:46:14Z",
+   "sentence": "Expected: the album on the server holds both pictures; and: Make an album is off",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.inspector-share-page",
+     "shown_by": "the album on the server holds the pictures added from their details",
+     "sha256": "f400d15f96a8f196a82e25b7c3df2ec5cff44a0bdfc2c1717a64aaa8f197b2fa"
+    },
+    {
+     "name": "history.page-unavailable",
+     "shown_by": "an album and a picture without a copy cannot go into an album, and put.gd says so"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.share-page",
+    "page.unfinished"
+   ],
+   "recipe": "albums.into_the_album",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:51:44Z",
+   "sentence": "the line under the title says that the album is not shared yet, and where it came from; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Make an album, Add to unfinished album and Edit as new album put their pictures into the album. Without copies, Make an album is off. The line under the title was tried with a title, with pictures and with an earlier album's name. All of it is what put.gd itself says.",
+   "proof": [
+    {
+     "name": "history.share-page",
+     "shown_by": "the unfinished album has what each button put into it, and without copies the button is off and says why",
+     "sha256": "d1c4049ff05323e42baedba58a4eb23850c546f1c3a3af684b8028f9dd13cc10"
+    },
+    {
+     "name": "page.unfinished",
+     "shown_by": "the line under the title says that the album is not shared yet, and where it came from",
+     "sha256": "d1c4049ff05323e42baedba58a4eb23850c546f1c3a3af684b8028f9dd13cc10"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.share-page",
+    "page.unfinished"
+   ],
+   "recipe": "albums.into_the_album",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:53:23Z",
+   "sentence": "Expected: the unfinished album has what each button put into it, and without copies the button is off and says why: a title alone; Make an album; Add to unfinished album; Edit as new album; Make an album is off and says why; and: the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.share-page",
+     "shown_by": "the unfinished album has what each button put into it, and without copies the button is off and says why",
+     "sha256": "3be966107acd088e963bfdcf83b699e83ba936e23d9c3a21a240ec1712fef110"
+    },
+    {
+     "name": "page.unfinished",
+     "shown_by": "the line under the title says that the album is not shared yet, and where it came from",
+     "sha256": "3be966107acd088e963bfdcf83b699e83ba936e23d9c3a21a240ec1712fef110"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.create-package"
+   ],
+   "recipe": "settings_effects.package_create",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:25:15Z",
+   "sentence": "owned Settings window has live geometry; Settings section Advanced; Create opens the package window; the window closes; Create… opens the package window; the preview is ready",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@49a7a6cfe78140eafb6c0fef1d79717309d34a0f",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "advanced.create-package",
+     "shown_by": "Create… opens the package window",
+     "sha256": "4c27e539d434848df9fb611794761a431ecbe0afd48bfc8191759beb7589f7e7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.create-package"
+   ],
+   "recipe": "settings_effects.package_create",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:26:13Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: Create… opens the package window",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@49a7a6cfe78140eafb6c0fef1d79717309d34a0f",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "advanced.create-package",
+     "shown_by": "Create… opens the package window"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.clear"
+   ],
+   "recipe": "settings_effects.shortcut_clear",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:06:46Z",
+   "sentence": "actions.record.shortcut persisted; record binding confirmed by desktop; Ctrl+Alt+Shift+F7 starts record; Ctrl+Alt+Shift+F7 starts nothing; record: the keycap is still empty after the press",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@49a7a6cfe78140eafb6c0fef1d79717309d34a0f",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "shows": "The cross beside a hotkey clears it, and its keys start nothing afterwards; tried with six of the hotkeys.",
+   "proof": [
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F2 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F3 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F4 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F5 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F6 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F7 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.clear"
+   ],
+   "recipe": "settings_effects.shortcut_clear",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:09:01Z",
+   "sentence": "Expected: 6 broken in turn, each one missed: Ctrl+Alt+Shift+F2 starts nothing; Ctrl+Alt+Shift+F3 starts nothing; Ctrl+Alt+Shift+F4 starts nothing; Ctrl+Alt+Shift+F5 starts nothing; Ctrl+Alt+Shift+F6 starts nothing; Ctrl+Alt+Shift+F7…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@49a7a6cfe78140eafb6c0fef1d79717309d34a0f",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F2 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F3 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F4 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F5 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F6 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F7 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "settings.update-toggle"
+   ],
+   "recipe": "settings_effects.update_toggle",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:51:08Z",
+   "sentence": "with the check on, the server is asked; the page says where the channel comes from; the page names the file of the repository; the page shows the channel of that file",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@12b81f170919abe98bd09c004eff4a67272f2c82",
+   "source": {
+    "files": "4a8fe6dd4a02fe1c758fa6bbdd810574fd07d8cbb2f0dc2e8394073db5854bce",
+    "commit": "57b79f31cabf3b74348501790991b770edc673ce",
+    "changed": false
+   },
+   "shows": "With the check for updates off, the update server is not asked when the time for a check has come; switched on, it is asked. Choosing another channel is not tried here.",
+   "proof": [
+    {
+     "name": "settings.update-toggle",
+     "shown_by": "with the check off, the server is not asked when the time comes",
+     "sha256": "ea10d81e62659a912c3f20037631706ace38f70d6574470422e031488c813f29"
+    },
+    {
+     "name": "settings.update-toggle",
+     "shown_by": "with the check on, the server is asked",
+     "sha256": "ea10d81e62659a912c3f20037631706ace38f70d6574470422e031488c813f29"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "settings.update-toggle"
+   ],
+   "recipe": "settings_effects.update_toggle",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:57:34Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: with the check off, the server is not asked when the time comes; with the check on, the server is asked",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@12b81f170919abe98bd09c004eff4a67272f2c82",
+   "source": {
+    "files": "4a8fe6dd4a02fe1c758fa6bbdd810574fd07d8cbb2f0dc2e8394073db5854bce",
+    "commit": "57b79f31cabf3b74348501790991b770edc673ce",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "settings.update-toggle",
+     "shown_by": "with the check off, the server is not asked when the time comes",
+     "sha256": "ca5fabfae1c70bf9445bdda4050f233087e7b792cbdc82784eb934d71a8abd0d"
+    },
+    {
+     "name": "settings.update-toggle",
+     "shown_by": "with the check on, the server is asked",
+     "sha256": "ca5fabfae1c70bf9445bdda4050f233087e7b792cbdc82784eb934d71a8abd0d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.setting-help"
+   ],
+   "recipe": "history.capture_help_close",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:43:56Z",
+   "sentence": "fixture row is selected with real input; application menu exposes all four commands; How capture actions work help is visible; Close dismisses capture help",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Close closes the help How capture actions work. The help of a single setting is not tried.",
+   "proof": [
+    {
+     "name": "confirm.setting-help",
+     "shown_by": "Close dismisses capture help",
+     "sha256": "945e3d1f6ddb52c290ce387dfc931ecd476e4e924b5028baef00fede08457ea4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.setting-help"
+   ],
+   "recipe": "history.capture_help_close",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:44:27Z",
+   "sentence": "Expected: Close dismisses capture help",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.setting-help",
+     "shown_by": "Close dismisses capture help"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.view-gallery"
+   ],
+   "recipe": "history.view_gallery",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:46:52Z",
+   "sentence": "fixture row is selected with real input; the gallery shows; gallery mode; keyboard selects the unique gallery row; selected details open; gallery keeps exact row identity",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The gallery button shows the items as pictures. Tried with one item. That a click there opens the details was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "history.view-gallery",
+     "shown_by": "the gallery shows",
+     "sha256": "75ff8b3f153e9b0ee8bd6f2218d0af58980342eaa8e025d0874bc1e8a4b779e0"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.view-gallery"
+   ],
+   "recipe": "history.view_gallery",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:47:20Z",
+   "sentence": "Expected: the gallery shows",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.view-gallery",
+     "shown_by": "the gallery shows"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.editor",
+    "mcp.editor-output"
+   ],
+   "recipe": "editor.mcp_editor",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:38:47Z",
+   "sentence": "the cancelled edit has ended; the cancelled edit is cancelled and has no picture; the cancelled edit has no window any more; the cancelled edit leaves nothing in History or in the archive",
+   "code": "tools/lab/surface_driver/recipes/editor.py@0e851ef4f67b6bba5985ad6f3b6c56c80a3c3286",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Six marks are set, listed, previewed, saved, copied and submitted with the agent tools alone, and one edit is cancelled. Of drive_editor only choosing a tool is tried. Hyprland refused to raise the window and the answer said so, but no failure broke that; a raise that works isn't shown.",
+   "proof": [
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the saved copy has the marks that were asked for, and nothing else changed",
+     "sha256": "749f83e535f74d3232db1199ab3ccd4befc86847be96eb269c1ffa376c6bcd9d"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the preview is the picture with the marks",
+     "sha256": "749f83e535f74d3232db1199ab3ccd4befc86847be96eb269c1ffa376c6bcd9d"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the clipboard has the picture with the marks",
+     "sha256": "749f83e535f74d3232db1199ab3ccd4befc86847be96eb269c1ffa376c6bcd9d"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the picture that was stored has the marks",
+     "sha256": "749f83e535f74d3232db1199ab3ccd4befc86847be96eb269c1ffa376c6bcd9d"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the cancelled edit has ended",
+     "sha256": "4b54768d279e1f72e00a63ffce56f75f8d77806e77763119488bb73d68cf46eb"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the save dialog is open",
+     "sha256": "4b54768d279e1f72e00a63ffce56f75f8d77806e77763119488bb73d68cf46eb"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the answer lists the six marks as they were asked for",
+     "sha256": "4b54768d279e1f72e00a63ffce56f75f8d77806e77763119488bb73d68cf46eb"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the window has the asked tool",
+     "sha256": "4b54768d279e1f72e00a63ffce56f75f8d77806e77763119488bb73d68cf46eb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.editor",
+    "mcp.editor-output"
+   ],
+   "recipe": "editor.mcp_editor",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:41:49Z",
+   "sentence": "Expected: 11 left out or broken in turn, each one missed: the editor has the keyboard; with the keyboard on the editor the answer says so; the answer lists the six marks as they were asked for; the window has the asked tool; the saved…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@0e851ef4f67b6bba5985ad6f3b6c56c80a3c3286",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the saved copy has the marks that were asked for, and nothing else changed",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the preview is the picture with the marks",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the clipboard has the picture with the marks"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the picture that was stored has the marks"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the cancelled edit has ended",
+     "sha256": "1d5afb9d2e274d426e3289e45529c7887f4507a4d50cdc354ce9c0d84f2e54d4"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the save dialog is open",
+     "sha256": "1d5afb9d2e274d426e3289e45529c7887f4507a4d50cdc354ce9c0d84f2e54d4"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the answer lists the six marks as they were asked for",
+     "sha256": "1d5afb9d2e274d426e3289e45529c7887f4507a4d50cdc354ce9c0d84f2e54d4"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the window has the asked tool",
+     "sha256": "1d5afb9d2e274d426e3289e45529c7887f4507a4d50cdc354ce9c0d84f2e54d4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:19:57Z",
+   "sentence": "real clip contains recorded time; put.gd says why the recording stopped; the review opens by itself; inspect retains the exact operation ID; private recording was not uploaded",
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "With a largest file of 64 MB, a recording stops by itself at about 1 MB, to leave room to finish. put.gd tells the desktop why, and the review opens.",
+   "proof": [
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the recording stopped at the limit",
+     "sha256": "445e5c6a9dae14e5199a0e29d361d044ebabf15fdde757e7ba5e6e48b7355701"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "put.gd says why the recording stopped",
+     "sha256": "445e5c6a9dae14e5199a0e29d361d044ebabf15fdde757e7ba5e6e48b7355701"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the review opens by itself",
+     "sha256": "023ad31233be3b8430a7345923d1f42cfb6f3b7e8c5afc254d92c0496452af61"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:20:50Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the review opens by itself; put.gd says why the recording stopped; the recording stopped at the limit",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the review opens by itself"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "put.gd says why the recording stopped",
+     "sha256": "e599c3fbad451677cd7dc1861c46763605cb30304fc3644e1c3a32387f3d19bf"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the recording stopped at the limit",
+     "sha256": "e599c3fbad451677cd7dc1861c46763605cb30304fc3644e1c3a32387f3d19bf"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "scrollbar.auto-scroll"
+   ],
+   "recipe": "scroll.button_on_and_off",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:53:14Z",
+   "sentence": "a scrolling capture gets ready; the scrolling capture starts; auto-scroll moves the page past 700 px; auto-scroll goes on; the page stands still after its button was clicked again",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@578d5cb67811182c517b833df0eb6cb762f1d1ad",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "A click on Auto-scroll in the bar makes the page scroll by itself, more than 700 pixels. That a second click stops it is checked too, but no failure was tried for that.",
+   "proof": [
+    {
+     "name": "scrollbar.auto-scroll",
+     "shown_by": "auto-scroll moves the page past 700 px",
+     "sha256": "544e835b981f8a01fa01ab9399aecade884f01f1cdbf714feda1634590e043b0"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "scrollbar.auto-scroll"
+   ],
+   "recipe": "scroll.button_on_and_off",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:54:19Z",
+   "sentence": "Expected: auto-scroll moves the page past 700 px",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@578d5cb67811182c517b833df0eb6cb762f1d1ad",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "scrollbar.auto-scroll",
+     "shown_by": "auto-scroll moves the page past 700 px"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.key-esc"
+   ],
+   "recipe": "selectors.recording_escape",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:37:47Z",
+   "sentence": "recsel owned selector geometry; no click and no key has reached it; recording cancelled; no recording is left behind; selector consent monitor cleanup: []; no put.gd window is left open",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@1eabf49050beefe82d561e16cd9ff945ea7b6313",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "4bd098745ab6f1e400eef9d6fd8784006ffd425a190e8e75b872c35e14539d3f"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "4bd098745ab6f1e400eef9d6fd8784006ffd425a190e8e75b872c35e14539d3f"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "10d6ca394e60ed665abad3ab92a0ff834bf896ba6857eeafff9438de7284810d"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "10d6ca394e60ed665abad3ab92a0ff834bf896ba6857eeafff9438de7284810d"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "a5a3717bea0ad219347dcbdff1fead36ccbb16276188b51c04bd9f6490d559cd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.key-esc"
+   ],
+   "recipe": "selectors.recording_escape",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:38:40Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the window underneath takes a click again; recording cancelled; no click and no key has reached it; no put.gd window is left open; this one is: put.gd (putgd-ui)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@1eabf49050beefe82d561e16cd9ff945ea7b6313",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "5804207b8633600f9cec66bdbdb6b203d4b82214dad0a61409a6ee1c589b30b7"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "9abdd329ab2c7847240a72a24d19774a9733937e8009c6d8e59245dc2842de5c"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "10d6ca394e60ed665abad3ab92a0ff834bf896ba6857eeafff9438de7284810d"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "59329a704fc0fa5e66630b93fd3348b03f86b400d5404880fe716ea035b6a9e8"
+    }
+   ]
+  }
+ ]
+}
