@@ -1,0 +1,1645 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.21",
+ "checks": [
+  {
+   "interactions": [
+    "history.filters"
+   ],
+   "recipe": "history_view.filters",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:43:13Z",
+   "sentence": "Remote file state filters the list; Remote file state lists exactly [redacted] and [redacted]; Remote file state lists exactly [redacted] and [redacted], and that stays",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "shows": "The filters Uploaded, Saved and Available each list exactly the items they should.",
+   "proof": [
+    {
+     "name": "history.filters",
+     "shown_by": "Upload state lists exactly kept.png and bare.png",
+     "sha256": "07fccfa6edde5872a68dd4a8de128dc1cd11fe29c20a4dae1cd513472f884b18"
+    },
+    {
+     "name": "history.filters",
+     "shown_by": "Local-copy state lists exactly kept.png",
+     "sha256": "07fccfa6edde5872a68dd4a8de128dc1cd11fe29c20a4dae1cd513472f884b18"
+    },
+    {
+     "name": "history.filters",
+     "shown_by": "Remote file state lists exactly kept.png and bare.png",
+     "sha256": "07fccfa6edde5872a68dd4a8de128dc1cd11fe29c20a4dae1cd513472f884b18"
+    },
+    {
+     "name": "history.filters",
+     "shown_by": "Local-copy state lists exactly",
+     "sha256": "922876200aa89a67395a4eb6245e0ffdbc02007c682f9a534490db5b7e5b419c"
+    },
+    {
+     "name": "history.filters",
+     "shown_by": "Remote file state lists exactly",
+     "sha256": "7c54f9034451712d26ba1c193ecbe8d8dafe785e82391da47d9e0d46a109b8d6"
+    },
+    {
+     "name": "history.filters",
+     "shown_by": "Upload state lists exactly",
+     "sha256": "8f028930fc06134a0f1de752b9289fe91cef7b166941898c38d2f798159b2532"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.filters"
+   ],
+   "recipe": "history_view.filters",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:45:27Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: Upload state lists exactly [redacted] and [redacted]; Local-copy state lists exactly [redacted]; Remote file state lists exactly [redacted] and [redacted]",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.filters",
+     "shown_by": "Upload state lists exactly kept.png and bare.png",
+     "sha256": "13d5e5730d59c109cb996d6e84f8dd9a0b89888cac802925b3ef6e47c4c1d4f0"
+    },
+    {
+     "name": "history.filters",
+     "shown_by": "Local-copy state lists exactly kept.png",
+     "sha256": "13d5e5730d59c109cb996d6e84f8dd9a0b89888cac802925b3ef6e47c4c1d4f0"
+    },
+    {
+     "name": "history.filters",
+     "shown_by": "Remote file state lists exactly kept.png and bare.png",
+     "sha256": "13d5e5730d59c109cb996d6e84f8dd9a0b89888cac802925b3ef6e47c4c1d4f0"
+    },
+    {
+     "name": "history.filters",
+     "shown_by": "Local-copy state lists exactly"
+    },
+    {
+     "name": "history.filters",
+     "shown_by": "Remote file state lists exactly"
+    },
+    {
+     "name": "history.filters",
+     "shown_by": "Upload state lists exactly"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "diagnostics.upload",
+    "diagnostics.save"
+   ],
+   "recipe": "settings_effects.package_upload",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:57:16Z",
+   "sentence": "with Also upload off nothing is sent to the server; the window closes; the upload is on; the package is uploaded; its link is on the clipboard; the link gives back the ZIP that was saved",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@060b87d59987a58bbf2637ceee1ba9a7478aeb56",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Create diagnostics package: with Also upload off, nothing is sent to the server. With it on, put.gd puts a link on the clipboard, and the link gives back exactly the ZIP that was saved.",
+   "proof": [
+    {
+     "name": "diagnostics.save",
+     "shown_by": "the link gives back the ZIP that was saved",
+     "sha256": "a032081154d3508ce67d8f7628a08952abc6a430d4d41e684ee4c349cebfe4f7"
+    },
+    {
+     "name": "diagnostics.upload",
+     "shown_by": "with Also upload off nothing is sent to the server",
+     "sha256": "a032081154d3508ce67d8f7628a08952abc6a430d4d41e684ee4c349cebfe4f7"
+    },
+    {
+     "name": "diagnostics.upload",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "a032081154d3508ce67d8f7628a08952abc6a430d4d41e684ee4c349cebfe4f7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "diagnostics.upload",
+    "diagnostics.save"
+   ],
+   "recipe": "settings_effects.package_upload",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:58:51Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: with Also upload off nothing is sent to the server; its link is on the clipboard; the link gives back the ZIP that was saved",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@060b87d59987a58bbf2637ceee1ba9a7478aeb56",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "diagnostics.save",
+     "shown_by": "the link gives back the ZIP that was saved",
+     "sha256": "64511b128e58c7f0069be4ba01a9fbbce40ceb55bde7ebcd735688001d9c50dc"
+    },
+    {
+     "name": "diagnostics.upload",
+     "shown_by": "with Also upload off nothing is sent to the server",
+     "sha256": "64511b128e58c7f0069be4ba01a9fbbce40ceb55bde7ebcd735688001d9c50dc"
+    },
+    {
+     "name": "diagnostics.upload",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "64511b128e58c7f0069be4ba01a9fbbce40ceb55bde7ebcd735688001d9c50dc"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.default-sharing"
+   ],
+   "recipe": "settings.default_sharing",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:27:17Z",
+   "sentence": "captureDefaults.publicationMode persisted; expected Settings page remains active; default/share publication matches the loopback destination; Keep private is what a capture will do",
+   "code": "tools/lab/surface_driver/recipes/settings.py@380a470ff728d773210710fc294c302ec374a4fa",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Create a share link, chosen for Sharing, is saved. The other two choices were saved too, but no failure broke that. Whether a capture then follows the choice is not tried.",
+   "proof": [
+    {
+     "name": "capture.default-sharing",
+     "shown_by": "captureDefaults.publicationMode accepted by resident",
+     "sha256": "ce43360a9446e96064f2cd5f7653d960921dbce03b7c241f5e662cc45c24c3a9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.default-sharing"
+   ],
+   "recipe": "settings.default_sharing",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:28:48Z",
+   "sentence": "Expected: captureDefaults.publicationMode accepted by resident",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@380a470ff728d773210710fc294c302ec374a4fa",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.default-sharing",
+     "shown_by": "captureDefaults.publicationMode accepted by resident"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.clear"
+   ],
+   "recipe": "settings_effects.shortcut_clear",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:33:47Z",
+   "sentence": "actions.record.shortcut persisted; record binding confirmed by desktop; Ctrl+Alt+Shift+F7 starts record; Ctrl+Alt+Shift+F7 starts nothing; record: the keycap is still empty after the press",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@a7bf73a1b9c95bc62639e231e471b310b84fd25f",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Cleared for six of the actions: each hotkey started its action before, and starts nothing after.",
+   "proof": [
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F3 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F4 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F5 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F6 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F7 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F2 starts nothing",
+     "sha256": "bb5714120941e69bb00c8289d20c99f94d49f4eab0d8813f04a21425a985e733"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.clear"
+   ],
+   "recipe": "settings_effects.shortcut_clear",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:38:31Z",
+   "sentence": "Expected: 6 broken in turn, each one missed: Ctrl+Alt+Shift+F2 starts nothing; Ctrl+Alt+Shift+F3 starts nothing; Ctrl+Alt+Shift+F4 starts nothing; Ctrl+Alt+Shift+F5 starts nothing; Ctrl+Alt+Shift+F6 starts nothing; Ctrl+Alt+Shift+F7…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@a7bf73a1b9c95bc62639e231e471b310b84fd25f",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F3 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F4 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F5 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F6 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F7 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    },
+    {
+     "name": "shortcuts-page.clear",
+     "shown_by": "Ctrl+Alt+Shift+F2 starts nothing",
+     "sha256": "5eef4c36b2ba39ccb4c493fbff1d9de66b5b3143bfb1d653b93d601d6a0a08b4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.record"
+   ],
+   "recipe": "settings_effects.shortcut_recording",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:23:53Z",
+   "sentence": "actions.record.shortcut accepted by resident; actions.record.shortcut persisted; record binding confirmed by desktop; record: a second click cancels; Ctrl+Alt+Shift+F7 starts record",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@a7bf73a1b9c95bc62639e231e471b310b84fd25f",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Recorded for six of the actions: each new hotkey starts its action, and a second click on the keycap cancels.",
+   "proof": [
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F2 starts region",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "window: a second click cancels",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F3 starts window",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "desktop: a second click cancels",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F4 starts desktop",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "clipboard: a second click cancels",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F5 starts clipboard",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "edit: a second click cancels",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F6 starts edit",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "record: a second click cancels",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F7 starts record",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "region: a second click cancels",
+     "sha256": "4b17ce048a9d8a085fb3bfe552100f4c2623e11de97b2a094de1b5bb70d825ab"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.record"
+   ],
+   "recipe": "settings_effects.shortcut_recording",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:29:55Z",
+   "sentence": "Expected: 12 broken in turn, each one missed: region: a second click cancels; Ctrl+Alt+Shift+F2 starts region; window: a second click cancels; Ctrl+Alt+Shift+F3 starts window; desktop: a second click cancels; Ctrl+Alt+Shift+F4 starts…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@a7bf73a1b9c95bc62639e231e471b310b84fd25f",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F2 starts region",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "window: a second click cancels",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F3 starts window",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "desktop: a second click cancels",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F4 starts desktop",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "clipboard: a second click cancels",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F5 starts clipboard",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "edit: a second click cancels",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F6 starts edit",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "record: a second click cancels",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "Ctrl+Alt+Shift+F7 starts record",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    },
+    {
+     "name": "shortcuts-page.record",
+     "shown_by": "region: a second click cancels",
+     "sha256": "c9205086eaf82682c57cea8c5b5f8da5617a552117dfe6ba49deadadafe34d9d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "diagnostics.folder"
+   ],
+   "recipe": "settings_pages.package_folder",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:46:18Z",
+   "sentence": "Create opens the package window; the choice is remembered; the choice is in the settings file; the upload is off; the package is saved; the package lies in the chosen folder; Use default goes back",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@970959652125b5b4917a8b7caeed943f764d602a",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The folder chosen in put.gd's own dialog is remembered, the diagnostics package is saved there, and Use default goes back to the old folder. Try again is not tried.",
+   "proof": [
+    {
+     "name": "diagnostics.folder",
+     "shown_by": "the choice is remembered",
+     "sha256": "1ad275b010ae374b9795cf98033c35976e149a5dc88c26a38cddffa6e9fc277b"
+    },
+    {
+     "name": "diagnostics.folder",
+     "shown_by": "the package lies in the chosen folder",
+     "sha256": "1ad275b010ae374b9795cf98033c35976e149a5dc88c26a38cddffa6e9fc277b"
+    },
+    {
+     "name": "diagnostics.folder",
+     "shown_by": "Use default goes back",
+     "sha256": "1ad275b010ae374b9795cf98033c35976e149a5dc88c26a38cddffa6e9fc277b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "diagnostics.folder"
+   ],
+   "recipe": "settings_pages.package_folder",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:50:32Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the choice is remembered; the package lies in the chosen folder; Use default goes back",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@970959652125b5b4917a8b7caeed943f764d602a",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "diagnostics.folder",
+     "shown_by": "the choice is remembered",
+     "sha256": "6c319c5d968cf835dd8f930a5740022da29eddc853b1558bbb7c06b4a506f230"
+    },
+    {
+     "name": "diagnostics.folder",
+     "shown_by": "the package lies in the chosen folder",
+     "sha256": "6c319c5d968cf835dd8f930a5740022da29eddc853b1558bbb7c06b4a506f230"
+    },
+    {
+     "name": "diagnostics.folder",
+     "shown_by": "Use default goes back",
+     "sha256": "6c319c5d968cf835dd8f930a5740022da29eddc853b1558bbb7c06b4a506f230"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.link-field"
+   ],
+   "recipe": "links.history_link_field",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:38:16Z",
+   "sentence": "default Firefox loaded the expected page content; external dispatch reached the private Marionette Firefox, not a Firefox started outside its profile; real Firefox URL, title and page content match",
+   "code": "tools/lab/surface_driver/recipes/links.py@b794331a4759e08a2f325bdaef0d764d2f55b3fe",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "The link in an upload's details can be selected and copied with the keyboard, and in Firefox it opens the uploaded picture; tried with a test server on this computer. The expiry is not looked at.",
+   "proof": [
+    {
+     "name": "history.link-field",
+     "shown_by": "the clipboard has exactly the link of this upload",
+     "sha256": "ab336bf8268f5c8284cf96480da91ef454936903572ffb113255aab862fc04d5"
+    },
+    {
+     "name": "history.link-field",
+     "shown_by": "default Firefox loaded the expected page content",
+     "sha256": "a8aeec14d0dd8b95652f5677204b13cf1b9f5a9cf9c9d3745caa0a4a39ce15a4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.link-field"
+   ],
+   "recipe": "links.history_link_field",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:40:59Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the clipboard has exactly the link of this upload; default Firefox loaded the expected page content; last Firefox answer: Recipient readiness: {\"blank\": true, \"certificateError\": false,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/links.py@b794331a4759e08a2f325bdaef0d764d2f55b3fe",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.link-field",
+     "shown_by": "the clipboard has exactly the link of this upload",
+     "sha256": "b0dc490dbfbceeed3752f6affaf06870262a6553615fa60c571c6c3fb9559455"
+    },
+    {
+     "name": "history.link-field",
+     "shown_by": "default Firefox loaded the expected page content"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.version-link"
+   ],
+   "recipe": "links.shell_version_link",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:54:22Z",
+   "sentence": "default Firefox loaded the expected page content; external dispatch reached the private Marionette Firefox, not a Firefox started outside its profile; real Firefox URL, title and page content match",
+   "code": "tools/lab/surface_driver/recipes/links.py@b794331a4759e08a2f325bdaef0d764d2f55b3fe",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "The version in put.gd's menu opens put.gd's release notes on GitHub in Firefox. That they are those of this version was right too, but no failure broke that and the kept picture doesn't show it. What put.gd offers when no browser opens is not tried.",
+   "proof": [
+    {
+     "name": "shell.version-link",
+     "shown_by": "default Firefox loaded the expected page content",
+     "sha256": "f3eb51842dae1cc777e10fc0f29409bdd91d3c360935f035c96dcf4afcc8e66f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.version-link"
+   ],
+   "recipe": "links.shell_version_link",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:55:47Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: default Firefox loaded the expected page content; last Firefox answer: Recipient readiness: {\"blank\": true, \"certificateError\": false, \"complete\": true, \"content\": false, \"focused\": true,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/links.py@b794331a4759e08a2f325bdaef0d764d2f55b3fe",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.version-link",
+     "shown_by": "default Firefox loaded the expected page content"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "save-share.help-toggles"
+   ],
+   "recipe": "settings_pages.save_share_help",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:30:33Z",
+   "sentence": "customFileNamePatternToggleHelp renders its actual help description; customFileNamePatternToggleHelp collapses and hides its help body; reading help changes no setting",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@b903394d5d25b132d6214137290f226803e85d0b",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "The help text beside When a name exists closes again on a second click. That it opens on the first click, and that the other four on the Save & share page open and close, was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "save-share.help-toggles",
+     "shown_by": "collisionPolicyHelp collapses and hides its help body",
+     "sha256": "e907728b7ab833fa0725bcda657d9952fc95e97e6f2d9e0228359ab163180f3a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "save-share.help-toggles"
+   ],
+   "recipe": "settings_pages.save_share_help",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:32:22Z",
+   "sentence": "Expected: collisionPolicyHelp collapses and hides its help body",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@b903394d5d25b132d6214137290f226803e85d0b",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "save-share.help-toggles",
+     "shown_by": "collisionPolicyHelp collapses and hides its help body"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.narrow-labels"
+   ],
+   "recipe": "shell_menus.narrow_labels",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:56:36Z",
+   "sentence": "the header has its commands; the narrow window shows shorter command buttons; the main command keeps its words, the last one gives them up; every command is still on one row",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@d7efd7c52a48e8cd2bc5a0a40aa603eb1df19a91",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "In a narrow window the later commands in the header get shorter. That all stay on one row passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "shell.narrow-labels",
+     "shown_by": "the narrow window shows shorter command buttons",
+     "sha256": "8b7dd1b12ec1d1bc748c51942110ec43635c4a53036973ff5a6a6dbb87dbf61a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.narrow-labels"
+   ],
+   "recipe": "shell_menus.narrow_labels",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:57:36Z",
+   "sentence": "Expected: the narrow window shows shorter command buttons",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@d7efd7c52a48e8cd2bc5a0a40aa603eb1df19a91",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.narrow-labels",
+     "shown_by": "the narrow window shows shorter command buttons"
+    }
+   ]
+  },
+  {
+   "key": "scroll.hotkey-drag",
+   "interactions": [
+    "shortcut.scroll"
+   ],
+   "recipe": "scroll.hotkey_and_drag",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:54:05Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "shows": "The hotkey, once it is set, asks for a scrolling capture and the drag sets its region. That a second press ends it is checked, but not part of what is signed here, nor is the saved picture.",
+   "proof": [
+    {
+     "name": "shortcut.scroll",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "6d768435489e0fce313514dee58abbe769289ccde906f480657ee157bc04b502"
+    },
+    {
+     "name": "scroll.hotkey-drag",
+     "shown_by": "the capture has the dragged region",
+     "sha256": "6d768435489e0fce313514dee58abbe769289ccde906f480657ee157bc04b502"
+    }
+   ]
+  },
+  {
+   "key": "scroll.hotkey-drag",
+   "interactions": [
+    "shortcut.scroll"
+   ],
+   "recipe": "scroll.hotkey_and_drag",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:56:33Z",
+   "sentence": "Expected: 5 broken in turn, each one missed: the scrolling capture is asked for; the capture has the dragged region ([200, 120, 960, 720]); the hotkey pressed again ends the capture (it is capturing, following); the saved picture is…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcut.scroll",
+     "shown_by": "the scrolling capture is asked for"
+    },
+    {
+     "name": "scroll.hotkey-drag",
+     "shown_by": "the capture has the dragged region"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.debug-logging"
+   ],
+   "recipe": "settings.advanced_debug_logging",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:36:31Z",
+   "sentence": "it ends as completed; while it is on, an upload leaves detailed lines in the log; the page says that it is off; after it is off, an upload leaves no detailed line in the log; the Error log stays empty",
+   "code": "tools/lab/surface_driver/recipes/settings.py@6049378ba3ea2c4379f4e5903891fef6399535ca",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "shows": "Switched on, an upload leaves detailed lines in the log; switched off, it leaves none. That it ends after 24 hours is what put.gd says; nobody waited for it.",
+   "proof": [
+    {
+     "name": "advanced.debug-logging",
+     "shown_by": "the page says until when it stays on",
+     "sha256": "340e52feb1e2e62f33831cd4619a8b99d0a70f3e253e09d963af743e187b2fea"
+    },
+    {
+     "name": "advanced.debug-logging",
+     "shown_by": "while it is on, an upload leaves detailed lines in the log",
+     "sha256": "340e52feb1e2e62f33831cd4619a8b99d0a70f3e253e09d963af743e187b2fea"
+    },
+    {
+     "name": "advanced.debug-logging",
+     "shown_by": "the page says that it is off",
+     "sha256": "340e52feb1e2e62f33831cd4619a8b99d0a70f3e253e09d963af743e187b2fea"
+    },
+    {
+     "name": "advanced.debug-logging",
+     "shown_by": "after it is off, an upload leaves no detailed line in the log",
+     "sha256": "340e52feb1e2e62f33831cd4619a8b99d0a70f3e253e09d963af743e187b2fea"
+    },
+    {
+     "name": "advanced.debug-logging",
+     "shown_by": "the Error log stays empty",
+     "sha256": "340e52feb1e2e62f33831cd4619a8b99d0a70f3e253e09d963af743e187b2fea"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.debug-logging"
+   ],
+   "recipe": "settings.advanced_debug_logging",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:39:24Z",
+   "sentence": "Expected: 5 broken in turn, each one missed: the page says until when it stays on; while it is on, an upload leaves detailed lines in the log; the page says that it is off; after it is off, an upload leaves no detailed line in the log;…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@6049378ba3ea2c4379f4e5903891fef6399535ca",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "advanced.debug-logging",
+     "shown_by": "the page says until when it stays on",
+     "sha256": "0eb970528233c0a4861daeac1df034e3e4a3f0e0d682883aa5f494cd3f209c25"
+    },
+    {
+     "name": "advanced.debug-logging",
+     "shown_by": "while it is on, an upload leaves detailed lines in the log",
+     "sha256": "0eb970528233c0a4861daeac1df034e3e4a3f0e0d682883aa5f494cd3f209c25"
+    },
+    {
+     "name": "advanced.debug-logging",
+     "shown_by": "the page says that it is off",
+     "sha256": "0eb970528233c0a4861daeac1df034e3e4a3f0e0d682883aa5f494cd3f209c25"
+    },
+    {
+     "name": "advanced.debug-logging",
+     "shown_by": "after it is off, an upload leaves no detailed line in the log",
+     "sha256": "0eb970528233c0a4861daeac1df034e3e4a3f0e0d682883aa5f494cd3f209c25"
+    },
+    {
+     "name": "advanced.debug-logging",
+     "shown_by": "the Error log stays empty",
+     "sha256": "0eb970528233c0a4861daeac1df034e3e4a3f0e0d682883aa5f494cd3f209c25"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.key-esc"
+   ],
+   "recipe": "settings.confirm_escape",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:52:14Z",
+   "sentence": "catalog appearance applied to the UI; owned Settings window has live geometry; Settings section Advanced; reset confirmation opens; reset confirmation closes; Escape changes no setting",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Esc in the question about resetting the limits changes no setting. That Esc also closes the question was right too, but no failure broke that. Other questions, and which button is the default, aren't tried.",
+   "proof": [
+    {
+     "name": "confirm.key-esc",
+     "shown_by": "Escape changes no setting",
+     "sha256": "2b7fbaa8c4cd1f623d31bd7d2e418c1ddb8e55e3d588750d40646947a8083b1a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.key-esc"
+   ],
+   "recipe": "settings.confirm_escape",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:54:08Z",
+   "sentence": "Expected: Escape changes no setting",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.key-esc",
+     "shown_by": "Escape changes no setting",
+     "sha256": "7c7264b7b2903913c4c95db6ef000f1a01f1ffbcddc4cc0782d6b46a0689545e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.desktop-support"
+   ],
+   "recipe": "settings.desktop_support",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:15:04Z",
+   "sentence": "the copied details are what put.gd knows now; put.gd's log has grown; after Refresh the copied details have the log's size of now; support inspection preserves configuration",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Copy details puts on the clipboard what put.gd knows now about the desktop, and after Refresh desktop support the size of the log in it is the one of now.",
+   "proof": [
+    {
+     "name": "advanced.desktop-support",
+     "shown_by": "the copied details are what put.gd knows now",
+     "sha256": "c9ecde42742ce183242e1bd4ee6ccff7202dff751571868f05f46de1af5419e1"
+    },
+    {
+     "name": "advanced.desktop-support",
+     "shown_by": "after Refresh the copied details have the log's size of now",
+     "sha256": "c9ecde42742ce183242e1bd4ee6ccff7202dff751571868f05f46de1af5419e1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.desktop-support"
+   ],
+   "recipe": "settings.desktop_support",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:18:04Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the copied details are what put.gd knows now; after Refresh the copied details have the log's size of now",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "advanced.desktop-support",
+     "shown_by": "the copied details are what put.gd knows now",
+     "sha256": "ae2d6ab806096f1cf4e41427fbd5ea12ab59e1d8c511820ac09cf62de6e8551f"
+    },
+    {
+     "name": "advanced.desktop-support",
+     "shown_by": "after Refresh the copied details have the log's size of now",
+     "sha256": "ae2d6ab806096f1cf4e41427fbd5ea12ab59e1d8c511820ac09cf62de6e8551f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.settings-reload"
+   ],
+   "recipe": "settings.reload_confirmation",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:56:55Z",
+   "sentence": "the question is answered; reload clears conflict; preferences.notifications accepted by resident; preferences.notifications persisted; expected Settings page remains active",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "After another program has changed the settings file, Reload from file ends the conflict. That its value is then in use, tried with Notifications, and that Esc reloads nothing, was checked too, but no failure was tried for either.",
+   "proof": [
+    {
+     "name": "confirm.settings-reload",
+     "shown_by": "reload clears conflict",
+     "sha256": "0e752b7a1d4df7315d4254b8b09c83ab4ed3fbb1edb5495c280d6154a4144836"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.settings-reload"
+   ],
+   "recipe": "settings.reload_confirmation",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:59:59Z",
+   "sentence": "Expected: reload clears conflict",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.settings-reload",
+     "shown_by": "reload clears conflict",
+     "sha256": "43a8a86ae813df488e514855121e1e8a62944ff844333d1f6454772cc748a929"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.field"
+   ],
+   "recipe": "settings.shortcut_field",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:00:55Z",
+   "sentence": "actions.edit.shortcut persisted; edit binding confirmed by desktop; actions.record.shortcut accepted by resident; actions.record.shortcut persisted; record binding confirmed by desktop",
+   "code": "tools/lab/surface_driver/recipes/settings.py@380a470ff728d773210710fc294c302ec374a4fa",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Keys pressed in the field of Capture region are shown there, and put.gd takes them as the new hotkey. Five more actions, and that the desktop holds the keys, passed without a failure of their own. The field's messages for a conflict or for keys that can't be used are not tried.",
+   "proof": [
+    {
+     "name": "shortcuts-page.field",
+     "shown_by": "actions.region.shortcut accepted by resident",
+     "sha256": "c5dfc0ce4f52c2d561fe025d1803409442b50254aea6f16714fb02a5771e2432"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.field"
+   ],
+   "recipe": "settings.shortcut_field",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:01:59Z",
+   "sentence": "Expected: actions.region.shortcut accepted by resident",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@380a470ff728d773210710fc294c302ec374a4fa",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcuts-page.field",
+     "shown_by": "actions.region.shortcut accepted by resident"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload"
+   ],
+   "recipe": "hyprland.upload_files",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:17:06Z",
+   "sentence": "one upload banner; History contains and selects every uploaded file; 3 uploaded files are 3 History rows, not 3; put.gd error banner in this flow: ; outcome scope cleanup succeeded",
+   "code": "tools/lab/surface_driver/recipes/hyprland.py@c8a9f4d78abd14e6947720a2fb353030a83fc5f9",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "After three text files are uploaded with one right-click, the banner Upload complete comes; without a server it doesn't. That the files arrive unchanged, and that the clipboard has one of the links, was right too, but no failure broke that alone. The encrypted entry isn't tried.",
+   "proof": [
+    {
+     "name": "event.file-manager-upload",
+     "shown_by": "desktop notification: Upload complete",
+     "sha256": "59597ca232bfbad0102a6fcee7f0c38cd6f7e72464c3885a6010bea597e6d8f1"
+    }
+   ]
+  },
+  {
+   "key": "hypr.upload",
+   "interactions": [
+    "event.file-manager-upload"
+   ],
+   "recipe": "hyprland.upload_files",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:18:24Z",
+   "sentence": "Expected: desktop notification: Upload complete",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/hyprland.py@c8a9f4d78abd14e6947720a2fb353030a83fc5f9",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "event.file-manager-upload",
+     "shown_by": "desktop notification: Upload complete"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.advice",
+    "confirm.review-error-advice"
+   ],
+   "recipe": "review.advice",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:11:20Z",
+   "sentence": "the folder is moved away; the copy can be shown in its folder; that fails, and the window says so; Details opens the window Recording error; there is nothing to try again; the picture is new",
+   "code": "tools/lab/surface_driver/recipes/review.py@782c978dc51e9aea8793fcd55a295182d1a1048a",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "shows": "The windows Export failed and Recording error open and close, and Try again exports the clip. Whether they say the right reason isn't looked at.",
+   "proof": [
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Esc closes it",
+     "sha256": "07bae2538126d7a106075acdea8d773fcedadfaea7ddf2434cd50b35477c1b9a"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Close closes it",
+     "sha256": "07bae2538126d7a106075acdea8d773fcedadfaea7ddf2434cd50b35477c1b9a"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Try again exports the clip to where that failed",
+     "sha256": "00bbbacec3a86cd12e4c6eac7df932555e877e4b4df0860a81e69066a44ddea5"
+    },
+    {
+     "name": "review.advice",
+     "shown_by": "Details opens the window Recording error",
+     "sha256": "bb82b3dbcb69725e5563948d04e2a5ffd2b7b3e2e3de4c3dd102d116d19ebb36"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Close closes it",
+     "sha256": "c27d2d24d3791d78e7bd453bf87407d0e6486d3a06a85df7db9ec9fb6b671979"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.advice",
+     "shown_by": "Details opens the window Export failed",
+     "sha256": "37fc24e92c1146a65651e30dcf3bda8a673517ec736a55690761116a782edf9b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.advice",
+    "confirm.review-error-advice"
+   ],
+   "recipe": "review.advice",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:14:22Z",
+   "sentence": "Expected: 9 left out or broken in turn, each one missed: Details opens the window Export failed; Esc closes it; Details opens the window Export failed; Close closes it; Details opens the window Export failed; export finishes at…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@782c978dc51e9aea8793fcd55a295182d1a1048a",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Esc closes it",
+     "sha256": "740ff97f26a797c25e605e23b23514ecb844ee9ff53d8bf9ac2ed2f47b254c13"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Close closes it",
+     "sha256": "740ff97f26a797c25e605e23b23514ecb844ee9ff53d8bf9ac2ed2f47b254c13"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Try again exports the clip to where that failed",
+     "sha256": "740ff97f26a797c25e605e23b23514ecb844ee9ff53d8bf9ac2ed2f47b254c13"
+    },
+    {
+     "name": "review.advice",
+     "shown_by": "Details opens the window Recording error",
+     "sha256": "ce499a93077687bc84e1ce707ebab48fe76b7f726dfb0a864c3fee321ef6b743"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Close closes it",
+     "sha256": "d231652d7de4b8fe4e59ff1fb5536bf72ae98540790881c9f23a9e7d248830e0"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.advice",
+     "shown_by": "Details opens the window Export failed",
+     "sha256": "4a603de5e033a3b6d7438ce5ac8e43c17011419dae88d6f4779e3a2f9d3f1c4b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.key-esc"
+   ],
+   "recipe": "selectors.recording_escape",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:14:30Z",
+   "sentence": "recsel owned selector geometry; no click and no key has reached it; recording cancelled; no recording is left behind; selector consent monitor cleanup: []; no put.gd window is left open",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Esc in the selector for a recording closes it and cancels the recording. The window underneath doesn't get the key and takes clicks again, and put.gd leaves no window open. That no file of the recording is kept was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "be1e100251ea00b1bba0d82dfda6e41d14a1fdd480e587047ff98fb7757451cf"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "07a4d7dac3baa153c2e4973d88e8cafdff2ea5a15d0610ba7bd0511367e25268"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "07a4d7dac3baa153c2e4973d88e8cafdff2ea5a15d0610ba7bd0511367e25268"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "e1ac11687a74f6ca170258d9e6d4fec99c90ef67d33a34a870c347a5aa4b8fee"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.key-esc"
+   ],
+   "recipe": "selectors.recording_escape",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:15:39Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the window underneath takes a click again; recording cancelled; no click and no key has reached it; no put.gd window is left open; this one is: put.gd (putgd-ui)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the window underneath takes a click again"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the recording is cancelled and nothing of it is kept"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "put.gd leaves no window open"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.desktop-support"
+   ],
+   "recipe": "settings.desktop_support",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:18:25Z",
+   "sentence": "the copied details are what put.gd knows now; put.gd's log has grown; after Refresh the copied details have the log's size of now; support inspection preserves configuration",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Copy details puts on the clipboard what put.gd knows now about the desktop, and after Refresh desktop support the size of the log in it is the one of now.",
+   "proof": [
+    {
+     "name": "advanced.desktop-support",
+     "shown_by": "the copied details are what put.gd knows now",
+     "sha256": "c93aaf8507e7a5b28afbc198117e4a800a295d971b5fd00d9b5fd9c4f2fc9251"
+    },
+    {
+     "name": "advanced.desktop-support",
+     "shown_by": "after Refresh the copied details have the log's size of now",
+     "sha256": "c93aaf8507e7a5b28afbc198117e4a800a295d971b5fd00d9b5fd9c4f2fc9251"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.desktop-support"
+   ],
+   "recipe": "settings.desktop_support",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:21:36Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the copied details are what put.gd knows now; after Refresh the copied details have the log's size of now",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "advanced.desktop-support",
+     "shown_by": "the copied details are what put.gd knows now",
+     "sha256": "1f4315d910a1850295d12a0a61e3328ec9c97cc0436e740f99aa4edb6ce788d7"
+    },
+    {
+     "name": "advanced.desktop-support",
+     "shown_by": "after Refresh the copied details have the log's size of now",
+     "sha256": "1f4315d910a1850295d12a0a61e3328ec9c97cc0436e740f99aa4edb6ce788d7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.sensitive-check"
+   ],
+   "recipe": "settings_pages.sensitive_check",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:15:28Z",
+   "sentence": "expected Settings page remains active; preferences.sensitiveTextCheck.enabled accepted by resident; preferences.sensitiveTextCheck.enabled persisted",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@b903394d5d25b132d6214137290f226803e85d0b",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "Switching the check for sensitive text off is saved in the settings file. Switching it on again was saved too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "capture.sensitive-check",
+     "shown_by": "preferences.sensitiveTextCheck.enabled accepted by resident",
+     "sha256": "b638bf2f6c6e9013e809f19af9bcbf8a38070fcec5f94cbc47602a400df361cf"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.sensitive-check"
+   ],
+   "recipe": "settings_pages.sensitive_check",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:16:54Z",
+   "sentence": "Expected: preferences.sensitiveTextCheck.enabled accepted by resident",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@b903394d5d25b132d6214137290f226803e85d0b",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.sensitive-check",
+     "shown_by": "preferences.sensitiveTextCheck.enabled accepted by resident"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.default-sharing"
+   ],
+   "recipe": "settings.default_sharing",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:22:01Z",
+   "sentence": "captureDefaults.publicationMode persisted; expected Settings page remains active; default/share publication matches the loopback destination; Keep private is what a capture will do",
+   "code": "tools/lab/surface_driver/recipes/settings.py@6d8b3275768ab1ddc59f19c9a58079cdc766d3a4",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "Create a share link, chosen for Sharing, is saved. The other two choices were saved too, but no failure broke that. Whether a capture then follows the choice is not tried.",
+   "proof": [
+    {
+     "name": "capture.default-sharing",
+     "shown_by": "captureDefaults.publicationMode accepted by resident",
+     "sha256": "a16975cd2e291195e812af4f28450bb22162bd37457f652a8f37b3ee876f5e9b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.default-sharing"
+   ],
+   "recipe": "settings.default_sharing",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:22:44Z",
+   "sentence": "Expected: captureDefaults.publicationMode accepted by resident",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@6d8b3275768ab1ddc59f19c9a58079cdc766d3a4",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.default-sharing",
+     "shown_by": "captureDefaults.publicationMode accepted by resident"
+    }
+   ]
+  }
+ ]
+}
