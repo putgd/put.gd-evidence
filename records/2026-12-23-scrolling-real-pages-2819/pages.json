@@ -1,0 +1,118 @@
+{
+ "chosen": "before the first capture",
+ "rule": "ordinary public pages with a header that stays; a spare replaces a page only when it does not open without a login or bot check, or has no header that stays",
+ "pages": [
+  {
+   "id": "react",
+   "kind": "documentation",
+   "url": "https://react.dev/learn/thinking-in-react",
+   "chromium": true
+  },
+  {
+   "id": "kubernetes",
+   "kind": "documentation",
+   "url": "https://kubernetes.io/docs/concepts/workloads/pods/"
+  },
+  {
+   "id": "bootstrap",
+   "kind": "documentation",
+   "url": "https://getbootstrap.com/docs/5.3/components/navbar/"
+  },
+  {
+   "id": "aljazeera",
+   "kind": "news article",
+   "url": "first article on https://www.aljazeera.com/news/",
+   "chromium": true
+  },
+  {
+   "id": "verge",
+   "kind": "news article",
+   "url": "first article on https://www.theverge.com/tech",
+   "replaced": "a sign-up layer covers the article and stops it from scrolling"
+  },
+  {
+   "id": "keychron",
+   "kind": "shop",
+   "url": "https://www.keychron.com/products/keychron-q1-max-qmk-via-wireless-custom-mechanical-keyboard",
+   "chromium": true
+  },
+  {
+   "id": "framework",
+   "kind": "shop",
+   "url": "https://frame.work/products/laptop13-diy-amd-ai300"
+  },
+  {
+   "id": "github-code",
+   "kind": "code",
+   "url": "https://github.com/python/cpython/blob/v3.13.0/Lib/json/decoder.py",
+   "chromium": true
+  },
+  {
+   "id": "stackoverflow",
+   "kind": "long discussion",
+   "url": "https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array",
+   "chromium": true
+  },
+  {
+   "id": "discourse",
+   "kind": "long discussion",
+   "url": "https://discuss.python.org/t/pep-703-making-the-global-interpreter-lock-optional/22606"
+  }
+ ],
+ "spares": [
+  {
+   "id": "github-issue",
+   "kind": "long discussion",
+   "url": "https://github.com/microsoft/vscode/issues/10121"
+  },
+  {
+   "id": "mslearn",
+   "kind": "documentation",
+   "url": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/overview"
+  },
+  {
+   "id": "guardian",
+   "kind": "news article",
+   "url": "first article on https://www.theguardian.com/technology",
+   "out": "its header scrolls away with the page"
+  },
+  {
+   "id": "ikea",
+   "kind": "shop",
+   "url": "https://www.ikea.com/us/en/p/billy-bookcase-white-00263850/"
+  },
+  {
+   "id": "gitlab-code",
+   "kind": "code",
+   "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/blob/main/README.md"
+  },
+  {
+   "id": "npr",
+   "kind": "news article",
+   "url": "first article on https://www.npr.org/sections/technology/",
+   "note": "added before the first capture, in case The Guardian has no header that stays",
+   "out": "its header scrolls away with the page"
+  },
+  {
+   "id": "cnn",
+   "kind": "news article",
+   "url": "first article on https://www.cnn.com/business/tech",
+   "note": "added at 17:45Z, after The Guardian and NPR turned out to have no header that stays; nothing was captured on any of them",
+   "out": "a terms and privacy box covers the article and stops it from scrolling"
+  },
+  {
+   "id": "apnews",
+   "kind": "news article",
+   "url": "first article on https://apnews.com/technology",
+   "note": "added at 17:45Z, after The Guardian and NPR turned out to have no header that stays; nothing was captured on any of them",
+   "out": "a bot check instead of the article"
+  },
+  {
+   "id": "techcrunch",
+   "kind": "news article",
+   "url": "first article on https://techcrunch.com/latest/",
+   "note": "added at 17:45Z, after The Guardian and NPR turned out to have no header that stays; nothing was captured on any of them",
+   "used": "replaces verge"
+  }
+ ]
+}
