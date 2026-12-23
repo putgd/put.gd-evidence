@@ -121,3 +121,5 @@ two systems. Before is the nightly 26.1222.9658, after is test build 26.1222.992
 error-log-unlock-gnome.png (putgd/put.gd-desktop#3125): Unlock saved credentials in the Error log after an upload to the guest's
 own test server failed because the keyring was locked, on Ubuntu 26.04 (GNOME, Wayland, virtual machine). Before is the nightly
 26.1222.9658, after is test build 26.1223.9960 with putgd/put.gd-desktop#3191.
+cover-click-stable-9027.png (putgd/put.gd-desktop#3117): the same click in the released stable AppImage 26.1221.9027, on Ubuntu
+26.04 (GNOME, Wayland, virtual machine, 1280 × 800), and a frame of the saved MP4. The note is made up.
