@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-scroll-notice-bar-scenes](2026-12-23-scroll-notice-bar-scenes/README.md) | #3569 | A notice bar opens during a scrolling capture: drawn scenes, nightly and #3569 |
 | [2026-12-23-auto-scroll-slow-pointer-thread](2026-12-23-auto-scroll-slow-pointer-thread/README.md) | — | Auto-scroll on GNOME while the thread that moves the pointer is slow |
 | [2026-12-23-map-results-d9c8f3f7be](2026-12-23-map-results-d9c8f3f7be/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-map-results-a5eb2900d1](2026-12-23-map-results-a5eb2900d1/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
