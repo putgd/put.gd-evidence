@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-map-results-d9c8f3f7be](2026-12-23-map-results-d9c8f3f7be/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-map-results-a5eb2900d1](2026-12-23-map-results-a5eb2900d1/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-review-small-window-3336](2026-12-23-review-small-window-3336/README.md) | #3336, #3500 | Recording review on a small screen, #3336 and pull request #3500 |
 | [2026-12-23-old-capture-bugs-round-2-guests](2026-12-23-old-capture-bugs-round-2-guests/README.md) | — | Old scrolling-capture bugs, tried again on nightly 26.1223.10437: Budgie and Omarchy |
