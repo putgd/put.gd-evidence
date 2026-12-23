@@ -1,0 +1,2299 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.16",
+ "checks": [
+  {
+   "interactions": [
+    "capture.capture-style"
+   ],
+   "recipe": "capture_style.capture_style",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:14:08Z",
+   "sentence": "Style screenshots on: the border goes all around; Style screenshots on: the screenshot begins where the border ends; Style screenshots off: just the screen again",
+   "code": "tools/lab/surface_driver/recipes/capture_style.py@c73d03a1f7bab1809ebe5838dca951c346672b16",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Tested with captures of the whole desktop and with one look, Graphite.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the picture is larger by the same border on every side",
+     "sha256": "8ba105c5e2fda3349ef00bfec5cc085d6a855044999c19680516ce87b28a469e"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the border has its colours",
+     "sha256": "55e95838f6e636f17c5f73fa445b6646059502ec881411608af780bca784dbd7"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots off: just the screen again",
+     "sha256": "338587b7b486b1ffc9dec0813b69f0fa849d0fa64755bebdb47e12c89605d87c"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "at first a screenshot has no border",
+     "sha256": "a7fdc750cbe8b00376ed5869a4fff4232530f035138c2de62c0b7b7834a05c0c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.capture-style"
+   ],
+   "recipe": "capture_style.capture_style",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:16:05Z",
+   "sentence": "Expected: 5 broken in turn, each one missed: at first a screenshot has no border; Style screenshots on: the picture is larger by the same border on every side; Style screenshots on: the border has its colours; Style screenshots off:…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/capture_style.py@c73d03a1f7bab1809ebe5838dca951c346672b16",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the picture is larger by the same border on every side",
+     "sha256": "33ebe0138f26e13f729315fed1b516376454a70bfa93f4d041888e346773051e"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the border has its colours",
+     "sha256": "d97611fa0b8218d92db68da671980f25eee1229440e341235dad9cb4accbe5f9"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots off: just the screen again",
+     "sha256": "3b4b924f1c0a38d6bc52d0301bfeb85f95e32ca12d32c42979cda98bea61f7f8"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "at first a screenshot has no border",
+     "sha256": "b8fca7cba7324bef05a21f4aba04df1f9ae2f3a542d50f5a4c90353123f77091"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.capture-style"
+   ],
+   "recipe": "capture_style.capture_style",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:16:43Z",
+   "sentence": "Expected: the picture is new: it shows marker 3013, but the page showed 3003 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/capture_style.py@c73d03a1f7bab1809ebe5838dca951c346672b16",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.custom-colour"
+   ],
+   "recipe": "editor.custom_colour",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:08:35Z",
+   "sentence": "the edited picture keeps its size; the saved picture shows the rectangle; the rest of the picture is untouched; the saved picture has the typed colour; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A colour typed into the colour dialog is the colour of the mark in the saved picture. That the mark has it on the screen too was right as well, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.custom-colour",
+     "shown_by": "the saved picture has the typed colour",
+     "sha256": "224bf7cb3b497184a1e1dc8e690d21bc332395b04395ae1f9669bf1e9fe72df9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.custom-colour"
+   ],
+   "recipe": "editor.custom_colour",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:09:32Z",
+   "sentence": "Expected: the saved picture has the typed colour",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.custom-colour",
+     "shown_by": "the saved picture has the typed colour",
+     "sha256": "4faa2420e940029272f43ab2d878e577f51016e0ec82bdd5b76e6aff19282717"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.save-feedback"
+   ],
+   "recipe": "editor.save_feedback",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:20:25Z",
+   "sentence": "chooser has the requested mode; recovery chooser cancelled; another copy is saved; the file manager shows the folder pg-edit.joAtrimn; the file manager is closed again; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "After a saved copy the banner comes and can be dismissed; Copy path copies the path, and Show in folder opens a file manager. After a failed save it comes too: Details opens and closes, and Choose another location opens the dialog. The copies are saved by command.",
+   "proof": [
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Copy path uses exact saved path",
+     "sha256": "ebf0d3e570cf52b6dfa6e7becf55c910ff68fb2b4d5b0df52da48369587aadc3"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "dismiss hides feedback",
+     "sha256": "3791fc659dbdf87e652a401db418c2db4063879a63a1e1aa927cfea0045498f0"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "write failure presents recovery banner",
+     "sha256": "95613aea25916af960cae5c169add17ec4c8f8e9cfaa3f02c0113c6dea7b196a"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details reveals save failure",
+     "sha256": "9153dc504515e0b3de6a27e53b23b8d7c5899aaf6bb8bbc47a99c2a7c5fd743e"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details toggles closed",
+     "sha256": "f82943fb95bb21effaa93cb926e72eba70e1b644d5a85583aa5e4dedc31ac730"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Choose another location opens the save dialog",
+     "sha256": "1e2efb32bec55cc1f55838e1e369c36633dbb7d91e936d4579928aed35628e4d"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Show in folder opens a file manager window",
+     "sha256": "9dfce7c8b3b201fb03c84e63969085a38bd1d525a59073212f23b2c2d7ef60e9"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "current saved copy banner appears",
+     "sha256": "945697b14f19abe6ae0a095cbb42c8952b18f3619b938970984df9b5fae07b6e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.save-feedback"
+   ],
+   "recipe": "editor.save_feedback",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:22:22Z",
+   "sentence": "Expected: 8 left out or broken in turn, each one missed: current saved copy banner appears; Copy path uses exact saved path; dismiss hides feedback; write failure presents recovery banner; Details reveals save failure; Details toggles…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Copy path uses exact saved path",
+     "sha256": "742e84d8d61a887e974c9c1cef854aeb9a84cb16c023a0c701579e5522b927bb"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "dismiss hides feedback",
+     "sha256": "c39948b8d7612b5cc1452118e39b89fd28aa7b6a6e1c9c02c3d018079a54eb4e"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "write failure presents recovery banner",
+     "sha256": "3791fc659dbdf87e652a401db418c2db4063879a63a1e1aa927cfea0045498f0"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details reveals save failure",
+     "sha256": "95613aea25916af960cae5c169add17ec4c8f8e9cfaa3f02c0113c6dea7b196a"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details toggles closed",
+     "sha256": "d77e5739351db30462afe57de7ac2aaf137bab08708db78e49f04e41293cabeb"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Choose another location opens the save dialog",
+     "sha256": "dfbbd33e31d4c047ff284fffcb2c6738bfd8fc5d7d6623ae3dc15eb4f21b6f5d"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Show in folder opens a file manager window",
+     "sha256": "f0d728bf1dca2e3caa861101f79af3d73a74009fa5f07896c46a766298a076f1"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "current saved copy banner appears"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.key-backspace"
+   ],
+   "recipe": "settings_effects.shortcut_backspace",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:29:50Z",
+   "sentence": "record binding confirmed by desktop; Ctrl+Alt+Shift+F7 starts record; record: Backspace ends the recording; Ctrl+Alt+Shift+F7 starts nothing; record: the keycap is still empty after the press",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@a7bf73a1b9c95bc62639e231e471b310b84fd25f",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Backspace clears a hotkey while it is being recorded, and its keys start nothing afterwards; tried with six of the hotkeys.",
+   "proof": [
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "region: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F2 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "window: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F3 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "desktop: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F4 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "clipboard: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F5 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "edit: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F6 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "record: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F7 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.key-backspace"
+   ],
+   "recipe": "settings_effects.shortcut_backspace",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:33:33Z",
+   "sentence": "Expected: 12 broken in turn, each one missed: region: Backspace ends the recording; Ctrl+Alt+Shift+F2 starts nothing; window: Backspace ends the recording; Ctrl+Alt+Shift+F3 starts nothing; desktop: Backspace ends the recording;…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@a7bf73a1b9c95bc62639e231e471b310b84fd25f",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "region: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F2 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "window: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F3 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "desktop: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F4 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "clipboard: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F5 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "edit: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F6 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "record: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F7 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.config-file"
+   ],
+   "recipe": "settings_folders.config_file",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:13:20Z",
+   "sentence": "Settings section Advanced; the file manager shows the folder that holds the file; the file manager shows the folder putgd; the folder stays open; the file manager is closed again",
+   "code": "tools/lab/surface_driver/recipes/settings_folders.py@9dd6fed0d3aaffcc58f164eb282c5806ae21e1d1",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "shows": "Only Show in folder: the file manager opens the folder that holds the settings file. Open in editor, Reload from file… and Copy path are not part of this check.",
+   "proof": [
+    {
+     "name": "advanced.config-file",
+     "shown_by": "the file manager shows the folder that holds the file",
+     "sha256": "fd971244325c222fbee5c8b590f3eabc9cb1fc7d96cb729323f8a0ca5090a7ac"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.config-file"
+   ],
+   "recipe": "settings_folders.config_file",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:14:56Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: the file manager shows the folder that holds the file",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_folders.py@9dd6fed0d3aaffcc58f164eb282c5806ae21e1d1",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "advanced.config-file",
+     "shown_by": "the file manager shows the folder that holds the file",
+     "sha256": "78b1f6543905ec98ba6e65fe87f6d4f1e651922a8375088af91a65aeac4a6ae5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.conflict"
+   ],
+   "recipe": "destinations.conflict",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:33:12Z",
+   "sentence": "reload discards invalid draft and preserves accepted settings; after Retry saving the file has the typed bucket and the other change; the conflict is over",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@7a2dd919d625e5fd53c0472731955952fb6d6be4",
+   "source": {
+    "files": "1af206ea54af9e9efc7ebd087ba967ac8f61ad643c5c91ed55de0718c0d3eeaa",
+    "commit": "b50860a36f46246656bcbc8fccfe5809f7b2617b",
+    "changed": false
+   },
+   "shows": "After a change from elsewhere, Reload from file brings back the saved bucket name, and Retry saving puts the typed name into the file. That the other change stays in the file, the banner's words and the question before the reload were right too, but no failure broke them.",
+   "proof": [
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Reload from file the page shows the bucket of the file",
+     "sha256": "a6f45b51db2ecd576dfb51dd24943079ea4b33dafc0bad8cc220b744dc5e3ca1"
+    },
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Retry saving the file has the typed bucket and the other change",
+     "sha256": "d8604d6a988a76b3db95ac764a8ed08f565e05c58914b9f3d95e33daf8f6362d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.conflict"
+   ],
+   "recipe": "destinations.conflict",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:34:30Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: after Reload from file the page shows the bucket of the file; after Retry saving the file has the typed bucket and the other change",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@7a2dd919d625e5fd53c0472731955952fb6d6be4",
+   "source": {
+    "files": "1af206ea54af9e9efc7ebd087ba967ac8f61ad643c5c91ed55de0718c0d3eeaa",
+    "commit": "b50860a36f46246656bcbc8fccfe5809f7b2617b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Reload from file the page shows the bucket of the file"
+    },
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Retry saving the file has the typed bucket and the other change"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.conflict"
+   ],
+   "recipe": "destinations.conflict",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:02:14Z",
+   "sentence": "reload discards invalid draft and preserves accepted settings; after Retry saving the file has the typed bucket and the other change; the conflict is over",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "After a change from elsewhere, Reload from file brings back the saved bucket name, and Retry saving puts the typed name into the file. That the other change stays in the file, the banner's words and the question before the reload were right too, but no failure broke them.",
+   "proof": [
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Reload from file the page shows the bucket of the file",
+     "sha256": "b5f612fdf85b430f15dd3cdb74c30d177ffdc74f8f7a98041e6b1c8fcb295453"
+    },
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Retry saving the file has the typed bucket and the other change",
+     "sha256": "a93b793021674766a1e62592e10d7dc170eddcf8a77267ca6cddaaff2ae9a6eb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.conflict"
+   ],
+   "recipe": "destinations.conflict",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:05:58Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: after Reload from file the page shows the bucket of the file; after Retry saving the file has the typed bucket and the other change",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Reload from file the page shows the bucket of the file"
+    },
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Retry saving the file has the typed bucket and the other change"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.test"
+   ],
+   "recipe": "destinations.test_connection",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:24:34Z",
+   "sentence": "owned Settings window has live geometry; the list says Connected; the server got a file, gave it out by its link and removed it; test preserves destination settings",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Only for S3: Test puts a file on the lab's own server and opens its link as a visitor without keys. That it removes the file again was right too, but no failure broke that alone. Other kinds of destination are not tried.",
+   "proof": [
+    {
+     "name": "destinations.test",
+     "shown_by": "the server got a file, gave it out by its link and removed it",
+     "sha256": "a5a03e6e35a476ac3ab81d2b5b36bac6b36879a8bb89cabb0eba3cd5dc321186"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.test"
+   ],
+   "recipe": "destinations.test_connection",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:26:23Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the server got a file, gave it out by its link and removed it; the server got a file, gave it out by its link and removed it",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.test",
+     "shown_by": "the server got a file, gave it out by its link and removed it",
+     "sha256": "6406e09c9f40c78fded5c55585976854ee9b14da83b6cf7e266d884f9b52d92b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:19:31Z",
+   "sentence": "the edited picture is on disk; the saved picture has the cropped size; the saved picture is the cropped part; the four Crop fields show the dragged area; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The Crop button marks an area, Apply crop and Return each cut the picture to it, and the saved picture is that area. That C chooses the tool too, and that the drag alone cuts nothing yet, was right as well, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "b63185b8abb5bbb4a0bb7e57f4447737a7707597d1d45a48ff6b1b941576e052"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "b94e57170785ff3112453f3a7584ae56a4b56c60520318e68a024a28627d150e"
+    },
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "f5770757e380b670338f390ef7973c2d57a3bb89797cfbe260c4bbaabca1fd3a"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "b94e57170785ff3112453f3a7584ae56a4b56c60520318e68a024a28627d150e"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "daf1405f609a10fc34b6829e4284e461c912188c2a27f6e77571994e9af671bc"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "4c35c1276aa320f6c9340e6e7a05d878b99981c883b537edef287ca2c5953923"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:20:32Z",
+   "sentence": "Expected: 5 left out or broken in turn, each one missed: crop draft does not change output; the crop is the drafted area; the crop is the drafted area; the saved picture is the cropped part; the saved picture has the cropped size",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "4770427363f166671ce4b876e96e1a534d3b10aa029ad092c9dbad830e040d2c"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "b63185b8abb5bbb4a0bb7e57f4447737a7707597d1d45a48ff6b1b941576e052"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "f5770757e380b670338f390ef7973c2d57a3bb89797cfbe260c4bbaabca1fd3a"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "bc4e52d39bfe1b0b93fd5c6e0ea13749e032674dde7eca334767de7df7dde2c7"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "4ba9d5367a5738ebb247e7276c5319477800010f323ab4ad98def5a6e0422266"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.diagnostics"
+   ],
+   "recipe": "agents.cli_diagnostics",
+   "desktop": "fedora-gnome-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:05:38Z",
+   "sentence": "the link serves the package; the package goes to the destination that is named; a moment for the clipboard; its link is on the clipboard; put.gd has written logs; logs.clear empties the log files",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "diagnostics.bundle with one upload, with file names, for a day or a minute, uploaded, to a named destination and with the link copied; and logs.clear. diagnostics.reveal is not tried here.",
+   "proof": [
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package on disk opens and is the one the answer names",
+     "sha256": "89b27810041a9c3dfd1bb93f51e81572aade240ca0a1d65e970c6875705aa100"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package has this upload and hides its file name",
+     "sha256": "89b27810041a9c3dfd1bb93f51e81572aade240ca0a1d65e970c6875705aa100"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "asked for file names, the package has them",
+     "sha256": "89b27810041a9c3dfd1bb93f51e81572aade240ca0a1d65e970c6875705aa100"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last day lists the upload",
+     "sha256": "89b27810041a9c3dfd1bb93f51e81572aade240ca0a1d65e970c6875705aa100"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last minute leaves the older upload out",
+     "sha256": "89b27810041a9c3dfd1bb93f51e81572aade240ca0a1d65e970c6875705aa100"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the link serves the package",
+     "sha256": "89b27810041a9c3dfd1bb93f51e81572aade240ca0a1d65e970c6875705aa100"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package goes to the destination that is named",
+     "sha256": "89b27810041a9c3dfd1bb93f51e81572aade240ca0a1d65e970c6875705aa100"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "89b27810041a9c3dfd1bb93f51e81572aade240ca0a1d65e970c6875705aa100"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "logs.clear empties the log files",
+     "sha256": "89b27810041a9c3dfd1bb93f51e81572aade240ca0a1d65e970c6875705aa100"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.diagnostics"
+   ],
+   "recipe": "agents.cli_diagnostics",
+   "desktop": "fedora-gnome-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:09:15Z",
+   "sentence": "Expected: 9 broken in turn, each one missed: the package on disk opens and is the one the answer names; the package has this upload and hides its file name; asked for file names, the package has them; a package of the last day lists the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package on disk opens and is the one the answer names",
+     "sha256": "0561a999ffc43af9b49306817e452305d3986a835061c6760d22d82ff23b9b26"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package has this upload and hides its file name",
+     "sha256": "0561a999ffc43af9b49306817e452305d3986a835061c6760d22d82ff23b9b26"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "asked for file names, the package has them",
+     "sha256": "0561a999ffc43af9b49306817e452305d3986a835061c6760d22d82ff23b9b26"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last day lists the upload",
+     "sha256": "0561a999ffc43af9b49306817e452305d3986a835061c6760d22d82ff23b9b26"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last minute leaves the older upload out",
+     "sha256": "0561a999ffc43af9b49306817e452305d3986a835061c6760d22d82ff23b9b26"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the link serves the package",
+     "sha256": "0561a999ffc43af9b49306817e452305d3986a835061c6760d22d82ff23b9b26"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package goes to the destination that is named",
+     "sha256": "0561a999ffc43af9b49306817e452305d3986a835061c6760d22d82ff23b9b26"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "0561a999ffc43af9b49306817e452305d3986a835061c6760d22d82ff23b9b26"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "logs.clear empties the log files",
+     "sha256": "0561a999ffc43af9b49306817e452305d3986a835061c6760d22d82ff23b9b26"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:13:50Z",
+   "sentence": "ui.fileDialog closes it; ui.quit ends put.gd; no put.gd window is left; private resident releases socket before relaunch; private fixture resident ready; put.gd starts again",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "be0da2f50f28510515ebf9b8f708d7d9e3b5e46e241da2edfa7dfb25435f9868",
+    "commit": "fab7bad6a7be6da366879bfce54812fe77777789",
+    "changed": false
+   },
+   "shows": "ui.show settings puts the page Settings into put.gd's window. ui.show history, ui.viewState, ui.history, ui.fileDialog and ui.quit are checked too, but no failure was tried for them. ui.diagnostics and ui.page are not tried.",
+   "proof": [
+    {
+     "name": "cli.ui",
+     "shown_by": "Settings is what the window shows",
+     "sha256": "061d3aef03665e336b97e60e4810a2c17cba01069cde16d36be18fbfbb6cdf3a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:14:29Z",
+   "sentence": "Expected: Settings is what the window shows",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "be0da2f50f28510515ebf9b8f708d7d9e3b5e46e241da2edfa7dfb25435f9868",
+    "commit": "fab7bad6a7be6da366879bfce54812fe77777789",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.ui",
+     "shown_by": "Settings is what the window shows"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.capture-style"
+   ],
+   "recipe": "capture_style.capture_style",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:16:28Z",
+   "sentence": "Style screenshots on: the border goes all around; Style screenshots on: the screenshot begins where the border ends; Style screenshots off: just the screen again",
+   "code": "tools/lab/surface_driver/recipes/capture_style.py@195393dcfdfd86191005f77d40e30b8521cfe00f",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "Tested with captures of the whole desktop and with one look, Graphite.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the picture is larger by the same border on every side",
+     "sha256": "1a0f4aac2d91cb54c3a3fce00e085521fbcc2e0a7d6f5608960ff1a8813460e9"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the border has its colours",
+     "sha256": "c15012ca4de49698383875a4ab62b1f1801c758589da8ec4dff82e90951838c8"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots off: just the screen again",
+     "sha256": "4e9cf511a674dc8ed3ee28e95d6a541d1564d8a5508f6f54f14834e34d303f6f"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "at first a screenshot has no border",
+     "sha256": "0c6e24e215ed5e77df5d2f1842fdff40f368f64243668f639822741a00960caa"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.capture-style"
+   ],
+   "recipe": "capture_style.capture_style",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:19:37Z",
+   "sentence": "Expected: 5 broken in turn, each one missed: at first a screenshot has no border; Style screenshots on: the picture is larger by the same border on every side; Style screenshots on: the border has its colours; Style screenshots off:…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/capture_style.py@195393dcfdfd86191005f77d40e30b8521cfe00f",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the picture is larger by the same border on every side",
+     "sha256": "ed2c0271b21b2da0ec433b2d0b326262e0645bf122637e07c51d7312080c54af"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the border has its colours",
+     "sha256": "b549008fdf135fcf0c7c6cf1ba4939dc7bf29516d92144731520c43b15b201b6"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots off: just the screen again",
+     "sha256": "781f31e0738f10b458aeceecff0ec5f283b24882725bccc421f7128fcca31945"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "at first a screenshot has no border",
+     "sha256": "06b7d44a990bf83a17136fefc1e8cfb7b825c80c45d06ab77afc44e0d428e2c1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:48:41Z",
+   "sentence": "the edited picture is on disk; the saved picture has the cropped size; the saved picture is the cropped part; the four Crop fields show the dragged area; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The Crop button marks an area, Apply crop and Return each cut the picture to it, and the saved picture is that area. That C chooses the tool too, and that the drag alone cuts nothing yet, was right as well, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "90dcb9b3f261ea6182041597147e8eea4801945fcfc49bd116a824da5e90ce45"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "be9f32ebf2606b26acdb76a8544abb7f91ce891e119201906542ea6a2e4e6130"
+    },
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "370edb364e41372e94f58e949d41296f9fdee6fcb8d56fc57171e8f226d143e6"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "be9f32ebf2606b26acdb76a8544abb7f91ce891e119201906542ea6a2e4e6130"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "daf1405f609a10fc34b6829e4284e461c912188c2a27f6e77571994e9af671bc"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "4c35c1276aa320f6c9340e6e7a05d878b99981c883b537edef287ca2c5953923"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:49:57Z",
+   "sentence": "Expected: 5 left out or broken in turn, each one missed: crop draft does not change output; the crop is the drafted area; the crop is the drafted area; the saved picture is the cropped part; the saved picture has the cropped size",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "565af7648f374dd0c49ed1edbd821c3ca935b40d9b993ab5f368c1d71d1b7422"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "90dcb9b3f261ea6182041597147e8eea4801945fcfc49bd116a824da5e90ce45"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "370edb364e41372e94f58e949d41296f9fdee6fcb8d56fc57171e8f226d143e6"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "bc4e52d39bfe1b0b93fd5c6e0ea13749e032674dde7eca334767de7df7dde2c7"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "4ba9d5367a5738ebb247e7276c5319477800010f323ab4ad98def5a6e0422266"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.custom-colour"
+   ],
+   "recipe": "editor.custom_colour",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:46:51Z",
+   "sentence": "the edited picture keeps its size; the saved picture shows the rectangle; the rest of the picture is untouched; the saved picture has the typed colour; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A colour typed into the colour dialog is the colour of the mark in the saved picture. That the mark has it on the screen too was right as well, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.custom-colour",
+     "shown_by": "the saved picture has the typed colour",
+     "sha256": "224bf7cb3b497184a1e1dc8e690d21bc332395b04395ae1f9669bf1e9fe72df9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.custom-colour"
+   ],
+   "recipe": "editor.custom_colour",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:47:37Z",
+   "sentence": "Expected: the saved picture has the typed colour",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.custom-colour",
+     "shown_by": "the saved picture has the typed colour",
+     "sha256": "4faa2420e940029272f43ab2d878e577f51016e0ec82bdd5b76e6aff19282717"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.save-feedback"
+   ],
+   "recipe": "editor.save_feedback",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:51:03Z",
+   "sentence": "chooser has the requested mode; recovery chooser cancelled; another copy is saved; the file manager shows the folder pg-edit.tmjx93eG; the file manager is closed again; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "After a saved copy the banner comes and can be dismissed; Copy path copies the path, and Show in folder opens a file manager. After a failed save it comes too: Details opens and closes, and Choose another location opens the dialog. The copies are saved by command.",
+   "proof": [
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Copy path uses exact saved path",
+     "sha256": "be578022ee0a41bece0a7fd6dba02ac1b75d1fa00a9f4137bb699396c3b20de8"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "dismiss hides feedback",
+     "sha256": "73562d268923b18968e8b40f7655acc157c7cc73c6a96025e093d824c9d74e31"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "write failure presents recovery banner",
+     "sha256": "99d0c46dd94b77750c4547f6ea11184da5accd95b60b20902e02a611ab352be6"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details reveals save failure",
+     "sha256": "503947db89610852955cba255d50f2a82a297551b9f0468620441f6631571803"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details toggles closed",
+     "sha256": "6f1a7274bd7116aa42d9ef7fbba0f597a1578444a0912d0ecab0cf9c9a4945cd"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Choose another location opens the save dialog",
+     "sha256": "1e2efb32bec55cc1f55838e1e369c36633dbb7d91e936d4579928aed35628e4d"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Show in folder opens a file manager window",
+     "sha256": "09cdddb75c36a92377f2154a2e2f3f05e6674d1521e24339472e3b53687b0ac3"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "current saved copy banner appears",
+     "sha256": "89b65c9b04707d395ae61c7ac844109eec4dca47289fd69950673da834a57bcb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.save-feedback"
+   ],
+   "recipe": "editor.save_feedback",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:52:21Z",
+   "sentence": "Expected: 8 left out or broken in turn, each one missed: current saved copy banner appears; Copy path uses exact saved path; dismiss hides feedback; write failure presents recovery banner; Details reveals save failure; Details toggles…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Copy path uses exact saved path",
+     "sha256": "d43ea0c4c4310520387b82bd7be5e02f0436e4288a9950a495c03f92ac55b6c1"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "dismiss hides feedback",
+     "sha256": "46c41aa99bcb611aef299d6c8c28fbcb3671816dfa4f94d5d0d4d9e95eca1a62"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "write failure presents recovery banner",
+     "sha256": "73562d268923b18968e8b40f7655acc157c7cc73c6a96025e093d824c9d74e31"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details reveals save failure",
+     "sha256": "99d0c46dd94b77750c4547f6ea11184da5accd95b60b20902e02a611ab352be6"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details toggles closed",
+     "sha256": "7eb645497343f529dfabeaa17b9ef50712d543d6b3d5a2ee0d46673bcc72b001"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Choose another location opens the save dialog",
+     "sha256": "dfbbd33e31d4c047ff284fffcb2c6738bfd8fc5d7d6623ae3dc15eb4f21b6f5d"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Show in folder opens a file manager window",
+     "sha256": "f0d728bf1dca2e3caa861101f79af3d73a74009fa5f07896c46a766298a076f1"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "current saved copy banner appears"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.test"
+   ],
+   "recipe": "destinations.test_connection",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:47:33Z",
+   "sentence": "owned Settings window has live geometry; the list says Connected; the server got a file, gave it out by its link and removed it; test preserves destination settings",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Only for S3: Test puts a file on the lab's own server and opens its link as a visitor without keys. That it removes the file again was right too, but no failure broke that alone. Other kinds of destination are not tried.",
+   "proof": [
+    {
+     "name": "destinations.test",
+     "shown_by": "the server got a file, gave it out by its link and removed it",
+     "sha256": "a5a03e6e35a476ac3ab81d2b5b36bac6b36879a8bb89cabb0eba3cd5dc321186"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.test"
+   ],
+   "recipe": "destinations.test_connection",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:49:22Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the server got a file, gave it out by its link and removed it; the server got a file, gave it out by its link and removed it",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.test",
+     "shown_by": "the server got a file, gave it out by its link and removed it",
+     "sha256": "6406e09c9f40c78fded5c55585976854ee9b14da83b6cf7e266d884f9b52d92b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:42:43Z",
+   "sentence": "ui.fileDialog closes it; ui.quit ends put.gd; no put.gd window is left; private resident releases socket before relaunch; private fixture resident ready; put.gd starts again",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "ui.show settings puts the page Settings into put.gd's window. ui.show history, ui.viewState, ui.history, ui.fileDialog and ui.quit are checked too, but no failure was tried for them. ui.diagnostics and ui.page are not tried.",
+   "proof": [
+    {
+     "name": "cli.ui",
+     "shown_by": "Settings is what the window shows",
+     "sha256": "188c9bb7cb5d6d5214872b161b85ede9f8373f383954ad0ddb3891847463d2e9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:44:57Z",
+   "sentence": "Expected: Settings is what the window shows",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.ui",
+     "shown_by": "Settings is what the window shows"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:50:29Z",
+   "sentence": "the edited picture is on disk; the saved picture has the cropped size; the saved picture is the cropped part; the four Crop fields show the dragged area; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The Crop button marks an area, Apply crop and Return each cut the picture to it, and the saved picture is that area. That C chooses the tool too, and that the drag alone cuts nothing yet, was right as well, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "b63185b8abb5bbb4a0bb7e57f4447737a7707597d1d45a48ff6b1b941576e052"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "b94e57170785ff3112453f3a7584ae56a4b56c60520318e68a024a28627d150e"
+    },
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "f5770757e380b670338f390ef7973c2d57a3bb89797cfbe260c4bbaabca1fd3a"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "b94e57170785ff3112453f3a7584ae56a4b56c60520318e68a024a28627d150e"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "daf1405f609a10fc34b6829e4284e461c912188c2a27f6e77571994e9af671bc"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "4c35c1276aa320f6c9340e6e7a05d878b99981c883b537edef287ca2c5953923"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:51:47Z",
+   "sentence": "Expected: 5 left out or broken in turn, each one missed: crop draft does not change output; the crop is the drafted area; the crop is the drafted area; the saved picture is the cropped part; the saved picture has the cropped size",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "4770427363f166671ce4b876e96e1a534d3b10aa029ad092c9dbad830e040d2c"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "b63185b8abb5bbb4a0bb7e57f4447737a7707597d1d45a48ff6b1b941576e052"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "f5770757e380b670338f390ef7973c2d57a3bb89797cfbe260c4bbaabca1fd3a"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "bc4e52d39bfe1b0b93fd5c6e0ea13749e032674dde7eca334767de7df7dde2c7"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "4ba9d5367a5738ebb247e7276c5319477800010f323ab4ad98def5a6e0422266"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.capture-style"
+   ],
+   "recipe": "capture_style.capture_style",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:13:11Z",
+   "sentence": "Style screenshots on: the border goes all around; Style screenshots on: the screenshot begins where the border ends; Style screenshots off: just the screen again",
+   "code": "tools/lab/surface_driver/recipes/capture_style.py@195393dcfdfd86191005f77d40e30b8521cfe00f",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Tested with captures of the whole desktop and with one look, Graphite.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the picture is larger by the same border on every side",
+     "sha256": "13668b3f7753482d6266a71f947827236fc148149ca6898ba914d52e6126809a"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the border has its colours",
+     "sha256": "1e9eb1e4d5b56b41911ca0377ef0c82e7376d3851be3daab0b7765d5e6f0b9ca"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots off: just the screen again",
+     "sha256": "7565c8b944a986e8a21549a477cce2ed507d24d5041bd6913eb68c6802e22f37"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "at first a screenshot has no border",
+     "sha256": "37764f337655ab8d058b57381c3159ec2aeba84008291abf557aba644ec9087a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.capture-style"
+   ],
+   "recipe": "capture_style.capture_style",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:16:01Z",
+   "sentence": "Expected: 5 broken in turn, each one missed: at first a screenshot has no border; Style screenshots on: the picture is larger by the same border on every side; Style screenshots on: the border has its colours; Style screenshots off:…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/capture_style.py@195393dcfdfd86191005f77d40e30b8521cfe00f",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the picture is larger by the same border on every side",
+     "sha256": "38f35b7b85eb02c4fa3707644526c4ee786ee11000508480232ed1fd9f4e670a"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots on: the border has its colours",
+     "sha256": "f117a9610b44fa9c3b5554855cb247b7860c664b43c1544e0aec7400238402d1"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "Style screenshots off: just the screen again",
+     "sha256": "a9822416f42017464e9a7471d00ef7c341d2230a2f9a90ddc667124b0594c4f9"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "capture.capture-style",
+     "shown_by": "at first a screenshot has no border",
+     "sha256": "2f8b7112ea24e26c56cd3700f953f56fd85f79bea4b7d0d8d2b622fb7eeb6d1b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.capture-style"
+   ],
+   "recipe": "capture_style.capture_style",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:16:34Z",
+   "sentence": "Expected: the picture is new: it shows marker 3032, but the page showed 3215 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/capture_style.py@195393dcfdfd86191005f77d40e30b8521cfe00f",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:26:36Z",
+   "sentence": "Expected: 5 left out or broken in turn, each one missed: crop draft does not change output; the crop is the drafted area; the crop is the drafted area; the saved picture is the cropped part; the saved picture has the cropped size",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "4770427363f166671ce4b876e96e1a534d3b10aa029ad092c9dbad830e040d2c"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "b63185b8abb5bbb4a0bb7e57f4447737a7707597d1d45a48ff6b1b941576e052"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "f5770757e380b670338f390ef7973c2d57a3bb89797cfbe260c4bbaabca1fd3a"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "bc4e52d39bfe1b0b93fd5c6e0ea13749e032674dde7eca334767de7df7dde2c7"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "4ba9d5367a5738ebb247e7276c5319477800010f323ab4ad98def5a6e0422266"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.custom-colour"
+   ],
+   "recipe": "editor.custom_colour",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:05:47Z",
+   "sentence": "the edited picture keeps its size; the saved picture shows the rectangle; the rest of the picture is untouched; the saved picture has the typed colour; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A colour typed into the colour dialog is the colour of the mark in the saved picture. That the mark has it on the screen too was right as well, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.custom-colour",
+     "shown_by": "the saved picture has the typed colour",
+     "sha256": "7e70fb2c9bee518fe0557d925fee6de4537bdb1d68c20b9b1380ede596633ba2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.custom-colour"
+   ],
+   "recipe": "editor.custom_colour",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:06:04Z",
+   "sentence": "Expected: the saved picture has the typed colour",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.custom-colour",
+     "shown_by": "the saved picture has the typed colour",
+     "sha256": "f518860b7494509abaab133d52ece2c41672af5f3af44231d5f40f24d8eb3d92"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.history"
+   ],
+   "recipe": "agents.cli_history",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:51:39Z",
+   "sentence": "the link serves the upload before the delete; asking what would be deleted deletes nothing; the delete finishes; the delete completes; the link no longer serves the file",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "history.copyLink puts the link on the clipboard, and after delete.confirm the link no longer serves the file. The other history and operation commands are checked too, but no failure was tried for them. share.inspect is not tried.",
+   "proof": [
+    {
+     "name": "cli.history",
+     "shown_by": "history.copyLink puts the link on the clipboard",
+     "sha256": "91b878f45e1bdfe8f585a3f29e5b6db645df316ec867b2ed413b3604da8e7d9e"
+    },
+    {
+     "name": "cli.history",
+     "shown_by": "the link no longer serves the file",
+     "sha256": "91b878f45e1bdfe8f585a3f29e5b6db645df316ec867b2ed413b3604da8e7d9e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.history"
+   ],
+   "recipe": "agents.cli_history",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:52:17Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: history.copyLink puts the link on the clipboard; the link no longer serves the file",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.history",
+     "shown_by": "history.copyLink puts the link on the clipboard",
+     "sha256": "5e9ed2bd692a954e43f57a30d3b145a4397b88e960960221eab8aebe95de15bd"
+    },
+    {
+     "name": "cli.history",
+     "shown_by": "the link no longer serves the file",
+     "sha256": "5e9ed2bd692a954e43f57a30d3b145a4397b88e960960221eab8aebe95de15bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.operations"
+   ],
+   "recipe": "agents.mcp_operations",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:25:26Z",
+   "sentence": "the server has the first parts of the upload; the cancelled upload ends; the server has no part of the cancelled upload and no file; cancel_operation cancels it; the command prints an answer",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A failed upload is retried and its link serves the picture, copy_result copies the link, and cancel_operation ends a running upload, with none left open on the server. That no file of it is there was right too, but no failure broke that. Of get_operation only the state is tried.",
+   "proof": [
+    {
+     "name": "mcp.operations",
+     "shown_by": "after retry_operation get_operation says completed",
+     "sha256": "3cb0ace2b19eaf69742e051c0bc7e5d4d0808d280bf38d41983951eaeb1046b5"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "after the retry the link serves the picture",
+     "sha256": "3cb0ace2b19eaf69742e051c0bc7e5d4d0808d280bf38d41983951eaeb1046b5"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "copy_result copies the link",
+     "sha256": "3cb0ace2b19eaf69742e051c0bc7e5d4d0808d280bf38d41983951eaeb1046b5"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "the server has no part of the cancelled upload and no file",
+     "sha256": "3cb0ace2b19eaf69742e051c0bc7e5d4d0808d280bf38d41983951eaeb1046b5"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "cancel_operation cancels it",
+     "sha256": "3cb0ace2b19eaf69742e051c0bc7e5d4d0808d280bf38d41983951eaeb1046b5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.operations"
+   ],
+   "recipe": "agents.mcp_operations",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:26:40Z",
+   "sentence": "Expected: 5 broken in turn, each one missed: after retry_operation get_operation says completed; after the retry the link serves the picture; copy_result copies the link; cancel_operation cancels it; the server has no part of the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.operations",
+     "shown_by": "after retry_operation get_operation says completed",
+     "sha256": "13701757f7ba56c23ccf746c8ec29982dc49bf41abe6a5a8d2b30e82b8dfc36f"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "after the retry the link serves the picture",
+     "sha256": "13701757f7ba56c23ccf746c8ec29982dc49bf41abe6a5a8d2b30e82b8dfc36f"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "copy_result copies the link",
+     "sha256": "13701757f7ba56c23ccf746c8ec29982dc49bf41abe6a5a8d2b30e82b8dfc36f"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "cancel_operation cancels it",
+     "sha256": "13701757f7ba56c23ccf746c8ec29982dc49bf41abe6a5a8d2b30e82b8dfc36f"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "the server has no part of the cancelled upload and no file",
+     "sha256": "13701757f7ba56c23ccf746c8ec29982dc49bf41abe6a5a8d2b30e82b8dfc36f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.save-feedback"
+   ],
+   "recipe": "editor.save_feedback",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:25:24Z",
+   "sentence": "chooser has the requested mode; recovery chooser cancelled; another copy is saved; the file manager shows the folder pg-edit.aU2gzPCG; the file manager is closed again; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "shows": "After a saved copy the banner comes and can be dismissed; Copy path copies the path, and Show in folder opens a file manager. After a failed save it comes too: Details opens and closes, and Choose another location opens the dialog. The copies are saved by command.",
+   "proof": [
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Copy path uses exact saved path",
+     "sha256": "db63acc9f4cd3c414e27137d0790fa4323f7f4b94d9d3dc9dd1303c7c3a57e56"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "dismiss hides feedback",
+     "sha256": "8521e8ad584e4e56124be7ee4e830604d403855fa74654bd995b4ef9ea96bd8d"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "write failure presents recovery banner",
+     "sha256": "fd227611bcebe5eba79b087e9bcce4f5f97573f2270771e0d39775fa20963b25"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details reveals save failure",
+     "sha256": "20669a2d09b3f65e177afde97aa9d110f5f0c11f03366d3753f2b99ac7ec3be8"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details toggles closed",
+     "sha256": "d1a19dc0a0982c6346a150423c4e0e8446fa1888f50abd2a1674994dfefa51d9"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Choose another location opens the save dialog",
+     "sha256": "1e2efb32bec55cc1f55838e1e369c36633dbb7d91e936d4579928aed35628e4d"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Show in folder opens a file manager window",
+     "sha256": "e25fe58e706ff12e0c988f6e45f8788b6d63fd12799ec5d17a52ce85fd3daa7a"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "current saved copy banner appears",
+     "sha256": "dda73790bd4172f008f137af09ccfdd8a738caa3b741b104917163d1682a07dd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.save-feedback"
+   ],
+   "recipe": "editor.save_feedback",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:26:04Z",
+   "sentence": "Expected: 8 left out or broken in turn, each one missed: current saved copy banner appears; Copy path uses exact saved path; dismiss hides feedback; write failure presents recovery banner; Details reveals save failure; Details toggles…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Copy path uses exact saved path",
+     "sha256": "eb4df29a3a2f851dc3423c6c081397bde704ff8b5a3becceee9f9494ab452e8b"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "dismiss hides feedback",
+     "sha256": "0b68860f02789972a10873459a20c8925e6736b1fb9348eb8d1b2fcd6f0f9f12"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "write failure presents recovery banner",
+     "sha256": "8521e8ad584e4e56124be7ee4e830604d403855fa74654bd995b4ef9ea96bd8d"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details reveals save failure",
+     "sha256": "fd227611bcebe5eba79b087e9bcce4f5f97573f2270771e0d39775fa20963b25"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Details toggles closed",
+     "sha256": "650bba3b26829d5e3a118b4a93df8900e20928bc7eb176be0de789f7b7a8fd38"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Choose another location opens the save dialog",
+     "sha256": "dfbbd33e31d4c047ff284fffcb2c6738bfd8fc5d7d6623ae3dc15eb4f21b6f5d"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "Show in folder opens a file manager window",
+     "sha256": "f0d728bf1dca2e3caa861101f79af3d73a74009fa5f07896c46a766298a076f1"
+    },
+    {
+     "name": "editor.save-feedback",
+     "shown_by": "current saved copy banner appears"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.key-backspace"
+   ],
+   "recipe": "settings_effects.shortcut_backspace",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:40:54Z",
+   "sentence": "record binding confirmed by desktop; Ctrl+Alt+Shift+F7 starts record; record: Backspace ends the recording; Ctrl+Alt+Shift+F7 starts nothing; record: the keycap is still empty after the press",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@0b7ce31be26107951a96af0361414df60024e17f",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Backspace clears a hotkey while it is being recorded, and its keys start nothing afterwards; tried with six of the hotkeys.",
+   "proof": [
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "region: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F2 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "window: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F3 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "desktop: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F4 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "clipboard: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F5 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "edit: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F6 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "record: Backspace ends the recording",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F7 starts nothing",
+     "sha256": "0ddfd6944a5e1a1c09bd322c9d4c9a2983b5902e5aed48adadd74ed66e1f3144"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcuts-page.key-backspace"
+   ],
+   "recipe": "settings_effects.shortcut_backspace",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:43:29Z",
+   "sentence": "Expected: 12 broken in turn, each one missed: region: Backspace ends the recording; Ctrl+Alt+Shift+F2 starts nothing; window: Backspace ends the recording; Ctrl+Alt+Shift+F3 starts nothing; desktop: Backspace ends the recording;…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@0b7ce31be26107951a96af0361414df60024e17f",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "region: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F2 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "window: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F3 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "desktop: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F4 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "clipboard: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F5 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "edit: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F6 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "record: Backspace ends the recording",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    },
+    {
+     "name": "shortcuts-page.key-backspace",
+     "shown_by": "Ctrl+Alt+Shift+F7 starts nothing",
+     "sha256": "14a65df53fd6f2c5fa9fc9dbfeaa62f4bac0e4103b39ea7bc3f6cc3868917ab3"
+    }
+   ]
+  }
+ ]
+}
