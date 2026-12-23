@@ -1,0 +1,42 @@
+<!doctype html><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>K72 synthetic operations</title>
+<style>
+body{margin:0;background:#172030;color:#eee;font:16px/40px system-ui}
+section{display:flex;height:40px;white-space:nowrap;overflow:hidden;align-items:center}
+section:nth-child(odd){background:#202f43}
+canvas{flex:none} b{color:#96defa;margin:0 12px}
+i{display:inline-block;height:24px;margin-right:12px}
+header,footer{position:fixed;background:#753576;width:100%;text-align:center;z-index:1}
+header{top:0}footer{bottom:0}
+</style>
+<body><script>
+const p=new URLSearchParams(location.search), mode=p.get('mode')||'chat',
+seed=Number(p.get('seed')||2698)>>>0, count=Math.min(2500,Number(p.get('n')||375))
+if(p.has('pin')){
+ document.body.style.padding='40px 0'
+ for(const tag of ['header','footer']){
+ const bar=document.createElement(tag);bar.textContent=tag+' · '+mode;document.body.append(bar)}
+}
+for(let j=0;j<count;j++){
+ const row=document.createElement('section'),code=document.createElement('canvas')
+ code.width=144;code.height=40
+ const c=code.getContext('2d')
+ for(let k=0;k<18;k++){
+ c.fillStyle=(65536+j)&(1<<k)?'#fff':'#000';c.fillRect(8*k,0,8,40)}
+ const name=document.createElement('b'),icon=document.createElement('i')
+ const v=(Math.imul(j+seed,2654435761)>>>0), id=String(j).padStart(4,'0')
+ name.textContent=id; icon.style.background='hsl('+v%360+' 55% 60%)'
+ icon.style.width=(mode==='dashboard'?20+v%180:24)+'px'
+ icon.style.borderRadius=mode==='chat'?'50%':'2px'
+ const depth=j%5
+ if(mode==='mail'||mode==='chat')icon.style.marginLeft=depth*15+'px'
+ const labels={
+ chat:['#deployments','↳ Rowan','↳ Kai','↳ Devon','↳ Lee'][depth]+'  ·  build '+(j-depth)+'  ·  '+['started','checking','testing','packing','done'][depth],
+ mail:(depth?'Re: ':'Inbox · ')+'Maintenance window '+(j-depth)+'  /  reply '+depth,
+ log:'worker-'+v%7+'  |  verify chunk '+v.toString(16)+'  |  '+(j%13?'OK':'RETRY'),
+ files:'preview_'+id+'.png    '+(v%1024)+' KiB    /renders/batch-'+Math.floor(j/20),
+ dashboard:'queue '+j+'    '+v%100+'% busy    '+v%123+' jobs waiting'}
+ row.append(code,name,icon,labels[mode]||id);document.body.append(row)
+ if(p.has('live')&&j%11===0){const s=document.createElement('span');row.append(s);setInterval(()=>s.textContent=' · '+Math.floor(performance.now()/500),500)}
+}
+</script>
