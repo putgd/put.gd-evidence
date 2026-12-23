@@ -1,0 +1,2441 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-22 batch 2.7",
+ "checks": [
+  {
+   "interactions": [
+    "settings.update-status",
+    "advanced.unclean-exit"
+   ],
+   "recipe": "settings_updates.read_aloud",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:05:29Z",
+   "sentence": "the page has the label uncleanExit; a screen reader can read that put.gd stopped unexpectedly; the page has the label logSummary; a screen reader can read the summary of the logs",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@d59b083fcb9e780b4d3ce4032ccc98e94acc0434",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Shows that a screen reader can read the update status and the line about the last unexpected stop, not that it says them by itself.",
+   "proof": [
+    {
+     "name": "advanced.unclean-exit",
+     "shown_by": "a screen reader can read that put.gd stopped unexpectedly",
+     "sha256": "514bde17059ec4a363c29a6c2103f393e6b3b4c71b7dcc97df89f68b52f0ec27"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "a screen reader can read that the newest version is available",
+     "sha256": "514bde17059ec4a363c29a6c2103f393e6b3b4c71b7dcc97df89f68b52f0ec27"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "settings.update-status",
+    "advanced.unclean-exit"
+   ],
+   "recipe": "settings_updates.read_aloud",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:07:05Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: a screen reader can read that the newest version is available; a screen reader can read that put.gd stopped unexpectedly",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@d59b083fcb9e780b4d3ce4032ccc98e94acc0434",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "advanced.unclean-exit",
+     "shown_by": "a screen reader can read that put.gd stopped unexpectedly",
+     "sha256": "6b5f201bd4259b5524527237e1e15f58e947b9e75de2f0fdfe8d79cbfb9e41ed"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "a screen reader can read that the newest version is available",
+     "sha256": "6b5f201bd4259b5524527237e1e15f58e947b9e75de2f0fdfe8d79cbfb9e41ed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.decide-upload",
+    "mcp.false-alarm",
+    "mcp.false-alarm-list"
+   ],
+   "recipe": "albums.decided_by_an_agent",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:49:56Z",
+   "sentence": "there is one report, about this picture; 1 are there; the server has what the agent decided, and nothing after a cancel; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "An agent can redact and upload, upload as it is, or cancel, and the server has just that. Its report of a wrong find is saved and listed. Tried with one picture and one address.",
+   "proof": [
+    {
+     "name": "mcp.false-alarm",
+     "shown_by": "put.gd keeps the report that the agent saved about this picture",
+     "sha256": "4003d9218b8796168423c780e1ed78e5b1e9bd17d4ef901e1783b1f037c15d6c"
+    },
+    {
+     "name": "mcp.false-alarm-list",
+     "shown_by": "the agent tool lists that report, and no other",
+     "sha256": "4003d9218b8796168423c780e1ed78e5b1e9bd17d4ef901e1783b1f037c15d6c"
+    },
+    {
+     "name": "mcp.decide-upload",
+     "shown_by": "the server has what the agent decided, and nothing after a cancel",
+     "sha256": "c0d8d2a9f1ac0568e1e095f259b9ba24633b1ac818d9508f4f020bf0c1205881"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.decide-upload",
+    "mcp.false-alarm",
+    "mcp.false-alarm-list"
+   ],
+   "recipe": "albums.decided_by_an_agent",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:50:35Z",
+   "sentence": "Expected: there is one report, about this picture; 0 are there; and: there is one report, about this picture; 0 are there; and: the server has what the agent decided, and nothing after a cancel: redact_upload: the address is not fully…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.false-alarm",
+     "shown_by": "put.gd keeps the report that the agent saved about this picture",
+     "sha256": "2f8dfb99938cafc63f0b211c46e1c73434406b5d230f72b4a8d31931f096b54f"
+    },
+    {
+     "name": "mcp.false-alarm-list",
+     "shown_by": "the agent tool lists that report, and no other",
+     "sha256": "2f8dfb99938cafc63f0b211c46e1c73434406b5d230f72b4a8d31931f096b54f"
+    },
+    {
+     "name": "mcp.decide-upload",
+     "shown_by": "the server has what the agent decided, and nothing after a cancel",
+     "sha256": "ef4a5beff91caf237bc362b344edb39879672f980f3b79a350e581c0e73bc582"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.capture-style",
+    "capture.capture-style-look",
+    "capture.capture-style-custom"
+   ],
+   "recipe": "albums.style_settings",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:34:14Z",
+   "sentence": "the uploaded capture has the look that was chosen; the uploaded capture has the backdrop, padding, corners and shadow that were chosen; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Style screenshots gives an upload the first look. The other three looks, and a colour, a gradient, a picture and no backdrop of one's own, with small, medium and large padding, are in the upload as chosen. Rounded corners and Soft shadow were right too, but no failure broke them alone.",
+   "proof": [
+    {
+     "name": "capture.capture-style",
+     "shown_by": "with Style screenshots just turned on, the uploaded capture has the first look",
+     "sha256": "1da168a306031c1298fe579fb1809ce9ba57f72a6149758e7ee991ad5f095644"
+    },
+    {
+     "name": "capture.capture-style-look",
+     "shown_by": "the uploaded capture has the look that was chosen",
+     "sha256": "5bfba184be9f8ff39bc4e63031d358018966237fb070588e2851b134b7fc99c2"
+    },
+    {
+     "name": "capture.capture-style-custom",
+     "shown_by": "the uploaded capture has the backdrop, padding, corners and shadow that were chosen",
+     "sha256": "c8ba4fcddd9bbccd295a311496692c2744e84ab748b54f3d26ed4d0aeafebba6"
+    },
+    {
+     "name": "marker",
+     "shown_by": "with Style screenshots just turned on, the uploaded capture has the first look"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.capture-style",
+    "capture.capture-style-look",
+    "capture.capture-style-custom"
+   ],
+   "recipe": "albums.style_settings",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:40:59Z",
+   "sentence": "Expected: with Style screenshots just turned on, the uploaded capture has the first look: on, Graphite: the picture is 402x183, not 450x231; and: the uploaded capture has the look that was chosen: Amber: the backdrop top left is (56,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.capture-style",
+     "shown_by": "with Style screenshots just turned on, the uploaded capture has the first look",
+     "sha256": "406d37a85fa1778bc580f3ad4463538ef9ef61c5f7721026f08a7e9ecde42b19"
+    },
+    {
+     "name": "capture.capture-style-look",
+     "shown_by": "the uploaded capture has the look that was chosen",
+     "sha256": "0f84c4efca0f6701c5d85a9021e53d41bf47af9bc9a8c784551ac7a138848a67"
+    },
+    {
+     "name": "capture.capture-style-custom",
+     "shown_by": "the uploaded capture has the backdrop, padding, corners and shadow that were chosen",
+     "sha256": "2daad27e1c9998b898e9f67d5ab8482b726f197871e2157cc13fcb09f6e0d316"
+    },
+    {
+     "name": "marker",
+     "shown_by": "with Style screenshots just turned on, the uploaded capture has the first look"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.clear-logs",
+    "confirm.clear-logs"
+   ],
+   "recipe": "settings_pages.clear_logs",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:10:57Z",
+   "sentence": "a log file holds a line from an earlier problem; clearing logs asks first; the question closes; Return keeps the logs; Esc keeps the logs; the line is gone from every log file",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@970959652125b5b4917a8b7caeed943f764d602a",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.clear-logs",
+     "shown_by": "Return keeps the logs",
+     "sha256": "732eee3859e606d6dde00f006377c3aab385793896a3c4ee1c9bb78b9ded4c41"
+    },
+    {
+     "name": "confirm.clear-logs",
+     "shown_by": "Esc keeps the logs",
+     "sha256": "732eee3859e606d6dde00f006377c3aab385793896a3c4ee1c9bb78b9ded4c41"
+    },
+    {
+     "name": "advanced.clear-logs",
+     "shown_by": "the line is gone from every log file",
+     "sha256": "732eee3859e606d6dde00f006377c3aab385793896a3c4ee1c9bb78b9ded4c41"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.clear-logs",
+    "confirm.clear-logs"
+   ],
+   "recipe": "settings_pages.clear_logs",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:12:17Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: Return keeps the logs; Esc keeps the logs; the line is gone from every log file",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@970959652125b5b4917a8b7caeed943f764d602a",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.clear-logs",
+     "shown_by": "Return keeps the logs",
+     "sha256": "9ba4b5d39f62705d9e545b430bf7d22a2a5066bf9ede0296210112fbc1797063"
+    },
+    {
+     "name": "confirm.clear-logs",
+     "shown_by": "Esc keeps the logs",
+     "sha256": "9ba4b5d39f62705d9e545b430bf7d22a2a5066bf9ede0296210112fbc1797063"
+    },
+    {
+     "name": "advanced.clear-logs",
+     "shown_by": "the line is gone from every log file",
+     "sha256": "9ba4b5d39f62705d9e545b430bf7d22a2a5066bf9ede0296210112fbc1797063"
+    }
+   ]
+  },
+  {
+   "key": "settings.theme-updates",
+   "interactions": [
+    "settings.theme",
+    "settings.update-status"
+   ],
+   "recipe": "settings_updates.theme_and_updates",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:26:05Z",
+   "sentence": "with nothing newer the page says that put.gd is up to date, and that stays; the page says that the newest version is available; the page says that the newest version is available, and that stays",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "14b3c83536d0d56541162e8f91e9fe1a2c4138cb8f8f450c3d96c20b5b90dc72",
+    "commit": "fc92eb475761e7b323e4cdad46f3d750bf489592",
+    "changed": false
+   },
+   "shows": "The Settings window turns light and dark, and follows the desktop both ways. Seven texts on its General page can be read in both; only the test's picture was spoiled for that, not put.gd. Check now says up to date, or names the version a test server offers. The other update settings are not tried.",
+   "proof": [
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn light",
+     "sha256": "cca0f420ed507d58b3134588f1fda387a6b855ed98adfaa1dc951aab4b2497e1"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn light",
+     "sha256": "cca0f420ed507d58b3134588f1fda387a6b855ed98adfaa1dc951aab4b2497e1"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "f4d6a9e00810ad388202bad7d23cb5ebf8bfeb402bbd6daae3898851de31d307"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "f4d6a9e00810ad388202bad7d23cb5ebf8bfeb402bbd6daae3898851de31d307"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn dark",
+     "sha256": "bd74fb8b1bbfebb89242354bc73233c3d088d32a0dc0ebd675309fd75e317bd1"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn dark",
+     "sha256": "bd74fb8b1bbfebb89242354bc73233c3d088d32a0dc0ebd675309fd75e317bd1"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "f4d6a9e00810ad388202bad7d23cb5ebf8bfeb402bbd6daae3898851de31d307"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "f4d6a9e00810ad388202bad7d23cb5ebf8bfeb402bbd6daae3898851de31d307"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns dark, and so does the window",
+     "sha256": "2a263d8149c76b68e3983a86421f5145a36085b223588f044a017b0d3fe66aaf"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns dark, and so does the window",
+     "sha256": "2a263d8149c76b68e3983a86421f5145a36085b223588f044a017b0d3fe66aaf"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns light, and so does the window",
+     "sha256": "9c2b78c23e58036d1fe02cb717774476136e5790fe07d8c77e4b597b1f47bd93"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns light, and so does the window",
+     "sha256": "9c2b78c23e58036d1fe02cb717774476136e5790fe07d8c77e4b597b1f47bd93"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "f4d6a9e00810ad388202bad7d23cb5ebf8bfeb402bbd6daae3898851de31d307"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "f4d6a9e00810ad388202bad7d23cb5ebf8bfeb402bbd6daae3898851de31d307"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "f4d6a9e00810ad388202bad7d23cb5ebf8bfeb402bbd6daae3898851de31d307"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "f4d6a9e00810ad388202bad7d23cb5ebf8bfeb402bbd6daae3898851de31d307"
+    }
+   ]
+  },
+  {
+   "key": "settings.theme-updates",
+   "interactions": [
+    "settings.theme",
+    "settings.update-status"
+   ],
+   "recipe": "settings_updates.theme_and_updates",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:30:38Z",
+   "sentence": "Expected: 19 broken in turn, each one missed: the window is drawn light; every text in the light window can be read; every text in the light window can be read; every text in the light window can be read; the window is drawn dark; every…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "14b3c83536d0d56541162e8f91e9fe1a2c4138cb8f8f450c3d96c20b5b90dc72",
+    "commit": "fc92eb475761e7b323e4cdad46f3d750bf489592",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn light"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn light"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "4df7d79e7f83784103769218d3388f4dbe45e90d134ebd228e742206726840bb"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "4df7d79e7f83784103769218d3388f4dbe45e90d134ebd228e742206726840bb"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn dark"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn dark"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "4df7d79e7f83784103769218d3388f4dbe45e90d134ebd228e742206726840bb"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "4df7d79e7f83784103769218d3388f4dbe45e90d134ebd228e742206726840bb"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns dark, and so does the window"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns dark, and so does the window"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns light, and so does the window"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns light, and so does the window"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "4df7d79e7f83784103769218d3388f4dbe45e90d134ebd228e742206726840bb"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "4df7d79e7f83784103769218d3388f4dbe45e90d134ebd228e742206726840bb"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "4df7d79e7f83784103769218d3388f4dbe45e90d134ebd228e742206726840bb"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "4df7d79e7f83784103769218d3388f4dbe45e90d134ebd228e742206726840bb"
+    }
+   ]
+  },
+  {
+   "key": "text.unusual-pictures",
+   "interactions": [],
+   "recipe": "text.unusual_pictures",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:25:56Z",
+   "sentence": "very large and unusual pictures are refused plainly, marked as cut short, or read as well as ordinary ones with no part missing, O and 0 are not told apart; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/text.py@f5b568b52ba62a94aff880d71d0979ce6016ca1f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Pages without blank rows or with two columns are read in full. In three parts of a 24-megapixel page no larger part is missing, but single words were lost or misread. No failure broke the note on the page cut short or the refusal over the limit. O for 0 is a known fault, let through.",
+   "proof": [
+    {
+     "name": "text.unusual-pictures",
+     "shown_by": "very large and unusual pictures are refused plainly, marked as cut short, or read as well as ordinary ones with no part missing, O and 0 are not told apart",
+     "sha256": "542e20036570daf0536debb830cbe4d8d39faf5280f74f7c98cf407c3e972f02"
+    }
+   ]
+  },
+  {
+   "key": "text.unusual-pictures",
+   "interactions": [],
+   "recipe": "text.unusual_pictures",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:27:52Z",
+   "sentence": "Expected: very large and unusual pictures are refused plainly, marked as cut short, or read as well as ordinary ones with no part missing, O and 0 are not told apart: paddle: rows of the page without blank rows: missing [101, 102, 103,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/text.py@f5b568b52ba62a94aff880d71d0979ce6016ca1f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.unusual-pictures",
+     "shown_by": "very large and unusual pictures are refused plainly, marked as cut short, or read as well as ordinary ones with no part missing, O and 0 are not told apart",
+     "sha256": "ebd1e89f35233ca1f871bd6aaf5ea5a31bd935c5b17eeb6f81b13b4d395cae9b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:55:53Z",
+   "sentence": "bucket is saved; region is saved; objectPrefix is saved; the server got the upload with the new bucket; the server got the upload with the new region; the server got the upload with the new folder",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ec131dda061d6762b4c10d9fc8519e73f800aec9",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "A bucket, a region and a folder that are typed on the page are each used by the next upload to the lab's own server. The server only reads the region that the upload names; a real storage service is not tried.",
+   "proof": [
+    {
+     "name": "destinations.s3-bucket",
+     "shown_by": "the server got the upload with the new bucket",
+     "sha256": "098651f6e4ac5ad1c3d094371707604b4523d8526add602f25825e026b489691"
+    },
+    {
+     "name": "destinations.s3-region",
+     "shown_by": "the server got the upload with the new region",
+     "sha256": "098651f6e4ac5ad1c3d094371707604b4523d8526add602f25825e026b489691"
+    },
+    {
+     "name": "destinations.s3-prefix",
+     "shown_by": "the server got the upload with the new folder",
+     "sha256": "098651f6e4ac5ad1c3d094371707604b4523d8526add602f25825e026b489691"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:59:06Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the server got the upload with the new bucket; the server got the upload with the new region; the server got the upload with the new folder",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ec131dda061d6762b4c10d9fc8519e73f800aec9",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.s3-bucket",
+     "shown_by": "the server got the upload with the new bucket",
+     "sha256": "8061f87556fcbd3a9708c55406ad6db9647b3d135f76ced515106732a2bdea6e"
+    },
+    {
+     "name": "destinations.s3-region",
+     "shown_by": "the server got the upload with the new region",
+     "sha256": "8061f87556fcbd3a9708c55406ad6db9647b3d135f76ced515106732a2bdea6e"
+    },
+    {
+     "name": "destinations.s3-prefix",
+     "shown_by": "the server got the upload with the new folder",
+     "sha256": "8061f87556fcbd3a9708c55406ad6db9647b3d135f76ced515106732a2bdea6e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.credential-fields",
+    "destinations.store-credentials"
+   ],
+   "recipe": "destinations_effects.typed_keys",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:12:52Z",
+   "sentence": "the settings file holds no key; it ends as completed; the server gets the typed access key ID, secret and session token; with the stored keys an upload works; the link gives back the same file",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@717e6d215ae2bd357270a803893e38b5dcb4f004",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "shows": "Typed keys count only after Use for this session: before that an upload is refused, after it the server gets exactly the typed access key ID, secret and session token, and the upload has a link. Only keys for one session are tried, not the keychain.",
+   "proof": [
+    {
+     "name": "destinations.credential-fields",
+     "shown_by": "with the keys only typed, an upload is refused",
+     "sha256": "4f7fea1f04c7d969859a8145bb38e0b25896efaa9e21f81082eefaa3eef02bc7"
+    },
+    {
+     "name": "destinations.credential-fields",
+     "shown_by": "the server gets the typed access key ID, secret and session token",
+     "sha256": "4f7fea1f04c7d969859a8145bb38e0b25896efaa9e21f81082eefaa3eef02bc7"
+    },
+    {
+     "name": "destinations.store-credentials",
+     "shown_by": "with the stored keys an upload works",
+     "sha256": "4f7fea1f04c7d969859a8145bb38e0b25896efaa9e21f81082eefaa3eef02bc7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.credential-fields",
+    "destinations.store-credentials"
+   ],
+   "recipe": "destinations_effects.typed_keys",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:15:50Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: with the keys only typed, an upload is refused; the server gets the typed access key ID, secret and session token; with the stored keys an upload works",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@717e6d215ae2bd357270a803893e38b5dcb4f004",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.credential-fields",
+     "shown_by": "with the keys only typed, an upload is refused",
+     "sha256": "143dba48e8b49595a5acd0418d8c6fb9eff331e94cdc6da02c445e3d224cbe6a"
+    },
+    {
+     "name": "destinations.credential-fields",
+     "shown_by": "the server gets the typed access key ID, secret and session token",
+     "sha256": "143dba48e8b49595a5acd0418d8c6fb9eff331e94cdc6da02c445e3d224cbe6a"
+    },
+    {
+     "name": "destinations.store-credentials",
+     "shown_by": "with the stored keys an upload works",
+     "sha256": "143dba48e8b49595a5acd0418d8c6fb9eff331e94cdc6da02c445e3d224cbe6a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "diagnostics.upload",
+    "diagnostics.save"
+   ],
+   "recipe": "settings_effects.package_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:51:56Z",
+   "sentence": "with Also upload off nothing is sent to the server; the window closes; the upload is on; the package is uploaded; its link is on the clipboard; the link gives back the ZIP that was saved",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@060b87d59987a58bbf2637ceee1ba9a7478aeb56",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Create diagnostics package: with Also upload off, nothing is sent to the server. With it on, put.gd puts a link on the clipboard, and the link gives back exactly the ZIP that was saved.",
+   "proof": [
+    {
+     "name": "diagnostics.upload",
+     "shown_by": "with Also upload off nothing is sent to the server",
+     "sha256": "4889d8d1bcb401cf9aa935df36c0bde781de6066ae21240efa68c712412ec645"
+    },
+    {
+     "name": "diagnostics.upload",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "4889d8d1bcb401cf9aa935df36c0bde781de6066ae21240efa68c712412ec645"
+    },
+    {
+     "name": "diagnostics.save",
+     "shown_by": "the link gives back the ZIP that was saved",
+     "sha256": "4889d8d1bcb401cf9aa935df36c0bde781de6066ae21240efa68c712412ec645"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "diagnostics.upload",
+    "diagnostics.save"
+   ],
+   "recipe": "settings_effects.package_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:53:45Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: with Also upload off nothing is sent to the server; its link is on the clipboard; the link gives back the ZIP that was saved",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@060b87d59987a58bbf2637ceee1ba9a7478aeb56",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "diagnostics.upload",
+     "shown_by": "with Also upload off nothing is sent to the server",
+     "sha256": "9b142deaca23e97fb892c3f2ead0fb77fd61706e2e68f1a73b4a1ca792680499"
+    },
+    {
+     "name": "diagnostics.upload",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "9b142deaca23e97fb892c3f2ead0fb77fd61706e2e68f1a73b4a1ca792680499"
+    },
+    {
+     "name": "diagnostics.save",
+     "shown_by": "the link gives back the ZIP that was saved",
+     "sha256": "9b142deaca23e97fb892c3f2ead0fb77fd61706e2e68f1a73b4a1ca792680499"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:08:22Z",
+   "sentence": "the server has exactly what was on screen; the panel to close; owned operation settles; nothing is sent to the server after Cancel or Esc; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Upload anyway sends exactly the picture that was on the screen. After Cancel or Esc nothing is sent to the server.",
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "0379e457a79b99d1be2b8da2241afcb6fcab02c9a7fe5799cd3dc7f153d636cc"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "18fc520f364b36e8116a17a88a3b9328da2956eff9e7b4fe46af20de7492cfab"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:09:55Z",
+   "sentence": "Expected: the server has exactly what was on screen: it is another picture; and: nothing is sent to the server after Cancel or Esc: button; Esc",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "ab070c1af811450a2d775ce14ff481ac974d7940a336b381fc221485233c12bb"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "654735073ddeb3afeccfd0a42b7f3d5d7796eec2ea4100797bee040dfa4b4af1"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.make-default",
+    "confirm.make-default-untested"
+   ],
+   "recipe": "destinations_effects.make_default",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:18:07Z",
+   "sentence": "it ends; it ends as completed; the server got the file once; after Cancel an upload goes to the old default; the new default is saved; after Make default an upload goes to the new default",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@cc8da7690f713b5a22012efee16fc1b2e00f7920",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "After Cancel an uploaded file still goes to the old default, after Make default to the new one. Captures and the clipboard are not tried.",
+   "proof": [
+    {
+     "name": "confirm.make-default-untested",
+     "shown_by": "after Cancel an upload goes to the old default",
+     "sha256": "c5be8351d9a562033e8231eb5c39ff3ae18dd823c67fc9db72b7989e0ca7b54c"
+    },
+    {
+     "name": "destinations.make-default",
+     "shown_by": "after Make default an upload goes to the new default",
+     "sha256": "c5be8351d9a562033e8231eb5c39ff3ae18dd823c67fc9db72b7989e0ca7b54c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.make-default",
+    "confirm.make-default-untested"
+   ],
+   "recipe": "destinations_effects.make_default",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:19:19Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: after Cancel an upload goes to the old default; after Make default an upload goes to the new default",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@cc8da7690f713b5a22012efee16fc1b2e00f7920",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.make-default-untested",
+     "shown_by": "after Cancel an upload goes to the old default",
+     "sha256": "3e45168b110ed6aeb1bfa0294657c11ac05b75a749cde387efdf50baf402135c"
+    },
+    {
+     "name": "destinations.make-default",
+     "shown_by": "after Make default an upload goes to the new default",
+     "sha256": "3e45168b110ed6aeb1bfa0294657c11ac05b75a749cde387efdf50baf402135c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "diagnostics.upload",
+    "diagnostics.save"
+   ],
+   "recipe": "settings_effects.package_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:30:09Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: with Also upload off nothing is sent to the server; its link is on the clipboard; the link gives back the ZIP that was saved",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@060b87d59987a58bbf2637ceee1ba9a7478aeb56",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "diagnostics.upload",
+     "shown_by": "with Also upload off nothing is sent to the server",
+     "sha256": "b18d15477753153335aa0dbeec01b6f5cd1b99d3b565e61666068de8d594adc4"
+    },
+    {
+     "name": "diagnostics.upload",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "b18d15477753153335aa0dbeec01b6f5cd1b99d3b565e61666068de8d594adc4"
+    },
+    {
+     "name": "diagnostics.save",
+     "shown_by": "the link gives back the ZIP that was saved",
+     "sha256": "b18d15477753153335aa0dbeec01b6f5cd1b99d3b565e61666068de8d594adc4"
+    }
+   ]
+  },
+  {
+   "key": "settings.theme-updates",
+   "interactions": [
+    "settings.theme",
+    "settings.update-status"
+   ],
+   "recipe": "settings_updates.theme_and_updates",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:24:58Z",
+   "sentence": "with nothing newer the page says that put.gd is up to date, and that stays; the page says that the newest version is available; the page says that the newest version is available, and that stays",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The Settings window turns light and dark, and follows the desktop both ways. Seven texts on its General page can be read in both; only the test's picture was spoiled for that, not put.gd. Check now says up to date, or names the version a test server offers. The other update settings are not tried.",
+   "proof": [
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn light",
+     "sha256": "0e316e6ace73896a966cc8b102252ca479f9423b170c9d5656a03f008e4e6b60"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn light",
+     "sha256": "0e316e6ace73896a966cc8b102252ca479f9423b170c9d5656a03f008e4e6b60"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "a9f559650d5b73f6dd9f11d50e2abc43ff9b7acc243ce8acdd9fcc8be0816359"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "a9f559650d5b73f6dd9f11d50e2abc43ff9b7acc243ce8acdd9fcc8be0816359"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn dark",
+     "sha256": "f99c7304fb241ad8bc01e012bf0fa714a63c1422f435b63f32e5baf303d8f546"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn dark",
+     "sha256": "f99c7304fb241ad8bc01e012bf0fa714a63c1422f435b63f32e5baf303d8f546"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "a9f559650d5b73f6dd9f11d50e2abc43ff9b7acc243ce8acdd9fcc8be0816359"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "a9f559650d5b73f6dd9f11d50e2abc43ff9b7acc243ce8acdd9fcc8be0816359"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns dark, and so does the window",
+     "sha256": "8da59b395295ee980bd9980202be114880b05af4a96ff94f555cd4946d58cc51"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns dark, and so does the window",
+     "sha256": "8da59b395295ee980bd9980202be114880b05af4a96ff94f555cd4946d58cc51"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns light, and so does the window",
+     "sha256": "ee97c30c9b5ed20ba7b66b60bab1be13f52edced268cebd217c9296d08f09494"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns light, and so does the window",
+     "sha256": "ee97c30c9b5ed20ba7b66b60bab1be13f52edced268cebd217c9296d08f09494"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "a9f559650d5b73f6dd9f11d50e2abc43ff9b7acc243ce8acdd9fcc8be0816359"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "a9f559650d5b73f6dd9f11d50e2abc43ff9b7acc243ce8acdd9fcc8be0816359"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "a9f559650d5b73f6dd9f11d50e2abc43ff9b7acc243ce8acdd9fcc8be0816359"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "a9f559650d5b73f6dd9f11d50e2abc43ff9b7acc243ce8acdd9fcc8be0816359"
+    }
+   ]
+  },
+  {
+   "key": "settings.theme-updates",
+   "interactions": [
+    "settings.theme",
+    "settings.update-status"
+   ],
+   "recipe": "settings_updates.theme_and_updates",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:32:28Z",
+   "sentence": "Expected: 19 broken in turn, each one missed: the window is drawn light; every text in the light window can be read; every text in the light window can be read; every text in the light window can be read; the window is drawn dark; every…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn light"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn light"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "bec25b1a96a7e0eba44828c5ffd33d18d3ee0b55cec733b1035df3d16c8d4f5c"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "bec25b1a96a7e0eba44828c5ffd33d18d3ee0b55cec733b1035df3d16c8d4f5c"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn dark"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn dark"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "bec25b1a96a7e0eba44828c5ffd33d18d3ee0b55cec733b1035df3d16c8d4f5c"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "bec25b1a96a7e0eba44828c5ffd33d18d3ee0b55cec733b1035df3d16c8d4f5c"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns dark, and so does the window"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns dark, and so does the window"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns light, and so does the window"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns light, and so does the window"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "bec25b1a96a7e0eba44828c5ffd33d18d3ee0b55cec733b1035df3d16c8d4f5c"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "bec25b1a96a7e0eba44828c5ffd33d18d3ee0b55cec733b1035df3d16c8d4f5c"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "bec25b1a96a7e0eba44828c5ffd33d18d3ee0b55cec733b1035df3d16c8d4f5c"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "bec25b1a96a7e0eba44828c5ffd33d18d3ee0b55cec733b1035df3d16c8d4f5c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.sensitive-check"
+   ],
+   "recipe": "albums.one_private_item",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:19:57Z",
+   "sentence": "the panel to close; the page is uploaded; the link opens on the server; the tesseract engine chosen; every page with a private item is asked about and covered; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@1781539df2059d3c1f83fdc22bcab92fd112b543",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "A file with an e-mail address is asked about before the upload, and the address is covered after Redact and upload. Phone numbers, IP addresses, card numbers and keys were tried and broken too, 40 pages in all, but the kept picture shows only the first. No capture is taken here.",
+   "proof": [
+    {
+     "name": "capture.sensitive-check",
+     "shown_by": "every page with a private item is asked about and covered",
+     "sha256": "577f25872f1b0ec9a719235fa9f5d107c2bb79af9b4a5e6b8e04fcbf621a787d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.sensitive-check"
+   ],
+   "recipe": "albums.one_private_item",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:25:40Z",
+   "sentence": "Expected: every page with a private item is asked about and covered: paddle, email 11 px light 1920x1080: not asked, still readable; paddle, email 11 px light 2200x1400: not asked, still readable; paddle, email 11 px dark 1920x1080: not…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@1781539df2059d3c1f83fdc22bcab92fd112b543",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.sensitive-check",
+     "shown_by": "every page with a private item is asked about and covered",
+     "sha256": "83724927ebd83f5eda0d21dc71d31e39ab3b19ab6854b0ae909c8a72204e9331"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.upload-limit",
+    "review.upload-instead",
+    "review.destination-switch"
+   ],
+   "recipe": "review.upload_instead",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:33:24Z",
+   "sentence": "back at the first destination, Upload is off again; the upload ends; the upload completes; the mp4 h264 file: every frame is right; the server holds the bytes History kept",
+   "code": "tools/lab/surface_driver/recipes/review.py@459cf7c9bce6db7b8355ef567b0a3d6327af77cc",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "A clip of a type its destination doesn't take: the window says so, another destination can be chosen, and Upload to … instead starts an upload that ends. That Upload was off before was right too, but no failure broke that. What the server got isn't claimed, and the size limit isn't shown.",
+   "proof": [
+    {
+     "name": "review.upload-limit",
+     "shown_by": "the window says the destination does not take the clip",
+     "sha256": "51b348d7d2d5ada5054b2d63ca6f19c137bc5ff1b3e07cab09f00dbe0fd29623"
+    },
+    {
+     "name": "review.destination-switch",
+     "shown_by": "Upload is on for the chosen server",
+     "sha256": "51b348d7d2d5ada5054b2d63ca6f19c137bc5ff1b3e07cab09f00dbe0fd29623"
+    },
+    {
+     "name": "review.upload-instead",
+     "shown_by": "the upload ends",
+     "sha256": "51b348d7d2d5ada5054b2d63ca6f19c137bc5ff1b3e07cab09f00dbe0fd29623"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.upload-limit",
+    "review.upload-instead",
+    "review.destination-switch"
+   ],
+   "recipe": "review.upload_instead",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:35:09Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: the window says the destination does not take the clip; Upload is on for the chosen server; the upload ends",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@459cf7c9bce6db7b8355ef567b0a3d6327af77cc",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.upload-limit",
+     "shown_by": "the window says the destination does not take the clip",
+     "sha256": "a9498b63425f062caa270f93a49faf46022a6cc506e0e03941677362e4d963e2"
+    },
+    {
+     "name": "review.destination-switch",
+     "shown_by": "Upload is on for the chosen server",
+     "sha256": "a9498b63425f062caa270f93a49faf46022a6cc506e0e03941677362e4d963e2"
+    },
+    {
+     "name": "review.upload-instead",
+     "shown_by": "the upload ends",
+     "sha256": "a9498b63425f062caa270f93a49faf46022a6cc506e0e03941677362e4d963e2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.title",
+    "page.caption",
+    "page.reorder"
+   ],
+   "recipe": "albums.arranged",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:25:31Z",
+   "sentence": "the album link on the clipboard; the link opens on the server; the album on the server has the title, captions and order given: ; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The title, the captions, each way to move a row and Remove are kept in the unfinished album. The count under a long caption and the shared album were right too, but no failure broke them.",
+   "proof": [
+    {
+     "name": "page.title",
+     "shown_by": "the unfinished album has the title that was typed",
+     "sha256": "a4ef6c4f87a50c223b5c4d9a04b7e4187f1ff1dc9d2d87b1392442e9c802d28f"
+    },
+    {
+     "name": "page.caption",
+     "shown_by": "the unfinished album has the captions that were typed",
+     "sha256": "a4ef6c4f87a50c223b5c4d9a04b7e4187f1ff1dc9d2d87b1392442e9c802d28f"
+    },
+    {
+     "name": "page.reorder",
+     "shown_by": "the rows of the unfinished album stand where each move put them",
+     "sha256": "a4ef6c4f87a50c223b5c4d9a04b7e4187f1ff1dc9d2d87b1392442e9c802d28f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.title",
+    "page.caption",
+    "page.reorder"
+   ],
+   "recipe": "albums.arranged",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:26:55Z",
+   "sentence": "Expected: the unfinished album has the title that was typed: the title; and: the unfinished album has the captions that were typed: a caption of two lines; a caption of 900 characters; and: the rows of the unfinished album stand where…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.title",
+     "shown_by": "the unfinished album has the title that was typed",
+     "sha256": "3cc8ee8e3d5840bd95ba07c610bd525c493f289f1a7bf86920cc9ed68d0bcfc1"
+    },
+    {
+     "name": "page.caption",
+     "shown_by": "the unfinished album has the captions that were typed",
+     "sha256": "3cc8ee8e3d5840bd95ba07c610bd525c493f289f1a7bf86920cc9ed68d0bcfc1"
+    },
+    {
+     "name": "page.reorder",
+     "shown_by": "the rows of the unfinished album stand where each move put them",
+     "sha256": "3cc8ee8e3d5840bd95ba07c610bd525c493f289f1a7bf86920cc9ed68d0bcfc1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.page-row",
+    "history.page-inspector"
+   ],
+   "recipe": "albums.in_the_history",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:48:33Z",
+   "sentence": "the details show the captions as shared, and Edit as new album and Delete do what they say; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "A shared album has a row with its title or number of items, an album sign and, if encrypted, a lock, also under Other files. Its details show every caption. Edit as new album and Delete were tried and broken too, but the kept pictures don't show them.",
+   "proof": [
+    {
+     "name": "history.page-row",
+     "shown_by": "History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock",
+     "sha256": "886d7c7cbfea56bb96e1eedbb0337f9367ad9dd35a421b5d157ea2ec543728cf"
+    },
+    {
+     "name": "history.page-inspector",
+     "shown_by": "the details show the captions as shared, and Edit as new album and Delete do what they say",
+     "sha256": "66a6114da3d0a095d1c07fced1e8854fe08f504620abab176b0e2179c18ef766"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.page-row",
+    "history.page-inspector"
+   ],
+   "recipe": "albums.in_the_history",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:50:41Z",
+   "sentence": "Expected: History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock: Other files lists the three albums and nothing else; a lock stands before the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.page-row",
+     "shown_by": "History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock",
+     "sha256": "dfda9ce1259571011715f9be8c9c33562c494d0ba3c96f715b40e1770bd29850"
+    },
+    {
+     "name": "history.page-inspector",
+     "shown_by": "the details show the captions as shared, and Edit as new album and Delete do what they say",
+     "sha256": "9c6fde0bb04deb757a1ccc669059a69b699224bded1fd3204f50f0323f75b142"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:08:11Z",
+   "sentence": "Expected: the server has exactly what was on screen: it is another picture; and: nothing is sent to the server after Cancel or Esc: button; Esc",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "dce104d28cb649c868ec5814c5d518845c19b06ff9f11621dad7406d6887360a"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "654735073ddeb3afeccfd0a42b7f3d5d7796eec2ea4100797bee040dfa4b4af1"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.advice",
+    "confirm.review-error-advice"
+   ],
+   "recipe": "review.advice",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:00:27Z",
+   "sentence": "the folder is moved away; the copy can be shown in its folder; that fails, and the window says so; Details opens the window Recording error; there is nothing to try again; the picture is new",
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Details opens a window for a failed export and for a missing folder. Close closes both, and Esc the one for the export; Try again exports the clip. Esc in the other window and other errors were not tried.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.advice",
+     "shown_by": "Details opens the window Export failed",
+     "sha256": "ce07d3b2ee9e1a5de25210f3c037f9ed385447e275020a930f02538b9ae34e71"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Esc closes it",
+     "sha256": "e4748822c93b83556abf2f56b0bda7c0b4b1d31330ec1ca8fb084d1e129f126e"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Close closes it",
+     "sha256": "e4748822c93b83556abf2f56b0bda7c0b4b1d31330ec1ca8fb084d1e129f126e"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Try again exports the clip to where that failed",
+     "sha256": "ff070606f4af921e8c752bb737ef222bc92540c2a2e10769b1672ef70fdc4d31"
+    },
+    {
+     "name": "review.advice",
+     "shown_by": "Details opens the window Recording error",
+     "sha256": "f0d92ae2e9ec46cbd1ef59b2abc5d304d3c6737742afbcdd93f3190ad89ad02b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.advice",
+    "confirm.review-error-advice"
+   ],
+   "recipe": "review.advice",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:02:27Z",
+   "sentence": "Expected: 9 left out or broken in turn, each one missed: Details opens the window Export failed; Esc closes it; Details opens the window Export failed; Close closes it; Details opens the window Export failed; export finishes at…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.advice",
+     "shown_by": "Details opens the window Export failed",
+     "sha256": "fb6d4de06edfd6aa817bd27969c6bb0eea3c80350fd697ee7ffb558ea0c4e5b4"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Esc closes it"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Close closes it"
+    },
+    {
+     "name": "confirm.review-error-advice",
+     "shown_by": "Try again exports the clip to where that failed"
+    },
+    {
+     "name": "review.advice",
+     "shown_by": "Details opens the window Recording error"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.advice",
+    "confirm.review-error-advice"
+   ],
+   "recipe": "review.advice",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:04:13Z",
+   "sentence": "Expected: the picture is new: the clip runs from 569 to 1461, but the screen went from 8939 to 9792",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "key": "settings.theme-updates",
+   "interactions": [
+    "settings.theme",
+    "settings.update-status"
+   ],
+   "recipe": "settings_updates.theme_and_updates",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:29:44Z",
+   "sentence": "with nothing newer the page says that put.gd is up to date, and that stays; the page says that the newest version is available; the page says that the newest version is available, and that stays",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "add270439b2fafe87e9e57d063e7e96fc58ef110bcd16f3adbf6753743645f96",
+    "commit": "bec7235fef0dd9215e2ea8f503deb0d3b8afdbbb",
+    "changed": false
+   },
+   "shows": "The Settings window turns light and dark, and follows the desktop both ways. Seven texts on its General page can be read in both; only the test's picture was spoiled for that, not put.gd. Check now says up to date, or names the version a test server offers. The other update settings are not tried.",
+   "proof": [
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn light",
+     "sha256": "bfdd2246ad4e3bdf82630c6244de06819092d8abfa444eac84a6f1f6852fb317"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn light",
+     "sha256": "bfdd2246ad4e3bdf82630c6244de06819092d8abfa444eac84a6f1f6852fb317"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "d5898b7ea46eb469dc2d6c35632e8f059cc5cb9099a693dfa342199148eff641"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "d5898b7ea46eb469dc2d6c35632e8f059cc5cb9099a693dfa342199148eff641"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn dark",
+     "sha256": "400061d30b628bf86c552360ab525668b8478d7bb8c76d4a75ad741cd50f9b3d"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn dark",
+     "sha256": "400061d30b628bf86c552360ab525668b8478d7bb8c76d4a75ad741cd50f9b3d"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "d5898b7ea46eb469dc2d6c35632e8f059cc5cb9099a693dfa342199148eff641"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "d5898b7ea46eb469dc2d6c35632e8f059cc5cb9099a693dfa342199148eff641"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns dark, and so does the window",
+     "sha256": "1eea6af01de40427401a2db65adf87e68b1d7c18385ea990353af36c349c8f0b"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns dark, and so does the window",
+     "sha256": "1eea6af01de40427401a2db65adf87e68b1d7c18385ea990353af36c349c8f0b"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns light, and so does the window",
+     "sha256": "e22dd39cfd21406d417911c213a5b4dcc7f156d2bbe20da4917168095f2ccd22"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns light, and so does the window",
+     "sha256": "e22dd39cfd21406d417911c213a5b4dcc7f156d2bbe20da4917168095f2ccd22"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "d5898b7ea46eb469dc2d6c35632e8f059cc5cb9099a693dfa342199148eff641"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "d5898b7ea46eb469dc2d6c35632e8f059cc5cb9099a693dfa342199148eff641"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "d5898b7ea46eb469dc2d6c35632e8f059cc5cb9099a693dfa342199148eff641"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "d5898b7ea46eb469dc2d6c35632e8f059cc5cb9099a693dfa342199148eff641"
+    }
+   ]
+  },
+  {
+   "key": "settings.theme-updates",
+   "interactions": [
+    "settings.theme",
+    "settings.update-status"
+   ],
+   "recipe": "settings_updates.theme_and_updates",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:34:00Z",
+   "sentence": "Expected: 19 broken in turn, each one missed: the window is drawn light; every text in the light window can be read; every text in the light window can be read; every text in the light window can be read; the window is drawn dark, and…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "add270439b2fafe87e9e57d063e7e96fc58ef110bcd16f3adbf6753743645f96",
+    "commit": "bec7235fef0dd9215e2ea8f503deb0d3b8afdbbb",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn light"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn light"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "73f66b89f1ce9ee0d5518fc91932f7079fd2b5f9f4e29bcf577b86249ea13ac7"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "73f66b89f1ce9ee0d5518fc91932f7079fd2b5f9f4e29bcf577b86249ea13ac7"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn dark"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn dark"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "73f66b89f1ce9ee0d5518fc91932f7079fd2b5f9f4e29bcf577b86249ea13ac7"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "73f66b89f1ce9ee0d5518fc91932f7079fd2b5f9f4e29bcf577b86249ea13ac7"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns dark, and so does the window"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns dark, and so does the window"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns light, and so does the window"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns light, and so does the window"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "73f66b89f1ce9ee0d5518fc91932f7079fd2b5f9f4e29bcf577b86249ea13ac7"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "73f66b89f1ce9ee0d5518fc91932f7079fd2b5f9f4e29bcf577b86249ea13ac7"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "73f66b89f1ce9ee0d5518fc91932f7079fd2b5f9f4e29bcf577b86249ea13ac7"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "73f66b89f1ce9ee0d5518fc91932f7079fd2b5f9f4e29bcf577b86249ea13ac7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.to-sensitive-prompt",
+    "sensitive.redact"
+   ],
+   "recipe": "albums.redact_and_upload",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:10:28Z",
+   "sentence": "the picture on the server hides the address and nothing else; the server gets that picture and no other; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The panel comes up before the upload, and a click on Redact and upload sends one picture with the e-mail address covered. Return did the same, and nothing was sent while the panel waited, but no failure broke those. The line above had no Q: a Q there can lose the end of its tail, issue 3101.",
+   "proof": [
+    {
+     "name": "region.to-sensitive-prompt",
+     "shown_by": "the panel comes up, and nothing is sent before it is answered",
+     "sha256": "9a5b73f9e7fec2acb3407fa69b42ad935d17029db286a2afccf8d61c4096c986"
+    },
+    {
+     "name": "sensitive.redact",
+     "shown_by": "the picture on the server hides the address and nothing else",
+     "sha256": "ba13adb723c8087e19e7815bb36c53b8ac83eb9c808a8b61924aab449cb8c4a2"
+    },
+    {
+     "name": "sensitive.redact",
+     "shown_by": "the server gets that picture and no other",
+     "sha256": "cb63f228237fdfa313dfe7e83af5b6b9cd2c0be8f5dd0213822d22fe439b26a7"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the server hides the address and nothing else"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.to-sensitive-prompt",
+    "sensitive.redact"
+   ],
+   "recipe": "albums.redact_and_upload",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:12:54Z",
+   "sentence": "Expected: the panel comes up, and nothing is sent before it is answered: Return: timeout: the sensitive text panel before uploading; and: the picture on the server hides the address and nothing else: button: the address is not fully…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.to-sensitive-prompt",
+     "shown_by": "the panel comes up, and nothing is sent before it is answered"
+    },
+    {
+     "name": "sensitive.redact",
+     "shown_by": "the picture on the server hides the address and nothing else",
+     "sha256": "f244a1a1d5b48c185f87f4cbf360bb352d3ac71d8999287d765805ce464c4482"
+    },
+    {
+     "name": "sensitive.redact",
+     "shown_by": "the server gets that picture and no other",
+     "sha256": "ddca862db3b3c37f1ee7230bdf0b16a024cf597c6be0ba6fbaab759a5f0da430"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the server hides the address and nothing else"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:40:41Z",
+   "sentence": "the edited picture is on disk; the saved picture has the cropped size; the saved picture is the cropped part; the four Crop fields show the dragged area; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The Crop button marks an area, Apply crop and Return each cut the picture to it, and the saved picture is that area. That C chooses the tool too, and that the drag alone cuts nothing yet, was right as well, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "396841350e19883fd00bdbffaab042e5ede727b2f91323583026002137ed9d42"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "ecd376f1da90073cdeae64c25005da5706cc9fe7e1a61d32c192036ce0bc8eed"
+    },
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "2abf6d8bcc85284c948fdf1fcda17d80f401a8162d27ba9aaf86704f98e72a1e"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "ecd376f1da90073cdeae64c25005da5706cc9fe7e1a61d32c192036ce0bc8eed"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "ca8737d12aab71745bae4a95b2087783d326f13f556c7213700d8a97d5a7ea7d"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "7826087b8d296abae6b5c7104eb2ce9527568ef116fc0a9910d30d54e50afc51"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:41:42Z",
+   "sentence": "Expected: 5 left out or broken in turn, each one missed: crop draft does not change output; the crop is the drafted area; the crop is the drafted area; the saved picture is the cropped part; the saved picture has the cropped size",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "a6829c8980df282b58be77f87ad3d4457ce783f28f2ba150de94b501d1168ca5"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "396841350e19883fd00bdbffaab042e5ede727b2f91323583026002137ed9d42"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "2abf6d8bcc85284c948fdf1fcda17d80f401a8162d27ba9aaf86704f98e72a1e"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "7ea98c5e99f423c64c2981d47bdc388d012096caf9953991705d6df453896105"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "b90e163a06224d574c74d286dd6482b2834b6659fb40c68875aa5961dc4a1c44"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.key-next-mark"
+   ],
+   "recipe": "editor.next_mark",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:23:07Z",
+   "sentence": "the edited picture keeps its size; the saved picture shows the highlight; the saved picture shows the rectangle; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@ada61162f9b6bfdd5985e3bbfc46d8176f196cf8",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Delete removes the mark that the keys [ and ] have selected. Which mark each press selects, also round the ends of three marks, is put.gd's own answer, and no failure was made for a single press.",
+   "proof": [
+    {
+     "name": "editor.key-next-mark",
+     "shown_by": "Delete removes the mark the key selected",
+     "sha256": "2d826251a72820b45ed5136cc9d98317366c105ed56aaea4a3c480fc80a6a283"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.key-next-mark"
+   ],
+   "recipe": "editor.next_mark",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:24:10Z",
+   "sentence": "Expected: Delete removes the mark the key selected",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@ada61162f9b6bfdd5985e3bbfc46d8176f196cf8",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.key-next-mark",
+     "shown_by": "Delete removes the mark the key selected"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-edit-clipboard"
+   ],
+   "recipe": "tray.edit_clipboard",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:28:27Z",
+   "sentence": "one operation admitted for one real input; new edit operation; clipboard image editor; the picture is on disk; the editor has the picture that was on the clipboard",
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "Edit clipboard image gives the editor the copied picture, compared pixel by pixel. One PNG picture of four colours is tried, the same in every run, so an older one isn't ruled out. That the editor's window is on the screen is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "tray.menu-edit-clipboard",
+     "shown_by": "the editor has the picture that was on the clipboard",
+     "sha256": "5a1664826b29f971697b17317e0ad3cf0980c3cb5e815ef5e23856e77aefefc4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-edit-clipboard"
+   ],
+   "recipe": "tray.edit_clipboard",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:29:08Z",
+   "sentence": "Expected: the editor has the picture that was on the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-edit-clipboard",
+     "shown_by": "the editor has the picture that was on the clipboard",
+     "sha256": "b23507a98f2d64f0a7f10c8864a9b7dabee9d773d4255d2d8792ec6278c1a052"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:30:40Z",
+   "sentence": "Esc closes the window and the album is there again afterwards; the empty album says what to do, and both of its ways lead there; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An album with a title or a caption stays after Cancel and Esc and goes after Discard; one with neither goes at once. Esc closes the window and keeps the album. In the empty album, Add images… and Open History work. What stays and what goes is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "page.discard",
+     "shown_by": "the album goes or stays as the question was answered, and goes at once without a title or captions",
+     "sha256": "8b94dbd2b071cbad6baf81264869ad3244212528ee3863a00aead21bca47c231"
+    },
+    {
+     "name": "page.key-esc",
+     "shown_by": "Esc closes the window and the album is there again afterwards",
+     "sha256": "3755591c8f5c4ebd021bf995ba6ff39a3fa6b20dcd46ebfad924851a8a154e9b"
+    },
+    {
+     "name": "page.empty",
+     "shown_by": "the empty album says what to do, and both of its ways lead there",
+     "sha256": "4ed2abc2f5b6ca7ce5b141202a4a4ab6173885088bce39405c4b96742034e103"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:31:50Z",
+   "sentence": "Expected: the album goes or stays as the question was answered, and goes at once without a title or captions: Discard without a title or captions; Cancel, with a title; Esc on the question, with a title; Discard, with a title; Cancel,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.discard",
+     "shown_by": "the album goes or stays as the question was answered, and goes at once without a title or captions",
+     "sha256": "66a50e203b844297c11525ae6f1dcd7b7d4943cae64429a5afd12ade6bc201e2"
+    },
+    {
+     "name": "page.key-esc",
+     "shown_by": "Esc closes the window and the album is there again afterwards",
+     "sha256": "39c970d27c4d6a6bc5e13caf208f6429645bcf4387e34aef3820a693e6ec9b47"
+    },
+    {
+     "name": "page.empty",
+     "shown_by": "the empty album says what to do, and both of its ways lead there",
+     "sha256": "a3616f02f8d163791d3e5f884addbc0d1e933276c9f1b3db59b6b560d55ca29a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.edit",
+    "sensitive.false-alarm",
+    "editor.false-alarm"
+   ],
+   "recipe": "albums.edit_and_false_alarm",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:34:02Z",
+   "sentence": "the upload to finish with a link; the link opens on the server; the picture uploaded from the editor hides the address and nothing else; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Not sensitive saves a report, from the panel and from the editor, and the panel stays open. From the editor the picture goes out with the address covered. That nothing is sent while the panel or the editor is open was right too, but no failure broke that alone.",
+   "proof": [
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "put.gd has a report from the panel, with what was found",
+     "sha256": "df687df80860fb4f258eafd2f55ca1e3de8cab9e4ea7bbf98e5191a8c02b1386"
+    },
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "the panel stays open after Not sensitive, and nothing is sent",
+     "sha256": "d9279b51255ac9a43f169e9e43f141bf5b714afe334071acb8896008765688e0"
+    },
+    {
+     "name": "editor.false-alarm",
+     "shown_by": "put.gd has a report from the editor, with what was found",
+     "sha256": "0082ffa2204644d1832844e6826fda890cf184737f41a1bf2167e8c95e8e2858"
+    },
+    {
+     "name": "sensitive.edit",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else",
+     "sha256": "0adebfdc0e0087d96832ba10806a1c8efb24c02813571506814740a71d7034cc"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.edit",
+    "sensitive.false-alarm",
+    "editor.false-alarm"
+   ],
+   "recipe": "albums.edit_and_false_alarm",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:34:59Z",
+   "sentence": "Expected: a report from the prompt; and: the panel stays open after Not sensitive, and nothing is sent: it went on; and: timeout: a report from the editor; and: the picture uploaded from the editor hides the address and nothing else:…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "put.gd has a report from the panel, with what was found",
+     "sha256": "0902235146628227d9bbbd8a01a48dba38d0b90f122e75faf63c0e0c1f976653"
+    },
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "the panel stays open after Not sensitive, and nothing is sent",
+     "sha256": "63f834bb8f4e0f487433a545f1ffad35c2ad3f36352af6dd5d6795a9190d42a5"
+    },
+    {
+     "name": "editor.false-alarm",
+     "shown_by": "put.gd has a report from the editor, with what was found",
+     "sha256": "cef77f3b13322339dfede47a132f1510c0e99ba7050d37e5e7ea6055abd9f7a1"
+    },
+    {
+     "name": "sensitive.edit",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else",
+     "sha256": "46f28647a7e99ea5e5939a36c37752efa88d4f7fef4a4b8efbf712bfd3a7ce66"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-enter"
+   ],
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:37:03Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@160c2b3b1cb758dc26f869ba0dd252447cb9e255",
+   "source": {
+    "files": "79737ecde21dbfb85708d9135b11e443fe76fed6fb87f80ae68e5eed42cd774e",
+    "commit": "4eef9f6cce8f1fec2ec28ae5f6515578b7d42837",
+    "changed": false
+   },
+   "shows": "With two monitors, Enter without a selection saves the whole monitor that the pointer is on, tried on each of the two. With a selection it saves exactly that; tried on monitor 1, with a selection made by an arrow key. The spot under the mouse pointer is not compared.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 1, where the pointer is is what the screen showed",
+     "sha256": "c20e4c0cca7c13e108a199779d9e47b4e4c6970d4fdc18007e39bba1279dc937"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 2, where the pointer is is what the screen showed",
+     "sha256": "788051feb3086bb124f7b28393be2c7cf811cfa552ab110886b153878b020441"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the selection taken with Enter is what the screen showed",
+     "sha256": "48af77f1da2e19ac8e94f5b66a95fad28f35658f3b98770bae823014573e4d05"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-enter"
+   ],
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:38:46Z",
+   "sentence": "Expected: 14 behaviours broken in turn, each one caught: every pixel of the whole of monitor 1, where the pointer is is what the screen showed; it differs inside (0, 0, 1280, 800); the picture is new: it shows marker 1972, but the page…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@160c2b3b1cb758dc26f869ba0dd252447cb9e255",
+   "source": {
+    "files": "79737ecde21dbfb85708d9135b11e443fe76fed6fb87f80ae68e5eed42cd774e",
+    "commit": "4eef9f6cce8f1fec2ec28ae5f6515578b7d42837",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 1, where the pointer is is what the screen showed",
+     "sha256": "f4c6c1fd3897f13944b6eb2dafb809f5729a55dfde83385f86f9a7e14c7b4de5"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 2, where the pointer is is what the screen showed"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the selection taken with Enter is what the screen showed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-enter"
+   ],
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:39:15Z",
+   "sentence": "Expected: the picture is new: it shows marker 3582, but the page showed 2295 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@160c2b3b1cb758dc26f869ba0dd252447cb9e255",
+   "source": {
+    "files": "79737ecde21dbfb85708d9135b11e443fe76fed6fb87f80ae68e5eed42cd774e",
+    "commit": "4eef9f6cce8f1fec2ec28ae5f6515578b7d42837",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  }
+ ]
+}
