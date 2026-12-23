@@ -1,0 +1,2091 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.25",
+ "checks": [
+  {
+   "interactions": [
+    "review.speed"
+   ],
+   "recipe": "review.speeds",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:04:59Z",
+   "sentence": "the clip runs at 4 times its speed; the menu sets 1×; the clip runs at 1 times its speed; L plays; 2 times L sets 2 times the speed; Space pauses and keeps the speed; 3 times L sets 4 times the speed",
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The menu sets 0.5×, 1×, 2× and 4×; L plays, and further presses go to 2× and 4×. At 0.5×, 2× and 4× the clip runs that fast, measured by the clock to within 15 percent. That it does at 1× was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "review.speed",
+     "shown_by": "2 times L sets 2 times the speed",
+     "sha256": "a3b207b4cb8c8c20f0a7a751e1e1da78b19cee1a6441b74f5a84b0037fd204e7"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "3 times L sets 4 times the speed",
+     "sha256": "a3b207b4cb8c8c20f0a7a751e1e1da78b19cee1a6441b74f5a84b0037fd204e7"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "L plays",
+     "sha256": "a3b207b4cb8c8c20f0a7a751e1e1da78b19cee1a6441b74f5a84b0037fd204e7"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 0.5 times its speed",
+     "sha256": "a3b207b4cb8c8c20f0a7a751e1e1da78b19cee1a6441b74f5a84b0037fd204e7"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 2 times its speed",
+     "sha256": "a3b207b4cb8c8c20f0a7a751e1e1da78b19cee1a6441b74f5a84b0037fd204e7"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 4 times its speed",
+     "sha256": "a3b207b4cb8c8c20f0a7a751e1e1da78b19cee1a6441b74f5a84b0037fd204e7"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the menu sets 0.5×",
+     "sha256": "a3b207b4cb8c8c20f0a7a751e1e1da78b19cee1a6441b74f5a84b0037fd204e7"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the menu sets 1×",
+     "sha256": "a3b207b4cb8c8c20f0a7a751e1e1da78b19cee1a6441b74f5a84b0037fd204e7"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the menu sets 2×",
+     "sha256": "a3b207b4cb8c8c20f0a7a751e1e1da78b19cee1a6441b74f5a84b0037fd204e7"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the menu sets 4×",
+     "sha256": "a3b207b4cb8c8c20f0a7a751e1e1da78b19cee1a6441b74f5a84b0037fd204e7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.speed"
+   ],
+   "recipe": "review.speeds",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:07:45Z",
+   "sentence": "Expected: 12 left out or broken in turn, each one missed: the menu sets 0.5×; the clip runs at 0.5 times its speed; the menu sets 2×; the clip runs at 2 times its speed; the menu sets 4×; the clip runs at 4 times its speed; the menu…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.speed",
+     "shown_by": "2 times L sets 2 times the speed",
+     "sha256": "d43a7bdbfbf38061c293c348c7cea1498ac669f96627e67cf18b7705182ebb43"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "3 times L sets 4 times the speed",
+     "sha256": "d43a7bdbfbf38061c293c348c7cea1498ac669f96627e67cf18b7705182ebb43"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "L plays",
+     "sha256": "d43a7bdbfbf38061c293c348c7cea1498ac669f96627e67cf18b7705182ebb43"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 0.5 times its speed",
+     "sha256": "d43a7bdbfbf38061c293c348c7cea1498ac669f96627e67cf18b7705182ebb43"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 2 times its speed",
+     "sha256": "d43a7bdbfbf38061c293c348c7cea1498ac669f96627e67cf18b7705182ebb43"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 4 times its speed",
+     "sha256": "d43a7bdbfbf38061c293c348c7cea1498ac669f96627e67cf18b7705182ebb43"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the menu sets 0.5×",
+     "sha256": "d43a7bdbfbf38061c293c348c7cea1498ac669f96627e67cf18b7705182ebb43"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the menu sets 1×",
+     "sha256": "d43a7bdbfbf38061c293c348c7cea1498ac669f96627e67cf18b7705182ebb43"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the menu sets 2×",
+     "sha256": "d43a7bdbfbf38061c293c348c7cea1498ac669f96627e67cf18b7705182ebb43"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the menu sets 4×",
+     "sha256": "d43a7bdbfbf38061c293c348c7cea1498ac669f96627e67cf18b7705182ebb43"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.window-close"
+   ],
+   "recipe": "review.window_close",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:25:06Z",
+   "sentence": "Maximize fills the screen; Maximize brings the old size back; the window is on the screen; Minimize takes it away; it can be brought back; window close asks before discard; Escape keeps the recording",
+   "code": "tools/lab/surface_driver/recipes/review.py@dea4e0b55ac0af30ab0461b1ea0214081fe61d4d",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.window-close",
+     "shown_by": "Maximize fills the screen",
+     "sha256": "0034358c619b98907297c49de0bd604b88ef2d9676fd7fbd9b256ec08838d1ed"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "Minimize takes it away",
+     "sha256": "0034358c619b98907297c49de0bd604b88ef2d9676fd7fbd9b256ec08838d1ed"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "window close asks before discard",
+     "sha256": "0034358c619b98907297c49de0bd604b88ef2d9676fd7fbd9b256ec08838d1ed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.window-close"
+   ],
+   "recipe": "review.window_close",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:26:26Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: Maximize fills the screen; Maximize brings the old size back; Minimize takes it away; window close asks before discard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@dea4e0b55ac0af30ab0461b1ea0214081fe61d4d",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.window-close",
+     "shown_by": "Maximize fills the screen",
+     "sha256": "d6ccb8ab2ee382c6d74e3b967e412e02c32753243543c7b79628236ddccd8852"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "Minimize takes it away",
+     "sha256": "d6ccb8ab2ee382c6d74e3b967e412e02c32753243543c7b79628236ddccd8852"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "window close asks before discard",
+     "sha256": "d6ccb8ab2ee382c6d74e3b967e412e02c32753243543c7b79628236ddccd8852"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:23:42Z",
+   "sentence": "one mask was placed; the window has its small size; the list is closed; Edits opens the list, and it holds the one cover; Edits closes the list; the window has its wide size",
+   "code": "tools/lab/surface_driver/recipes/review.py@459cf7c9bce6db7b8355ef567b0a3d6327af77cc",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.mask-options",
+     "shown_by": "Edits closes the list",
+     "sha256": "c9f49850c81c16bb4978836ab8650aef0ab3df887ad63527289eadf608dfbd22"
+    },
+    {
+     "name": "review.mask-options",
+     "shown_by": "Edits opens the list, and it holds the one cover",
+     "sha256": "c9f49850c81c16bb4978836ab8650aef0ab3df887ad63527289eadf608dfbd22"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:24:42Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: Edits opens the list, and it holds the one cover; Edits closes the list; Edits opens the list, and it holds the one cover; Edits closes the list",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@459cf7c9bce6db7b8355ef567b0a3d6327af77cc",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.mask-options",
+     "shown_by": "Edits closes the list",
+     "sha256": "1ed2743ed71f0b653bedf6805d4574075bea5c1e9602a45ffab8cef081f2d405"
+    },
+    {
+     "name": "review.mask-options",
+     "shown_by": "Edits opens the list, and it holds the one cover",
+     "sha256": "1ed2743ed71f0b653bedf6805d4574075bea5c1e9602a45ffab8cef081f2d405"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.picture-zoom"
+   ],
+   "recipe": "review.picture_zoom",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:53:04Z",
+   "sentence": "the number in the picture can be read; Fit draws this picture at another size; 100% draws every pixel as one; the same picture, at its own size; Fit fills the window again; with the same picture",
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "100% draws the clip's picture pixel for pixel, and Fit fills the window with it again. The size is put.gd's own answer; the number in the picture was read from the screen at that size.",
+   "proof": [
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "100% draws every pixel as one",
+     "sha256": "ef289519f7f275b025f58fc3408d116a4a981b94c584b182f2848e34de4494b4"
+    },
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "Fit fills the window again",
+     "sha256": "ef289519f7f275b025f58fc3408d116a4a981b94c584b182f2848e34de4494b4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.picture-zoom"
+   ],
+   "recipe": "review.picture_zoom",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:53:47Z",
+   "sentence": "Expected: 2 left out or broken in turn, each one missed: 100% draws every pixel as one; Fit fills the window again",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "100% draws every pixel as one",
+     "sha256": "93e4da33b1f0ab1d8575d025ab45bdfd25422a82bbdaeb8a37087f2246f4fcd6"
+    },
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "Fit fills the window again",
+     "sha256": "93e4da33b1f0ab1d8575d025ab45bdfd25422a82bbdaeb8a37087f2246f4fcd6"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.picture-zoom"
+   ],
+   "recipe": "review.picture_zoom",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:27:04Z",
+   "sentence": "the number in the picture can be read; Fit draws this picture at another size; 100% draws every pixel as one; the same picture, at its own size; Fit fills the window again; with the same picture",
+   "code": "tools/lab/surface_driver/recipes/review.py@0bd7919ca63549a4f86239233aeb4b1df7c55c65",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "100% draws every pixel as one",
+     "sha256": "1369e5f5931e2979374291d5fde6e761fb67a37de43db3fdf2061db80891850a"
+    },
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "Fit fills the window again",
+     "sha256": "1369e5f5931e2979374291d5fde6e761fb67a37de43db3fdf2061db80891850a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.picture-zoom"
+   ],
+   "recipe": "review.picture_zoom",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:28:05Z",
+   "sentence": "Expected: 2 left out or broken in turn, each one missed: 100% draws every pixel as one; Fit fills the window again",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@0bd7919ca63549a4f86239233aeb4b1df7c55c65",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "100% draws every pixel as one",
+     "sha256": "ef1cd31cee5b8c95fcbf2673828dd6bcac9586bc25d8679c3fea260fc81e5a9b"
+    },
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "Fit fills the window again",
+     "sha256": "ef1cd31cee5b8c95fcbf2673828dd6bcac9586bc25d8679c3fea260fc81e5a9b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:14:31Z",
+   "sentence": "Capture scrolling region & edit waits for the region to scroll; the scrolling capture starts after the drag; the scrolling capture opens in the editor",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Capture scrolling region and Capture scrolling region & edit each wait for an area to be selected, and with & edit the capture opens in the editor. What the capture shows is not looked at. That Escape cancels passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll",
+     "sha256": "8743f7caeedd9132509874fa7036f97e9cfe511de96dc0a242de4839c2f7d08d"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll",
+     "sha256": "8743f7caeedd9132509874fa7036f97e9cfe511de96dc0a242de4839c2f7d08d"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor",
+     "sha256": "e8b1de074f24bf396317b546d9ae642a8c3e2d69756ddb05925e6a44b1c11e2e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:16:32Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: Capture scrolling region waits for the region to scroll; Capture scrolling region & edit waits for the region to scroll; the scrolling capture opens in the editor",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor"
+    }
+   ]
+  },
+  {
+   "key": "text.keeps-newer-copy",
+   "interactions": [],
+   "recipe": "text.keeps_newer_copy",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:08:54Z",
+   "sentence": "Expected: what a person copied while the text was being read is still on the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/text.py@f5b568b52ba62a94aff880d71d0979ce6016ca1f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.keeps-newer-copy",
+     "shown_by": "what a person copied while the text was being read is still on the clipboard",
+     "sha256": "98b858e77ed72290afdc4016004a83c49072b28eced532449f65a16555d71e0e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.window-close"
+   ],
+   "recipe": "review.window_close",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:09:55Z",
+   "sentence": "Maximize brings the old size back; window close asks before discard; Escape keeps the recording; the question goes; the window is on the screen; Minimize takes it away; it can be brought back",
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Maximize makes the window larger and brings the old size back, Minimize takes it away, and Close asks before the recording is discarded. That Escape keeps the recording was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "review.window-close",
+     "shown_by": "Maximize brings the old size back",
+     "sha256": "73c6ec6c12cab7e43970edb5c5ac363d33da050618d15090c02987c5b8ee68e4"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "Maximize fills the screen",
+     "sha256": "73c6ec6c12cab7e43970edb5c5ac363d33da050618d15090c02987c5b8ee68e4"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "Minimize takes it away",
+     "sha256": "73c6ec6c12cab7e43970edb5c5ac363d33da050618d15090c02987c5b8ee68e4"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "window close asks before discard",
+     "sha256": "73c6ec6c12cab7e43970edb5c5ac363d33da050618d15090c02987c5b8ee68e4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.window-close"
+   ],
+   "recipe": "review.window_close",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:11:40Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: Maximize fills the screen; Maximize brings the old size back; window close asks before discard; Minimize takes it away",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.window-close",
+     "shown_by": "Maximize brings the old size back",
+     "sha256": "6bbe43235775f3446a467236223e5b99f2938059b75b7fba1bc258f7f104ddcd"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "Maximize fills the screen",
+     "sha256": "6bbe43235775f3446a467236223e5b99f2938059b75b7fba1bc258f7f104ddcd"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "Minimize takes it away",
+     "sha256": "6bbe43235775f3446a467236223e5b99f2938059b75b7fba1bc258f7f104ddcd"
+    },
+    {
+     "name": "review.window-close",
+     "shown_by": "window close asks before discard",
+     "sha256": "6bbe43235775f3446a467236223e5b99f2938059b75b7fba1bc258f7f104ddcd"
+    }
+   ]
+  },
+  {
+   "key": "text.redact-final",
+   "interactions": [],
+   "recipe": "text.redact_final",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:15:02Z",
+   "sentence": "the word is read while nothing covers it (redone); the rest of the page is copied (redone); the result from before the mark is refused (redone); the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/text.py@f5b568b52ba62a94aff880d71d0979ce6016ca1f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "A word under a Redact mark is in nothing the editor reports to an agent, and not in the copied text. Selecting it with the mouse is not tried.",
+   "proof": [
+    {
+     "name": "text.redact-final",
+     "shown_by": "the covered word is nowhere in what the editor reports and copies",
+     "sha256": "aaff213d50898faaa45ab65903a1bcf815f8849a2acf5a94f5e120037340f0aa"
+    }
+   ]
+  },
+  {
+   "key": "text.redact-final",
+   "interactions": [],
+   "recipe": "text.redact_final",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:15:43Z",
+   "sentence": "Expected: the covered word is nowhere in what the editor reports and copies: the editor reports it (added); it is copied (added)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/text.py@f5b568b52ba62a94aff880d71d0979ce6016ca1f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.redact-final",
+     "shown_by": "the covered word is nowhere in what the editor reports and copies",
+     "sha256": "cb74c594d03120277751faaf9e20eca0a55653b1e4cdaf40e051855f90c79a51"
+    }
+   ]
+  },
+  {
+   "key": "scroll.by-hand",
+   "interactions": [
+    "scrollbar.user-scrolls"
+   ],
+   "recipe": "scroll.by_hand",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:49:44Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Wheel, touchpad, arrow keys and scrollbar, one after the other in one capture. Other keys are not pressed.",
+   "proof": [
+    {
+     "name": "scroll.by-hand",
+     "shown_by": "the saved picture is right",
+     "sha256": "7810a768fe6559d3e4a9cad7b332c72b902cedfaac5cb73576de92d9f8bb0b04"
+    },
+    {
+     "name": "scrollbar.user-scrolls",
+     "shown_by": "put.gd turned no wheel itself",
+     "sha256": "8d3191be24ff5494c06c5277693d00b7ecf942d73781e156dce87b427ba56798"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the saved picture was written during this capture"
+    }
+   ]
+  },
+  {
+   "key": "scroll.by-hand",
+   "interactions": [
+    "scrollbar.user-scrolls"
+   ],
+   "recipe": "scroll.by_hand",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:51:21Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the saved picture is right: it is 3520 px tall instead of 4000; 12 rows (first 30) missing; put.gd turned no wheel itself",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "scroll.by-hand",
+     "shown_by": "the saved picture is right",
+     "sha256": "a4fd7ad415c5b7a2440b03e7e8500dccd07977b1bfc3faae39dabc8e763ee12f"
+    },
+    {
+     "name": "scrollbar.user-scrolls",
+     "shown_by": "put.gd turned no wheel itself",
+     "sha256": "9b77cb8cefb11ba147fcfc4bbced6489dbbe80791cdc3ec36c60f625cf6be093"
+    }
+   ]
+  },
+  {
+   "key": "scroll.from-halfway",
+   "interactions": [],
+   "recipe": "scroll.from_the_top",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:59:35Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Started halfway down, put.gd goes to the top first and the saved picture has every row of the page once and in order. That it reached the end is put.gd's own answer. The rows are compared by their patterns and colours; of the words in them only that some are there.",
+   "proof": [
+    {
+     "name": "scroll.from-halfway",
+     "shown_by": "endReason is end_of_content",
+     "sha256": "7f1e8b3269d5a3459b2293ca04c904384402282dde6ac375424ef6c92c36cdd6"
+    },
+    {
+     "name": "scroll.from-halfway",
+     "shown_by": "state is done",
+     "sha256": "7f1e8b3269d5a3459b2293ca04c904384402282dde6ac375424ef6c92c36cdd6"
+    },
+    {
+     "name": "scroll.from-halfway",
+     "shown_by": "the saved picture is right",
+     "sha256": "7810a768fe6559d3e4a9cad7b332c72b902cedfaac5cb73576de92d9f8bb0b04"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the saved picture was written during this capture"
+    }
+   ]
+  },
+  {
+   "key": "scroll.from-halfway",
+   "interactions": [],
+   "recipe": "scroll.from_the_top",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:01:27Z",
+   "sentence": "Expected: 4 broken in turn, each one missed: the saved picture is right: it is 2360 px tall instead of 4000; it does not start with row 0; rows 0-40 missing; the saved picture is right: it is 3880 px tall instead of 4000; rows 80-82…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "scroll.from-halfway",
+     "shown_by": "endReason is end_of_content",
+     "sha256": "9bebaedd48bd9925097b439964347c4513383be05fa40258b38133466a60314f"
+    },
+    {
+     "name": "scroll.from-halfway",
+     "shown_by": "state is done",
+     "sha256": "9bebaedd48bd9925097b439964347c4513383be05fa40258b38133466a60314f"
+    },
+    {
+     "name": "scroll.from-halfway",
+     "shown_by": "the saved picture is right"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.speed"
+   ],
+   "recipe": "review.speeds",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:06:01Z",
+   "sentence": "the clip runs at 4 times its speed; the menu sets 1×; the clip runs at 1 times its speed; L plays; 2 times L sets 2 times the speed; Space pauses and keeps the speed; 3 times L sets 4 times the speed",
+   "code": "tools/lab/surface_driver/recipes/review.py@782c978dc51e9aea8793fcd55a295182d1a1048a",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "shows": "0.5×, 2× and 4× from the menu, and 4× by pressing L three times, measured by how fast the position in the clip moves. Whether the picture keeps up isn't looked at here.",
+   "proof": [
+    {
+     "name": "review.speed",
+     "shown_by": "3 times L sets 4 times the speed",
+     "sha256": "843eec2f496b92ae6a378be065815467d2d2fd08aadebae85d71fc93973406a6"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 0.5 times its speed",
+     "sha256": "843eec2f496b92ae6a378be065815467d2d2fd08aadebae85d71fc93973406a6"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 2 times its speed",
+     "sha256": "843eec2f496b92ae6a378be065815467d2d2fd08aadebae85d71fc93973406a6"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 4 times its speed",
+     "sha256": "843eec2f496b92ae6a378be065815467d2d2fd08aadebae85d71fc93973406a6"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the menu sets 4×",
+     "sha256": "843eec2f496b92ae6a378be065815467d2d2fd08aadebae85d71fc93973406a6"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.speed"
+   ],
+   "recipe": "review.speeds",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:08:03Z",
+   "sentence": "Expected: 12 left out or broken in turn, each one missed: the menu sets 0.5×; the clip runs at 0.5 times its speed; the menu sets 2×; the clip runs at 2 times its speed; the menu sets 4×; the clip runs at 4 times its speed; the menu…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@782c978dc51e9aea8793fcd55a295182d1a1048a",
+   "source": {
+    "files": "f985b7957d9bff9afff3b96ae4919f3931ce8f5faf723be4db58bdc5f279fdb7",
+    "commit": "e88d44777560f58f466de463e52197b77b6e75cc",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.speed",
+     "shown_by": "3 times L sets 4 times the speed",
+     "sha256": "1469b7ce6d402f1e8d2851e60829177fc827ee042777c5dc7e675f02899c27f6"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 0.5 times its speed",
+     "sha256": "1469b7ce6d402f1e8d2851e60829177fc827ee042777c5dc7e675f02899c27f6"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 2 times its speed",
+     "sha256": "1469b7ce6d402f1e8d2851e60829177fc827ee042777c5dc7e675f02899c27f6"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the clip runs at 4 times its speed",
+     "sha256": "1469b7ce6d402f1e8d2851e60829177fc827ee042777c5dc7e675f02899c27f6"
+    },
+    {
+     "name": "review.speed",
+     "shown_by": "the menu sets 4×",
+     "sha256": "1469b7ce6d402f1e8d2851e60829177fc827ee042777c5dc7e675f02899c27f6"
+    }
+   ]
+  },
+  {
+   "key": "text.redact-final",
+   "interactions": [],
+   "recipe": "text.redact_final",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:51:57Z",
+   "sentence": "the word is read while nothing covers it (redone); the rest of the page is copied (redone); the result from before the mark is refused (redone); the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/text.py@9e7c8ea2c3504d119698876531200eb30c04087f",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "A word under a Redact mark is in nothing the editor reports to an agent, and not in the copied text. Selecting it with the mouse is not tried.",
+   "proof": [
+    {
+     "name": "text.redact-final",
+     "shown_by": "the covered word is nowhere in what the editor reports and copies",
+     "sha256": "aaff213d50898faaa45ab65903a1bcf815f8849a2acf5a94f5e120037340f0aa"
+    }
+   ]
+  },
+  {
+   "key": "text.redact-final",
+   "interactions": [],
+   "recipe": "text.redact_final",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:52:35Z",
+   "sentence": "Expected: the covered word is nowhere in what the editor reports and copies: the editor reports it (added); it is copied (added)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/text.py@9e7c8ea2c3504d119698876531200eb30c04087f",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.redact-final",
+     "shown_by": "the covered word is nowhere in what the editor reports and copies",
+     "sha256": "0026985a3666cc912cad633177c041fcd3852952c6666e765d80b7b7d1dae09d"
+    }
+   ]
+  },
+  {
+   "key": "text.keeps-newer-copy",
+   "interactions": [],
+   "recipe": "text.keeps_newer_copy",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:46:31Z",
+   "sentence": "private resident releases socket before relaunch; private fixture resident ready; another application still pastes the text after put.gd has quit; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/text.py@f5b568b52ba62a94aff880d71d0979ce6016ca1f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "What was copied while put.gd read the text in one large picture is still on the clipboard afterwards.",
+   "proof": [
+    {
+     "name": "text.keeps-newer-copy",
+     "shown_by": "what a person copied while the text was being read is still on the clipboard",
+     "sha256": "7a29d50132ab9a58f6b0be8bc168a509b5474ffe8db01e5c9ffe554c4b171581"
+    }
+   ]
+  },
+  {
+   "key": "text.keeps-newer-copy",
+   "interactions": [],
+   "recipe": "text.keeps_newer_copy",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:47:00Z",
+   "sentence": "Expected: what a person copied while the text was being read is still on the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/text.py@f5b568b52ba62a94aff880d71d0979ce6016ca1f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.keeps-newer-copy",
+     "shown_by": "what a person copied while the text was being read is still on the clipboard",
+     "sha256": "b33e99597b28caf364f99dadb277adcdc8465624a1ce4e35ce5e24acea7d5b17"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_fallback",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:41:17Z",
+   "sentence": "resident received the exact typed path; chosen image created an edit operation; editor helper is ready; the editor is open; the picture is on disk; the editor has the chosen picture",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@98abedbbec74416856727226c7c18d941b5858d3",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "The editor opens with the picture chosen in put.gd's own dialog; tried with a JPEG. A PNG passed too, without a failure of its own.",
+   "proof": [
+    {
+     "name": "dialog.edit-image",
+     "shown_by": "the editor has the chosen picture",
+     "sha256": "100802c790b5074028c816b538aea30adcba2b22ed701e6ec722d9b3041fbf07"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_fallback",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:41:52Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: the editor has the chosen picture",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@98abedbbec74416856727226c7c18d941b5858d3",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "dialog.edit-image",
+     "shown_by": "the editor has the chosen picture",
+     "sha256": "93341a6c83f877c665c5460f91557a87b72665f24980a917f48ddad57bc8de62"
+    }
+   ]
+  },
+  {
+   "key": "two.capture-monitor",
+   "interactions": [],
+   "recipe": "monitors.capture_monitor",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:21:30Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@6586e34cccf0b61e93b0aead9a632eb4edc682cb",
+   "source": {
+    "files": "4a8fe6dd4a02fe1c758fa6bbdd810574fd07d8cbb2f0dc2e8394073db5854bce",
+    "commit": "57b79f31cabf3b74348501790991b770edc673ce",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "two.capture-monitor",
+     "shown_by": "every pixel of the picture of monitor 1 is what the screen showed",
+     "sha256": "172ec2d34a026de53bc1899d77b018676e37c2f507e4b40d2854129c4613d60f"
+    },
+    {
+     "name": "two.capture-monitor",
+     "shown_by": "every pixel of the picture of monitor 2 is what the screen showed",
+     "sha256": "5b0907d5d5cd9f5a9c4d185f960be49d2ea76af6cfbe118d507e88b237365c82"
+    }
+   ]
+  },
+  {
+   "key": "two.capture-monitor",
+   "interactions": [],
+   "recipe": "monitors.capture_monitor",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:25:40Z",
+   "sentence": "Expected: 11 behaviours broken in turn, each one caught: every pixel of the picture of monitor 1 is what the screen showed; it differs inside (0, 0, 1280, 800); the picture is new: it shows marker 627, but the page showed 1533 when it…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@6586e34cccf0b61e93b0aead9a632eb4edc682cb",
+   "source": {
+    "files": "4a8fe6dd4a02fe1c758fa6bbdd810574fd07d8cbb2f0dc2e8394073db5854bce",
+    "commit": "57b79f31cabf3b74348501790991b770edc673ce",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "two.capture-monitor",
+     "shown_by": "every pixel of the picture of monitor 1 is what the screen showed",
+     "sha256": "5069ee9ba1a90444c13e5860316c1978e69a15f667f2062835aa552fe571091d"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "two.capture-monitor",
+     "shown_by": "every pixel of the picture of monitor 2 is what the screen showed",
+     "sha256": "15c99a699b674ef86395b2346584199c82d5a4ed27493a47cf777bbe627f70f5"
+    }
+   ]
+  },
+  {
+   "key": "two.capture-monitor",
+   "interactions": [],
+   "recipe": "monitors.capture_monitor",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:26:00Z",
+   "sentence": "Expected: the picture is new: it shows marker 1039, but the page showed 693 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@6586e34cccf0b61e93b0aead9a632eb4edc682cb",
+   "source": {
+    "files": "4a8fe6dd4a02fe1c758fa6bbdd810574fd07d8cbb2f0dc2e8394073db5854bce",
+    "commit": "57b79f31cabf3b74348501790991b770edc673ce",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "key": "two.delay-desktop",
+   "interactions": [],
+   "recipe": "monitors.delay_desktop",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:01:12Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "two.delay-desktop",
+     "shown_by": "the countdown is on the monitor with the pointer and not on the other one",
+     "sha256": "85bef96d79b85e122fa2090920116532c1bce9222d17f1b4d6dcad777ffab9d2"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "two.delay-desktop",
+     "shown_by": "every pixel of the delayed picture of both monitors is what the screen showed",
+     "sha256": "aa63d9e2024bc4b54f4ea708f0e37608b325a71a528d4f037f2ad0f75e422c9d"
+    },
+    {
+     "name": "two.delay-desktop",
+     "shown_by": "the countdown is on the monitor with the pointer and not on the other one",
+     "sha256": "d3b8f2b8d148cc535734b33cff46dd727bd7070900179c0125654354218c3ff6"
+    },
+    {
+     "name": "two.delay-desktop",
+     "shown_by": "every pixel of the delayed picture of both monitors is what the screen showed",
+     "sha256": "c3f297a678752e14e38197707596625775af61bb52510777b123b7ad29c895c5"
+    }
+   ]
+  },
+  {
+   "key": "two.delay-desktop",
+   "interactions": [],
+   "recipe": "monitors.delay_desktop",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:02:40Z",
+   "sentence": "Expected: 10 behaviours broken in turn, each one caught: a countdown on monitor 1; every pixel of the delayed picture of both monitors is what the screen showed; it differs inside (520, 24, 1912, 64); the picture is new: it shows marker…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "two.delay-desktop",
+     "shown_by": "the countdown is on the monitor with the pointer and not on the other one"
+    },
+    {
+     "name": "two.delay-desktop",
+     "shown_by": "every pixel of the delayed picture of both monitors is what the screen showed",
+     "sha256": "18f954648b5cccfa005cf7995db1533777f36d7eafbaeac7000e1b40c8677081"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "key": "two.delay-desktop",
+   "interactions": [],
+   "recipe": "monitors.delay_desktop",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:03:53Z",
+   "sentence": "Expected: the picture is new: it shows marker 629, but the page showed 195 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "key": "two.delay-region",
+   "interactions": [],
+   "recipe": "monitors.delay_region",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:04:42Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "two.delay-region",
+     "shown_by": "a countdown shows, after a live selection",
+     "sha256": "ee5b25f9f2fef43e94424cc59b09cfe4402789856bdef6f25012a84a644bb9c2"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "two.delay-region",
+     "shown_by": "the countdown counts down, after a live selection",
+     "sha256": "0f8eb5edbaf8176735e3ab5d07551cb8297ad47c0b6fa5cebb6d2a1b96b26452"
+    },
+    {
+     "name": "two.delay-region",
+     "shown_by": "a countdown shows, before Screenshot first",
+     "sha256": "a37d8d4036fc8b88346ef49ac8a36ba0ee42d0bad7fd1cb45a28ad2683276728"
+    },
+    {
+     "name": "two.delay-region",
+     "shown_by": "the countdown counts down, before Screenshot first",
+     "sha256": "68db77d97990cca080dacfb0bf20053d37b3f3bfcf40ae0bc26520babbbaa55d"
+    }
+   ]
+  },
+  {
+   "key": "two.delay-region",
+   "interactions": [],
+   "recipe": "monitors.delay_region",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:06:39Z",
+   "sentence": "Expected: 13 behaviours broken in turn, each one caught: a countdown on monitor 2; the countdown counts down; it showed 5 and then 5; the picture is new: it shows marker 3962, but the page showed 403 when it was due; a countdown on…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "two.delay-region",
+     "shown_by": "a countdown shows, after a live selection"
+    },
+    {
+     "name": "two.delay-region",
+     "shown_by": "the countdown counts down, after a live selection",
+     "sha256": "f9fddb978d23c02e077549c809fd635a5660c2270afd9db52eb7eaa6b8d19c74"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "two.delay-region",
+     "shown_by": "a countdown shows, before Screenshot first",
+     "sha256": "3fc7cfd633d45ccdaa7c0d19027909b10cd1ccbd98721a236b71c86eac9a530c"
+    },
+    {
+     "name": "two.delay-region",
+     "shown_by": "the countdown counts down, before Screenshot first",
+     "sha256": "019caecd3290a87f050d4aaa35ed6e9c03513e91bba99c91cf4a170dec1d0493"
+    }
+   ]
+  },
+  {
+   "key": "two.delay-region",
+   "interactions": [],
+   "recipe": "monitors.delay_region",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:07:14Z",
+   "sentence": "Expected: the picture is new: it shows marker 777, but the page showed 28 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-enter"
+   ],
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:52:17Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 1, where the pointer is is what the screen showed",
+     "sha256": "240cbb73671a5afe8d7ea1b86ab36a355a41b8b85079e5445b37beecfd779693"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 2, where the pointer is is what the screen showed",
+     "sha256": "1c89c0c151a85f4b3f6cec58646596fb7612f1cfb1e189a013c90cfb4482d2f2"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the selection taken with Enter is what the screen showed",
+     "sha256": "7f495f8788393d157f409e00656c6d83464c5823ee50b7036281252db1787ce9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-enter"
+   ],
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:53:50Z",
+   "sentence": "Expected: 14 behaviours broken in turn, each one caught: every pixel of the whole of monitor 1, where the pointer is is what the screen showed; it differs inside (0, 0, 1280, 800); the picture is new: it shows marker 1893, but the page…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 1, where the pointer is is what the screen showed",
+     "sha256": "68ef0d518a9b87bce092eabfc10c8f81d475a00544207a87561c4d7f3ada90ea"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 2, where the pointer is is what the screen showed",
+     "sha256": "af7d8593c9611894fd2bbd688163a417251bf6600468c1d7973605b3ebfb7315"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the selection taken with Enter is what the screen showed",
+     "sha256": "1b42b18a371f9277419586b2bd025e14d80a1c5db897dca09c95fc903e6fa3ac"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-enter"
+   ],
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:54:06Z",
+   "sentence": "Expected: the picture is new: it shows marker 2753, but the page showed 2233 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "monitors.live_selector",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:18:06Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 1 shows the desktop as it is now, undimmed, before the drag",
+     "sha256": "71b8e606651568e0c7b166157b31e979928fb8145c382aac9361d18c2a7ad24a"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 2 shows the desktop as it is now, undimmed, before the drag",
+     "sha256": "71b8e606651568e0c7b166157b31e979928fb8145c382aac9361d18c2a7ad24a"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 1 shows the desktop as it is now, undimmed, half way through the drag",
+     "sha256": "d3e201755674500eab08d26133e02233630ad9f5d478cad7a551f65962c5cc13"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 2 shows the desktop as it is now, undimmed, half way through the drag",
+     "sha256": "d3e201755674500eab08d26133e02233630ad9f5d478cad7a551f65962c5cc13"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "monitors.live_selector",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:21:07Z",
+   "sentence": "Expected: the picture is new: it shows marker 2161, but the page showed 3166 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.live-mode"
+   ],
+   "recipe": "monitors.live_selector",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:20:30Z",
+   "sentence": "Expected: 15 behaviours broken in turn, each one caught: a drag in the selector does not reach the window below; monitor 1 shows the desktop as it is now, undimmed, before the drag; 83% of it differs; monitor 2 shows the desktop as it…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 1 shows the desktop as it is now, undimmed, before the drag",
+     "sha256": "c3e9a785c3a3451d4fa37bfd2ab53e4f8c8561399e924bfc6b687b2207bbd7ad"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 2 shows the desktop as it is now, undimmed, before the drag",
+     "sha256": "2a47ac91133cb7e6c084776410cedd7b50cafe7b5b2465c49b7309e6642168ac"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 1 shows the desktop as it is now, undimmed, half way through the drag",
+     "sha256": "0c04b6ebf7b9543c387ad7fa176364f8d4a5d385eee33dcf65390229db8e2b29"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 2 shows the desktop as it is now, undimmed, half way through the drag",
+     "sha256": "594c496561f6f4258b3ca9c50211e630016ecca4ed7fba6a231fc1e21b2e5566"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 1 shows the desktop as it is now, undimmed, half way through the drag",
+     "sha256": "3335576692b50b653c5534d841f4299499b5ac77514db11e6eaae8f19f42a356"
+    },
+    {
+     "name": "region.live-mode",
+     "shown_by": "monitor 2 shows the desktop as it is now, undimmed, half way through the drag",
+     "sha256": "6481b6fbc784db10ece17931ece3f36d09c539f7ecae12d70f71cdce67e0ae14"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "key": "two.repeat-region",
+   "interactions": [],
+   "recipe": "monitors.repeat_region",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:08:06Z",
+   "sentence": "the region repeated once the monitors were back is 413x307; saved 413x307; every pixel of the region repeated once the monitors were back is what the screen showed",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "two.repeat-region",
+     "shown_by": "every pixel of the repeated region is what the screen showed",
+     "sha256": "3835be4a6585d56d440a85047e26e061aa7d964d03a099b2cc5808741b991aa6"
+    }
+   ]
+  },
+  {
+   "key": "two.repeat-region",
+   "interactions": [],
+   "recipe": "monitors.repeat_region",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:09:24Z",
+   "sentence": "Expected: 9 behaviours broken in turn, each one caught: every pixel of the repeated region is what the screen showed; it differs inside (0, 0, 413, 307); the picture is new: it shows marker 3254, but the page showed 3517 when it was…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "two.repeat-region",
+     "shown_by": "every pixel of the repeated region is what the screen showed",
+     "sha256": "6a00fcaa3a21438b94b1d46dcb17c5f5e2fbbea26a92602b1e38e46d826d9029"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "key": "two.repeat-region",
+   "interactions": [],
+   "recipe": "monitors.repeat_region",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:09:47Z",
+   "sentence": "Expected: the picture is new: it shows marker 2561, but the page showed 3232 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-repeat"
+   ],
+   "recipe": "monitors.tray_repeat",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:51:43Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "tray.menu-repeat",
+     "shown_by": "every pixel of the region repeated from the menu is what the screen showed",
+     "sha256": "78544a80bd3344ab683be7db7b869c5d9f0492ed24943903c0394a38ab2aba74"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-repeat"
+   ],
+   "recipe": "monitors.tray_repeat",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:53:13Z",
+   "sentence": "Expected: 9 behaviours broken in turn, each one caught: every pixel of the region repeated from the menu is what the screen showed; it differs inside (0, 0, 413, 307); the picture is new: it shows marker 1062, but the page showed 4020…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "tray.menu-repeat",
+     "shown_by": "every pixel of the region repeated from the menu is what the screen showed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-repeat"
+   ],
+   "recipe": "monitors.tray_repeat",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:53:45Z",
+   "sentence": "Expected: the picture is new: it shows marker 2907, but the page showed 402 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@f29329b450d8ecd45dfe8944bed56e694c7bdb59",
+   "source": {
+    "files": "db172616b93b613e8e7ff79e6ded987cf71bb7faa48cb90d2e5a547567d775e7",
+    "commit": "e7f8987753c61adbb66bf39b30458e4c8c005b35",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.skim-toggle"
+   ],
+   "recipe": "review.skim_toggle",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:14:58Z",
+   "sentence": "nothing is skimmed away from the timeline; the window shows the picture of that moment; S turns it on; a resting pointer looks at its moment; the button turns it off; the button turns it on",
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "S and the Skim button each turn skimming off and on. With it off, the picture stays at the playhead while the pointer rests on the filmstrip. With it on, the picture under the pointer was shown too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "review.skim-toggle",
+     "shown_by": "S turns it off",
+     "sha256": "fd41a8b61348988fa55e7a2a4a63fd842feb667509d35c913e186c5929093e1b"
+    },
+    {
+     "name": "review.skim-toggle",
+     "shown_by": "S turns it on",
+     "sha256": "2e9f9c0b6f36530192e8b045a103de6752966bd260b6a20a54c17b04d5553b79"
+    },
+    {
+     "name": "review.skim-toggle",
+     "shown_by": "the button turns it off",
+     "sha256": "fd41a8b61348988fa55e7a2a4a63fd842feb667509d35c913e186c5929093e1b"
+    },
+    {
+     "name": "review.skim-toggle",
+     "shown_by": "the button turns it on",
+     "sha256": "2e9f9c0b6f36530192e8b045a103de6752966bd260b6a20a54c17b04d5553b79"
+    },
+    {
+     "name": "review.skim-toggle",
+     "shown_by": "the window shows the picture of that moment",
+     "sha256": "fd41a8b61348988fa55e7a2a4a63fd842feb667509d35c913e186c5929093e1b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.skim-toggle"
+   ],
+   "recipe": "review.skim_toggle",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:16:57Z",
+   "sentence": "Expected: 6 left out or broken in turn, each one missed: S turns it off; the window shows the picture of that moment; S turns it on; the button turns it off; the window shows the picture of that moment; the button turns it on",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.skim-toggle",
+     "shown_by": "S turns it off",
+     "sha256": "0fa6d92d9132f79fceb4d03e58b31be23733ec4740e0516d32a97b69f0205f4b"
+    },
+    {
+     "name": "review.skim-toggle",
+     "shown_by": "S turns it on",
+     "sha256": "82339c5ed49c7264fc9f64edd85ab544e67d2e728744c5d10361d81dd8a22b3f"
+    },
+    {
+     "name": "review.skim-toggle",
+     "shown_by": "the button turns it off",
+     "sha256": "0fa6d92d9132f79fceb4d03e58b31be23733ec4740e0516d32a97b69f0205f4b"
+    },
+    {
+     "name": "review.skim-toggle",
+     "shown_by": "the button turns it on",
+     "sha256": "82339c5ed49c7264fc9f64edd85ab544e67d2e728744c5d10361d81dd8a22b3f"
+    },
+    {
+     "name": "review.skim-toggle",
+     "shown_by": "the window shows the picture of that moment",
+     "sha256": "0fa6d92d9132f79fceb4d03e58b31be23733ec4740e0516d32a97b69f0205f4b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.narrow-labels"
+   ],
+   "recipe": "shell_menus.narrow_labels",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:57:18Z",
+   "sentence": "the desktop resized the window; the narrow window shows shorter command buttons; the main command keeps its words, the last one gives them up; every command is still on one row",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@d7efd7c52a48e8cd2bc5a0a40aa603eb1df19a91",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "In a narrow window the later commands in the header get shorter. That all stay on one row passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "shell.narrow-labels",
+     "shown_by": "the narrow window shows shorter command buttons",
+     "sha256": "8c2f52c26a7266a4139b262dcfece2e1bfb696e9490405bfabf2502cfeb56fba"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.narrow-labels"
+   ],
+   "recipe": "shell_menus.narrow_labels",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:58:00Z",
+   "sentence": "Expected: the narrow window shows shorter command buttons",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@d7efd7c52a48e8cd2bc5a0a40aa603eb1df19a91",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.narrow-labels",
+     "shown_by": "the narrow window shows shorter command buttons"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:14:13Z",
+   "sentence": "Capture scrolling region & edit waits for the region to scroll; the scrolling capture starts after the drag; the scrolling capture opens in the editor",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Capture scrolling region and Capture scrolling region & edit each wait for an area to be selected, and with & edit the capture opens in the editor. What the capture shows is not looked at. That Escape cancels passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll",
+     "sha256": "14314612f8cf7016b795578235287019b95e3b2cf99b59658e77811148f10bc0"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll",
+     "sha256": "fcc192892f82eadda95cf34282a47244fdcfc629658a91d615f105b43a740e9a"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor",
+     "sha256": "87d4d692b740b798ee211848ec4802381ca9fc81c6f9d4dc839e889229c7fd30"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:16:07Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: Capture scrolling region waits for the region to scroll; Capture scrolling region & edit waits for the region to scroll; the scrolling capture opens in the editor",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-settings"
+   ],
+   "recipe": "tray.tray_menu_settings",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:12:30Z",
+   "sentence": "a menu drawn next to the tray icon; the menu is drawn; visible desktop node: Settings; desktop control is enabled: Settings; the menu shows \"Settings\"; selected main page: Settings",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The window, open on History, goes to Settings. Which section of Settings opens is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "tray.menu-settings",
+     "shown_by": "selected main page: Settings",
+     "sha256": "404025f1ed23d9cb026ff5d262ddbb0e230ef55f485d336c9b475ae181f078eb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-settings"
+   ],
+   "recipe": "tray.tray_menu_settings",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:13:10Z",
+   "sentence": "Expected: selected main page: Settings",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-settings",
+     "shown_by": "selected main page: Settings",
+     "sha256": "57e44b3ee29480c0ff3dbc71007731f48209b68892a6a578087002fe0ea25883"
+    }
+   ]
+  }
+ ]
+}
