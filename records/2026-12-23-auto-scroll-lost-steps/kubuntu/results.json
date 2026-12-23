@@ -1,0 +1,60 @@
+{
+ "results": [
+  {
+   "recipe": "scroll.long_page",
+   "interactions": [],
+   "checks": [
+    "scroll.long-page"
+   ],
+   "result": "passed",
+   "reason": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "at": "2026-12-23T09:17:00Z",
+   "seconds": 144,
+   "evidence": "scroll.long_page",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@21f0b6e7d37b4fbf21c06970076548d0658e7a23",
+   "source": {
+    "files": "ba2e08cc4aa3591f1acb1f0df99982ff13a345901a2c4b43b52b77fa83b44883",
+    "commit": "f2ad8d15c6481984bca9ff06492e5e7b04a6b973",
+    "changed": []
+   }
+  },
+  {
+   "recipe": "scroll.done_halfway",
+   "interactions": [
+    "scrollbar.done"
+   ],
+   "checks": [
+    "scroll.done"
+   ],
+   "result": "passed",
+   "reason": "the bar named each of these states; the last one is on its picture only, it says paused once the mouse has moved",
+   "at": "2026-12-23T09:20:55Z",
+   "seconds": 234,
+   "evidence": "scroll.done_halfway",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@21f0b6e7d37b4fbf21c06970076548d0658e7a23",
+   "source": {
+    "files": "ba2e08cc4aa3591f1acb1f0df99982ff13a345901a2c4b43b52b77fa83b44883",
+    "commit": "f2ad8d15c6481984bca9ff06492e5e7b04a6b973",
+    "changed": []
+   }
+  },
+  {
+   "recipe": "scroll.text_views",
+   "interactions": [],
+   "checks": [
+    "scroll.toolkits"
+   ],
+   "result": "passed",
+   "reason": "the page takes a click where the bar was; no work files are left; no scrolling capture is still open; every row is there once and in order: GTK wide, GTK narrow, Qt wide, Qt narrow",
+   "at": "2026-12-23T09:26:11Z",
+   "seconds": 315,
+   "evidence": "scroll.text_views",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@21f0b6e7d37b4fbf21c06970076548d0658e7a23",
+   "source": {
+    "files": "ba2e08cc4aa3591f1acb1f0df99982ff13a345901a2c4b43b52b77fa83b44883",
+    "commit": "f2ad8d15c6481984bca9ff06492e5e7b04a6b973",
+    "changed": []
+   }
+  }
+ ]
+}
