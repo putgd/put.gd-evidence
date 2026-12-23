@@ -1,0 +1,1414 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.22",
+ "checks": [
+  {
+   "interactions": [
+    "shell.command-upload-clipboard"
+   ],
+   "recipe": "history.command_clipboard",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:02:43Z",
+   "sentence": "new clipboard operation; owned operation settles; local command completed; every artifact saved locally without publication; saved clipboard bytes match the synthetic source",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Upload clipboard in put.gd's window saves the text that was copied. No destination was set here, so it stayed on this computer. Pictures and files on the clipboard were not tried.",
+   "proof": [
+    {
+     "name": "shell.command-upload-clipboard",
+     "shown_by": "saved clipboard bytes match the synthetic source",
+     "sha256": "6842fcee412ecf9232d07555c41f1727194a1bf9f7b16eebffac3b0e28048059"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-upload-clipboard"
+   ],
+   "recipe": "history.command_clipboard",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:03:17Z",
+   "sentence": "Expected: saved clipboard bytes match the synthetic source",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-upload-clipboard",
+     "shown_by": "saved clipboard bytes match the synthetic source",
+     "sha256": "3290363f07d74fad4de773bba19a1047b2da0750bc510a5551cc57348e60194e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-record"
+   ],
+   "recipe": "history.command_record",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:01:01Z",
+   "sentence": "new record operation; recsel owned selector geometry; the command opens the selector; command reached its real selector; owned operation settles; real Escape cancels the new selector",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Record in History's window opens the selector for the area to record. That Esc cancels it was right too, but no failure broke that. Nothing was recorded here.",
+   "proof": [
+    {
+     "name": "shell.command-record",
+     "shown_by": "the command opens the selector",
+     "sha256": "58bb33fddb16e09a3189bbc048caa1edfbb49bb3aa0b164f5db998553e221063"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-record"
+   ],
+   "recipe": "history.command_record",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:02:08Z",
+   "sentence": "Expected: the command opens the selector",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-record",
+     "shown_by": "the command opens the selector",
+     "sha256": "ce0f712f6d5fbcc2e91317949f65cf7739754ccfc167c10c3c6f8be909dc3191"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.row-primary"
+   ],
+   "recipe": "history_view.row_primary",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:45:50Z",
+   "sentence": "one enabled History child acquires live bounds; fixture row is selected with real input; the details are closed; the list takes the whole width; one list; the file is uploaded after Retry upload",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@1c4511f9dfc01da595e1f1f96626e22d0011ad81",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Retry upload on the row of a failed upload uploads the file, once the destination takes it. Tried with the details closed and one item in the list.",
+   "proof": [
+    {
+     "name": "history.row-primary",
+     "shown_by": "the file is uploaded after Retry upload",
+     "sha256": "bdd4afa6ebb2d88ca4df506de2908ff6913af0f118c8c8f6ef95ef41c4e8d0f9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.row-primary"
+   ],
+   "recipe": "history_view.row_primary",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:47:19Z",
+   "sentence": "Expected: the file is uploaded after Retry upload",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_view.py@1c4511f9dfc01da595e1f1f96626e22d0011ad81",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.row-primary",
+     "shown_by": "the file is uploaded after Retry upload"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.version"
+   ],
+   "recipe": "history.cli_version",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:02:44Z",
+   "sentence": "History helper ready; live history window settles; supported launcher flag; launcher prints version; launcher version JSON succeeds; version JSON matches exact resident build",
+   "code": "tools/lab/surface_driver/recipes/history.py@4be0a62c6101b1443814ce96e8347173b02287ce",
+   "source": {
+    "files": "e56ecbec3440694c0fe2c339726729ae24d4f4415a4ec42f7683e668befe618c",
+    "commit": "fa5ebd6827e99058a3af581156f01b3c5b8c0ca9",
+    "changed": false
+   },
+   "shows": "putgd --version-json prints the same version and build as the put.gd that is running. That putgd --version prints a version was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "cli.version",
+     "shown_by": "version JSON matches exact resident build",
+     "sha256": "c8d038eeb560607e6eaaa1976d5b72fa141538c6932ab39ef5cac8ed44e52394"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.version"
+   ],
+   "recipe": "history.cli_version",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:02:54Z",
+   "sentence": "Expected: version JSON matches exact resident build",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@4be0a62c6101b1443814ce96e8347173b02287ce",
+   "source": {
+    "files": "e56ecbec3440694c0fe2c339726729ae24d4f4415a4ec42f7683e668befe618c",
+    "commit": "fa5ebd6827e99058a3af581156f01b3c5b8c0ca9",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.version",
+     "shown_by": "version JSON matches exact resident build",
+     "sha256": "1ae9a4f2bff03809ba73414c53b40144b269aca04c33cb88b50d1502f3ac5a3b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.selection-header"
+   ],
+   "recipe": "history_view.selection_header",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:37:14Z",
+   "sentence": "the header says that two items are selected; live history window settles; one enabled History child acquires live bounds; Clear selection empties it; details open again for the next item",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@ca99a9f8cd07b6489932a3d682b613df0ac8790e",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "With two items selected and details closed, the header says 2 selected. Its size and states, Copy links, Delete and the ⋯ menu are not tried.",
+   "proof": [
+    {
+     "name": "history.selection-header",
+     "shown_by": "the header says that two items are selected",
+     "sha256": "2f81f92fe87aa280f1916ea26f098874f6350b069eb67ae83ed18f68159ad193"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.selection-header"
+   ],
+   "recipe": "history_view.selection_header",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:38:24Z",
+   "sentence": "Expected: the header says that two items are selected",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_view.py@ca99a9f8cd07b6489932a3d682b613df0ac8790e",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.selection-header",
+     "shown_by": "the header says that two items are selected"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:38:14Z",
+   "sentence": "put.gd wrote the edited picture; the edited picture is on disk; the edited picture keeps its size; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@182dd13472371691e9b15b7944088158f07f8204",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "shows": "After Ctrl+Z the saved picture is without the mark. The Undo button takes the mark out of put.gd's own list; no failure was made for the button.",
+   "proof": [
+    {
+     "name": "editor.undo",
+     "shown_by": "the rest of the picture is untouched",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:38:37Z",
+   "sentence": "Expected: the rest of the picture is untouched",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@182dd13472371691e9b15b7944088158f07f8204",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.undo",
+     "shown_by": "the rest of the picture is untouched",
+     "sha256": "c81daf861230e9372a4feac9b148dabc0b55f4df039529782c8be5ab5d0500bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.window-maximize"
+   ],
+   "recipe": "history.maximize",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:21:02Z",
+   "sentence": "one enabled History child acquires live bounds; fixture row is selected with real input; Maximize enlarges shell; maximized height grows; Restore returns exact original geometry",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Maximize makes the window larger. That Restore brings the old size back was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "shell.window-maximize",
+     "shown_by": "Maximize enlarges shell",
+     "sha256": "a4a52675dbf018bcef74f726a6da45d684e6e689557c3e104ff14db0c59499ab"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.window-maximize"
+   ],
+   "recipe": "history.maximize",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:21:58Z",
+   "sentence": "Expected: Maximize enlarges shell",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.window-maximize",
+     "shown_by": "Maximize enlarges shell"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.empty-states"
+   ],
+   "recipe": "history_view.empty_states",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:36:53Z",
+   "sentence": "search is applied by real input; History says that nothing matches; live history window settles; one enabled History child acquires live bounds; Clear search brings the items back",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "After a search without a match, Clear search brings the items back. An empty History and one that can't be loaded are not tried.",
+   "proof": [
+    {
+     "name": "history.empty-states",
+     "shown_by": "Clear search brings the items back",
+     "sha256": "171055e8d22bbed1fbeab3f203e8d1e7d2f9dc40fb07f456304b60a7664bbaa2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.empty-states"
+   ],
+   "recipe": "history_view.empty_states",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:37:49Z",
+   "sentence": "Expected: Clear search brings the items back",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.empty-states",
+     "shown_by": "Clear search brings the items back"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.active-banner"
+   ],
+   "recipe": "history.active_banner",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:57:15Z",
+   "sentence": "known stalled loopback operations; live history window settles; More active filters running uploads; Cancel this upload stops an active operation; one exact fixture operation canceled",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The link to the other running uploads shows only the uploads that still run. That Cancel this upload stops one was right too, but no failure broke that. Cancel all is not tried.",
+   "proof": [
+    {
+     "name": "history.active-banner",
+     "shown_by": "More active filters running uploads",
+     "sha256": "b179103384fe538876f67342df3f79ff2c5d30612d35d53920a919f4a67705c9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.active-banner"
+   ],
+   "recipe": "history.active_banner",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:58:36Z",
+   "sentence": "Expected: More active filters running uploads",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.active-banner",
+     "shown_by": "More active filters running uploads",
+     "sha256": "602e07a14271f0d1e6b9b7289430c1cd6d1de05c66ae3cf3eb026af01db22c88"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.setting-help"
+   ],
+   "recipe": "history.capture_help_close",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:01:52Z",
+   "sentence": "fixture row is selected with real input; application menu exposes all four commands; How capture actions work help is visible; Close dismisses capture help",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Close closes the help How capture actions work. The help of a single setting is not tried.",
+   "proof": [
+    {
+     "name": "confirm.setting-help",
+     "shown_by": "Close dismisses capture help",
+     "sha256": "c4f660dc84d9ac70cb94aca1c682f8b5f9d24b069c277d6641b17066284e5c69"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.setting-help"
+   ],
+   "recipe": "history.capture_help_close",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:03:29Z",
+   "sentence": "Expected: Close dismisses capture help",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.setting-help",
+     "shown_by": "Close dismisses capture help"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.key-esc"
+   ],
+   "recipe": "history.escape_details",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:44:54Z",
+   "sentence": "Close preview closes dialog; expand glyph opens preview; gallery mode; keyboard selects the unique gallery row; selected details open; Escape without expanded preview closes details",
+   "code": "tools/lab/surface_driver/recipes/history.py@22164de28e4794e64af21afe57c4794457062127",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Esc closes the details of the selected item when no enlarged preview is open. Open filters and several selected items were not tried.",
+   "proof": [
+    {
+     "name": "history.key-esc",
+     "shown_by": "Escape without expanded preview closes details",
+     "sha256": "523cb89339a9a1c1c87b85c8ea6cc32bfb40d3cb8610b713890a0bc1d214df79"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.key-esc"
+   ],
+   "recipe": "history.escape_details",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:46:56Z",
+   "sentence": "Expected: Escape without expanded preview closes details",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@22164de28e4794e64af21afe57c4794457062127",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.key-esc",
+     "shown_by": "Escape without expanded preview closes details",
+     "sha256": "2396ac48c9a15593b4a7c58d5258629c0602a213d257006c04cf869a0b2c2742"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.output-warning"
+   ],
+   "recipe": "history.output_warning",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:53:01Z",
+   "sentence": "one enabled History child acquires live bounds; Settings navigation tab selected; resident reports Settings Save & share section; Capture page owns recovery after navigation",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Change output in the warning New captures have no output opens Settings. That it opens the page Save & share was right too, but no failure broke that alone.",
+   "proof": [
+    {
+     "name": "shell.output-warning",
+     "shown_by": "Settings navigation tab selected",
+     "sha256": "fe1f60593470bb9fcade1edddc3e73020f75081f9ff6bd17e32d26136b5f3d8e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.output-warning"
+   ],
+   "recipe": "history.output_warning",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:54:20Z",
+   "sentence": "Expected: Settings navigation tab selected",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.output-warning",
+     "shown_by": "Settings navigation tab selected",
+     "sha256": "1b0af3e5d06bc7a1db4afbe1d402912395a6774e809a029eb232fb3b6aaafca9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.filter-chips"
+   ],
+   "recipe": "history_view.filter_chips",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:27:14Z",
+   "sentence": "Local-copy state filters the list; live history window settles; one enabled History child acquires live bounds; the crossed-out filter is gone and the other stays; Clear filters removes them all",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@ca99a9f8cd07b6489932a3d682b613df0ac8790e",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The × on a filter's label removes that filter. That the other filter stays was right too, but no failure broke that. +N more is not tried.",
+   "proof": [
+    {
+     "name": "history.filter-chips",
+     "shown_by": "the crossed-out filter is gone and the other stays",
+     "sha256": "0c1c45cb068a6821e0bb27a92e8dc67b020fb276f0555107ea30a8068df0bce3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.filter-chips"
+   ],
+   "recipe": "history_view.filter_chips",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:29:01Z",
+   "sentence": "Expected: the crossed-out filter is gone and the other stays",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_view.py@ca99a9f8cd07b6489932a3d682b613df0ac8790e",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.filter-chips",
+     "shown_by": "the crossed-out filter is gone and the other stays"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.row-primary"
+   ],
+   "recipe": "history_view.row_primary",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:26:46Z",
+   "sentence": "one enabled History child acquires live bounds; fixture row is selected with real input; the details are closed; the list takes the whole width; one list; the file is uploaded after Retry upload",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@1c4511f9dfc01da595e1f1f96626e22d0011ad81",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Retry upload on the row of a failed upload uploads the file, once the destination takes it. Tried with the details closed and one item in the list.",
+   "proof": [
+    {
+     "name": "history.row-primary",
+     "shown_by": "the file is uploaded after Retry upload",
+     "sha256": "afa94b454d2373eeea0a109698a2dc77d9211232bbbfb749e75e221d921385a1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.row-primary"
+   ],
+   "recipe": "history_view.row_primary",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:28:51Z",
+   "sentence": "Expected: the file is uploaded after Retry upload",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_view.py@1c4511f9dfc01da595e1f1f96626e22d0011ad81",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.row-primary",
+     "shown_by": "the file is uploaded after Retry upload"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.edit-again"
+   ],
+   "recipe": "history.edit_again",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:57:11Z",
+   "sentence": "new editor session ready; History Edit opens an independent editor on the retained fixture; editing and cancelling preserve immutable history source bytes; original receipt survives Edit",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Edit… in the details opens the saved picture in the editor. That the saved file stays as it was when the editor is closed without saving was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "history.edit-again",
+     "shown_by": "new editor session ready",
+     "sha256": "ffc6ff504b9d76507162b4807b3aca902826275f851ab60881b1d5f79cbbd135"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.edit-again"
+   ],
+   "recipe": "history.edit_again",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:58:32Z",
+   "sentence": "Expected: new editor session ready",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.edit-again",
+     "shown_by": "new editor session ready"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.minimum-size"
+   ],
+   "recipe": "history.minimum_size",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:00:29Z",
+   "sentence": "fixture row is selected with real input; the window opens in its default size, 1440 by 880; edge drag resizes shell; shell respects 1060 by 680 logical minimum",
+   "code": "tools/lab/surface_driver/recipes/history.py@b5408f20c8d905ae7e1d5ac796c18c7054c55ccd",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "Dragged far inwards by its corner, the window stops at 1060 by 680.",
+   "proof": [
+    {
+     "name": "shell.minimum-size",
+     "shown_by": "shell respects 1060 by 680 logical minimum",
+     "sha256": "180cfee257d2167d40abffc418561c6e38ea57963c6eee61ddcea39f9173c17b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.minimum-size"
+   ],
+   "recipe": "history.minimum_size",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:01:49Z",
+   "sentence": "Expected: shell respects 1060 by 680 logical minimum",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@b5408f20c8d905ae7e1d5ac796c18c7054c55ccd",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.minimum-size",
+     "shown_by": "shell respects 1060 by 680 logical minimum",
+     "sha256": "1b85d0a430e8612405d9aaf3dca5b719fce89b3db56b084c69b6d100a762d6a0"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.nav"
+   ],
+   "recipe": "history.navigation",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:51:51Z",
+   "sentence": "History selected after pointer input; Destinations selected after Right; Settings selected after Right; Destinations selected after Left; History selected after Left",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "A click on the tab Destinations shows that page. The other tabs and the arrow keys were right too, but no failure broke them.",
+   "proof": [
+    {
+     "name": "shell.nav",
+     "shown_by": "Destinations selected after pointer input",
+     "sha256": "2a57fe613bdcc6cfff7fbe5a37c7bea1d33b8a4e6739fc645021f58d0fef3c5d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.nav"
+   ],
+   "recipe": "history.navigation",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:52:44Z",
+   "sentence": "Expected: Destinations selected after pointer input",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.nav",
+     "shown_by": "Destinations selected after pointer input",
+     "sha256": "e75c9dc296bc6bcbf566ad65e3a0ef88576f808ba5b511e467460c37d181c8ff"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.clipboard-changed"
+   ],
+   "recipe": "events.clipboard_changed",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:14:26Z",
+   "sentence": "automatic link copy suppressed; put.gd says that the link wasn't copied; upload succeeds despite clipboard change; what was copied during the upload is still on the clipboard",
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The link of an upload does not replace a text that was copied meanwhile, and put.gd tells the desktop that the link was not copied.",
+   "proof": [
+    {
+     "name": "event.clipboard-changed",
+     "shown_by": "put.gd says that the link wasn't copied",
+     "sha256": "91ac12b76e02aaac1bca6d8dadd15f85835927903f2af953721bec914b906737"
+    },
+    {
+     "name": "event.clipboard-changed",
+     "shown_by": "what was copied during the upload is still on the clipboard",
+     "sha256": "91ac12b76e02aaac1bca6d8dadd15f85835927903f2af953721bec914b906737"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.clipboard-changed"
+   ],
+   "recipe": "events.clipboard_changed",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:15:18Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: put.gd says that the link wasn't copied; what was copied during the upload is still on the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "event.clipboard-changed",
+     "shown_by": "put.gd says that the link wasn't copied",
+     "sha256": "71824b81d4ea90ab30a73a5ee14d0128a6960465e60732b531dc1d0162b0c7b5"
+    },
+    {
+     "name": "event.clipboard-changed",
+     "shown_by": "what was copied during the upload is still on the clipboard",
+     "sha256": "71824b81d4ea90ab30a73a5ee14d0128a6960465e60732b531dc1d0162b0c7b5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.setting-help"
+   ],
+   "recipe": "history.capture_help_close",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:11:34Z",
+   "sentence": "fixture row is selected with real input; application menu exposes all four commands; How capture actions work help is visible; Close dismisses capture help",
+   "code": "tools/lab/surface_driver/recipes/history.py@24873ae308c16570c134e1e20ee705abfe724670",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Shows it for the help How capture actions work, not for the help of a setting.",
+   "proof": [
+    {
+     "name": "confirm.setting-help",
+     "shown_by": "Close dismisses capture help",
+     "sha256": "a4e74409831f2db5c4bb40f573a6d23ade064eed7c77cf7a18c22589cf005a8d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "confirm.setting-help"
+   ],
+   "recipe": "history.capture_help_close",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:12:34Z",
+   "sentence": "Expected: Close dismisses capture help",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@24873ae308c16570c134e1e20ee705abfe724670",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.setting-help",
+     "shown_by": "Close dismisses capture help"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-record"
+   ],
+   "recipe": "history.command_record",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:24:29Z",
+   "sentence": "new record operation; recsel owned selector geometry; the command opens the selector; command reached its real selector; owned operation settles; real Escape cancels the new selector",
+   "code": "tools/lab/surface_driver/recipes/history.py@22164de28e4794e64af21afe57c4794457062127",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Record in History's window opens the selector for the area to record. That Esc cancels it was right too, but no failure broke that. Nothing was recorded here.",
+   "proof": [
+    {
+     "name": "shell.command-record",
+     "shown_by": "the command opens the selector",
+     "sha256": "26b94b46a9f075993c6787a7b65b0eca8d29ff9c58d20beec5bb4d1e29d0ad07"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-record"
+   ],
+   "recipe": "history.command_record",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:25:21Z",
+   "sentence": "Expected: the command opens the selector",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@22164de28e4794e64af21afe57c4794457062127",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-record",
+     "shown_by": "the command opens the selector",
+     "sha256": "5ff4aa2fb926322da50a351bb314094a2a5a3ac90a9f2feda1a6cb6bd898ae8d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edge-resize"
+   ],
+   "recipe": "history.edge_resize",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:57:44Z",
+   "sentence": "fixture row is selected with real input; the window opens in its default size, 1440 by 880; edge drag resizes shell; shell respects 1060 by 680 logical minimum",
+   "code": "tools/lab/surface_driver/recipes/history.py@22164de28e4794e64af21afe57c4794457062127",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Dragging the lower right corner makes the window smaller. The other edges and corners are not tried.",
+   "proof": [
+    {
+     "name": "shell.edge-resize",
+     "shown_by": "edge drag resizes shell",
+     "sha256": "70d7079e68d85d39be318eb77f94bab912ca96780497ef97577f08230a3f3cd1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edge-resize"
+   ],
+   "recipe": "history.edge_resize",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:58:12Z",
+   "sentence": "Expected: edge drag resizes shell",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@22164de28e4794e64af21afe57c4794457062127",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.edge-resize",
+     "shown_by": "edge drag resizes shell",
+     "sha256": "09b75864edde835c00966c463610382e1a4243ddba78f1931c14034cfb7e478a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.first-launch"
+   ],
+   "recipe": "history.first_launch",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:01:53Z",
+   "sentence": "live history window settles; first launch explains that no output is configured; one enabled History child acquires live bounds; Change output leads to the choice",
+   "code": "tools/lab/surface_driver/recipes/history.py@22164de28e4794e64af21afe57c4794457062127",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The first launch opens Settings, and Change output leads to the choice of a destination. The warning that no output is set was seen, but no failure broke it.",
+   "proof": [
+    {
+     "name": "shell.first-launch",
+     "shown_by": "first launch selects Settings without a show command",
+     "sha256": "f6380bf3b898c0ec13e776e6f47097e57451c0900d5521a231a5ed9c4b9f635d"
+    },
+    {
+     "name": "shell.first-launch",
+     "shown_by": "Change output leads to the choice",
+     "sha256": "1e434ca2d7b4660c8fecdec461075e6e9651f2189c3678c3aaef6c72072b3271"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.first-launch"
+   ],
+   "recipe": "history.first_launch",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:02:47Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: first launch selects Settings without a show command; Change output leads to the choice",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@22164de28e4794e64af21afe57c4794457062127",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.first-launch",
+     "shown_by": "first launch selects Settings without a show command",
+     "sha256": "c06de4e5c7a72101684adcf2fe223d5620a31e17c4154e89a8c12f40dc4a8076"
+    },
+    {
+     "name": "shell.first-launch",
+     "shown_by": "Change output leads to the choice"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.window-maximize"
+   ],
+   "recipe": "history.maximize",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:39:46Z",
+   "sentence": "main window moved clear of notification column; placement preserves the exact window size; Maximize enlarges shell; maximized height grows; Restore returns exact original geometry",
+   "code": "tools/lab/surface_driver/recipes/history.py@22164de28e4794e64af21afe57c4794457062127",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Maximize makes the window larger. That Restore brings the old size back was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "shell.window-maximize",
+     "shown_by": "Maximize enlarges shell",
+     "sha256": "379bb03f7be7c6c3eafa0b438097501e2400b8caa6e59ffb39ba780a46f879e6"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.window-maximize"
+   ],
+   "recipe": "history.maximize",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:40:12Z",
+   "sentence": "Expected: Maximize enlarges shell",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@22164de28e4794e64af21afe57c4794457062127",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.window-maximize",
+     "shown_by": "Maximize enlarges shell"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.output-warning"
+   ],
+   "recipe": "history.output_warning",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:48:18Z",
+   "sentence": "one enabled History child acquires live bounds; Settings navigation tab selected; resident reports Settings Save & share section; Capture page owns recovery after navigation",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Change output in the warning New captures have no output opens Settings. That it opens the page Save & share was right too, but no failure broke that alone.",
+   "proof": [
+    {
+     "name": "shell.output-warning",
+     "shown_by": "Settings navigation tab selected",
+     "sha256": "754fef8d235cf4ea85d2018020ce43001e3d6679e73f9447c968e0fd5ddc10dd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.output-warning"
+   ],
+   "recipe": "history.output_warning",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:48:41Z",
+   "sentence": "Expected: Settings navigation tab selected",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.output-warning",
+     "shown_by": "Settings navigation tab selected",
+     "sha256": "4c88480b65e25ec655504219b7c040a2b2d2af5c8ee0ad04a1d8774e85990fb2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.empty-states"
+   ],
+   "recipe": "history_view.empty_states",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:47:36Z",
+   "sentence": "search is applied by real input; History says that nothing matches; live history window settles; one enabled History child acquires live bounds; Clear search brings the items back",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "After a search without a match, Clear search brings the items back. An empty History and one that can't be loaded are not tried.",
+   "proof": [
+    {
+     "name": "history.empty-states",
+     "shown_by": "Clear search brings the items back",
+     "sha256": "ee2c7ef5f804e8220fbaffca5f2f66952df14b341ba9edfed9bb56e99f8dc31d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.empty-states"
+   ],
+   "recipe": "history_view.empty_states",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:48:00Z",
+   "sentence": "Expected: Clear search brings the items back",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.empty-states",
+     "shown_by": "Clear search brings the items back"
+    }
+   ]
+  }
+ ]
+}
