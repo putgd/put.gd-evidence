@@ -1,0 +1,2367 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.23",
+ "checks": [
+  {
+   "interactions": [
+    "review.annotate"
+   ],
+   "recipe": "review.annotate",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:27:05Z",
+   "sentence": "pen is in the exported picture late; highlighter is in the exported picture late; text is in the exported picture late; step is in the exported picture late; the picture is new",
+   "code": "tools/lab/surface_driver/recipes/review.py@5f40d187b05652e7a2d8cd0ddf66344a915f69e0",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "All eight kinds of mark are drawn. The text of one is changed, and of the arrow the colour, the size, the tip and the start, with Shift+I. The times in the inspector and in the lanes are not tried. That the marks are in the exported clip has no failure of its own.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "A takes the tool arrow",
+     "sha256": "4acd5bff6ef09fe9ace96e8ae03b89796a6c2f483205f709695ac704086833ab"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the arrow is drawn",
+     "sha256": "238ab1184595b45676b7d035de65d81f0208130cb9aa28e39903a4d5650c2dbf"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "R takes the tool rectangle",
+     "sha256": "a7d73dbd2913b85e7c7627ecd87fa6331ceb16bac30cfd6e065b55636097c397"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the rectangle is drawn",
+     "sha256": "b64bfd1521037a7576794dbd697753de19c03cc9dc15677222ec159bf7e795eb"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the Annotate menu takes the tool ellipse",
+     "sha256": "2387a6cbea87da49a7bdd72edcedfffcff817137d5c2e4f951439223b94010f2"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the ellipse is drawn",
+     "sha256": "6f286de794aeb7710d898c1c11d2965782b99a0318829d49c289b194cacacbd9"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "Shift+L takes the tool line",
+     "sha256": "37b027f7679d622246dc50b87a51a42f3aad10928be26f552241c7cff1876964"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the line is drawn",
+     "sha256": "c37add779026f22a4452c65e8e9ea7dff8316ca7bad315ccc9cbc6d0c0ea0d7c"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "P takes the tool pen",
+     "sha256": "069ce1715872cdd5103d5a15d3583df8d822ae807218a123f5fea62977225a1c"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the pen is drawn",
+     "sha256": "d40be2061a854247a4a6b35d9e019aea98047a6ab85d2af9fc9ca5859166a59d"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "H takes the tool highlighter",
+     "sha256": "06c815c85ce4bd6c378418b96ef22861da62c1b433140a85cbcad786b2bc77ff"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the highlighter is drawn",
+     "sha256": "632c025f5c68bcef15b26df2b152560a3aa1d45a91eee5a9900c4026da5eb298"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "T takes the tool text",
+     "sha256": "5b5f25d8b6cfe51dfcca4f6f965b3dbeebe385a28ff59e3ebee6f5b318f49cf5"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the text is drawn",
+     "sha256": "4830251c511c559849fcbb5d18186a8bd8507adcd8524a34b5e44abb689aa8c6"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "Shift+N takes the tool step",
+     "sha256": "10c38a5ebc9301d4287fd2867a0c7023484ffbcb171d7b6b0097cab89405e466"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the step is drawn",
+     "sha256": "a19c76069d871ad6a986ba24aff1a45411288d79d2d7f2d4ef4f55ebe96d12a0"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the text is changed",
+     "sha256": "16905b091e28dcee072d910a3979b55f6a2fde87015c8a70db9cbcc69615bcfb"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the arrow is blue",
+     "sha256": "df3cbfb145f096c3411cf53835c9fe1a7ce762c41e99b8ab43c49aaf9de9f3c4"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the arrow is 12 px thick",
+     "sha256": "c2209af53cffdafe13840cbcc6f11e85c0cf1701986dd3f8517e4615a755cb0a"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "its tip is pulled up",
+     "sha256": "7b30aecd026469615f8edb68ec153722f8b2293fb0610445be85f8c877b3951c"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the arrow begins in the middle of the clip",
+     "sha256": "e9997ab6461380b4c66fa7495ba02c4a48db78d5559b8215e0e46e570f3308ca"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.annotate"
+   ],
+   "recipe": "review.annotate",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:32:06Z",
+   "sentence": "Expected: 22 left out or broken in turn, each one missed: A takes the tool arrow; the arrow is drawn; R takes the tool rectangle; the rectangle is drawn; the Annotate menu takes the tool ellipse; the ellipse is drawn; Shift+L takes the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@5f40d187b05652e7a2d8cd0ddf66344a915f69e0",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "A takes the tool arrow",
+     "sha256": "a2cd465b10e66a3762efdc6b8bfaedee0b1436e7e6b15a49ce6f1b151be7d024"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the arrow is drawn"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "R takes the tool rectangle"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the rectangle is drawn"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the Annotate menu takes the tool ellipse"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the ellipse is drawn"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "Shift+L takes the tool line"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the line is drawn"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "P takes the tool pen"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the pen is drawn"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "H takes the tool highlighter"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the highlighter is drawn"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "T takes the tool text"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the text is drawn"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "Shift+N takes the tool step"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the step is drawn"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the text is changed"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the arrow is blue"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the arrow is 12 px thick"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "its tip is pulled up"
+    },
+    {
+     "name": "review.annotate",
+     "shown_by": "the arrow begins in the middle of the clip"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.annotate"
+   ],
+   "recipe": "review.annotate",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:35:38Z",
+   "sentence": "Expected: the picture is new: the clip runs from 800 to 1668, but the screen went from 20757 to 21604",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@5f40d187b05652e7a2d8cd0ddf66344a915f69e0",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.add-mask"
+   ],
+   "recipe": "review.arm_covers",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:40:22Z",
+   "sentence": "copy export matches current edit revision; copy export succeeded; the mp4 h264 file: every frame is right; a frame of the clip can be read; the exported picture is blurred there; the picture is new",
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Redact and Blur are taken with their buttons and with X and B, and put away with the same button, Esc or Select. That a tool stays for the next cover, and how long a cover lasts, was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.add-mask",
+     "shown_by": "the tool is in hand",
+     "sha256": "f6a47662bf2002a04ac1b9491473d15a978ac71d056fc1950508aa1573e6fe07"
+    },
+    {
+     "name": "review.add-mask",
+     "shown_by": "the tool is put away",
+     "sha256": "4d3de4007e737c4df03c402c1f2d6103d78d443b9052f6a96f145451d5777f48"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.add-mask"
+   ],
+   "recipe": "review.arm_covers",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:43:04Z",
+   "sentence": "Expected: 13 left out or broken in turn, each one missed: solid is ready; no cover tool is ready; blur is ready; no cover tool is ready; solid is ready; no cover tool is ready; blur is ready; no cover tool is ready; the drag draws one…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.add-mask",
+     "shown_by": "the tool is in hand",
+     "sha256": "10954e14bb3a66b22c9a16629534aff4a54f5634cef0f5cfc8e2fe0d04e2db0c"
+    },
+    {
+     "name": "review.add-mask",
+     "shown_by": "the tool is put away"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.add-mask"
+   ],
+   "recipe": "review.arm_covers",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:45:04Z",
+   "sentence": "Expected: the picture is new: the clip runs from 831 to 1697, but the screen went from 10248 to 11096",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.picture-zoom"
+   ],
+   "recipe": "review.picture_zoom",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:36:38Z",
+   "sentence": "the number in the picture can be read; Fit draws this picture at another size; 100% draws every pixel as one; the same picture, at its own size; Fit fills the window again; with the same picture",
+   "code": "tools/lab/surface_driver/recipes/review.py@5f40d187b05652e7a2d8cd0ddf66344a915f69e0",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "100% draws the clip's picture pixel for pixel, and Fit fills the window with it again. The size is put.gd's own answer; the number in the picture was read from the screen at that size.",
+   "proof": [
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "100% draws every pixel as one",
+     "sha256": "33bd9ce553ff998e2ed9a0336d6d2dbce40a61a84c0dbcdd23ecfc32c79dda7a"
+    },
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "Fit fills the window again",
+     "sha256": "33bd9ce553ff998e2ed9a0336d6d2dbce40a61a84c0dbcdd23ecfc32c79dda7a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.picture-zoom"
+   ],
+   "recipe": "review.picture_zoom",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:37:43Z",
+   "sentence": "Expected: 2 left out or broken in turn, each one missed: 100% draws every pixel as one; Fit fills the window again",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@5f40d187b05652e7a2d8cd0ddf66344a915f69e0",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "100% draws every pixel as one",
+     "sha256": "faeb4ac25d4aec16b1f45e414c8f0b596442c61b4aa1f84398005f9d407a7300"
+    },
+    {
+     "name": "review.picture-zoom",
+     "shown_by": "Fit fills the window again",
+     "sha256": "faeb4ac25d4aec16b1f45e414c8f0b596442c61b4aa1f84398005f9d407a7300"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.timeline"
+   ],
+   "recipe": "review.timeline",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:53:21Z",
+   "sentence": "a click on the cover's bar selects it; export finishes at requested path; copy export matches current edit revision; copy export succeeded; the mp4 h264 file: every frame is right; the picture is new",
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Tried: a click, a resting pointer, both brackets, a drag that selects time, a click on a cut and on a cover's bar, and a drag of a cut's end. The start of a cut and the edges of a cover were not dragged.",
+   "proof": [
+    {
+     "name": "review.timeline",
+     "shown_by": "a resting pointer looks at that moment",
+     "sha256": "60e954cbc6b8d00a47ed1cb08e2a5814f7db363e08b49b5e04a8f0fe955aa1b2"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging the bracket moves trimStart",
+     "sha256": "a85ea530a47a16f4eab9fbf0181bc559ba92fcd886a8adfdcd33cf2c90fa6c61"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging the bracket moves trimEnd",
+     "sha256": "fffbc38b623b4ccb0cdd5c2da1982fc30b864b96626becba60d558a998573565"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a drag selects time",
+     "sha256": "ea755ac11a50e12827b2a5b1171657ce7f4bee2f1681cdf196ff11c8128808b2"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click on the cut selects it",
+     "sha256": "911808cf4403c971615b59d8b7fbce7d29cc3248b971b825f8b5116f2057442e"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging its edge makes it longer",
+     "sha256": "2514b2527d6ff61d8db41d74cba48fb955008cf2575042f93c4599c85fcda977"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click on the cover's bar selects it",
+     "sha256": "5844e621136e06e15090f5f786a93d2d4f9c713ef521c40dc59aa7a0a14cfb50"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click goes to that moment",
+     "sha256": "700ac87bc23e032922b7c343ed7e7cbd7bf1bb473c9a6188836b7d95a4349a05"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.timeline"
+   ],
+   "recipe": "review.timeline",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:56:32Z",
+   "sentence": "Expected: 9 left out or broken in turn, each one missed: a click goes to that moment; a resting pointer looks at that moment; dragging the bracket moves trimStart; dragging the bracket moves trimEnd; a drag selects time; a click on the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.timeline",
+     "shown_by": "a resting pointer looks at that moment",
+     "sha256": "32153b8cc9c194651bde7391b0bc84a949ca53ec0dc858e9dd7b1d81a787cfb8"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging the bracket moves trimStart",
+     "sha256": "e031c7eaae3e1e553211fb0c55521d6cfa512c1d6d05c3520f204f68592596e8"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging the bracket moves trimEnd",
+     "sha256": "08251d21bdd217d19ef0e093c3ae3b4f8952b628d0a424ed66c9b11549092eb8"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a drag selects time",
+     "sha256": "e14974f8eddab828f6c5a4bae278513ad98a9e7a7f132e3232871eab91deb76c"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click on the cut selects it",
+     "sha256": "252345c2ef124bf68808983e6830a6db5d05ab222dd1dfeb558f0981db2ac5e8"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "dragging its edge makes it longer",
+     "sha256": "1c4ed5cbec974389354546f0f53e3bd4ad68e66b87af6f40ba631f42ca46099a"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click on the cover's bar selects it",
+     "sha256": "0ad112636bd17cf5361035cb7d0fe72ac39b1917f80435c17a2bfa2ec0db18f5"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.timeline",
+     "shown_by": "a click goes to that moment",
+     "sha256": "3ecaafafdf00a6111d00f343542d5502f9f7f1c921cfdb38d708bd20a8abd83d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.timeline"
+   ],
+   "recipe": "review.timeline",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:59:13Z",
+   "sentence": "Expected: the picture is new: the clip runs from 1015 to 1922, but the screen went from 13983 to 14868",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@a13fb9d304da35a87aaf15d7e54aa15505969d70",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "key": "settings.theme-updates",
+   "interactions": [
+    "settings.theme",
+    "settings.update-status"
+   ],
+   "recipe": "settings_updates.theme_and_updates",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:18:38Z",
+   "sentence": "with nothing newer the page says that put.gd is up to date, and that stays; the page says that the newest version is available; the page says that the newest version is available, and that stays",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@d59b083fcb9e780b4d3ce4032ccc98e94acc0434",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "The Settings window turns light and dark, and follows the desktop both ways. Seven texts on its General page can be read in both; only the test's picture was spoiled for that, not put.gd. Check now says up to date, or names the version a test server offers. The other update settings are not tried.",
+   "proof": [
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "706e2c7a845b8b1776f7881239250c147f64d168eeff4fcca2973dbea95cdf20"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "706e2c7a845b8b1776f7881239250c147f64d168eeff4fcca2973dbea95cdf20"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn dark",
+     "sha256": "d930491352d98896eb22de1cab41a9c6459385a02a36a395733db1cc3b084743"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn dark",
+     "sha256": "d930491352d98896eb22de1cab41a9c6459385a02a36a395733db1cc3b084743"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "706e2c7a845b8b1776f7881239250c147f64d168eeff4fcca2973dbea95cdf20"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "706e2c7a845b8b1776f7881239250c147f64d168eeff4fcca2973dbea95cdf20"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns dark, and so does the window",
+     "sha256": "dddc82c85bdbaf39d2f929b845aef149c5d202871682c54a0c855b94ce50a9da"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns dark, and so does the window",
+     "sha256": "dddc82c85bdbaf39d2f929b845aef149c5d202871682c54a0c855b94ce50a9da"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns light, and so does the window",
+     "sha256": "0b9120fede8bcf8e83f68a6267822573ddf2d7704f5afd1fecbb372db83d687a"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns light, and so does the window",
+     "sha256": "0b9120fede8bcf8e83f68a6267822573ddf2d7704f5afd1fecbb372db83d687a"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "706e2c7a845b8b1776f7881239250c147f64d168eeff4fcca2973dbea95cdf20"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "706e2c7a845b8b1776f7881239250c147f64d168eeff4fcca2973dbea95cdf20"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "706e2c7a845b8b1776f7881239250c147f64d168eeff4fcca2973dbea95cdf20"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "706e2c7a845b8b1776f7881239250c147f64d168eeff4fcca2973dbea95cdf20"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn light",
+     "sha256": "6684277594010095411a8e1f8494373a1cf1136fbe09272c22f65ab1969057df"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn light",
+     "sha256": "6684277594010095411a8e1f8494373a1cf1136fbe09272c22f65ab1969057df"
+    }
+   ]
+  },
+  {
+   "key": "settings.theme-updates",
+   "interactions": [
+    "settings.theme",
+    "settings.update-status"
+   ],
+   "recipe": "settings_updates.theme_and_updates",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:23:58Z",
+   "sentence": "Expected: 19 broken in turn, each one missed: the window is drawn light; every text in the light window can be read; every text in the light window can be read; every text in the light window can be read; the window is drawn dark; every…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@d59b083fcb9e780b4d3ce4032ccc98e94acc0434",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "1fc770a8a41c30825ee2d8af92b5c43c5458c34bf0891b8e2a4723debb995092"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the light window can be read",
+     "sha256": "1fc770a8a41c30825ee2d8af92b5c43c5458c34bf0891b8e2a4723debb995092"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn dark"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn dark"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "1fc770a8a41c30825ee2d8af92b5c43c5458c34bf0891b8e2a4723debb995092"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "every text in the dark window can be read",
+     "sha256": "1fc770a8a41c30825ee2d8af92b5c43c5458c34bf0891b8e2a4723debb995092"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns dark, and so does the window"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns dark, and so does the window"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the desktop turns light, and so does the window"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the desktop turns light, and so does the window"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "1fc770a8a41c30825ee2d8af92b5c43c5458c34bf0891b8e2a4723debb995092"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "with nothing newer the page says that put.gd is up to date",
+     "sha256": "1fc770a8a41c30825ee2d8af92b5c43c5458c34bf0891b8e2a4723debb995092"
+    },
+    {
+     "name": "settings.update-status",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "1fc770a8a41c30825ee2d8af92b5c43c5458c34bf0891b8e2a4723debb995092"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the page says that the newest version is available",
+     "sha256": "1fc770a8a41c30825ee2d8af92b5c43c5458c34bf0891b8e2a4723debb995092"
+    },
+    {
+     "name": "settings.theme",
+     "shown_by": "the window is drawn light"
+    },
+    {
+     "name": "settings.theme-updates",
+     "shown_by": "the window is drawn light"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.selection-header"
+   ],
+   "recipe": "history_view.selection_header",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:25:53Z",
+   "sentence": "the header says that two items are selected; live history window settles; one enabled History child acquires live bounds; Clear selection empties it; details open again for the next item",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "With the details closed and two items selected, the header says that two are selected.",
+   "proof": [
+    {
+     "name": "history.selection-header",
+     "shown_by": "the header says that two items are selected",
+     "sha256": "31a2cf2c5cb1675f7c34081bdc38201aa276d2445be6e656b44bf13eecf84d0a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.selection-header"
+   ],
+   "recipe": "history_view.selection_header",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:26:45Z",
+   "sentence": "Expected: the header says that two items are selected",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_view.py@c0ce384f99eadaa9368040f3faa702c4b14c47fe",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.selection-header",
+     "shown_by": "the header says that two items are selected"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "settings.footer"
+   ],
+   "recipe": "settings_pages.retry_saving",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:12:30Z",
+   "sentence": "the file still has the old value; preferences.notifications accepted by resident; preferences.notifications persisted; expected Settings page remains active; Retry saving is gone",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@b903394d5d25b132d6214137290f226803e85d0b",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "A changed setting that couldn't be saved is saved by Retry saving once the file can be written again; tried with Notifications.",
+   "proof": [
+    {
+     "name": "settings.footer",
+     "shown_by": "preferences.notifications accepted by resident",
+     "sha256": "731af96088b3f9698be4ad3dbd254a9aa6042e054a8ccc2acf112679d170691e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "settings.footer"
+   ],
+   "recipe": "settings_pages.retry_saving",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:13:26Z",
+   "sentence": "Expected: preferences.notifications accepted by resident",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@b903394d5d25b132d6214137290f226803e85d0b",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "settings.footer",
+     "shown_by": "preferences.notifications accepted by resident"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.key-frame-nudge"
+   ],
+   "recipe": "review.cover_nudges",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:58:02Z",
+   "sentence": "the window is small; the picture is at 100%; Enter places a cover in the middle; the picture is on the screen; and Delete removes it; Down pans the picture; Up pans back; the picture is new",
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The arrows move the cover by 1 pixel, with Ctrl by 10, and with Shift change its size by 1 pixel, as put.gd itself reports it. At 100% only Down and Up were tried for moving the picture.",
+   "proof": [
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Right moves the cover",
+     "sha256": "efd2b796c62045a42572781a11db4c1e746af1d8431b17e2df408110618bc6a8"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Down moves the cover",
+     "sha256": "630b0aa5e39acd8aa2f1886db89f4eca991ee0e1f15a2538aee1faef77acf3eb"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Down moves the cover",
+     "sha256": "1d4f71c51ccb6d85b8c810d7300281cfc67a0612ae1c8b332edacb782595ced3"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Left moves the cover",
+     "sha256": "a97a5cf4d8e0a079f8e8794c897f1b3813ec7601fce82f64a0430322ac13a2ca"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Up moves the cover",
+     "sha256": "93449ee1b36fd8a86ab98e89768078d89c4b8fc3e2eb1e55deff6d15f39263d5"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Right moves the cover",
+     "sha256": "630b0aa5e39acd8aa2f1886db89f4eca991ee0e1f15a2538aee1faef77acf3eb"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Right moves the cover",
+     "sha256": "92af37ef0b882cc5cbf426b9d2295d2e86328365cbf3a4cc56f9c0e968634c61"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Down moves the cover",
+     "sha256": "826f6106b278a8dd1c1cab5d748c8c36dc4ff3eddbbbdd83562e57d9eb0432ad"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Down moves the cover",
+     "sha256": "97cbda91673088e6e9d470f750eef9b8893d8bb54750a0d3cbc55b6921517185"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Left moves the cover",
+     "sha256": "464b27767ac85a04fe1ff992762039d00cf3f2c5667ddbfa7eab08d0412fd1e2"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Up moves the cover",
+     "sha256": "56b1602ddd410fcabd545e76d6e1f69f61bfcbbea9d7cfd4a31c75104fb83568"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Right moves the cover",
+     "sha256": "826f6106b278a8dd1c1cab5d748c8c36dc4ff3eddbbbdd83562e57d9eb0432ad"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Right resizes the cover",
+     "sha256": "fac8168f22c5d4fd69e968bd3d43cea5d0da53d124ae1dfedf10e237c58d9f19"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Down resizes the cover",
+     "sha256": "a586387db2e7972393070f6bc3b7dffa3593961ca8c396b7e614f4b71b5886bd"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Down resizes the cover",
+     "sha256": "b24e9aa2df5679dd0186e72330aaf2dec6ab11dd127057a6d5392b0e4d7acc2b"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Left resizes the cover",
+     "sha256": "b3231b7ea9135212a04fcbeb3d1c73547f131d11910cceae8555a9bfee23008a"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Up resizes the cover",
+     "sha256": "3f93c44475648a0703592a9909e5949bcf5cc6484e7751354c4373c89818b550"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Right resizes the cover",
+     "sha256": "a586387db2e7972393070f6bc3b7dffa3593961ca8c396b7e614f4b71b5886bd"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Up pans back",
+     "sha256": "135834e76182112cf6e4927ee457d8826fd54c759750f3ece70e2773facd3329"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Down pans the picture",
+     "sha256": "fcc07dd8872f77f1252c3e5db41ab84f19f3922abe26a80ec1ce2d2d51c37284"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.key-frame-nudge"
+   ],
+   "recipe": "review.cover_nudges",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:01:33Z",
+   "sentence": "Expected: 22 left out or broken in turn, each one missed: the drag draws one cover; Ctrl+Right moves the cover; Ctrl+Down moves the cover; Ctrl+Down moves the cover; Ctrl+Left moves the cover; Ctrl+Up moves the cover; Ctrl+Right moves…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Right moves the cover",
+     "sha256": "f4daecc3895c4418a53dc8ea51efd2a40296e4459abc2249de5a1b791d9821df"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Down moves the cover",
+     "sha256": "6eb880a18fa11a873076e64487e315beb8c8fde89a90cd15e54d9422ddcbd6f4"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Down moves the cover",
+     "sha256": "cde552b5cae245c81db7050ec81a7e75d2c884a8a542c34ab06dcef94ad56acc"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Left moves the cover",
+     "sha256": "a15459b7a4687796595de56da942c5ec6f58a79d5e4011fc6bdcdd04d34a48f0"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Up moves the cover",
+     "sha256": "961c7c4d7a40299675842afe36352b20bdf5c2f0a5afd6f24c155d2343a8cf29"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Ctrl+Right moves the cover",
+     "sha256": "769fa9b8cf2674d3aae680edeff5e63c354394d6ebc93ddc9133eb1d4b58fcb0"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Right moves the cover",
+     "sha256": "cde552b5cae245c81db7050ec81a7e75d2c884a8a542c34ab06dcef94ad56acc"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Down moves the cover",
+     "sha256": "3334e1ccc80de765fd7f74d7da38653ea1785d62db837db2e01e49fc276928ea"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Down moves the cover",
+     "sha256": "dd540e5e89485e76f0f42883201d699eaf45b9a9f23117798ea8a6546c812b74"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Left moves the cover",
+     "sha256": "da3530cbe0535ced08eb13fed3335a04c43bd3acff8ceb2c8ea00214ea1803a6"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Up moves the cover",
+     "sha256": "8bc5c51e9d47045e16d4451f066d651c76dba98debf00aff876e5bb307364c38"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Right moves the cover",
+     "sha256": "80aa65fe8c4e750201dae0b7b9ca35812151498058bb4e5a2b1e65e1257497b0"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Right resizes the cover",
+     "sha256": "ecbb3233d89b3791ab1cb98bab1b711c6eb984b3a65cb7c704366761f2abf72a"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Down resizes the cover",
+     "sha256": "4efa4e0acab93809cfb20245c19180141b2d307d9d96beb643378086351677a5"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Down resizes the cover",
+     "sha256": "aa042c0c6d8d03889e057748506d9b9c886c6e8f92a023e1e1d74d62d8338204"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Left resizes the cover",
+     "sha256": "b7aebcc84b6fbab82345e79183810b860062f86969b1b34e5eb2d13398fdbefd"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Up resizes the cover",
+     "sha256": "c8a50e13bab10fa165e50ff2963e804ae90e9425c02475893f5717a4965188a1"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Shift+Right resizes the cover",
+     "sha256": "364e9995c5581926d10a2df6eb41d29d8fa9be1aa828948e934388ff3c5add6f"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Up pans back",
+     "sha256": "65f47f5b18c41fdba40773d807bcf80f3303719718456d86ca606a8044fd8d80"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.key-frame-nudge",
+     "shown_by": "Down pans the picture"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.key-frame-nudge"
+   ],
+   "recipe": "review.cover_nudges",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:03:52Z",
+   "sentence": "Expected: the picture is new: the clip runs from 1769 to 2714, but the screen went from 10832 to 11743",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.sensitive-kinds"
+   ],
+   "recipe": "settings_pages.sensitive_kinds",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:40:36Z",
+   "sentence": "preferences.sensitiveTextCheck.kinds.phone persisted; preferences.sensitiveTextCheck.kinds.ip accepted by resident; preferences.sensitiveTextCheck.kinds.ip persisted; each kind keeps its own choice",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@970959652125b5b4917a8b7caeed943f764d602a",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Redact automatically, chosen for card numbers, is saved. Off and Warn for them, and Redact automatically for the other six kinds, were saved too, but no failure broke that. What a capture then does is not tried.",
+   "proof": [
+    {
+     "name": "capture.sensitive-kinds",
+     "shown_by": "preferences.sensitiveTextCheck.kinds.card accepted by resident",
+     "sha256": "28732dc0b4c8441f9f699953c0ca889f526f92d737a69c3e153abb94211b5de1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.sensitive-kinds"
+   ],
+   "recipe": "settings_pages.sensitive_kinds",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:42:00Z",
+   "sentence": "Expected: preferences.sensitiveTextCheck.kinds.card accepted by resident",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@970959652125b5b4917a8b7caeed943f764d602a",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.sensitive-kinds",
+     "shown_by": "preferences.sensitiveTextCheck.kinds.card accepted by resident",
+     "sha256": "851dbf2e2292ac4c6854b17b3da5b61a4f9a68a19a1a02df5d798c7416e7fcdc"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.diagnostics-not-saved"
+   ],
+   "recipe": "tray.diagnostics_not_saved",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:57:34Z",
+   "sentence": "desktop notification: Diagnostics saved; real notification action show-in-folder; desktop notification: Show in folder failed; drawn shell popup: Show in folder failed",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "If the folder can't be written to, put.gd sends the notification Diagnostics not saved. That the desktop draws it, and the notification Show in folder failed for a package that is gone, are checked too, but no failure was tried for them.",
+   "proof": [
+    {
+     "name": "notification.diagnostics-not-saved",
+     "shown_by": "desktop notification: Diagnostics not saved",
+     "sha256": "6d836eb25f79a8bec42e8b54fe628479fb0c1b234d30975a749edce06400f2fb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.diagnostics-not-saved"
+   ],
+   "recipe": "tray.diagnostics_not_saved",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:58:30Z",
+   "sentence": "Expected: desktop notification: Diagnostics not saved",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "notification.diagnostics-not-saved",
+     "shown_by": "desktop notification: Diagnostics not saved",
+     "sha256": "ca0047780118797bba554e1be8182209b0ef60dea58a37b24392fce984fb899d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.multi-display"
+   ],
+   "recipe": "monitors.drag_across",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:58:23Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@aeefcca48274473be1b7d2045a94c8a465c397b9",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "shows": "A region on either monitor and one dragged across both are exactly what the screen showed. Two monitors side by side, without scaling.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.multi-display",
+     "shown_by": "every pixel of the region on monitor 1 is what the screen showed",
+     "sha256": "638603575cc91d3e02328f674bf9d30f4be4c0ec14c2b827dd7d8d6e595f770c"
+    },
+    {
+     "name": "region.multi-display",
+     "shown_by": "every pixel of the region on monitor 2 is what the screen showed",
+     "sha256": "001d81a10dbd85f2926fe1297f43fc6b40ec486247f501987468bfb759e2e885"
+    },
+    {
+     "name": "region.multi-display",
+     "shown_by": "every pixel of the region dragged across both monitors is what the screen showed",
+     "sha256": "86f58f2a0687bab41a469d588045e92a948ed2b48f37951ef49f8197b35d3908"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.multi-display"
+   ],
+   "recipe": "monitors.drag_across",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:00:04Z",
+   "sentence": "Expected: 11 behaviours broken in turn, each one caught: every pixel of the region on monitor 1 is what the screen showed; it differs inside (15, 0, 300, 203); every pixel of the region on monitor 2 is what the screen showed; it differs…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@aeefcca48274473be1b7d2045a94c8a465c397b9",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.multi-display",
+     "shown_by": "every pixel of the region on monitor 1 is what the screen showed",
+     "sha256": "0f855962d9126b40848b1fe2aa94c0f91db81c81d26f256cf029025e34519080"
+    },
+    {
+     "name": "region.multi-display",
+     "shown_by": "every pixel of the region on monitor 2 is what the screen showed"
+    },
+    {
+     "name": "region.multi-display",
+     "shown_by": "every pixel of the region dragged across both monitors is what the screen showed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-enter"
+   ],
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:45:26Z",
+   "sentence": "afterwards nothing lies over monitor 2; no other capture was started; the save folder has this check's pictures and nothing else; History has one row for each picture; no work file is left",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@aeefcca48274473be1b7d2045a94c8a465c397b9",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "With two monitors, Enter without a selection saves the whole monitor the pointer is on, tried on both. With a selection, made by an arrow key on monitor 1, it saves exactly that. The spot under the pointer is not compared.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 1, where the pointer is is what the screen showed",
+     "sha256": "fbebdc1a7d3250d788df4c26091f89c02de8b858eeb3032f0f4ffa2f9229978e"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 2, where the pointer is is what the screen showed",
+     "sha256": "f58c6f657fedb758a254397c4b96780bb139ebdceac2c5db572b4b9ae6b4e547"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the selection taken with Enter is what the screen showed",
+     "sha256": "23d1fe643b2c66a068ee969ac22dbd0bbdbff2edef7f1606d09cbc786288a816"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-enter"
+   ],
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:47:27Z",
+   "sentence": "Expected: 14 behaviours broken in turn, each one caught: every pixel of the whole of monitor 1, where the pointer is is what the screen showed; it differs inside (0, 0, 1280, 800); the picture is new: it shows marker 32, but the page…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@aeefcca48274473be1b7d2045a94c8a465c397b9",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 1, where the pointer is is what the screen showed",
+     "sha256": "04ca730bfe41ff7dc09251db86258ae565d7c78b7f5b57fac0415a74e5432817"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the whole of monitor 2, where the pointer is is what the screen showed"
+    },
+    {
+     "name": "region.key-enter",
+     "shown_by": "every pixel of the selection taken with Enter is what the screen showed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "region.key-enter"
+   ],
+   "recipe": "monitors.enter_whole_monitor",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:48:09Z",
+   "sentence": "Expected: the picture is new: it shows marker 3032, but the page showed 1868 when it was due",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/monitors.py@aeefcca48274473be1b7d2045a94c8a465c397b9",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.notice"
+   ],
+   "recipe": "review.stop_notice",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:01:01Z",
+   "sentence": "review is visible and paused; fresh fixture has no masks, cuts or trim; the notice names the setting that holds the limit; the size limit ended the recording; the notice is on screen in the window",
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A recording that stopped at the size limit says so in review, and names the setting Largest file. Other reasons to stop, and the x that closes the notice, are not tried.",
+   "proof": [
+    {
+     "name": "review.notice",
+     "shown_by": "the notice names the setting that holds the limit",
+     "sha256": "c1ca21c21d212378f3869c4790ec63942491956b73c0f24530a8ba904289990c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.notice"
+   ],
+   "recipe": "review.stop_notice",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:01:31Z",
+   "sentence": "Expected: the notice names the setting that holds the limit",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@d57355153050138132ed3e987baa477578bf41b4",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "review.notice",
+     "shown_by": "the notice names the setting that holds the limit",
+     "sha256": "9d42a997b8baacee5ff30a972be895efeaadaae3fd69f7777820de052ae8f544"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.credential-mode"
+   ],
+   "recipe": "destinations.credential_mode",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:00:37Z",
+   "sentence": "This session only is saved; the typed keys are taken for this session; the typed keys work in this session; it ends as partial; after a restart the keys for this session are gone",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@7bc89642ba6e508f7fbcc5e888db43b00955c963",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "After a restart the keys in the keyring work again with System keychain, and with This session only the typed keys are gone. The check puts the keyring's entry there itself: Save to keychain is not pressed. The unlock is asked for by a command.",
+   "proof": [
+    {
+     "name": "destinations.credential-mode",
+     "shown_by": "after a restart the keys from the keychain work",
+     "sha256": "e93d838dd4c42a9a953f55b6a7baca04507d4a5aaf56e0c3977d4dc06106a789"
+    },
+    {
+     "name": "destinations.credential-mode",
+     "shown_by": "after a restart the keys for this session are gone",
+     "sha256": "e93d838dd4c42a9a953f55b6a7baca04507d4a5aaf56e0c3977d4dc06106a789"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.credential-mode"
+   ],
+   "recipe": "destinations.credential_mode",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:03:54Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: after a restart the keys from the keychain work; after a restart the keys for this session are gone",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@7bc89642ba6e508f7fbcc5e888db43b00955c963",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.credential-mode",
+     "shown_by": "after a restart the keys from the keychain work",
+     "sha256": "6ab8b613f545f2ed1215e2563c1b854d58f268b2f9c1e4dd858d4ee5ef3a27a8"
+    },
+    {
+     "name": "destinations.credential-mode",
+     "shown_by": "after a restart the keys for this session are gone",
+     "sha256": "6ab8b613f545f2ed1215e2563c1b854d58f268b2f9c1e4dd858d4ee5ef3a27a8"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.show-secret"
+   ],
+   "recipe": "destinations.show_secret",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:10:14Z",
+   "sentence": "owned synthetic input is available; owned Settings window has live geometry; after Show the field shows the saved secret; after Hide the field is covered again",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@5a58924ae4c63f6880e5020f3467915a5f3b044e",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "Show puts the saved secret access key into its field, and Hide covers it again. The other fields are not looked at.",
+   "proof": [
+    {
+     "name": "destinations.show-secret",
+     "shown_by": "after Show the field shows the saved secret",
+     "sha256": "52f95741cb08be0fe27f19efd36e79c3fa1d1058884205c6b7d5937f3c4ffc5b"
+    },
+    {
+     "name": "destinations.show-secret",
+     "shown_by": "after Hide the field is covered again",
+     "sha256": "52f95741cb08be0fe27f19efd36e79c3fa1d1058884205c6b7d5937f3c4ffc5b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.show-secret"
+   ],
+   "recipe": "destinations.show_secret",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:12:17Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: after Show the field shows the saved secret; after Hide the field is covered again",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@5a58924ae4c63f6880e5020f3467915a5f3b044e",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.show-secret",
+     "shown_by": "after Show the field shows the saved secret",
+     "sha256": "d21c585576d5cd0cc4bfc2d940198bb3cc54dd936df91b747c4d4809ebabeb7e"
+    },
+    {
+     "name": "destinations.show-secret",
+     "shown_by": "after Hide the field is covered again",
+     "sha256": "d21c585576d5cd0cc4bfc2d940198bb3cc54dd936df91b747c4d4809ebabeb7e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.test"
+   ],
+   "recipe": "destinations.test_connection",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:46:31Z",
+   "sentence": "owned Settings window has live geometry; the list says Connected; the server got a file, gave it out by its link and removed it; test preserves destination settings",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Only for S3: Test puts a file on the lab's own server and opens its link as a visitor without keys. That it removes the file again was right too, but no failure broke that alone. Other kinds of destination are not tried.",
+   "proof": [
+    {
+     "name": "destinations.test",
+     "shown_by": "the server got a file, gave it out by its link and removed it",
+     "sha256": "a5a03e6e35a476ac3ab81d2b5b36bac6b36879a8bb89cabb0eba3cd5dc321186"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.test"
+   ],
+   "recipe": "destinations.test_connection",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:47:44Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the server got a file, gave it out by its link and removed it; the server got a file, gave it out by its link and removed it",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.test",
+     "shown_by": "the server got a file, gave it out by its link and removed it",
+     "sha256": "6406e09c9f40c78fded5c55585976854ee9b14da83b6cf7e266d884f9b52d92b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.unlock-credentials"
+   ],
+   "recipe": "destinations.unlock_credentials",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:48:35Z",
+   "sentence": "put.gd has started; put.gd takes the upload; it ends; it ends as completed; after Unlock an upload works with the saved keys; unlock preserves … references",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "After Unlock an uploaded file reaches the lab's own server with the saved keys; before it the upload fails. The keyring here is the lab's own, not the desktop's.",
+   "proof": [
+    {
+     "name": "destinations.unlock-credentials",
+     "shown_by": "after Unlock an upload works with the saved keys",
+     "sha256": "a3e654ae4a88bdc162fd7f2b3434568f47e6774c18a092289b4218a16e929067"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.unlock-credentials"
+   ],
+   "recipe": "destinations.unlock_credentials",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:49:30Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: after Unlock an upload works with the saved keys",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.unlock-credentials",
+     "shown_by": "after Unlock an upload works with the saved keys",
+     "sha256": "c0b8f831409dc6301a6cd425e35fa363d21f5d697473de6d78e709aa78df7a5c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.credential-fields",
+    "destinations.store-credentials"
+   ],
+   "recipe": "destinations_effects.typed_keys",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:30:03Z",
+   "sentence": "the settings file holds no key; it ends as completed; the server gets the typed access key ID, secret and session token; with the stored keys an upload works; the link gives back the same file",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ec131dda061d6762b4c10d9fc8519e73f800aec9",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Typed keys count only after Use for this session: before that an upload is refused, after it the server gets exactly the typed access key ID, secret and session token, and the upload has a link. Only keys for one session are tried, not the keychain.",
+   "proof": [
+    {
+     "name": "destinations.credential-fields",
+     "shown_by": "with the keys only typed, an upload is refused",
+     "sha256": "4f7fea1f04c7d969859a8145bb38e0b25896efaa9e21f81082eefaa3eef02bc7"
+    },
+    {
+     "name": "destinations.credential-fields",
+     "shown_by": "the server gets the typed access key ID, secret and session token",
+     "sha256": "4f7fea1f04c7d969859a8145bb38e0b25896efaa9e21f81082eefaa3eef02bc7"
+    },
+    {
+     "name": "destinations.store-credentials",
+     "shown_by": "with the stored keys an upload works",
+     "sha256": "4f7fea1f04c7d969859a8145bb38e0b25896efaa9e21f81082eefaa3eef02bc7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.credential-fields",
+    "destinations.store-credentials"
+   ],
+   "recipe": "destinations_effects.typed_keys",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:33:06Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: with the keys only typed, an upload is refused; the server gets the typed access key ID, secret and session token; with the stored keys an upload works",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ec131dda061d6762b4c10d9fc8519e73f800aec9",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.credential-fields",
+     "shown_by": "with the keys only typed, an upload is refused",
+     "sha256": "143dba48e8b49595a5acd0418d8c6fb9eff331e94cdc6da02c445e3d224cbe6a"
+    },
+    {
+     "name": "destinations.credential-fields",
+     "shown_by": "the server gets the typed access key ID, secret and session token",
+     "sha256": "143dba48e8b49595a5acd0418d8c6fb9eff331e94cdc6da02c445e3d224cbe6a"
+    },
+    {
+     "name": "destinations.store-credentials",
+     "shown_by": "with the stored keys an upload works",
+     "sha256": "143dba48e8b49595a5acd0418d8c6fb9eff331e94cdc6da02c445e3d224cbe6a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.custom-colour"
+   ],
+   "recipe": "editor.custom_colour",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:39:08Z",
+   "sentence": "the edited picture keeps its size; the saved picture shows the rectangle; the rest of the picture is untouched; the saved picture has the typed colour; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A colour typed into the colour dialog is the colour of the mark in the saved picture. That the mark has it on the screen too was right as well, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.custom-colour",
+     "shown_by": "the saved picture has the typed colour",
+     "sha256": "7e70fb2c9bee518fe0557d925fee6de4537bdb1d68c20b9b1380ede596633ba2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.custom-colour"
+   ],
+   "recipe": "editor.custom_colour",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:39:49Z",
+   "sentence": "Expected: the saved picture has the typed colour",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.custom-colour",
+     "shown_by": "the saved picture has the typed colour",
+     "sha256": "f518860b7494509abaab133d52ece2c41672af5f3af44231d5f40f24d8eb3d92"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:18:18Z",
+   "sentence": "owned runtime menu actions are visible: Copy image from region; the clipboard holds a picture; the picture stays on the clipboard; the picture on the clipboard is what the dragged area shows now",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Copy image from region in the menu puts a picture of the dragged area on the clipboard, as the screen shows it at that moment. Tried with one area on one screen. That it only goes to the clipboard is not part of this.",
+   "proof": [
+    {
+     "name": "shell.region-menu-copy-image",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now",
+     "sha256": "c81ed789a6b6ebeff019003f1908293151f4e6856f3da34c0cad3c5e653dd342"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:20:02Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the picture on the clipboard is what the dragged area shows now; the picture on the clipboard is what the dragged area shows now",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.region-menu-copy-image",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now",
+     "sha256": "68aa6c1c10858806b16c82c50860a62311e656687724753cb5cee1e5e93f6c73"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.conflict"
+   ],
+   "recipe": "destinations.conflict",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:48:53Z",
+   "sentence": "reload discards invalid draft and preserves accepted settings; after Retry saving the file has the typed bucket and the other change; the conflict is over",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@c5c64766489818e60c4972ee5a62d6a1adbcbd8f",
+   "source": {
+    "files": "dfdc3c2852adffe50d21b480184e03b73a50354da78b96cf92e38d828d7bbb05",
+    "commit": "9a2a6b2cfc65d672406c07231f4748fde880c588",
+    "changed": false
+   },
+   "shows": "After a change from elsewhere, Reload from file brings back the saved bucket name, and Retry saving puts the typed name into the file. That the other change stays in the file, the banner's words and the question before the reload were right too, but no failure broke them.",
+   "proof": [
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Reload from file the page shows the bucket of the file",
+     "sha256": "d6c3472e0e077934e075b4721dc18cbf65e708814973ea90acb5e9c5bed1c8ce"
+    },
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Retry saving the file has the typed bucket and the other change",
+     "sha256": "ef2ea4d012df59625a0a0d9d7277ea1c4c422fe111dca19bac4e29cd7bca8ed0"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.conflict"
+   ],
+   "recipe": "destinations.conflict",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:50:11Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: after Reload from file the page shows the bucket of the file; after Retry saving the file has the typed bucket and the other change",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@c5c64766489818e60c4972ee5a62d6a1adbcbd8f",
+   "source": {
+    "files": "dfdc3c2852adffe50d21b480184e03b73a50354da78b96cf92e38d828d7bbb05",
+    "commit": "9a2a6b2cfc65d672406c07231f4748fde880c588",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Reload from file the page shows the bucket of the file"
+    },
+    {
+     "name": "destinations.conflict",
+     "shown_by": "after Retry saving the file has the typed bucket and the other change"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-acl"
+   ],
+   "recipe": "destinations_effects.acl",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:16:00Z",
+   "sentence": "it ends; it ends as completed; the server got the file once; the upload asks for no access of its own; the access request is saved as public-read; the upload asks for public-read",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ea04dec0e072995532a8f6f564a4cd7eb2677e5a",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "With each of the two choices an upload reaches the lab's own server with, or without, the request for public read. Whether a real storage service then lets strangers open the file is not tried.",
+   "proof": [
+    {
+     "name": "destinations.s3-acl",
+     "shown_by": "the upload asks for no access of its own",
+     "sha256": "a276bfe112c7b4255335af49c46bea4890679ecea0b5bb44af09c85315ea785f"
+    },
+    {
+     "name": "destinations.s3-acl",
+     "shown_by": "the upload asks for public-read",
+     "sha256": "a276bfe112c7b4255335af49c46bea4890679ecea0b5bb44af09c85315ea785f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-acl"
+   ],
+   "recipe": "destinations_effects.acl",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:16:43Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the upload asks for no access of its own; the upload asks for public-read",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ea04dec0e072995532a8f6f564a4cd7eb2677e5a",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.s3-acl",
+     "shown_by": "the upload asks for no access of its own",
+     "sha256": "5ecba3280415a4451e9bc4eac1170932684b12db1548309ac4f1e7fdb7729828"
+    },
+    {
+     "name": "destinations.s3-acl",
+     "shown_by": "the upload asks for public-read",
+     "sha256": "5ecba3280415a4451e9bc4eac1170932684b12db1548309ac4f1e7fdb7729828"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.make-default",
+    "confirm.make-default-untested"
+   ],
+   "recipe": "destinations_effects.make_default",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:08:18Z",
+   "sentence": "it ends; it ends as completed; the server got the file once; after Cancel an upload goes to the old default; the new default is saved; after Make default an upload goes to the new default",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@cc8da7690f713b5a22012efee16fc1b2e00f7920",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "After Cancel an uploaded file still goes to the old default, after Make default to the new one. Captures and the clipboard are not tried.",
+   "proof": [
+    {
+     "name": "confirm.make-default-untested",
+     "shown_by": "after Cancel an upload goes to the old default",
+     "sha256": "c5be8351d9a562033e8231eb5c39ff3ae18dd823c67fc9db72b7989e0ca7b54c"
+    },
+    {
+     "name": "destinations.make-default",
+     "shown_by": "after Make default an upload goes to the new default",
+     "sha256": "c5be8351d9a562033e8231eb5c39ff3ae18dd823c67fc9db72b7989e0ca7b54c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.make-default",
+    "confirm.make-default-untested"
+   ],
+   "recipe": "destinations_effects.make_default",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:09:14Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: after Cancel an upload goes to the old default; after Make default an upload goes to the new default",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@cc8da7690f713b5a22012efee16fc1b2e00f7920",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "confirm.make-default-untested",
+     "shown_by": "after Cancel an upload goes to the old default",
+     "sha256": "3e45168b110ed6aeb1bfa0294657c11ac05b75a749cde387efdf50baf402135c"
+    },
+    {
+     "name": "destinations.make-default",
+     "shown_by": "after Make default an upload goes to the new default",
+     "sha256": "3e45168b110ed6aeb1bfa0294657c11ac05b75a749cde387efdf50baf402135c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:22:11Z",
+   "sentence": "the edited picture is on disk; the saved picture has the cropped size; the saved picture is the cropped part; the four Crop fields show the dragged area; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The Crop button marks an area, Apply crop and Return each cut the picture to it, and the saved picture is that area. That C chooses the tool too, and that the drag alone cuts nothing yet, was right as well, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "849d54048a95da9bce3c51d56e98d04b014fcde308c4b8207d33188120a128c4"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "dc2e1cf807343af0d81249cca37ab19b1947b7b5307b9b1096a834058358ff63"
+    },
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "7669f4c002bac95cd8de2de6fe4994db5db1853d475741e6f4520e75264c8f22"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "25d6d5b69a5e0e748cecda940703642ecb223ec52ceb30be74d9994714f1d86f"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "e41c77d612bb83f1c2df4ed48732dceb8b9212eb2171ed296b5cc6e2da8386ee"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "e4f93e95bdd21cf096639c3c3c3fee51b3e804a2ab603901a95704966fa0b6ad"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:23:03Z",
+   "sentence": "Expected: 5 left out or broken in turn, each one missed: crop draft does not change output; the crop is the drafted area; the crop is the drafted area; the saved picture is the cropped part; the saved picture has the cropped size",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-crop",
+     "shown_by": "a drag marks an area to keep, and the picture stays whole for now",
+     "sha256": "2402848c1edc8a593de0f7af0744409987e60193768f1ca6fab022502014f978"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "a55501af96c1b0c0af1594fd7ea0ec31dd4e679e89ade0967f33f553716134a3"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the picture is cut to the marked area",
+     "sha256": "7669f4c002bac95cd8de2de6fe4994db5db1853d475741e6f4520e75264c8f22"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "7ce97658a5a79616fd96150a7989976d51c0a1a6b6ffcdad69a76d74e883932c"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the marked area, pixel for pixel",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "editor.apply-crop",
+     "shown_by": "the saved picture is the cropped part",
+     "sha256": "bd9d18d9109d237162002ee72a9723c8489c4a1ea61c85e5d65a1890931da237"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:10:58Z",
+   "sentence": "owned runtime menu actions are visible: Copy image from region; the clipboard holds a picture; the picture stays on the clipboard; the picture on the clipboard is what the dragged area shows now",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Copy image from region in the menu puts a picture of the dragged area on the clipboard, as the screen shows it at that moment. Tried with one area on one screen. That it only goes to the clipboard is not part of this.",
+   "proof": [
+    {
+     "name": "shell.region-menu-copy-image",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now",
+     "sha256": "c81ed789a6b6ebeff019003f1908293151f4e6856f3da34c0cad3c5e653dd342"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:12:01Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the picture on the clipboard is what the dragged area shows now; the picture on the clipboard is what the dragged area shows now",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.region-menu-copy-image",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now",
+     "sha256": "84a9dddfce5609495e3167d66eba7f74ab701bb3aa6a3c98a130ce6d9c9fd5d4"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now"
+    }
+   ]
+  }
+ ]
+}
