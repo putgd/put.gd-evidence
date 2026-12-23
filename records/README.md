@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-auto-scroll-slow-pointer-thread](2026-12-23-auto-scroll-slow-pointer-thread/README.md) | — | Auto-scroll on GNOME while the thread that moves the pointer is slow |
 | [2026-12-23-map-results-d9c8f3f7be](2026-12-23-map-results-d9c8f3f7be/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-map-results-a5eb2900d1](2026-12-23-map-results-a5eb2900d1/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-review-small-window-3336](2026-12-23-review-small-window-3336/README.md) | #3336, #3500 | Recording review on a small screen, #3336 and pull request #3500 |
