@@ -107,3 +107,6 @@ putgd/put.gd-desktop#3107. The number and the stripes come from a test page that
 cover-click-ubuntu.png (putgd/put.gd-desktop#3117): the review window of a made-up recording on Ubuntu 26.04 (GNOME, Wayland,
 virtual machine, 1280 × 800), before and after one click on the cover. Before is the nightly 26.1222.9658, after is test build
 26.1223.9926 with putgd/put.gd-desktop#3158.
+appimage-fresh-ubuntu.png (putgd/put.gd-desktop#2823): a double-click on the AppImage in Files on Ubuntu 26.04 (GNOME, Wayland,
+virtual machine) with the package list of a fresh installation, so without libopengl0. Before is the nightly 26.1221.9027, after is
+test build 26.1222.9931 with putgd/put.gd-desktop#3154.
