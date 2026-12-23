@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>Garden notes</title>
+<!-- A made-up page. ?again: the banner at the top loads once more further down on the first wheel step, so that the second screen ends with what the first one starts with (#2804). ?at=N: starts N px down, for a still picture. One wheel step moves the page 86 px at once. -->
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#fff}#p{position:absolute;inset:0;overflow:hidden;font:15px/22px sans-serif;color:#222}
+#c{position:relative;height:6000px}.b{position:absolute;left:0;right:0;background:#fdf3d8;box-sizing:border-box;padding:10px 24px;border-bottom:3px solid #b8862b}.b b{font-size:24px;line-height:32px;display:block}
+.r{position:absolute;left:24px;right:24px;height:22px;white-space:nowrap;overflow:hidden}</style>
+<div id=p><div id=c></div></div><script>
+const q=new URLSearchParams(location.search),c=document.getElementById('c'),p=document.getElementById('p');
+const W='amber basil cedar dahlia elder fennel garlic heather iris juniper kale lavender maple nettle olive parsley quince rosemary sage thyme violet willow yarrow zinnia bench border compost ditch fence gate hedge kettle ladder mulch orchard path rake shed spade trellis water'.split(' ');
+let s=7;const n=k=>(s=(s*1103515245+12345)%2147483648,Math.floor(s/65536)%k);
+const T=+(q.get('h')||180);const banner=y=>{const d=document.createElement('div');d.className='b';d.style.height=T+'px';d.style.top=y+'px';d.innerHTML='<b>Seed swap on Saturday at the old orchard</b>Bring labelled bags, a pen and a basket. Tea and cake from two until five, whatever the weather.<br>Ask for the blue gate; the path behind the shed is closed.<br>Stalls: herbs by the gate, bulbs under the pear tree, tools near the water butt.<br>Swap one bag for one bag. Leave spare pots beside the green bench.<br>No dogs in the orchard, please; there is a bowl of water at the lane.<br>If it rains we meet in the long barn, second door on the left.<br>Questions? Ask Maud at the seed table or Ivor at the kettle.';c.append(d);return d};
+for(let y=T+8;y<5900;y+=22){const d=document.createElement('div');d.className='r';d.style.top=y+'px';let t=String(Math.round((y-T-8)/22)+1)+'. ';for(let i=0,k=8+n(9);i<k;i++)t+=W[n(W.length)]+' ';d.textContent=t;c.append(d)}
+banner(0);let more;const H=()=>p.clientHeight;
+const load=()=>{if(q.has('again')&&!more)more=banner(86+H()-T)};
+const go=d=>{load();p.scrollTop+=86*d};
+addEventListener('wheel',e=>{e.preventDefault();go(Math.sign(e.deltaY))},{passive:false});
+if(q.get('at')>0){load();p.scrollTop=+q.get('at')}
+</script>
