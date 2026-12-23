@@ -1,0 +1,1706 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.20",
+ "checks": [
+  {
+   "interactions": [
+    "destinations.s3-public-url"
+   ],
+   "recipe": "destinations_effects.link_domain",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:30:57Z",
+   "sentence": "the clipboard holds the text to paste; publicUrlBase is saved; the link starts with the new domain; the link gives back the same file; the link example on the page starts with the new domain",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ea04dec0e072995532a8f6f564a4cd7eb2677e5a",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "A new link domain is used in the link of an upload and in the example on the page. The new domain is an address of the lab's own server.",
+   "proof": [
+    {
+     "name": "destinations.s3-public-url",
+     "shown_by": "the link starts with the new domain",
+     "sha256": "21c96e88091ee9fa2f8f1d78a20acf84edafabecf3dabff54dbdecc2fc918956"
+    },
+    {
+     "name": "destinations.s3-public-url",
+     "shown_by": "the link example on the page starts with the new domain",
+     "sha256": "21c96e88091ee9fa2f8f1d78a20acf84edafabecf3dabff54dbdecc2fc918956"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-public-url"
+   ],
+   "recipe": "destinations_effects.link_domain",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:32:09Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the link starts with the new domain; the link example on the page starts with the new domain",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ea04dec0e072995532a8f6f564a4cd7eb2677e5a",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.s3-public-url",
+     "shown_by": "the link starts with the new domain",
+     "sha256": "abd2c0d060ae203943e81aa437eb4c94cb15bb380a13e47609b84ad6919d4a3a"
+    },
+    {
+     "name": "destinations.s3-public-url",
+     "shown_by": "the link example on the page starts with the new domain",
+     "sha256": "abd2c0d060ae203943e81aa437eb4c94cb15bb380a13e47609b84ad6919d4a3a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.rename"
+   ],
+   "recipe": "destinations.rename",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:02:04Z",
+   "sentence": "owned Settings window has live geometry; the clipboard holds the text to paste; rename autosaved without changing identity; the list shows the new name",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@ec6eb9000fa814d15505c4b1e52b95dee0d2ddc6",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "shows": "Rename destination in the page's menu saves the typed name. That the destination stays the same one was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "destinations.rename",
+     "shown_by": "rename autosaved without changing identity",
+     "sha256": "41f30ef0c64e2c652e07ff3c96158c2a7b8868a35fae75c729d0cf29dbb9d39f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.rename"
+   ],
+   "recipe": "destinations.rename",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:02:44Z",
+   "sentence": "Expected: rename autosaved without changing identity",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@ec6eb9000fa814d15505c4b1e52b95dee0d2ddc6",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.rename",
+     "shown_by": "rename autosaved without changing identity"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.credential-mode"
+   ],
+   "recipe": "destinations.credential_mode",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:15:31Z",
+   "sentence": "This session only is saved; the typed keys are taken for this session; the typed keys work in this session; it ends as partial; after a restart the keys for this session are gone",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "After a restart the keys in the keyring work again with System keychain, and with This session only the typed keys are gone. The check puts the keyring's entry there itself: Save to keychain is not pressed. The unlock is asked for by a command.",
+   "proof": [
+    {
+     "name": "destinations.credential-mode",
+     "shown_by": "after a restart the keys from the keychain work",
+     "sha256": "e93d838dd4c42a9a953f55b6a7baca04507d4a5aaf56e0c3977d4dc06106a789"
+    },
+    {
+     "name": "destinations.credential-mode",
+     "shown_by": "after a restart the keys for this session are gone",
+     "sha256": "e93d838dd4c42a9a953f55b6a7baca04507d4a5aaf56e0c3977d4dc06106a789"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.credential-mode"
+   ],
+   "recipe": "destinations.credential_mode",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:23:18Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: after a restart the keys from the keychain work; after a restart the keys for this session are gone",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.credential-mode",
+     "shown_by": "after a restart the keys from the keychain work",
+     "sha256": "6ab8b613f545f2ed1215e2563c1b854d58f268b2f9c1e4dd858d4ee5ef3a27a8"
+    },
+    {
+     "name": "destinations.credential-mode",
+     "shown_by": "after a restart the keys for this session are gone",
+     "sha256": "6ab8b613f545f2ed1215e2563c1b854d58f268b2f9c1e4dd858d4ee5ef3a27a8"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-service"
+   ],
+   "recipe": "destinations.service",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:28:00Z",
+   "sentence": "owned Settings window has live geometry; Amazon S3 saves Amazon's address for the region; Other S3-compatible saves the old address and region again",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Choosing Amazon S3 saves Amazon's address for the region, and Other S3-compatible brings the old address back. Cloudflare R2 is not tried, and nothing is uploaded.",
+   "proof": [
+    {
+     "name": "destinations.s3-service",
+     "shown_by": "Amazon S3 saves Amazon's address for the region",
+     "sha256": "8f0e660d327d3feda2b2bbfb215f8214f1e8abf1d09520534b817465578a2229"
+    },
+    {
+     "name": "destinations.s3-service",
+     "shown_by": "Other S3-compatible saves the old address and region again",
+     "sha256": "8f0e660d327d3feda2b2bbfb215f8214f1e8abf1d09520534b817465578a2229"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-service"
+   ],
+   "recipe": "destinations.service",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:30:32Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: Amazon S3 saves Amazon's address for the region; Other S3-compatible saves the old address and region again",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.s3-service",
+     "shown_by": "Amazon S3 saves Amazon's address for the region",
+     "sha256": "26a0245d3f986a3d1c54424fce27bbb477a89a31fae51f24343a83e549ba21d3"
+    },
+    {
+     "name": "destinations.s3-service",
+     "shown_by": "Other S3-compatible saves the old address and region again",
+     "sha256": "26a0245d3f986a3d1c54424fce27bbb477a89a31fae51f24343a83e549ba21d3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.show-secret"
+   ],
+   "recipe": "destinations.show_secret",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:04:58Z",
+   "sentence": "owned synthetic input is available; owned Settings window has live geometry; after Show the field shows the saved secret; after Hide the field is covered again",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@5a58924ae4c63f6880e5020f3467915a5f3b044e",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "Show puts the saved secret access key into its field, and Hide covers it again. The other fields are not looked at.",
+   "proof": [
+    {
+     "name": "destinations.show-secret",
+     "shown_by": "after Show the field shows the saved secret",
+     "sha256": "52f95741cb08be0fe27f19efd36e79c3fa1d1058884205c6b7d5937f3c4ffc5b"
+    },
+    {
+     "name": "destinations.show-secret",
+     "shown_by": "after Hide the field is covered again",
+     "sha256": "52f95741cb08be0fe27f19efd36e79c3fa1d1058884205c6b7d5937f3c4ffc5b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.show-secret"
+   ],
+   "recipe": "destinations.show_secret",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:06:57Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: after Show the field shows the saved secret; after Hide the field is covered again",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@5a58924ae4c63f6880e5020f3467915a5f3b044e",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.show-secret",
+     "shown_by": "after Show the field shows the saved secret",
+     "sha256": "d21c585576d5cd0cc4bfc2d940198bb3cc54dd936df91b747c4d4809ebabeb7e"
+    },
+    {
+     "name": "destinations.show-secret",
+     "shown_by": "after Hide the field is covered again",
+     "sha256": "d21c585576d5cd0cc4bfc2d940198bb3cc54dd936df91b747c4d4809ebabeb7e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.unlock-credentials"
+   ],
+   "recipe": "destinations.unlock_credentials",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:07:11Z",
+   "sentence": "put.gd has started; put.gd takes the upload; it ends; it ends as completed; after Unlock an upload works with the saved keys; unlock preserves … references",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "After Unlock an uploaded file reaches the lab's own server with the saved keys; before it the upload fails. The keyring here is the lab's own, not the desktop's.",
+   "proof": [
+    {
+     "name": "destinations.unlock-credentials",
+     "shown_by": "after Unlock an upload works with the saved keys",
+     "sha256": "a3e654ae4a88bdc162fd7f2b3434568f47e6774c18a092289b4218a16e929067"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.unlock-credentials"
+   ],
+   "recipe": "destinations.unlock_credentials",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:08:29Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: after Unlock an upload works with the saved keys",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.unlock-credentials",
+     "shown_by": "after Unlock an upload works with the saved keys",
+     "sha256": "c0b8f831409dc6301a6cd425e35fa363d21f5d697473de6d78e709aa78df7a5c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.ui-helper-crash"
+   ],
+   "recipe": "events.ui_helper_crash",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:54:10Z",
+   "sentence": "kill the inspected UI helper only; resident observes helper death; put.gd says that the window is gone; resident survives helper crash; next view creates a new UI helper",
+   "code": "tools/lab/surface_driver/recipes/events.py@03b6b1f571542d0982b662201a4adb4c80d4548b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "When the process of put.gd's window dies, put.gd tells the desktop: Action failed. Couldn't open the window. Try opening it again from the tray. That a new window opens afterwards passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "event.ui-helper-crash",
+     "shown_by": "put.gd says that the window is gone",
+     "sha256": "a7cdcd8b061b698e6a5d1bd42550544a734df602eb0d1321b1d2eff3582ecca4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.ui-helper-crash"
+   ],
+   "recipe": "events.ui_helper_crash",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:54:43Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: put.gd says that the window is gone",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/events.py@03b6b1f571542d0982b662201a4adb4c80d4548b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "event.ui-helper-crash",
+     "shown_by": "put.gd says that the window is gone",
+     "sha256": "7cb8062321cf0189ff02f0a636b689e3a20c905d3e33ef8d33a39c0bfc63a34b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.key-move"
+   ],
+   "recipe": "destinations.select_and_key_reorder",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:01:12Z",
+   "sentence": "rail selection changes editor; Alt+Up persists order; the list shows the second destination first; Alt+Down restores order; the list shows the old order",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@e654520f9a773a80f49c225bd4d997fa8a504859",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Alt+Up moves the second of three destinations to the first place, and the new order is in the settings file. Alt+Down is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "destinations.key-move",
+     "shown_by": "Alt+Up persists order",
+     "sha256": "4bd38adef3f75c1026678906a7fc6e480ae164fa8cf7882f1cfe59b0e76a412b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.key-move"
+   ],
+   "recipe": "destinations.select_and_key_reorder",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:02:27Z",
+   "sentence": "Expected: Alt+Up persists order",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@e654520f9a773a80f49c225bd4d997fa8a504859",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.key-move",
+     "shown_by": "Alt+Up persists order"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-service"
+   ],
+   "recipe": "destinations.service",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:54:47Z",
+   "sentence": "owned Settings window has live geometry; Amazon S3 saves Amazon's address for the region; Other S3-compatible saves the old address and region again",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@ec6eb9000fa814d15505c4b1e52b95dee0d2ddc6",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "shows": "Choosing Amazon S3 saves Amazon's address for the region, and Other S3-compatible brings the old address back. Cloudflare R2 is not tried, and nothing is uploaded.",
+   "proof": [
+    {
+     "name": "destinations.s3-service",
+     "shown_by": "Other S3-compatible saves the old address and region again",
+     "sha256": "8f0e660d327d3feda2b2bbfb215f8214f1e8abf1d09520534b817465578a2229"
+    },
+    {
+     "name": "destinations.s3-service",
+     "shown_by": "Amazon S3 saves Amazon's address for the region",
+     "sha256": "8f0e660d327d3feda2b2bbfb215f8214f1e8abf1d09520534b817465578a2229"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-service"
+   ],
+   "recipe": "destinations.service",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:56:06Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: Amazon S3 saves Amazon's address for the region; Other S3-compatible saves the old address and region again",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@ec6eb9000fa814d15505c4b1e52b95dee0d2ddc6",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.s3-service",
+     "shown_by": "Other S3-compatible saves the old address and region again",
+     "sha256": "26a0245d3f986a3d1c54424fce27bbb477a89a31fae51f24343a83e549ba21d3"
+    },
+    {
+     "name": "destinations.s3-service",
+     "shown_by": "Amazon S3 saves Amazon's address for the region",
+     "sha256": "26a0245d3f986a3d1c54424fce27bbb477a89a31fae51f24343a83e549ba21d3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.advanced-connection"
+   ],
+   "recipe": "destinations_effects.advanced_connection",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:45:46Z",
+   "sentence": "Reset brings the usual time limit of a slow connection back; the usual storage class is saved; Reset brings the usual storage class back; the last upload has the usual storage class",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "Endpoint, bucket in the host name, storage class, request timeout and the time limit of a slow connection each show in the next upload; Reset brings back the storage class and both limits. At the new endpoint only the asked-for host is looked at. The minimum speed isn't tried.",
+   "proof": [
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "the upload goes to the new endpoint",
+     "sha256": "4e43ff7eae135532cf02d8123f863757f0f9dc7fa4e3f2db5913180c6d78a38a"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "the bucket is in the host name",
+     "sha256": "4e43ff7eae135532cf02d8123f863757f0f9dc7fa4e3f2db5913180c6d78a38a"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "the upload has the new storage class",
+     "sha256": "4e43ff7eae135532cf02d8123f863757f0f9dc7fa4e3f2db5913180c6d78a38a"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "with the request timeout of 2 seconds the upload gives up on a server that is silent for 20, before the file is sent",
+     "sha256": "4e43ff7eae135532cf02d8123f863757f0f9dc7fa4e3f2db5913180c6d78a38a"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "Reset brings the usual request timeout back",
+     "sha256": "4e43ff7eae135532cf02d8123f863757f0f9dc7fa4e3f2db5913180c6d78a38a"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "with the time limit of a slow connection of 2 seconds the upload gives up on a server that is silent for 40, after it got the file",
+     "sha256": "4e43ff7eae135532cf02d8123f863757f0f9dc7fa4e3f2db5913180c6d78a38a"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "Reset brings the usual time limit of a slow connection back",
+     "sha256": "4e43ff7eae135532cf02d8123f863757f0f9dc7fa4e3f2db5913180c6d78a38a"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "Reset brings the usual storage class back",
+     "sha256": "4e43ff7eae135532cf02d8123f863757f0f9dc7fa4e3f2db5913180c6d78a38a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.advanced-connection"
+   ],
+   "recipe": "destinations_effects.advanced_connection",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:52:27Z",
+   "sentence": "Expected: 8 broken in turn, each one missed: the upload goes to the new endpoint; the bucket is in the host name; the upload has the new storage class; with the request timeout of 2 seconds the upload gives up on a server that is silent…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "the upload goes to the new endpoint",
+     "sha256": "796dff1d935756c24132fed591911cf674212f77ddda536cda3466aa8256f40c"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "the bucket is in the host name",
+     "sha256": "796dff1d935756c24132fed591911cf674212f77ddda536cda3466aa8256f40c"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "the upload has the new storage class",
+     "sha256": "796dff1d935756c24132fed591911cf674212f77ddda536cda3466aa8256f40c"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "with the request timeout of 2 seconds the upload gives up on a server that is silent for 20, before the file is sent",
+     "sha256": "796dff1d935756c24132fed591911cf674212f77ddda536cda3466aa8256f40c"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "Reset brings the usual request timeout back",
+     "sha256": "796dff1d935756c24132fed591911cf674212f77ddda536cda3466aa8256f40c"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "with the time limit of a slow connection of 2 seconds the upload gives up on a server that is silent for 40, after it got the file",
+     "sha256": "796dff1d935756c24132fed591911cf674212f77ddda536cda3466aa8256f40c"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "Reset brings the usual time limit of a slow connection back",
+     "sha256": "796dff1d935756c24132fed591911cf674212f77ddda536cda3466aa8256f40c"
+    },
+    {
+     "name": "destinations.advanced-connection",
+     "shown_by": "Reset brings the usual storage class back",
+     "sha256": "796dff1d935756c24132fed591911cf674212f77ddda536cda3466aa8256f40c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.help-toggles"
+   ],
+   "recipe": "destinations.help_toggles",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:17:59Z",
+   "sentence": "input stayed in the owned Settings helper; pointer reached the live Settings control; bucket explanation expanded; bucket explanation collapsed; help leaves configuration intact",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The help of one setting, Upload access request, closes again. That it opens is checked too, but no failure was tried for it. The other help buttons are not pressed.",
+   "proof": [
+    {
+     "name": "destinations.help-toggles",
+     "shown_by": "bucket explanation collapsed",
+     "sha256": "8d0d0cbf3355d04718f5ac58e0e27dc17fa66c614d893ece4462d29a68ad6398"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.help-toggles"
+   ],
+   "recipe": "destinations.help_toggles",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:19:12Z",
+   "sentence": "Expected: bucket explanation collapsed",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@f76b42563e1882e5acd30d52144e00e46c95ff81",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.help-toggles",
+     "shown_by": "bucket explanation collapsed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.list",
+    "destinations.drag-reorder"
+   ],
+   "recipe": "destinations.drag_reorder",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:55:23Z",
+   "sentence": "a click on the last destination of the list opens it; a click on the first destination of the list opens it; the first destination, dragged to the end, is the last one in the file and in the list",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@e654520f9a773a80f49c225bd4d997fa8a504859",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A click on the last and on the first of three destinations opens it. The first one, dragged to the end, is the last one in the settings file and in the list. Dragging one up is not tried.",
+   "proof": [
+    {
+     "name": "destinations.list",
+     "shown_by": "a click on the last destination of the list opens it",
+     "sha256": "7174b02b88eee8175585c32d384fc812da4e6c299702b7c966618798e6dc14f2"
+    },
+    {
+     "name": "destinations.list",
+     "shown_by": "a click on the first destination of the list opens it",
+     "sha256": "7174b02b88eee8175585c32d384fc812da4e6c299702b7c966618798e6dc14f2"
+    },
+    {
+     "name": "destinations.drag-reorder",
+     "shown_by": "the first destination, dragged to the end, is the last one in the file and in the list",
+     "sha256": "7174b02b88eee8175585c32d384fc812da4e6c299702b7c966618798e6dc14f2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.list",
+    "destinations.drag-reorder"
+   ],
+   "recipe": "destinations.drag_reorder",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:56:24Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: a click on the last destination of the list opens it; a click on the first destination of the list opens it; the first destination, dragged to the end, is the last one in the file and in the list",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@e654520f9a773a80f49c225bd4d997fa8a504859",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.list",
+     "shown_by": "a click on the last destination of the list opens it",
+     "sha256": "35515c75f451a8a9d2a092b760eed79945066d3677337e48885d09fe9f994dd9"
+    },
+    {
+     "name": "destinations.list",
+     "shown_by": "a click on the first destination of the list opens it",
+     "sha256": "35515c75f451a8a9d2a092b760eed79945066d3677337e48885d09fe9f994dd9"
+    },
+    {
+     "name": "destinations.drag-reorder",
+     "shown_by": "the first destination, dragged to the end, is the last one in the file and in the list",
+     "sha256": "35515c75f451a8a9d2a092b760eed79945066d3677337e48885d09fe9f994dd9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:21:37Z",
+   "sentence": "bucket is saved; region is saved; objectPrefix is saved; the server got the upload with the new bucket; the server got the upload with the new region; the server got the upload with the new folder",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@38aeeba11312c1f90177e2069d956ef0db793a1c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A bucket, a region and a folder that are typed on the page are each used by the next upload to the lab's own server. The server only reads the region that the upload names; a real storage service is not tried.",
+   "proof": [
+    {
+     "name": "destinations.s3-bucket",
+     "shown_by": "the server got the upload with the new bucket",
+     "sha256": "098651f6e4ac5ad1c3d094371707604b4523d8526add602f25825e026b489691"
+    },
+    {
+     "name": "destinations.s3-region",
+     "shown_by": "the server got the upload with the new region",
+     "sha256": "098651f6e4ac5ad1c3d094371707604b4523d8526add602f25825e026b489691"
+    },
+    {
+     "name": "destinations.s3-prefix",
+     "shown_by": "the server got the upload with the new folder",
+     "sha256": "098651f6e4ac5ad1c3d094371707604b4523d8526add602f25825e026b489691"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:23:02Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the server got the upload with the new bucket; the server got the upload with the new region; the server got the upload with the new folder",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@38aeeba11312c1f90177e2069d956ef0db793a1c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.s3-bucket",
+     "shown_by": "the server got the upload with the new bucket",
+     "sha256": "8061f87556fcbd3a9708c55406ad6db9647b3d135f76ced515106732a2bdea6e"
+    },
+    {
+     "name": "destinations.s3-region",
+     "shown_by": "the server got the upload with the new region",
+     "sha256": "8061f87556fcbd3a9708c55406ad6db9647b3d135f76ced515106732a2bdea6e"
+    },
+    {
+     "name": "destinations.s3-prefix",
+     "shown_by": "the server got the upload with the new folder",
+     "sha256": "8061f87556fcbd3a9708c55406ad6db9647b3d135f76ced515106732a2bdea6e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-public-url"
+   ],
+   "recipe": "destinations_effects.link_domain",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:40:47Z",
+   "sentence": "the clipboard holds the text to paste; publicUrlBase is saved; the link starts with the new domain; the link gives back the same file; the link example on the page starts with the new domain",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "145e676d68e3516aeb156fd8d271709007d1f0596cfa9a36cd61ddacf443e510",
+    "commit": "843d1e49cb99ff6fbd51e2d607e1b18fde8c9989",
+    "changed": false
+   },
+   "shows": "A new link domain is used in the link of an upload and in the example on the page. The new domain is an address of the lab's own server.",
+   "proof": [
+    {
+     "name": "destinations.s3-public-url",
+     "shown_by": "the link starts with the new domain",
+     "sha256": "19f6b4a5f3bd566dd668452c0b5f14f50bb76af39e0a5b771d9ba838eadd6ba2"
+    },
+    {
+     "name": "destinations.s3-public-url",
+     "shown_by": "the link example on the page starts with the new domain",
+     "sha256": "19f6b4a5f3bd566dd668452c0b5f14f50bb76af39e0a5b771d9ba838eadd6ba2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "destinations.s3-public-url"
+   ],
+   "recipe": "destinations_effects.link_domain",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:42:02Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the link starts with the new domain; the link example on the page starts with the new domain",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "145e676d68e3516aeb156fd8d271709007d1f0596cfa9a36cd61ddacf443e510",
+    "commit": "843d1e49cb99ff6fbd51e2d607e1b18fde8c9989",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "destinations.s3-public-url",
+     "shown_by": "the link starts with the new domain",
+     "sha256": "f8a97b0744d33117c2945cc2a2b2bc09af7d3790aa2ffcc263102ead334c34a4"
+    },
+    {
+     "name": "destinations.s3-public-url",
+     "shown_by": "the link example on the page starts with the new domain",
+     "sha256": "f8a97b0744d33117c2945cc2a2b2bc09af7d3790aa2ffcc263102ead334c34a4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.blocking"
+   ],
+   "recipe": "albums.blocking",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:09:47Z",
+   "sentence": "without it the album can be shared; and only that picture went; Share is off, with the reason, for each thing that stops an album; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "With an item whose copy is gone, Share is off and the album window says why. An untested destination, a changed copy and more than 64 MB were tried and broken too, but the kept picture doesn't show them. The fix beside each reason worked, but no failure broke it.",
+   "proof": [
+    {
+     "name": "page.blocking",
+     "shown_by": "Share is off, with the reason, for each thing that stops an album",
+     "sha256": "90c0fdac4bfd0ebec49ba45586e7ecb7ef06a1ce7909bd805b23e7099a3a5c86"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.blocking"
+   ],
+   "recipe": "albums.blocking",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:11:15Z",
+   "sentence": "Expected: Share is off, with the reason, for each thing that stops an album: an untested destination; an item that is gone; an item that changed; more than an album holds",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.blocking",
+     "shown_by": "Share is off, with the reason, for each thing that stops an album"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:46:59Z",
+   "sentence": "the album has another destination; the window says that the album's own destination can't show it, and Share is off; the list marks it; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An album goes to the destination chosen under To. If the usual one can't show albums, the window says so and takes another; if the album's own can't, it says so and Share is off. Tried with two S3 folders and Litterbox.",
+   "proof": [
+    {
+     "name": "page.destination",
+     "shown_by": "the album is on the destination that was chosen",
+     "sha256": "720059fbb374504fc0f3d0f0b74ba75250c6568022af7cb00fa243ea6a8f83e9"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says why the usual destination is not used",
+     "sha256": "a9f5e75f3ba5a886ae9028e38f61890556ebbc77ee2c143d7c024b4974276162"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says that the album's own destination can't show it, and Share is off",
+     "sha256": "325f3110616920a0d11322b34ba16681d462fd78aeb707bc1743d95991c2cbdb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:48:12Z",
+   "sentence": "Expected: the album is on the destination that was chosen: it is on another; and: timeout: the window says why the usual destination is not used; and: timeout: the window says that the album's own destination can't show it, and Share is off",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.destination",
+     "shown_by": "the album is on the destination that was chosen",
+     "sha256": "d765470d5267419a516fb5b83f93a38f78f011450aeeed669304b456a5be1856"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says why the usual destination is not used",
+     "sha256": "3b49ffd3a939fd3e6f9f1eadb52daf822ffc4478a27e7cbc67d688ace0aefac4"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says that the album's own destination can't show it, and Share is off",
+     "sha256": "3b49ffd3a939fd3e6f9f1eadb52daf822ffc4478a27e7cbc67d688ace0aefac4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:53:45Z",
+   "sentence": "Esc closes the window and the album is there again afterwards; the empty album says what to do, and both of its ways lead there; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An album with a title or a caption stays after Cancel and Esc and goes after Discard; one with neither goes at once. Esc closes the window and keeps the album. In the empty album, Add images… and Open History work. What stays and what goes is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "page.discard",
+     "shown_by": "the album goes or stays as the question was answered, and goes at once without a title or captions",
+     "sha256": "8b94dbd2b071cbad6baf81264869ad3244212528ee3863a00aead21bca47c231"
+    },
+    {
+     "name": "page.key-esc",
+     "shown_by": "Esc closes the window and the album is there again afterwards",
+     "sha256": "3755591c8f5c4ebd021bf995ba6ff39a3fa6b20dcd46ebfad924851a8a154e9b"
+    },
+    {
+     "name": "page.empty",
+     "shown_by": "the empty album says what to do, and both of its ways lead there",
+     "sha256": "cf62d0144f70fd6ae0cf1c9b89a1b5841a7aac5ba2b6ec8ebd5ccc6686b9e0f7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:56:15Z",
+   "sentence": "Expected: the album goes or stays as the question was answered, and goes at once without a title or captions: Discard without a title or captions; Cancel, with a title; Esc on the question, with a title; Discard, with a title; Cancel,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.discard",
+     "shown_by": "the album goes or stays as the question was answered, and goes at once without a title or captions",
+     "sha256": "66a50e203b844297c11525ae6f1dcd7b7d4943cae64429a5afd12ade6bc201e2"
+    },
+    {
+     "name": "page.key-esc",
+     "shown_by": "Esc closes the window and the album is there again afterwards",
+     "sha256": "39c970d27c4d6a6bc5e13caf208f6429645bcf4387e34aef3820a693e6ec9b47"
+    },
+    {
+     "name": "page.empty",
+     "shown_by": "the empty album says what to do, and both of its ways lead there",
+     "sha256": "30d71e0dbeb4c20c28cd4dba86e4950de7c1c2f96e7becfc31e29bb04a0be3b5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.drop"
+   ],
+   "recipe": "albums.dropped",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:26:18Z",
+   "sentence": "native synthetic clipboard owner ready; the album link on the clipboard; the link opens on the server; the album on the server holds both files that were dropped; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "Two files dropped on the album window from the file manager are both in the shared album. Their order isn't checked.",
+   "proof": [
+    {
+     "name": "page.drop",
+     "shown_by": "the album on the server holds both files that were dropped",
+     "sha256": "bb55aac11f444aea419dd20bf62cace2673eeaf2d3da23c2c2596c4b8a3c643a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.drop"
+   ],
+   "recipe": "albums.dropped",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:27:54Z",
+   "sentence": "Expected: the album on the server holds both files that were dropped: 1 of the files are not in it",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.drop",
+     "shown_by": "the album on the server holds both files that were dropped",
+     "sha256": "3bb338e8855eb74add01b7e629ff62efa28474a62170c9e098ecfc030100fd95"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.page"
+   ],
+   "recipe": "albums.from_the_command_line",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:37:19Z",
+   "sentence": "the album is shared (encrypted); the album is shared (passphrase); page.addToDraft is accepted; the albums on the server are what the commands named; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Three albums are shared by command: plain, encrypted and with a passphrase from a file. On the server, title, caption and encryption are what the command named. page.addToDraft fills the unfinished album. No failure tried a wrong picture or another --profile.",
+   "proof": [
+    {
+     "name": "cli.page",
+     "shown_by": "the albums on the server are what the commands named",
+     "sha256": "bcc9873d1ed0ec95e025caafb567e1a78817f93435e941ba24c26cf4acf5c73b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.page"
+   ],
+   "recipe": "albums.from_the_command_line",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:38:32Z",
+   "sentence": "Expected: the albums on the server are what the commands named: plain: the title; plain: item 1: its caption; plain: encrypted is True; plain: page inspect says something else; encrypted: the title; encrypted: item 1: its caption;…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.page",
+     "shown_by": "the albums on the server are what the commands named",
+     "sha256": "a2e51dd16812f1db86b7be7267a3436ee89e570553cbff13705917c4510bfa7d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.page-row",
+    "history.page-inspector"
+   ],
+   "recipe": "albums.in_the_history",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:43:37Z",
+   "sentence": "the details show the captions as shared, and Edit as new album and Delete do what they say; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "A shared album has a row with its title or number of items, an album sign and, if encrypted, a lock, also under Other files. Its details show every caption. Edit as new album and Delete were tried and broken too, but the kept pictures don't show them.",
+   "proof": [
+    {
+     "name": "history.page-row",
+     "shown_by": "History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock",
+     "sha256": "989cc97bba7cca6bb076273a13357c0844a121817fe270bc8d3e68490df076b6"
+    },
+    {
+     "name": "history.page-inspector",
+     "shown_by": "the details show the captions as shared, and Edit as new album and Delete do what they say",
+     "sha256": "87593288f7051885dc8221c9d3b492109c71c38a32c89a2d2348bf62bb9b5a91"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.page-row",
+    "history.page-inspector"
+   ],
+   "recipe": "albums.in_the_history",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:46:48Z",
+   "sentence": "Expected: History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock: Other files lists the three albums and nothing else; a lock stands before the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.page-row",
+     "shown_by": "History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock",
+     "sha256": "a4022a7e99ea10b935f9dbe77477365395ba3ea8e27cd0aaaa738451c446c385"
+    },
+    {
+     "name": "history.page-inspector",
+     "shown_by": "the details show the captions as shared, and Edit as new album and Delete do what they say",
+     "sha256": "e4263c3da4bd1a27131d4452ef62e4f9078b95bacb55cadd70d042c22795cd3f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.notes"
+   ],
+   "recipe": "albums.noted",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:52:50Z",
+   "sentence": "the album goes to the custom uploader; the album window says: This uploader has no deletion URL, so put.gd can't delete the album later.; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The album window says how many pictures were added, which empty file was left out, that two images are being added, and that an uploader without a deletion URL can't delete the album later. Replace the earlier 2 leaves only the new ones. The first files came from a command, not by hand.",
+   "proof": [
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that two pictures were added and how many there are now",
+     "sha256": "d4f61beec374e2fd69754fba3625bf3b1150884795667f8a8fa6e29074746f7c"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window names the file that was left out, with the reason",
+     "sha256": "d60daefe2f1382904a6031f1385a85f92e8ecc54c7095830683173370d2307ab"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "Replace the earlier 2 leaves only the pictures that were added last",
+     "sha256": "01fac3505a3038c787889147ce141ac5b569274a991315c9d16516700c6c6e65"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that two images are being added while they are copied",
+     "sha256": "665ba4c9642c38013438b038b69e0b1c07c489596742db9c846a97b94004b36c"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that put.gd can't delete the album later when the uploader has no deletion URL",
+     "sha256": "3225eef1c55f25bf4d69ad71cf858f4f5546d177e05097d1561a1505782f4e39"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.notes"
+   ],
+   "recipe": "albums.noted",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:54:22Z",
+   "sentence": "Expected: the album window says: Added 2 items (4 total).; and: timeout: the album window says: 1 left out: empty.png (empty).; and: the album holds the two new pictures only; it holds 5; and: timeout: the album window says: Adding 2…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that two pictures were added and how many there are now",
+     "sha256": "b1a4af6258562804b58683f3ef3d2c9b69ea14cdb04b28de3c3371e60cb16343"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window names the file that was left out, with the reason",
+     "sha256": "ca421b1cb3c1f53fe4f165cfaad2014a67530348866b6bf221ca8937d7675bee"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "Replace the earlier 2 leaves only the pictures that were added last",
+     "sha256": "528c7a17725ec1fa0eeb0d3dbee9a4a510587a3c3bcadea48ff9348601b386b8"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that two images are being added while they are copied",
+     "sha256": "8ad3a438186e28244383adadabacb0d8ed6f17907d847dd985aab99a1c3c9fd5"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that put.gd can't delete the album later when the uploader has no deletion URL",
+     "sha256": "3c2d395ecc9c19c27fe4cf47e798f0d74532048bbd6e35c2805d1ee09d461b64"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.sensitive-check"
+   ],
+   "recipe": "albums.one_private_item",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:01:30Z",
+   "sentence": "the panel to close; the page is uploaded; the link opens on the server; the tesseract engine chosen; every page with a private item is asked about and covered; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "A file with an e-mail address is asked about before the upload, and the address is covered after Redact and upload. Phone numbers, IP addresses, card numbers and keys were tried and broken too, 40 pages in all, but the kept picture shows only the first. No capture is taken here.",
+   "proof": [
+    {
+     "name": "capture.sensitive-check",
+     "shown_by": "every page with a private item is asked about and covered",
+     "sha256": "577f25872f1b0ec9a719235fa9f5d107c2bb79af9b4a5e6b8e04fcbf621a787d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.sensitive-check"
+   ],
+   "recipe": "albums.one_private_item",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:06:05Z",
+   "sentence": "Expected: every page with a private item is asked about and covered: paddle, email 11 px light 1920x1080: not asked, still readable; paddle, email 11 px light 2200x1400: not asked, still readable; paddle, email 11 px dark 1920x1080: not…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.sensitive-check",
+     "shown_by": "every page with a private item is asked about and covered",
+     "sha256": "83724927ebd83f5eda0d21dc71d31e39ab3b19ab6854b0ae909c8a72204e9331"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.share-page",
+    "mcp.inspect-page"
+   ],
+   "recipe": "albums.shared_by_an_agent",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:16:57Z",
+   "sentence": "both albums are on the server with the title, the captions, the order and the encryption the agent gave; inspect_page says what is in the album on the server; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An agent shares three pictures as an album with a title and two captions, once readable and once encrypted. The albums on an S3 server are as the agent said, and inspect_page tells what is in them.",
+   "proof": [
+    {
+     "name": "mcp.share-page",
+     "shown_by": "both albums are on the server with the title, the captions, the order and the encryption the agent gave",
+     "sha256": "14bb0bc9772073b0f5ae516000237b2f0a872676c71675d882c62d482408617b"
+    },
+    {
+     "name": "mcp.inspect-page",
+     "shown_by": "inspect_page says what is in the album on the server",
+     "sha256": "14bb0bc9772073b0f5ae516000237b2f0a872676c71675d882c62d482408617b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.share-page",
+    "mcp.inspect-page"
+   ],
+   "recipe": "albums.shared_by_an_agent",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:18:48Z",
+   "sentence": "Expected: both albums are on the server with the title, the captions, the order and the encryption the agent gave: readable: the title; readable: 2 items instead of 3; readable: the server has it encrypted; readable: whoever reads the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.share-page",
+     "shown_by": "both albums are on the server with the title, the captions, the order and the encryption the agent gave",
+     "sha256": "c159cde5c12966e0b562d49572c59c45505ae7be6f8faa5ce4717e3f3c2cfc14"
+    },
+    {
+     "name": "mcp.inspect-page",
+     "shown_by": "inspect_page says what is in the album on the server",
+     "sha256": "62847d14502b2dfedf4adfa381aa8e47aa95e22340e4ba980b7e450f45b146f2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:57:46Z",
+   "sentence": "the server has exactly what was on screen; the panel to close; owned operation settles; nothing is sent to the server after Cancel or Esc; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Upload anyway sends exactly the picture that was on the screen. After Cancel or Esc nothing is sent to the server.",
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "e767125c136167248f83e839487bf7b067566ed1c2c4f025f7f13b52b783df56"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "18fc520f364b36e8116a17a88a3b9328da2956eff9e7b4fe46af20de7492cfab"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:59:46Z",
+   "sentence": "Expected: the server has exactly what was on screen: it is another picture; and: nothing is sent to the server after Cancel or Esc: button; Esc",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "c3af9395281798cbb2a421c12c839b25e105bb84ce581f24159ecdc7f5942b9c"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "654735073ddeb3afeccfd0a42b7f3d5d7796eec2ea4100797bee040dfa4b4af1"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.default-destination"
+   ],
+   "recipe": "capture_routes.default_destination",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:23:56Z",
+   "sentence": "the server got the file once; an uploaded file goes there too; a capture goes to the second destination; no destination is saved again; without a destination nothing is uploaded again",
+   "code": "tools/lab/surface_driver/recipes/capture_routes.py@6f3c1d16d783a7aef1a54c79ad51e29058f3cb43",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "After a default destination is chosen, a capture goes to its folder on the server. A second destination and an uploaded file go through the same test, but the failure was made for a capture to the first one only.",
+   "proof": [
+    {
+     "name": "capture.default-destination",
+     "shown_by": "a capture goes to the first destination",
+     "sha256": "cc0ebfa77e33d7f1ec7fd2a0822a7748b224f99b5e1bf72f2d5ae9d3d340cf0c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.default-destination"
+   ],
+   "recipe": "capture_routes.default_destination",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:25:15Z",
+   "sentence": "Expected: a capture goes to the first destination",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/capture_routes.py@6f3c1d16d783a7aef1a54c79ad51e29058f3cb43",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.default-destination",
+     "shown_by": "a capture goes to the first destination",
+     "sha256": "ccafe1ee08d29f53c9f05621300ebd10ec4d2b948b480458619377e5c702c682"
+    }
+   ]
+  }
+ ]
+}
