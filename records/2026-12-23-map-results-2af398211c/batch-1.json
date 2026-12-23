@@ -1,0 +1,1973 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.18",
+ "checks": [
+  {
+   "interactions": [
+    "recsel.bounds"
+   ],
+   "recipe": "selectors.recording_bounds",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:04:43Z",
+   "sentence": "recording reviewing; stopped clip has retained duration; the recording shows the chosen area, moving, in real time; the picture is new; the screen is bright again; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "While an area is recorded, a bright line runs around it and the rest of the screen is darker. Tried with one area on one screen. That the screen is bright again afterwards was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "a bright ring is on all four sides",
+     "sha256": "9839a110037654afc07e2dd382ab49960a667dd64d306878ce35eb41adb499dd"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "the rest of the screen is dimmed",
+     "sha256": "c5636364b3915f689e23bcef46b75c0dbed5f0c37c11167d328c53a6d5f6ed7a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.bounds"
+   ],
+   "recipe": "selectors.recording_bounds",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:06:28Z",
+   "sentence": "Expected: the picture is new: the clip runs from 1290 to 2018, but the screen went from 2408 to 3133",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.bounds"
+   ],
+   "recipe": "selectors.recording_bounds",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:05:36Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: a bright ring is on all four sides; the rest of the screen is dimmed; the picture is new: the clip runs from 1280 to 2028, but the screen went from 2377 to 3113",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "a bright ring is on all four sides",
+     "sha256": "90208600653925fa3a9650e95dab588db459d4e170b41626ba8524e9231217d3"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "the rest of the screen is dimmed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.configuration"
+   ],
+   "recipe": "settings.mcp_configuration",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:05:08Z",
+   "sentence": "the destinations are in the new order; the destination is one place higher; reload says that the file cannot be read; put.gd goes on with the settings it had; put.gd reads the whole file again",
+   "code": "tools/lab/surface_driver/recipes/settings.py@0330da44f8d5ce0a394e03339c5f79a2573b5f71",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "shows": "An agent changes a setting, puts the destinations in another order and moves one up, and put.gd does each. Both orders are in the settings file too. Reload says when that file can't be read; that it takes over a changed file is not tried.",
+   "proof": [
+    {
+     "name": "mcp.configuration",
+     "shown_by": "preferences.notifications accepted by resident",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destinations are in the new order",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destination is one place higher",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "reload says that the file cannot be read",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.configuration"
+   ],
+   "recipe": "settings.mcp_configuration",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:06:53Z",
+   "sentence": "Expected: 4 broken in turn, each one missed: preferences.notifications accepted by resident; the destinations are in the new order; the destination is one place higher; reload says that the file cannot be read",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@0330da44f8d5ce0a394e03339c5f79a2573b5f71",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.configuration",
+     "shown_by": "preferences.notifications accepted by resident",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destinations are in the new order",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destination is one place higher",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "reload says that the file cannot be read",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "settings.update-privacy"
+   ],
+   "recipe": "settings_updates.update_privacy",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:15:49Z",
+   "sentence": "the list is closed at first; the list of what is sent shows; the check finishes; the check finds the newest version; Updates offers the new version; the request carries only what the list says",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The list opens; the picture shows only the start of its first line. One request, from Check now, is looked at: no query string, no cookie, and no header beyond the list's and a few technical ones that the check allows, such as Host and Cache-Control.",
+   "proof": [
+    {
+     "name": "settings.update-privacy",
+     "shown_by": "the list of what is sent shows",
+     "sha256": "0db0a6b8d7f91fffbf66767ad2a324720e2a949e262eff65c7cfff4bdb1128e8"
+    },
+    {
+     "name": "settings.update-privacy",
+     "shown_by": "the request carries only what the list says",
+     "sha256": "0a1b45e38e95e531597494a454c8422c606487b091872c224f2b973e437298f8"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "settings.update-privacy"
+   ],
+   "recipe": "settings_updates.update_privacy",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:16:54Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the list of what is sent shows; the request carries only what the list says",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "settings.update-privacy",
+     "shown_by": "the list of what is sent shows"
+    },
+    {
+     "name": "settings.update-privacy",
+     "shown_by": "the request carries only what the list says",
+     "sha256": "e0ff2baaec4578c6d40bf764c68cab3ea5c3c8fb5bb892d15c0675f3d0c1853a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:57:32Z",
+   "sentence": "owned runtime menu actions are visible: Copy image from region; the clipboard holds a picture; the picture stays on the clipboard; the picture on the clipboard is what the dragged area shows now",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Copy image from region in the menu puts a picture of the dragged area on the clipboard, as the screen shows it at that moment. Tried with one area on one screen. That it only goes to the clipboard is not part of this.",
+   "proof": [
+    {
+     "name": "shell.region-menu-copy-image",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now",
+     "sha256": "c81ed789a6b6ebeff019003f1908293151f4e6856f3da34c0cad3c5e653dd342"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:59:19Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the picture on the clipboard is what the dragged area shows now; the picture on the clipboard is what the dragged area shows now",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.region-menu-copy-image",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now",
+     "sha256": "cc148c4b95daf33982c2a6915609a60ed38a1d5346063c6b1e20a7dc7997e371"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.inspector-share-page",
+    "history.page-unavailable"
+   ],
+   "recipe": "albums.from_the_details_menu",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:11:24Z",
+   "sentence": "the album in History; put.gd says why neither the album nor the picture without a copy can go into an album; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "shows": "Make an album and Add to unfinished album each put a picture into the shared album. With an album and a picture without a copy selected, Make an album is off; the words of the reason have no failure of their own.",
+   "proof": [
+    {
+     "name": "history.inspector-share-page",
+     "shown_by": "the album on the server holds the pictures added from their details",
+     "sha256": "bd2b647a578010cb3d7191bcab4a46bf20080979f233fff06d69c4a8c0f48792"
+    },
+    {
+     "name": "history.page-unavailable",
+     "shown_by": "an album and a picture without a copy cannot go into an album, and put.gd says so",
+     "sha256": "4ed8667919fd91375646743636bfaed3a4ee77673b6b8765450c7c54834d90c9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.inspector-share-page",
+    "history.page-unavailable"
+   ],
+   "recipe": "albums.from_the_details_menu",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:12:16Z",
+   "sentence": "Expected: the album on the server holds both pictures; and: Make an album is off",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.inspector-share-page",
+     "shown_by": "the album on the server holds the pictures added from their details",
+     "sha256": "c4643cc5aa1fb9b5966905d068c870344d6ab8f9d9231eefc4cf140743f46e73"
+    },
+    {
+     "name": "history.page-unavailable",
+     "shown_by": "an album and a picture without a copy cannot go into an album, and put.gd says so"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:17:19Z",
+   "sentence": "real clip contains recorded time; put.gd says why the recording stopped; the review opens by itself; inspect retains the exact operation ID; private recording was not uploaded",
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "With a largest file of 64 MB, a recording stops by itself at about 1 MB, to leave room to finish. put.gd tells the desktop why, and the review opens.",
+   "proof": [
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the recording stopped at the limit",
+     "sha256": "50a5254242ef8a4c4abcd36ec0fbcf48172e7080f27e2ae104321907ba05e053"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "put.gd says why the recording stopped",
+     "sha256": "50a5254242ef8a4c4abcd36ec0fbcf48172e7080f27e2ae104321907ba05e053"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the review opens by itself",
+     "sha256": "e6cb291b9e13420dbf2638213ee7e1ee9d1bc8bfbabb44b490a6988fb7dc6b71"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:18:15Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the review opens by itself; put.gd says why the recording stopped; the recording stopped at the limit",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the review opens by itself"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "put.gd says why the recording stopped",
+     "sha256": "ef0e1fdac724751dd013cb0a81e8c16ad6937085f0a3c2f023ffc28961efe201"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the recording stopped at the limit",
+     "sha256": "ef0e1fdac724751dd013cb0a81e8c16ad6937085f0a3c2f023ffc28961efe201"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:05:18Z",
+   "sentence": "the server has exactly what was on screen; the panel to close; owned operation settles; nothing is sent to the server after Cancel or Esc; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Upload anyway sends exactly the picture that was on the screen. After Cancel or Esc nothing is sent to the server.",
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "830109d7f46539e94ea4c239ae6d2c316acc00d4b7e2c0290a65eed66d61dd84"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "18fc520f364b36e8116a17a88a3b9328da2956eff9e7b4fe46af20de7492cfab"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:06:52Z",
+   "sentence": "Expected: the server has exactly what was on screen: it is another picture; and: nothing is sent to the server after Cancel or Esc: button; Esc",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "cefb0e59e3ae75ec1fe95c1a5c5e34ceadc66ea333b33dcda82cc41d3e479229"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "654735073ddeb3afeccfd0a42b7f3d5d7796eec2ea4100797bee040dfa4b4af1"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:45:04Z",
+   "sentence": "real clip contains recorded time; put.gd says why the recording stopped; the review opens by itself; inspect retains the exact operation ID; private recording was not uploaded",
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "With a largest file of 64 MB, a recording stops by itself at about 1 MB, to leave room to finish. put.gd tells the desktop why, and the review opens.",
+   "proof": [
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the recording stopped at the limit",
+     "sha256": "50a5254242ef8a4c4abcd36ec0fbcf48172e7080f27e2ae104321907ba05e053"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "put.gd says why the recording stopped",
+     "sha256": "50a5254242ef8a4c4abcd36ec0fbcf48172e7080f27e2ae104321907ba05e053"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the review opens by itself",
+     "sha256": "7ec8de1b25f105d749fb4af159964366b6cf958afbcd2ba3851bdfa936315ef4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:46:06Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the review opens by itself; put.gd says why the recording stopped; the recording stopped at the limit",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the review opens by itself"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "put.gd says why the recording stopped",
+     "sha256": "a9b6e14bf835d79ddd69f4a7a8c10870344cb5ede8b50f4841abf08172ada063"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the recording stopped at the limit",
+     "sha256": "a9b6e14bf835d79ddd69f4a7a8c10870344cb5ede8b50f4841abf08172ada063"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.bounds"
+   ],
+   "recipe": "selectors.recording_bounds",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:39:14Z",
+   "sentence": "recording reviewing; stopped clip has retained duration; the recording shows the chosen area, moving, in real time; the picture is new; the screen is bright again; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "While an area is recorded, a bright line runs around it and the rest of the screen is darker. Tried with one area on one screen. That the screen is bright again afterwards was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "a bright ring is on all four sides",
+     "sha256": "9d82bebeff787400752327cc49ef1c8f5daaca0a4f5ae5db1364488bd9258b0e"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "the rest of the screen is dimmed",
+     "sha256": "b18e8fe2fabfa44ef79236ef7d93f67c0a207ddafe6b55cdc0922f09f9718180"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.bounds"
+   ],
+   "recipe": "selectors.recording_bounds",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:40:14Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: a bright ring is on all four sides; the rest of the screen is dimmed; the picture is new: the clip runs from 1594 to 2304, but the screen went from 2772 to 3530",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "a bright ring is on all four sides",
+     "sha256": "871dc132f633957e40a2f0eee3e835ecdaa395d98b1360a5da2c81addf3c5f18"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "the rest of the screen is dimmed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.bounds"
+   ],
+   "recipe": "selectors.recording_bounds",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:41:15Z",
+   "sentence": "Expected: the picture is new: the clip runs from 1517 to 2152, but the screen went from 2617 to 3288",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.bounds"
+   ],
+   "recipe": "selectors.recording_bounds",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:30:07Z",
+   "sentence": "recording reviewing; stopped clip has retained duration; the recording shows the chosen area, moving, in real time; the picture is new; the screen is bright again; selector consent monitor cleanup: []",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "While an area is recorded, a bright line runs around it and the rest of the screen is darker. Tried with one area on one screen. That the screen is bright again afterwards was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "a bright ring is on all four sides",
+     "sha256": "223021600e57ca1c1e221bb37b5763d86279b75139c28a9981402baca0f8ac59"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "the rest of the screen is dimmed",
+     "sha256": "99c4ea92e1e2e4b5aee81541002d1ccf708730493777cbee2591225c3fa1623c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.bounds"
+   ],
+   "recipe": "selectors.recording_bounds",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:31:35Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: a bright ring is on all four sides; the rest of the screen is dimmed; the picture is new: the clip runs from 1985 to 3099, but the screen went from 3638 to 4738",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "a bright ring is on all four sides",
+     "sha256": "87405604c24563920a5984f673c2e837b23aa3dbfa83312458c3974b119ab451"
+    },
+    {
+     "name": "recsel.bounds",
+     "shown_by": "the rest of the screen is dimmed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.bounds"
+   ],
+   "recipe": "selectors.recording_bounds",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:32:48Z",
+   "sentence": "Expected: the picture is new: the clip runs from 2055 to 3055, but the screen went from 3612 to 4617",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.page-row",
+    "history.page-inspector"
+   ],
+   "recipe": "albums.in_the_history",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:33:29Z",
+   "sentence": "the details show the captions as shared, and Edit as new album and Delete do what they say; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "A shared album has a row with its title or number of items, an album sign and, if encrypted, a lock, also under Other files. Its details show every caption. Edit as new album and Delete were tried and broken too, but the kept pictures don't show them.",
+   "proof": [
+    {
+     "name": "history.page-row",
+     "shown_by": "History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock",
+     "sha256": "16e254e74534436899751e9d45127727f4a37aed60075d71ea00c49e8e0501d8"
+    },
+    {
+     "name": "history.page-inspector",
+     "shown_by": "the details show the captions as shared, and Edit as new album and Delete do what they say",
+     "sha256": "9b660a3cc59a6c1605cf01f30cbd784922d8a3d7ab5072338441e4d8c4107a13"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.page-row",
+    "history.page-inspector"
+   ],
+   "recipe": "albums.in_the_history",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:36:45Z",
+   "sentence": "Expected: History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock: Other files lists the three albums and nothing else; a lock stands before the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.page-row",
+     "shown_by": "History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock",
+     "sha256": "4233a73cf9b53d75cad547d4fa308dd57ad6fba9756a252ddc85e70a007c5071"
+    },
+    {
+     "name": "history.page-inspector",
+     "shown_by": "the details show the captions as shared, and Edit as new album and Delete do what they say",
+     "sha256": "a3f1e97e90dd4e3a444fe324eafd1059f0c3eca47f8b71178b557329d421b889"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:56:42Z",
+   "sentence": "the server has exactly what was on screen; the panel to close; owned operation settles; nothing is sent to the server after Cancel or Esc; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Upload anyway sends exactly the picture that was on the screen. After Cancel or Esc nothing is sent to the server.",
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "c1d6143835ffd31e181538af7566cce7b289152e56346757e6d7a8ed4f47301c"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "18fc520f364b36e8116a17a88a3b9328da2956eff9e7b4fe46af20de7492cfab"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:58:07Z",
+   "sentence": "Expected: the server has exactly what was on screen: it is another picture; and: nothing is sent to the server after Cancel or Esc: button; Esc",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "6f69ed945aeb79d0c67eecb3b58421765f0cbb1926d59b3ec669c0e3d1249dcf"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "654735073ddeb3afeccfd0a42b7f3d5d7796eec2ea4100797bee040dfa4b4af1"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:48:21Z",
+   "sentence": "real clip contains recorded time; put.gd says why the recording stopped; the review opens by itself; inspect retains the exact operation ID; private recording was not uploaded",
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "With a largest file of 64 MB, a recording stops by itself at about 1 MB, to leave room to finish. put.gd tells the desktop why, and the review opens.",
+   "proof": [
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the recording stopped at the limit",
+     "sha256": "50a5254242ef8a4c4abcd36ec0fbcf48172e7080f27e2ae104321907ba05e053"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "put.gd says why the recording stopped",
+     "sha256": "50a5254242ef8a4c4abcd36ec0fbcf48172e7080f27e2ae104321907ba05e053"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the review opens by itself",
+     "sha256": "218e7adc95d3df30a5df6ac5d9351ae2b664a1cb834eaa688cfa4005d9bba2f0"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:49:20Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the review opens by itself; put.gd says why the recording stopped; the recording stopped at the limit",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the review opens by itself"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "put.gd says why the recording stopped",
+     "sha256": "a9b6e14bf835d79ddd69f4a7a8c10870344cb5ede8b50f4841abf08172ada063"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the recording stopped at the limit",
+     "sha256": "a9b6e14bf835d79ddd69f4a7a8c10870344cb5ede8b50f4841abf08172ada063"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:43:26Z",
+   "sentence": "owned runtime menu actions are visible: Copy image from region; the clipboard holds a picture; the picture stays on the clipboard; the picture on the clipboard is what the dragged area shows now",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Copy image from region in the menu puts a picture of the dragged area on the clipboard, as the screen shows it at that moment. Tried with one area on one screen. That it only goes to the clipboard is not part of this.",
+   "proof": [
+    {
+     "name": "shell.region-menu-copy-image",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now",
+     "sha256": "c81ed789a6b6ebeff019003f1908293151f4e6856f3da34c0cad3c5e653dd342"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:44:51Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the picture on the clipboard is what the dragged area shows now; the picture on the clipboard is what the dragged area shows now",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.region-menu-copy-image",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now",
+     "sha256": "a36a867bf36d975acfc6c7f557da165a308eff3a363c009120a2a8dbcb6a660d"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.configuration"
+   ],
+   "recipe": "settings.mcp_configuration",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:57:26Z",
+   "sentence": "the destinations are in the new order; the destination is one place higher; reload says that the file cannot be read; put.gd goes on with the settings it had; put.gd reads the whole file again",
+   "code": "tools/lab/surface_driver/recipes/settings.py@380a470ff728d773210710fc294c302ec374a4fa",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "An agent changes a setting, puts the destinations in another order and moves one up, and put.gd does each. Both orders are in the settings file too. Reload says when that file can't be read; that it takes over a changed file is not tried.",
+   "proof": [
+    {
+     "name": "mcp.configuration",
+     "shown_by": "preferences.notifications accepted by resident",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destinations are in the new order",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destination is one place higher",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "reload says that the file cannot be read",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.configuration"
+   ],
+   "recipe": "settings.mcp_configuration",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:58:31Z",
+   "sentence": "Expected: 4 broken in turn, each one missed: preferences.notifications accepted by resident; the destinations are in the new order; the destination is one place higher; reload says that the file cannot be read",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@380a470ff728d773210710fc294c302ec374a4fa",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.configuration",
+     "shown_by": "preferences.notifications accepted by resident",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destinations are in the new order",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destination is one place higher",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "reload says that the file cannot be read",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.edit",
+    "sensitive.false-alarm",
+    "editor.false-alarm"
+   ],
+   "recipe": "albums.edit_and_false_alarm",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:29:49Z",
+   "sentence": "the upload to finish with a link; the link opens on the server; the picture uploaded from the editor hides the address and nothing else; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "shows": "Not sensitive saves a report, from the panel and from the editor, and the panel stays open. From the editor the picture goes out with the address covered. That nothing is sent while the panel or the editor is open was right too, but no failure broke that alone.",
+   "proof": [
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "put.gd has a report from the panel, with what was found",
+     "sha256": "df687df80860fb4f258eafd2f55ca1e3de8cab9e4ea7bbf98e5191a8c02b1386"
+    },
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "the panel stays open after Not sensitive, and nothing is sent",
+     "sha256": "d9279b51255ac9a43f169e9e43f141bf5b714afe334071acb8896008765688e0"
+    },
+    {
+     "name": "editor.false-alarm",
+     "shown_by": "put.gd has a report from the editor, with what was found",
+     "sha256": "0082ffa2204644d1832844e6826fda890cf184737f41a1bf2167e8c95e8e2858"
+    },
+    {
+     "name": "sensitive.edit",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else",
+     "sha256": "6a944fbaeeba6a9fabdfb3b80e62a4d317dcc8bac10a735afe8f26fdd3c39e28"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.edit",
+    "sensitive.false-alarm",
+    "editor.false-alarm"
+   ],
+   "recipe": "albums.edit_and_false_alarm",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:30:57Z",
+   "sentence": "Expected: a report from the prompt; and: the panel stays open after Not sensitive, and nothing is sent: it went on; and: timeout: a report from the editor; and: the picture uploaded from the editor hides the address and nothing else:…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "put.gd has a report from the panel, with what was found",
+     "sha256": "0902235146628227d9bbbd8a01a48dba38d0b90f122e75faf63c0e0c1f976653"
+    },
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "the panel stays open after Not sensitive, and nothing is sent",
+     "sha256": "63f834bb8f4e0f487433a545f1ffad35c2ad3f36352af6dd5d6795a9190d42a5"
+    },
+    {
+     "name": "editor.false-alarm",
+     "shown_by": "put.gd has a report from the editor, with what was found",
+     "sha256": "cef77f3b13322339dfede47a132f1510c0e99ba7050d37e5e7ea6055abd9f7a1"
+    },
+    {
+     "name": "sensitive.edit",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else",
+     "sha256": "2ab6e509758ef8c839ad1bc10f7e968aeb67a7a1eb0aeda991656d83fec015b5"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.inspector-share-page",
+    "history.page-unavailable"
+   ],
+   "recipe": "albums.from_the_details_menu",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:18:45Z",
+   "sentence": "the album in History; put.gd says why neither the album nor the picture without a copy can go into an album; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@1781539df2059d3c1f83fdc22bcab92fd112b543",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "Make an album and Add to unfinished album each put a picture into the shared album. With an album and a picture without a copy selected, Make an album is off; the words of the reason have no failure of their own.",
+   "proof": [
+    {
+     "name": "history.inspector-share-page",
+     "shown_by": "the album on the server holds the pictures added from their details",
+     "sha256": "ebb262aba825b98acb96a5e8e918a94d02b784f35b7b006109f7be24ac8f3fb7"
+    },
+    {
+     "name": "history.page-unavailable",
+     "shown_by": "an album and a picture without a copy cannot go into an album, and put.gd says so",
+     "sha256": "9d3b5c2706917233527b6ba66d46c6fe610eba8e6966fe18e494db45d577a375"
+    },
+    {
+     "name": "history.inspector-share-page",
+     "shown_by": "the album on the server holds both pictures",
+     "sha256": "ebb262aba825b98acb96a5e8e918a94d02b784f35b7b006109f7be24ac8f3fb7"
+    },
+    {
+     "name": "history.page-unavailable",
+     "shown_by": "Make an album is off",
+     "sha256": "9d3b5c2706917233527b6ba66d46c6fe610eba8e6966fe18e494db45d577a375"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.inspector-share-page",
+    "history.page-unavailable"
+   ],
+   "recipe": "albums.from_the_details_menu",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:19:28Z",
+   "sentence": "Expected: the album on the server holds both pictures; and: Make an album is off",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@1781539df2059d3c1f83fdc22bcab92fd112b543",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.inspector-share-page",
+     "shown_by": "the album on the server holds the pictures added from their details",
+     "sha256": "1b778a7989732dd3b2d9803010193df52659b2e167cb52da0c0f652a5c8bf1b0"
+    },
+    {
+     "name": "history.page-unavailable",
+     "shown_by": "an album and a picture without a copy cannot go into an album, and put.gd says so"
+    },
+    {
+     "name": "history.inspector-share-page",
+     "shown_by": "the album on the server holds both pictures",
+     "sha256": "1b778a7989732dd3b2d9803010193df52659b2e167cb52da0c0f652a5c8bf1b0"
+    },
+    {
+     "name": "history.page-unavailable",
+     "shown_by": "Make an album is off"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.page-row",
+    "history.page-inspector"
+   ],
+   "recipe": "albums.in_the_history",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:02:47Z",
+   "sentence": "the details show the captions as shared, and Edit as new album and Delete do what they say; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@f1b8c98939c16a04bc50eabf8a2531fd7c82025e",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "A shared album has a row with its title or number of items, an album sign and, if encrypted, a lock, also under Other files. Its details show every caption. Edit as new album and Delete were tried and broken too, but the kept pictures don't show them.",
+   "proof": [
+    {
+     "name": "history.page-row",
+     "shown_by": "History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock",
+     "sha256": "89a3c2ab5147336d1a13781552e3bd1c7cbd0d83a429c172e77fdb4786dfc92a"
+    },
+    {
+     "name": "history.page-inspector",
+     "shown_by": "the details show the captions as shared, and Edit as new album and Delete do what they say",
+     "sha256": "f196603d077a213166b9ddd9cf0c9414b3a989c757a512d4f329c24a398e2910"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.page-row",
+    "history.page-inspector"
+   ],
+   "recipe": "albums.in_the_history",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:04:54Z",
+   "sentence": "Expected: History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock: Other files lists the three albums and nothing else; a lock stands before the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@f1b8c98939c16a04bc50eabf8a2531fd7c82025e",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.page-row",
+     "shown_by": "History has one row for each album, in the list, in the gallery and under Other files, with its title and number of items, the sign and the lock",
+     "sha256": "3e6baff03f6db209c3e0d8cbf7b88af4a1b21d71aeaf966a05b9c10ac1a7795b"
+    },
+    {
+     "name": "history.page-inspector",
+     "shown_by": "the details show the captions as shared, and Edit as new album and Delete do what they say",
+     "sha256": "44dd75764ec5377fd04f9125097d1db431d79642004e842ccd38f9c1db20d85f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.notes"
+   ],
+   "recipe": "albums.noted",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:52:50Z",
+   "sentence": "the album goes to the custom uploader; the album window says: This uploader has no deletion URL, so put.gd can't delete the album later.; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@62d2d6149ac315a26a1842155b40e2594d9e6a7e",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "shows": "Tried: two pictures added, an empty file left out, Replace the earlier 2, two images being copied, and an uploader without a deletion URL. The notes are what put.gd tells a screen reader. Sharing after a note was not tried.",
+   "proof": [
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that two pictures were added and how many there are now",
+     "sha256": "da3e20de659314ed60b3fc2eed67ae9bad14cd7ddef72337ab92474af9abe522"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window names the file that was left out, with the reason",
+     "sha256": "07070f2c000c30c3697bd466a3d682f7294cc144adbe026633068400cbdfb1a5"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "Replace the earlier 2 leaves only the pictures that were added last",
+     "sha256": "b9d5f949ed3b1362f7aefe459f9be6ba0868dabde146f66652f149016caa397e"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that two images are being added while they are copied",
+     "sha256": "61feb5eac24ea441a56e957923c21f252be33d76ea7d2ef4dbf1d8ed2a934d6b"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that put.gd can't delete the album later when the uploader has no deletion URL",
+     "sha256": "c7b98abc92d6210fa524d33626678ca1b7c558c222f0d4f990c3cacf49bfc669"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the album window says: Added 2 items",
+     "sha256": "da3e20de659314ed60b3fc2eed67ae9bad14cd7ddef72337ab92474af9abe522"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.notes"
+   ],
+   "recipe": "albums.noted",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:53:35Z",
+   "sentence": "Expected: the album window says: Added 2 items (4 total).; and: timeout: the album window says: 1 left out: empty.png (empty).; and: the album holds the two new pictures only; it holds 5; and: timeout: the album window says: Adding 2…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@62d2d6149ac315a26a1842155b40e2594d9e6a7e",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that two pictures were added and how many there are now",
+     "sha256": "7dd42f9fac986ed9fcd665cf4eee66dbd1c9721c9424b8765fcf195b42e9fa02"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window names the file that was left out, with the reason",
+     "sha256": "278785ea92fb94722aaca574d3716fc83a4ca9e30b0000c15630f5606bdeec6f"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "Replace the earlier 2 leaves only the pictures that were added last",
+     "sha256": "8dbd1050ee5c86b76d64204cdaa1d66aa0438acbb17bc69e77a682dab33b1abe"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that two images are being added while they are copied",
+     "sha256": "3ce32ceac84938933215e177daedb5fb737fc0733dc1f6ed89e5c1d71a3a75dd"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the window says that put.gd can't delete the album later when the uploader has no deletion URL",
+     "sha256": "be3e876497228ea1aa694b104856c3a966ad24b49a8958fa9d92274f9ee775e8"
+    },
+    {
+     "name": "page.notes",
+     "shown_by": "the album window says: Added 2 items",
+     "sha256": "7dd42f9fac986ed9fcd665cf4eee66dbd1c9721c9424b8765fcf195b42e9fa02"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:28:05Z",
+   "sentence": "the server has exactly what was on screen; the panel to close; owned operation settles; nothing is sent to the server after Cancel or Esc; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "shows": "Upload anyway sends exactly the picture that was on the screen. After Cancel or Esc nothing is sent to the server.",
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "0c69ec57d90327e83dbd9afd387dfc4bbe8bd5d6fd329874323da5fb2881c4b6"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "18fc520f364b36e8116a17a88a3b9328da2956eff9e7b4fe46af20de7492cfab"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:29:03Z",
+   "sentence": "Expected: the server has exactly what was on screen: it is another picture; and: nothing is sent to the server after Cancel or Esc: button; Esc",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "sensitive.upload",
+     "shown_by": "the server has exactly what was on screen",
+     "sha256": "7fb189ad33e89cec1021d6cc1f28ccfe99ca4a25fd08f7605f7f4fc10bea2d25"
+    },
+    {
+     "name": "sensitive.cancel",
+     "shown_by": "nothing is sent to the server after Cancel or Esc",
+     "sha256": "654735073ddeb3afeccfd0a42b7f3d5d7796eec2ea4100797bee040dfa4b4af1"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the server has exactly what was on screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:11:23Z",
+   "sentence": "real clip contains recorded time; put.gd says why the recording stopped; the review opens by itself; inspect retains the exact operation ID; private recording was not uploaded",
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "With a largest file of 64 MB, a recording stops by itself at about 1 MB, to leave room to finish. put.gd tells the desktop why, and the review opens.",
+   "proof": [
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the recording stopped at the limit",
+     "sha256": "50a5254242ef8a4c4abcd36ec0fbcf48172e7080f27e2ae104321907ba05e053"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "put.gd says why the recording stopped",
+     "sha256": "50a5254242ef8a4c4abcd36ec0fbcf48172e7080f27e2ae104321907ba05e053"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the review opens by itself",
+     "sha256": "b23d8c9f258a9158825f40038a5b55bd7998df8ef3840da60d4a9c6c90c08b57"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:12:02Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the review opens by itself; put.gd says why the recording stopped; the recording stopped at the limit",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/events.py@2b93f84ba0157fdfcaa98e2e0696b267179a2ca7",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the review opens by itself"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "put.gd says why the recording stopped",
+     "sha256": "a9b6e14bf835d79ddd69f4a7a8c10870344cb5ede8b50f4841abf08172ada063"
+    },
+    {
+     "name": "event.recording-budget-stop",
+     "shown_by": "the recording stopped at the limit",
+     "sha256": "a9b6e14bf835d79ddd69f4a7a8c10870344cb5ede8b50f4841abf08172ada063"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.unlock-link-credentials"
+   ],
+   "recipe": "history_links.unlock_for_a_link",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:23:07Z",
+   "sentence": "nothing was copied without the keys; the button that unlocks loads the saved login, and History says what is next; Refresh and copy link copies a new link to the same file",
+   "code": "tools/lab/surface_driver/recipes/history_links.py@dfc960860841c29475aabffe4e452e21866f9fe8",
+   "source": {
+    "files": "a64412969cb5a8fd8c5fb54b1cbe6c6c940c30cfb7791c3e84016941a5682098",
+    "commit": "0bb8a4e63336fe460df419f201f1de36813e87e9",
+    "changed": false
+   },
+   "shows": "When a link has ended and the saved login isn't loaded, the button in History that unlocks loads it, and Refresh and copy link copies a new link to the same file. The link's end was set to the past in put.gd's records.",
+   "proof": [
+    {
+     "name": "history.unlock-link-credentials",
+     "shown_by": "the button that unlocks loads the saved login, and History says what is next",
+     "sha256": "762320c90ac09fe741cdd032541da0895f52caa2bc3de2c38ff3019864558d60"
+    },
+    {
+     "name": "history.unlock-link-credentials",
+     "shown_by": "Refresh and copy link copies a new link to the same file",
+     "sha256": "762320c90ac09fe741cdd032541da0895f52caa2bc3de2c38ff3019864558d60"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.unlock-link-credentials"
+   ],
+   "recipe": "history_links.unlock_for_a_link",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:24:31Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the button that unlocks loads the saved login, and History says what is next; Refresh and copy link copies a new link to the same file",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history_links.py@dfc960860841c29475aabffe4e452e21866f9fe8",
+   "source": {
+    "files": "a64412969cb5a8fd8c5fb54b1cbe6c6c940c30cfb7791c3e84016941a5682098",
+    "commit": "0bb8a4e63336fe460df419f201f1de36813e87e9",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.unlock-link-credentials",
+     "shown_by": "the button that unlocks loads the saved login, and History says what is next",
+     "sha256": "fc8d0d8dd9bf5fc728ce3c4fc48e1314ae2da32ba38649547ae3f114560ed965"
+    },
+    {
+     "name": "history.unlock-link-credentials",
+     "shown_by": "Refresh and copy link copies a new link to the same file",
+     "sha256": "fc8d0d8dd9bf5fc728ce3c4fc48e1314ae2da32ba38649547ae3f114560ed965"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.configuration"
+   ],
+   "recipe": "settings.mcp_configuration",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:04:44Z",
+   "sentence": "the destinations are in the new order; the destination is one place higher; reload says that the file cannot be read; put.gd goes on with the settings it had; put.gd reads the whole file again",
+   "code": "tools/lab/surface_driver/recipes/settings.py@0330da44f8d5ce0a394e03339c5f79a2573b5f71",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "shows": "An agent changes a setting, puts the destinations in another order and moves one up, and put.gd does each. Both orders are in the settings file too. Reload says when that file can't be read; that it takes over a changed file is not tried.",
+   "proof": [
+    {
+     "name": "mcp.configuration",
+     "shown_by": "preferences.notifications accepted by resident",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destinations are in the new order",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destination is one place higher",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "reload says that the file cannot be read",
+     "sha256": "ada9f8b65381e4193923a000facff94e80328eb0311a784bb08f83afe2828ebb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.configuration"
+   ],
+   "recipe": "settings.mcp_configuration",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:06:05Z",
+   "sentence": "Expected: 4 broken in turn, each one missed: preferences.notifications accepted by resident; the destinations are in the new order; the destination is one place higher; reload says that the file cannot be read",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@0330da44f8d5ce0a394e03339c5f79a2573b5f71",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.configuration",
+     "shown_by": "preferences.notifications accepted by resident",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destinations are in the new order",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "the destination is one place higher",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    },
+    {
+     "name": "mcp.configuration",
+     "shown_by": "reload says that the file cannot be read",
+     "sha256": "17475fd6ea642c352542041b233675b809dbfb62e63a56ff856a22f68b277662"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "settings.update-privacy"
+   ],
+   "recipe": "settings_updates.update_privacy",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:38:36Z",
+   "sentence": "the list is closed at first; the list of what is sent shows; the check finishes; the check finds the newest version; Updates offers the new version; the request carries only what the list says",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "145e676d68e3516aeb156fd8d271709007d1f0596cfa9a36cd61ddacf443e510",
+    "commit": "843d1e49cb99ff6fbd51e2d607e1b18fde8c9989",
+    "changed": false
+   },
+   "shows": "The list opens; the picture shows only the start of its first line. One request, from Check now, is looked at: no query string, no cookie, and no header beyond the list's and a few technical ones that the check allows, such as Host and Cache-Control.",
+   "proof": [
+    {
+     "name": "settings.update-privacy",
+     "shown_by": "the list of what is sent shows",
+     "sha256": "fa541016bb72c8195b6ac817978134549b63f1a8096e18a7c1df7a5e8b71a6be"
+    },
+    {
+     "name": "settings.update-privacy",
+     "shown_by": "the request carries only what the list says",
+     "sha256": "0a1b45e38e95e531597494a454c8422c606487b091872c224f2b973e437298f8"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "settings.update-privacy"
+   ],
+   "recipe": "settings_updates.update_privacy",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:39:30Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the list of what is sent shows; the request carries only what the list says",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "145e676d68e3516aeb156fd8d271709007d1f0596cfa9a36cd61ddacf443e510",
+    "commit": "843d1e49cb99ff6fbd51e2d607e1b18fde8c9989",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "settings.update-privacy",
+     "shown_by": "the list of what is sent shows"
+    },
+    {
+     "name": "settings.update-privacy",
+     "shown_by": "the request carries only what the list says",
+     "sha256": "e0ff2baaec4578c6d40bf764c68cab3ea5c3c8fb5bb892d15c0675f3d0c1853a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:06:16Z",
+   "sentence": "owned runtime menu actions are visible: Copy image from region; the clipboard holds a picture; the picture stays on the clipboard; the picture on the clipboard is what the dragged area shows now",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Copy image from region in the menu puts a picture of the dragged area on the clipboard, as the screen shows it at that moment. Tried with one area on one screen. That it only goes to the clipboard is not part of this.",
+   "proof": [
+    {
+     "name": "shell.region-menu-copy-image",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now",
+     "sha256": "c81ed789a6b6ebeff019003f1908293151f4e6856f3da34c0cad3c5e653dd342"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:07:17Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the picture on the clipboard is what the dragged area shows now; the picture on the clipboard is what the dragged area shows now",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.region-menu-copy-image",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now",
+     "sha256": "f536f0fe5541939e2728274df99a599723255d3a951e3582ba10723c59d519e4"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture on the clipboard is what the dragged area shows now"
+    }
+   ]
+  }
+ ]
+}
