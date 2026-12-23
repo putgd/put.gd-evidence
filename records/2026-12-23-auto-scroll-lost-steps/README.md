@@ -70,6 +70,6 @@ Other captures of the same nightly on that morning, made with the same script, h
 
 The capture with 30 rows has 7 on its last screen. Its extra rows are near the top (5 to 11) and in the middle (5,325 to 5,336), where the change wasn't active. Chromium drew fewer pictures in that capture, but a nightly capture with even fewer had only 7 stray rows, so that alone doesn't explain it.
 
-**Two nightly captures are left out of the table.** In run 21, put.gd's own Settings window was in front of the page, a fault of the test, so it doesn't count. In run 24 the page moved by 50 px and then didn't answer three more wheel steps. The nightly said that nothing scrolls there and handed the page back after 943 px (`nightly-stopped-early.log`). It did not report the end. Why the page stopped answering is not known, and one such capture says nothing about either build.
+**Two nightly captures are left out of the table.** In run 21, put.gd's own Settings window was in front of the page, a fault of the test, so it doesn't count. In run 24 the page moved by 50 px and then didn't answer two more wheel steps. The nightly said that nothing scrolls there and handed the page back after 943 px (`nightly-stopped-early.log`). It did not report the end. Why the page stopped answering is not known, and one such capture says nothing about either build.
 
 The files: `captures.jsonl` has every result, `pin.py` is the test, `pinrows.py` and `pincmp.py` made the two lists. The scripts use small helpers for the lab's mouse and screen, which are not here.
