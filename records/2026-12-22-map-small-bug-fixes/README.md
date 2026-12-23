@@ -1,6 +1,6 @@
 # Small bugs from the map tests: before and after
 
-Real desktop runs on 2026-12-22. Before is the published nightly 26.1221.9027 (0dddb5d091ae). After is
+Real desktop runs on 2026-12-22. Before is the published stable 26.1221.9027 (0dddb5d091ae). After is
 26.1222.9267-dev+g2fa57ba3dbc3, a test build with the fixes of putgd/put.gd-desktop#2897 to #2901.
 
 | Picture | Issue | Desktop |
@@ -108,5 +108,5 @@ cover-click-ubuntu.png (putgd/put.gd-desktop#3117): the review window of a made-
 virtual machine, 1280 × 800), before and after one click on the cover. Before is the nightly 26.1222.9658, after is test build
 26.1223.9926 with putgd/put.gd-desktop#3158.
 appimage-fresh-ubuntu.png (putgd/put.gd-desktop#2823): a double-click on the AppImage in Files on Ubuntu 26.04 (GNOME, Wayland,
-virtual machine) with the package list of a fresh installation, so without libopengl0. Before is the nightly 26.1221.9027, after is
+virtual machine) with the package list of a fresh installation, so without libopengl0. Before is the stable 26.1221.9027, after is
 test build 26.1222.9931 with putgd/put.gd-desktop#3154.
