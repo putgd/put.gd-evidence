@@ -1,0 +1,13 @@
+Header colour in a browser pane (#2706): n = nightly 26.1223.10659, m = 26.1223.10922 (nightly, #3611 and #3569 together).
+The page has 240 rows and is 9718 px high. "The same steps" plays the capture's own steps through four trackers: nightly before both changes, #3569 alone, #3611 alone, and #3569 merged into nightly with #3611 as it was merged.
+
+capture   rows      height   wrong pixels live   load   the same steps: before   #3569   #3611   merged
+n4        240/240     9718                  2531      6                     2500    2500    2500     2500   identical
+n5        17/240      9680                530898      7                    23740   23740   23740    23740   identical
+n6        240/240     9718                  2277     15                     2277    2277    2277     2277   identical
+m4        240/240     9718                  2103      2                     2022    2022    2022     2022   identical
+m5        240/240     9718                  9124     10                     8973    8973    8973     8973   identical
+m6        240/240     9718                  2628     15                     1655    1655    1655     1655   identical
+
+n5 is 38 px short without a warning: that is #3416, on the old nightly. Its steps are replayed as logged, so the replay has the same gap.
+m5 and m6 ran while the machine was busier. Fewer frames arrived (265 and 140, the others 429 to 521), and the wrong rows are in other places.

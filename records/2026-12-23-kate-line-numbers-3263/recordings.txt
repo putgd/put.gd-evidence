@@ -1,0 +1,60 @@
+213 recordings of real pages. x1 = every frame, x3 = every third frame; hand = no hint, hint = with auto-scroll's hint. A line per recording whose picture differs, with both picture hashes. Compared for each: number of frames, height, skipped frames, lost places, warnings, picture, wrong steps. Only pictures differ.
+
+Final version (f6e5d423d) against nightly (2825d10d4), x3
+x3 hand: 213 compared of 213, 210 identical, 3 differ
+   lists-chrome_stackoverflow_continuous {'hash': ('c7e998298c369e83', 'e58d065e15c4e0e5')}
+   lists125-arb125-normal-chromium-1-9027 {'hash': ('011ce2a010b8e272', '27a034173f67c04c')}
+   lists125-asr-putgd-3-8716-baseline-putgd {'hash': ('0a002fbae641091b', '75ca233a3907048a')}
+x3 hint: 213 compared of 213, 208 identical, 5 differ
+   lists-chrome_stackoverflow_continuous {'hash': ('c7e998298c369e83', 'e58d065e15c4e0e5')}
+   lists125-arb125-normal-chromium-1-9027 {'hash': ('4811fc7b99b7bcfa', '737b8f717ed92a24')}
+   lists125-asr-putgd-1-8716-baseline-putgd {'hash': ('5d9c7b0bbbe88b74', '25f93dbfec78a14b')}
+   lists125-asr-putgd-2-8716-baseline-putgd {'hash': ('6dace3f166a5b720', '903a75d372ceaa7e')}
+   lists125-asr-putgd-3-8716-baseline-putgd {'hash': ('8f234c8372ad73e0', '324b44cecf4d4858')}
+Final version (f6e5d423d) against the version before its last part (8d6395592), x3
+x3 hand: 213 compared of 213, 213 identical, 0 differ
+x3 hint: 213 compared of 213, 213 identical, 0 differ
+Final version (f6e5d423d) against nightly (2825d10d4), x1
+x1 hand: 213 compared of 213, 205 identical, 8 differ
+   lists-chrome_news-aj_continuous {'hash': ('04f4ff9b87f3007b', '5d67cb29dd67d9ca')}
+   lists-chrome_stackoverflow_burst {'hash': ('50923db99be07664', '01469dc8e9187b93')}
+   lists-chrome_stackoverflow_continuous_every3 {'hash': ('c7e998298c369e83', 'e58d065e15c4e0e5')}
+   lists-firefox_news-aj_continuous_every6 {'hash': ('a5d263d5ac459cf4', '64e78c52817aa082')}
+   lists-firefox_stackoverflow_burst {'hash': ('fa0253612a56a369', '9658e9ce61ffeb41')}
+   lists-firefox_stackoverflow_continuous_every6 {'hash': ('74f15af86369e31e', 'c11b5eda2b916dde')}
+   lists125-arb125-normal-chromium-1-8716 {'hash': ('2b942faa27f76106', 'e1931066ea022a6c')}
+   lists125-arb125-normal-chromium-1-9027 {'hash': ('78ca72eeedbd122a', '1ce0926a9d2ed218')}
+x1 hint: 213 compared of 213, 203 identical, 10 differ
+   lists-chrome_news-aj_continuous {'hash': ('04f4ff9b87f3007b', '5d67cb29dd67d9ca')}
+   lists-chrome_stackoverflow_burst {'hash': ('50923db99be07664', '01469dc8e9187b93')}
+   lists-chrome_stackoverflow_continuous_every3 {'hash': ('c7e998298c369e83', 'e58d065e15c4e0e5')}
+   lists-firefox_news-aj_continuous_every6 {'hash': ('a5d263d5ac459cf4', '64e78c52817aa082')}
+   lists-firefox_stackoverflow_burst {'hash': ('fa0253612a56a369', '9658e9ce61ffeb41')}
+   lists-firefox_stackoverflow_continuous_every6 {'hash': ('74f15af86369e31e', 'c11b5eda2b916dde')}
+   lists125-arb125-normal-chromium-1-8716 {'hash': ('2b942faa27f76106', 'e1931066ea022a6c')}
+   lists125-arb125-normal-chromium-1-9027 {'hash': ('78ca72eeedbd122a', '1ce0926a9d2ed218')}
+   lists125-asr-putgd-1-8716-baseline-putgd {'hash': ('cdf16762406fb07d', '0c506fe08b605773')}
+   lists125-asr-putgd-3-8716-baseline-putgd {'hash': ('f3fe78eacb43e2e7', '13789f2d9908b367')}
+Final version (f6e5d423d) against the version before its last part (8d6395592), x1
+x1 hand: 213 compared of 213, 209 identical, 4 differ
+   lists-chrome_news-aj_continuous {'hash': ('7316a07842648c9b', '5d67cb29dd67d9ca')}
+   lists-firefox_news-aj_continuous_every6 {'hash': ('a5d263d5ac459cf4', '64e78c52817aa082')}
+   lists-firefox_stackoverflow_burst {'hash': ('9442688ab017eabc', '9658e9ce61ffeb41')}
+   lists-firefox_stackoverflow_continuous_every6 {'hash': ('310b1a2578a31786', 'c11b5eda2b916dde')}
+x1 hint: 213 compared of 213, 209 identical, 4 differ
+   lists-chrome_news-aj_continuous {'hash': ('7316a07842648c9b', '5d67cb29dd67d9ca')}
+   lists-firefox_news-aj_continuous_every6 {'hash': ('a5d263d5ac459cf4', '64e78c52817aa082')}
+   lists-firefox_stackoverflow_burst {'hash': ('9442688ab017eabc', '9658e9ce61ffeb41')}
+   lists-firefox_stackoverflow_continuous_every6 {'hash': ('310b1a2578a31786', 'c11b5eda2b916dde')}
+
+The four that the last part changes, checked against the recorded frames themselves (wrong pixels in the area that differs):
+
+recording                                     rows of the picture   nightly   before the last part   final
+lists-firefox_stackoverflow_burst             28088-28221               860                    300       0
+lists-chrome_news-aj_continuous               6312-6351                3992                   3132    2205
+lists-firefox_stackoverflow_continuous_every6 15600-15607              1728                   1216     768
+lists-firefox_stackoverflow_continuous_every6 16080-16084               111                     59      14
+lists-firefox_stackoverflow_continuous_every6 16560-16567              3392                   1216     384
+lists-firefox_stackoverflow_continuous_every6 17040-17047                36                      3       0
+
+lists-firefox_news-aj_continuous_every6 differs only inside an animated advert, which has no right picture to compare with. Nightly breaks it too. 5568 pixels that were blank are drawn now, none that were drawn are blank now, and 5632 in a smeared part show another smear or a piece of a frame.

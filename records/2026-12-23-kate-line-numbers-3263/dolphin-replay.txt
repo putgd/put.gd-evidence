@@ -1,0 +1,16 @@
+40 recorded captures of Dolphin, their first frames (up to 36, only as far as the recording was followed), each played 18 times with different frames left out (scripts/skip.cpp).
+A position counts as wrong when it is more than 3 px from the recorded one.
+
+tracker                                    frames   placed   skipped   wrong places   sequences with a wrong place, of 684
+nightly 2825d10d4 (as in 10743)              5013     4530       483              8   6
+#3569 alone                                  5013     4530       483              8   6
+nightly with #3611 as merged                 5013     4518       495              0   0
+#3569 merged into that nightly               5013     4518       495              0   0
+
+The output of #3569 is the same as that of the nightly it starts from, line for line, in all 40 captures, and the merge is the same as nightly with #3611.
+The wrong places and sequences leave out one capture, dol-new-lvp-2, because its recording is itself wrong from the first step on:
+
+  recorded and replayed:              0, 9, 800, 844, 873, 884 ...   (14 rows too far, 14 rows drawn twice)
+  the same with the next frame kept:  0, 9, 116, 145, 156 ...        (right)
+
+All four trackers do both alike (scripts/nine.cpp). It is the step that b-35 (nightly) and j-32 (both changes) took live, see dolphin.txt.

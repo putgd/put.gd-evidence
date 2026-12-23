@@ -1,0 +1,27 @@
+Hand-scrolled Dolphin, Details list (#2822): 200 numbered files, 52 px a row, about 10,500 px. Three builds in turn, the order changed every round.
+b = nightly 26.1223.10743, the scrolling code #3569 starts from; k = 26.1223.10734, #3569 alone; j = 26.1223.10922, nightly with #3611 and #3569 together.
+Every capture ended with "lost track" and put.gd's warning.
+
+capture   first frame without a place   rows right from the top   picture height   changed frames   load
+b-31                           344 px                        23             1249 px            268        9   
+b-32                           384 px                        23             1289 px            370       10   
+b-33                           624 px                        28             1529 px            173       15   
+b-34                           387 px                        24             1292 px            380       16   
+b-35                          1664 px                        67             4285 px            395        6   14 rows drawn twice: the step from 9 px went to 800 px, 14 rows too far
+b-36                           780 px                        34             1841 px            300        7   
+k-31                           936 px                        37             1997 px            327        9   
+k-32                           384 px                        23             1289 px            338       10   
+k-33                           321 px                        22             1226 px            189       14   
+k-34                           624 px                        28             1529 px            423        9   
+k-35                          1092 px                        43             2309 px            394        7   
+k-36                           321 px                        22             1226 px            292        9   
+j-31                           312 px                        22             1217 px            258        8   
+j-32                          1508 px                        31             2413 px            374       12   14 rows drawn twice: the step from 9 px went to 800 px, 14 rows too far
+j-33                           468 px                        36             1916 px            253       11   
+j-34                          1083 px                        37             1997 px            398       13   
+j-35                           165 px                        23             1289 px            346        5   
+j-36                           384 px                        23             1289 px            359       12   
+
+b: heights in order [1249, 1289, 1292, 1529, 1841, 4285]
+k: heights in order [1226, 1226, 1289, 1529, 1997, 2309]
+j: heights in order [1217, 1289, 1289, 1916, 1997, 2413]
