@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-pr-3139-video-at-page-end](2026-12-23-pr-3139-video-at-page-end/README.md) | #3139 | A playing video at a page's end, nightly against PR #3139 |
 | [2026-12-22-map-results-94ec7d2009](2026-12-22-map-results-94ec7d2009/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-results-904155d0bb](2026-12-22-map-results-904155d0bb/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-results-808f9db435](2026-12-22-map-results-808f9db435/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
