@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-pr-3248-kate-konsole-125-percent](2026-12-23-pr-3248-kate-konsole-125-percent/README.md) | #3248 | #3248: scrolling capture of Kate and Konsole at 125% |
 | [2026-12-23-small-ui-fixes](2026-12-23-small-ui-fixes/README.md) | — | Three small interface fixes on real desktops |
 | [2026-12-23-quick-redact-misread-at](2026-12-23-quick-redact-misread-at/README.md) | — | Quick redact: addresses whose @ was misread, on a real Linux Mint desktop |
 | [2026-12-23-map-results-923e891727](2026-12-23-map-results-923e891727/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
