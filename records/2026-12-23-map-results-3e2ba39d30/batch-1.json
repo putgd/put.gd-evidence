@@ -1,0 +1,1864 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.19",
+ "checks": [
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:45:12Z",
+   "sentence": "Capture scrolling region & edit waits for the region to scroll; the selector waits for the drag; the scrolling capture starts after the drag; the scrolling capture opens in the editor",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8731de56160c4730cd9d317bb336280c1f17f5b",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "Both entries ask for an area to scroll, and the one with & edit opens the capture in the editor. What the capture shows is not compared, and the page didn't scroll. That Escape cancels was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll",
+     "sha256": "c046f0dbfaa5b3ec43c5a8e1a2ab2c12cba903c108fed04b6b8196e6a5628012"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll",
+     "sha256": "c046f0dbfaa5b3ec43c5a8e1a2ab2c12cba903c108fed04b6b8196e6a5628012"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor",
+     "sha256": "0b6ab03d5238a40da358c49fa76549aca01c4141354272a75e751fe0d288fd79"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:46:43Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: Capture scrolling region waits for the region to scroll; Capture scrolling region & edit waits for the region to scroll; the scrolling capture opens in the editor",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8731de56160c4730cd9d317bb336280c1f17f5b",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.failure-strip"
+   ],
+   "recipe": "dialogs.failure_strip_portal",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:40:54Z",
+   "sentence": "the desktop was asked for a folder; Settings says that the chosen place is not a local file; the save folder is as before; Try again takes the folder chosen then, and the message goes",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@7b9f6b73070281d986cd997a0e5987fcda121201",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "When the dialog answers with a folder that is not on this computer, Settings says so, and Try again takes the folder chosen then. Dismissing the message is not tried.",
+   "proof": [
+    {
+     "name": "dialog.failure-strip",
+     "shown_by": "Settings says that the chosen place is not a local file",
+     "sha256": "a3dd294538d422fab7970e20245dba0a32205ff548547e3c8ef9fca2671049b2"
+    },
+    {
+     "name": "dialog.failure-strip",
+     "shown_by": "Try again takes the folder chosen then, and the message goes",
+     "sha256": "20d2b3578f56b9ab4cdbc740ef6f3fe1c63d6c9a28dbfcb1277c7af7bce3a96f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.failure-strip"
+   ],
+   "recipe": "dialogs.failure_strip_portal",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:41:49Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: Settings says that the chosen place is not a local file; Try again takes the folder chosen then, and the message goes",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@7b9f6b73070281d986cd997a0e5987fcda121201",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "dialog.failure-strip",
+     "shown_by": "Settings says that the chosen place is not a local file"
+    },
+    {
+     "name": "dialog.failure-strip",
+     "shown_by": "Try again takes the folder chosen then, and the message goes",
+     "sha256": "09d7a23c82c9f26d8a2409f3f2e5be602b608bed8ce246cd2cdee866828d1234"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.blur-warning"
+   ],
+   "recipe": "editor.blur_warning",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:37:12Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@182dd13472371691e9b15b7944088158f07f8204",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "shows": "Switch to Redact, in the Blur tool's warning, changes the tool to Redact. That the mark then covers what is under it was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.blur-warning",
+     "shown_by": "drag creates the chosen kind",
+     "sha256": "d6a1058efd5799192fef3ff9a82a2f23bafa251db9a7033364dae0fdf515f641"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.blur-warning"
+   ],
+   "recipe": "editor.blur_warning",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:37:46Z",
+   "sentence": "Expected: drag creates the chosen kind",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@182dd13472371691e9b15b7944088158f07f8204",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.blur-warning",
+     "shown_by": "drag creates the chosen kind"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.geometry"
+   ],
+   "recipe": "editor.properties",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:41:44Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@182dd13472371691e9b15b7944088158f07f8204",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "shows": "A typed number moves and sizes the mark, by put.gd's own answer. The failure took back the last number only. The saved picture is compared after the last press, and the plus and minus buttons are tried, but no failure was made for them.",
+   "proof": [
+    {
+     "name": "editor.geometry",
+     "shown_by": "the typed numbers move and size the mark",
+     "sha256": "29f5f5b6681c4e5f388e0bd36cc5e7c526d1f3c8e17c137a82cbdada6baa4bc0"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.geometry"
+   ],
+   "recipe": "editor.properties",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:42:34Z",
+   "sentence": "Expected: the typed numbers move and size the mark",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@182dd13472371691e9b15b7944088158f07f8204",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.geometry",
+     "shown_by": "the typed numbers move and size the mark"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_fallback",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:08:40Z",
+   "sentence": "resident received the exact typed path; chosen image created an edit operation; editor helper is ready; the editor is open; the picture is on disk; the editor has the chosen picture",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@49ad2fce78e79af08e17760fe67ab02973464543",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "shows": "Edit an image file opens the chosen PNG and the chosen JPEG in the editor, through put.gd's own file window. Only the JPEG was broken on purpose. The desktop's own file window is not tried here.",
+   "proof": [
+    {
+     "name": "dialog.edit-image",
+     "shown_by": "the editor has the chosen picture",
+     "sha256": "100802c790b5074028c816b538aea30adcba2b22ed701e6ec722d9b3041fbf07"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_fallback",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:09:53Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: the editor has the chosen picture",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@49ad2fce78e79af08e17760fe67ab02973464543",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "dialog.edit-image",
+     "shown_by": "the editor has the chosen picture",
+     "sha256": "93341a6c83f877c665c5460f91557a87b72665f24980a917f48ddad57bc8de62"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.decide-upload",
+    "mcp.false-alarm",
+    "mcp.false-alarm-list"
+   ],
+   "recipe": "albums.decided_by_an_agent",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:10:36Z",
+   "sentence": "there is one report, about this picture; 1 are there; the server has what the agent decided, and nothing after a cancel; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "An agent can redact and upload, upload as it is, or cancel, and the server has just that. Its report of a wrong find is saved and listed. Tried with one picture and one address.",
+   "proof": [
+    {
+     "name": "mcp.false-alarm",
+     "shown_by": "put.gd keeps the report that the agent saved about this picture",
+     "sha256": "4003d9218b8796168423c780e1ed78e5b1e9bd17d4ef901e1783b1f037c15d6c"
+    },
+    {
+     "name": "mcp.false-alarm-list",
+     "shown_by": "the agent tool lists that report, and no other",
+     "sha256": "4003d9218b8796168423c780e1ed78e5b1e9bd17d4ef901e1783b1f037c15d6c"
+    },
+    {
+     "name": "mcp.decide-upload",
+     "shown_by": "the server has what the agent decided, and nothing after a cancel",
+     "sha256": "a419b9b6f56c3376f466c5c2a77957b20cab395dcf04e4d9f85e336159a76a1a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.decide-upload",
+    "mcp.false-alarm",
+    "mcp.false-alarm-list"
+   ],
+   "recipe": "albums.decided_by_an_agent",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:12:14Z",
+   "sentence": "Expected: there is one report, about this picture; 0 are there; and: there is one report, about this picture; 0 are there; and: the server has what the agent decided, and nothing after a cancel: redact_upload: the address is not fully…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.false-alarm",
+     "shown_by": "put.gd keeps the report that the agent saved about this picture",
+     "sha256": "2f8dfb99938cafc63f0b211c46e1c73434406b5d230f72b4a8d31931f096b54f"
+    },
+    {
+     "name": "mcp.false-alarm-list",
+     "shown_by": "the agent tool lists that report, and no other",
+     "sha256": "2f8dfb99938cafc63f0b211c46e1c73434406b5d230f72b4a8d31931f096b54f"
+    },
+    {
+     "name": "mcp.decide-upload",
+     "shown_by": "the server has what the agent decided, and nothing after a cancel",
+     "sha256": "260deda96e2e3af65aee795a768084ceb0e9ceedd51cca2ce1ed08952ffb488e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.file-dialogs"
+   ],
+   "recipe": "dialogs.mcp_file_dialogs_fallback",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:15:07Z",
+   "sentence": "chooser accepted; resident reports a choice; resident confirms the actual backend; resident received the exact typed path; resident autosaved chosen root folder; the chosen folder is saved",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@2acbd8dfaef959570cad46374e1ed691a06f905d",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An agent's request opens the dialog for the save folder, another one closes it, and a folder chosen in the dialog is saved. Tried with put.gd's own dialog. Whether the dialog is open is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the agent's request opened the dialog",
+     "sha256": "42b5f51a4acc866715c23cad69be4fd64fa2c00fc6d46d3a3ca14ed2f40143ea"
+    },
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the agent's request closed the dialog",
+     "sha256": "42b5f51a4acc866715c23cad69be4fd64fa2c00fc6d46d3a3ca14ed2f40143ea"
+    },
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the chosen folder is saved",
+     "sha256": "42b5f51a4acc866715c23cad69be4fd64fa2c00fc6d46d3a3ca14ed2f40143ea"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.file-dialogs"
+   ],
+   "recipe": "dialogs.mcp_file_dialogs_fallback",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:17:38Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the agent's request opened the dialog; the agent's request closed the dialog; the chosen folder is saved",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@2acbd8dfaef959570cad46374e1ed691a06f905d",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the agent's request opened the dialog",
+     "sha256": "8227da68774f29c7879da51c3ca7a3b9fc95f2f1ad9e55a08ec41225fb2123a5"
+    },
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the agent's request closed the dialog",
+     "sha256": "8227da68774f29c7879da51c3ca7a3b9fc95f2f1ad9e55a08ec41225fb2123a5"
+    },
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the chosen folder is saved",
+     "sha256": "8227da68774f29c7879da51c3ca7a3b9fc95f2f1ad9e55a08ec41225fb2123a5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.failure-strip"
+   ],
+   "recipe": "dialogs.failure_strip_portal",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:01:34Z",
+   "sentence": "the desktop was asked for a folder; Settings says that the chosen place is not a local file; the save folder is as before; Try again takes the folder chosen then, and the message goes",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@98abedbbec74416856727226c7c18d941b5858d3",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "When the dialog answers with a folder that is not on this computer, Settings says so, and Try again takes the folder chosen then. Dismissing the message is not tried.",
+   "proof": [
+    {
+     "name": "dialog.failure-strip",
+     "shown_by": "Settings says that the chosen place is not a local file",
+     "sha256": "88b2110aa0aa41f2490a9a8845f7fdcb1179b6b1d44cfedb1e3d40609768e9f8"
+    },
+    {
+     "name": "dialog.failure-strip",
+     "shown_by": "Try again takes the folder chosen then, and the message goes",
+     "sha256": "20d2b3578f56b9ab4cdbc740ef6f3fe1c63d6c9a28dbfcb1277c7af7bce3a96f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.failure-strip"
+   ],
+   "recipe": "dialogs.failure_strip_portal",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:02:41Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: Settings says that the chosen place is not a local file; Try again takes the folder chosen then, and the message goes",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@98abedbbec74416856727226c7c18d941b5858d3",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "dialog.failure-strip",
+     "shown_by": "Settings says that the chosen place is not a local file"
+    },
+    {
+     "name": "dialog.failure-strip",
+     "shown_by": "Try again takes the folder chosen then, and the message goes",
+     "sha256": "09d7a23c82c9f26d8a2409f3f2e5be602b608bed8ce246cd2cdee866828d1234"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-style",
+    "editor.style"
+   ],
+   "recipe": "albums.style_in_the_editor",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:31:05Z",
+   "sentence": "the upload to finish with a link; the link opens on the server; the uploaded pictures have the look and the padding that were chosen; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "The Style tool opens by its button and by S and shows its choices. The look Paper with large padding is in the uploaded picture. The kept pictures are of S and Paper; the button, and Amber with small padding, were tried and broken too.",
+   "proof": [
+    {
+     "name": "editor.tool-style",
+     "shown_by": "the Style tool shows its choices",
+     "sha256": "a7cf6a383dbff266e9ede6d6c2c1013baf4846d50456dfef343f51f02dc6f52e"
+    },
+    {
+     "name": "editor.style",
+     "shown_by": "the uploaded pictures have the look and the padding that were chosen",
+     "sha256": "3989a142bb31917e078db457eea56e64ad0157301d0b40d9720784eff7dcccc7"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the uploaded pictures have the look and the padding that were chosen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-style",
+    "editor.style"
+   ],
+   "recipe": "albums.style_in_the_editor",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:32:11Z",
+   "sentence": "Expected: the Style tool shows its choices; and: timeout: the Style tool shows its choices; and: the uploaded pictures have the look and the padding that were chosen: the Style button: the picture is 760x228, not 792x260; S: the picture…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-style",
+     "shown_by": "the Style tool shows its choices"
+    },
+    {
+     "name": "editor.style",
+     "shown_by": "the uploaded pictures have the look and the padding that were chosen",
+     "sha256": "62bdef253ca556a31907b56c4f6a80399afbc09120275bde2269ce04d91b368e"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the uploaded pictures have the look and the padding that were chosen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.cancel-crop"
+   ],
+   "recipe": "editor.cancel_crop",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:24:46Z",
+   "sentence": "put.gd wrote the edited picture; the edited picture is on disk; the edited picture keeps its size; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "After Cancel crop the saved picture has its whole size, not that of the drafted crop.",
+   "proof": [
+    {
+     "name": "editor.cancel-crop",
+     "shown_by": "the edited picture keeps its size",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.cancel-crop"
+   ],
+   "recipe": "editor.cancel_crop",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:25:10Z",
+   "sentence": "Expected: the edited picture keeps its size",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.cancel-crop",
+     "shown_by": "the edited picture keeps its size",
+     "sha256": "be42bc9df392d99ca8af5999ad58b0870fbdccae451a0550c60f34cdcbc8ea47"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.mouse-square",
+    "editor.key-pan-space",
+    "editor.mouse-zoom",
+    "editor.mouse-draw"
+   ],
+   "recipe": "editor.held_modifiers",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:29:36Z",
+   "sentence": "highlight tool selected by real input; the saved picture shows the highlight; there is a second mark, and the first is as it was; the second mark is what the drag drew; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Ctrl and the wheel zoom in, Space and a drag move the picture, Shift makes a dragged redaction, blur, rectangle or highlight square, and Ctrl draws a new mark over another. Zooming out isn't tried. No failure was tried for two more: the spot under the pointer stays put, and Space draws nothing.",
+   "proof": [
+    {
+     "name": "editor.mouse-zoom",
+     "shown_by": "the wheel with Ctrl held zooms in, and what is under the pointer stays there",
+     "sha256": "7ca4721284f7da30ae347dd96de36264dbd8695503b786c95ea18312d5b866cd"
+    },
+    {
+     "name": "editor.key-pan-space",
+     "shown_by": "a drag with Space held moves the picture with the pointer and draws nothing",
+     "sha256": "dd53a9d6131de604072308be3805895907b34b18cc18afa0402a9b1bc4892616"
+    },
+    {
+     "name": "editor.mouse-square",
+     "shown_by": "a drag of 120 by 60 with Shift held makes a square where it began: redact",
+     "sha256": "726af691fd4e3d9dd97fa79e0023ebf52103b1f3798acf0850a9e1d4d2e8c66c"
+    },
+    {
+     "name": "editor.mouse-square",
+     "shown_by": "a drag of 120 by 60 with Shift held makes a square where it began: blur",
+     "sha256": "3187d02182d11bcbc42f4432a9bc59e6fe5d4d7e7cd18b083ff778b340b01628"
+    },
+    {
+     "name": "editor.mouse-square",
+     "shown_by": "a drag of 120 by 60 with Shift held makes a square where it began: rectangle",
+     "sha256": "fe43e693049cb4c89a88ebd8a85c1059b71a3a585dd951b61be4b434ea924f1b"
+    },
+    {
+     "name": "editor.mouse-square",
+     "shown_by": "a drag of 120 by 60 with Shift held makes a square where it began: highlight",
+     "sha256": "28633cec8460b1555864545da89b01362c20131a2823a6548ab41c51d91aafdf"
+    },
+    {
+     "name": "editor.mouse-draw",
+     "shown_by": "a drag with Ctrl held that begins on a mark draws another one and leaves the first",
+     "sha256": "9c8a5213585591557d52b05d759f724df2a6f5b058628ce74bd3267f86b9f40a"
+    },
+    {
+     "name": "editor.mouse-zoom",
+     "shown_by": "the wheel with Ctrl held zooms in",
+     "sha256": "7ca4721284f7da30ae347dd96de36264dbd8695503b786c95ea18312d5b866cd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.mouse-square",
+    "editor.key-pan-space",
+    "editor.mouse-zoom",
+    "editor.mouse-draw"
+   ],
+   "recipe": "editor.held_modifiers",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:31:36Z",
+   "sentence": "Expected: 7 left out or broken in turn, each one missed: the wheel with Ctrl held zooms in; the picture moved with the pointer; the mark is a square where the drag began; the mark is a square where the drag began; the mark is a square…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.mouse-zoom",
+     "shown_by": "the wheel with Ctrl held zooms in, and what is under the pointer stays there",
+     "sha256": "f59dbc1a3c6b77e47e1abe4d026f2aa2c22fadbc5ab5045d78e1c795ec79b17a"
+    },
+    {
+     "name": "editor.key-pan-space",
+     "shown_by": "a drag with Space held moves the picture with the pointer and draws nothing",
+     "sha256": "aa1d6b3f8b6f365556e40a4963e7edae4ee9b283169eaf07022357295cbfeb1e"
+    },
+    {
+     "name": "editor.mouse-square",
+     "shown_by": "a drag of 120 by 60 with Shift held makes a square where it began: redact",
+     "sha256": "8bf6dcf99f4446f1b0ad847db2455083bc3bfbf610c181bc341657f29d434e12"
+    },
+    {
+     "name": "editor.mouse-square",
+     "shown_by": "a drag of 120 by 60 with Shift held makes a square where it began: blur",
+     "sha256": "3d33de8d2d06fa8fd97bbd20017f3e8fb0fd27606effa6671e6100f7d333341c"
+    },
+    {
+     "name": "editor.mouse-square",
+     "shown_by": "a drag of 120 by 60 with Shift held makes a square where it began: rectangle",
+     "sha256": "437732d18d4ace323110f5fbcf1c56c59d922d090fd866663666757b3c49dcee"
+    },
+    {
+     "name": "editor.mouse-square",
+     "shown_by": "a drag of 120 by 60 with Shift held makes a square where it began: highlight",
+     "sha256": "26301e0d3505736dcc6b930b895610eae8b8844d59d7965071630ae71a4b1b2d"
+    },
+    {
+     "name": "editor.mouse-draw",
+     "shown_by": "a drag with Ctrl held that begins on a mark draws another one and leaves the first",
+     "sha256": "f8409cd7572d4477fd14169e5fa64dcfb6646a606d1bc25691e5958417387039"
+    },
+    {
+     "name": "editor.mouse-zoom",
+     "shown_by": "the wheel with Ctrl held zooms in",
+     "sha256": "f59dbc1a3c6b77e47e1abe4d026f2aa2c22fadbc5ab5045d78e1c795ec79b17a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.mouse-pan"
+   ],
+   "recipe": "editor.mouse_pan",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:34:20Z",
+   "sentence": "the wheel turned down shows what is below; the wheel turned up shows what is above; Shift and the wheel move the picture to the side; nothing was drawn; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "At 400% the middle button drags the picture along, the wheel moves it up and down, and Shift and the wheel move it to the side. How far one turn of the wheel goes isn't tested, and only one direction to the side is tried. That nothing is drawn was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.mouse-pan",
+     "shown_by": "the wheel turned down shows what is below",
+     "sha256": "f49fdbb03fc595e400e4ed16ccca3b1e67155222541c11c94e9f09aeafc6b296"
+    },
+    {
+     "name": "editor.mouse-pan",
+     "shown_by": "the wheel turned up shows what is above",
+     "sha256": "e43dd6d38374d36277341c01cd32e6fccf2c6fdfc7a7331059dcee78381f0a86"
+    },
+    {
+     "name": "editor.mouse-pan",
+     "shown_by": "Shift and the wheel move the picture to the side",
+     "sha256": "9f6fa3af2db8c506ce575e2ba2cca2612317aae8c6462cf8275935a85cc1f34b"
+    },
+    {
+     "name": "editor.mouse-pan",
+     "shown_by": "the picture goes along with the middle button",
+     "sha256": "462392782bb4150e0f03531f2abf4e47eb33bd6aa9ef96a58c24d8cfb4a26bfe"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.mouse-pan"
+   ],
+   "recipe": "editor.mouse_pan",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:35:06Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the picture goes along with the middle button; the wheel turned down shows what is below; the wheel turned up shows what is above; Shift and the wheel move the picture to the side",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.mouse-pan",
+     "shown_by": "the wheel turned down shows what is below",
+     "sha256": "462392782bb4150e0f03531f2abf4e47eb33bd6aa9ef96a58c24d8cfb4a26bfe"
+    },
+    {
+     "name": "editor.mouse-pan",
+     "shown_by": "the wheel turned up shows what is above",
+     "sha256": "f49fdbb03fc595e400e4ed16ccca3b1e67155222541c11c94e9f09aeafc6b296"
+    },
+    {
+     "name": "editor.mouse-pan",
+     "shown_by": "Shift and the wheel move the picture to the side",
+     "sha256": "c15f1f5e8587748055bd045c207c7583a875b8a9a2b15af928f9a7da6799180a"
+    },
+    {
+     "name": "editor.mouse-pan",
+     "shown_by": "the picture goes along with the middle button",
+     "sha256": "faea5d1756f6bf64cb939735fbdb3af3ba2d4eb86c5eb9bc68ceab66143b077d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.key-next-mark"
+   ],
+   "recipe": "editor.next_mark",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:35:38Z",
+   "sentence": "the edited picture keeps its size; the saved picture shows the highlight; the saved picture shows the rectangle; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Delete removes the mark that the keys [ and ] have selected. Which mark each press selects, also round the ends of three marks, is put.gd's own answer, and no failure was made for a single press.",
+   "proof": [
+    {
+     "name": "editor.key-next-mark",
+     "shown_by": "Delete removes the mark the key selected",
+     "sha256": "9f6f3c2817ff48689edbd8df38bf48a5685d5b3505dcfe223a7a83105efa2d5c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.key-next-mark"
+   ],
+   "recipe": "editor.next_mark",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:36:09Z",
+   "sentence": "Expected: Delete removes the mark the key selected",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.key-next-mark",
+     "shown_by": "Delete removes the mark the key selected"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.add-images"
+   ],
+   "recipe": "albums.from_this_computer",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:52:41Z",
+   "sentence": "the header: 4 pictures in the album; the album link on the clipboard; the link opens on the server; the album on the server holds every chosen picture; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6b14170dc6fcda16b96eb61299619034576c345d",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "shows": "Two pictures are chosen with the button of the empty album and two with the one in the header, and the shared album has all four. The file window was put.gd's own, not the desktop's.",
+   "proof": [
+    {
+     "name": "page.add-images",
+     "shown_by": "the album on the server holds every chosen picture",
+     "sha256": "1d2f427138dc0d665c8c584b8cf01b407fb1b69c1fcf89bbffb6b2ef88302df7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.add-images"
+   ],
+   "recipe": "albums.from_this_computer",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:53:13Z",
+   "sentence": "Expected: the album on the server holds every chosen picture: pic2.png from the empty album; pic4.png from the header",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6b14170dc6fcda16b96eb61299619034576c345d",
+   "source": {
+    "files": "2ab584be16f7c56dcedb0975ed427f95d91af942bee614f1efee616052321ea3",
+    "commit": "bfef2aaf9a4e14ac2a84a4c381682b507e925c6e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.add-images",
+     "shown_by": "the album on the server holds every chosen picture",
+     "sha256": "8b11537b4aa07df6832324e65dc83acf33b30d71baee660588cd18cb5b1f1541"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-style",
+    "editor.style"
+   ],
+   "recipe": "albums.style_in_the_editor",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:30:46Z",
+   "sentence": "the upload to finish with a link; the link opens on the server; the uploaded pictures have the look and the padding that were chosen; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "The Style tool opens by its button and by S and shows its choices. The look Paper with large padding is in the uploaded picture. The kept pictures are of S and Paper; the button, and Amber with small padding, were tried and broken too.",
+   "proof": [
+    {
+     "name": "editor.tool-style",
+     "shown_by": "the Style tool shows its choices",
+     "sha256": "c18e19363d248e4d9e2a089a3de0b5d7cfc08e2db441d2a5b5ab80e0f6b3da71"
+    },
+    {
+     "name": "editor.style",
+     "shown_by": "the uploaded pictures have the look and the padding that were chosen",
+     "sha256": "f287bc79d334b7c8896c1215855e29e0e30be0040a564512cdd5ace878af391c"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the uploaded pictures have the look and the padding that were chosen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-style",
+    "editor.style"
+   ],
+   "recipe": "albums.style_in_the_editor",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:31:37Z",
+   "sentence": "Expected: the Style tool shows its choices; and: timeout: the Style tool shows its choices; and: the uploaded pictures have the look and the padding that were chosen: the Style button: the picture is 760x228, not 792x260; S: the picture…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-style",
+     "shown_by": "the Style tool shows its choices"
+    },
+    {
+     "name": "editor.style",
+     "shown_by": "the uploaded pictures have the look and the padding that were chosen",
+     "sha256": "604e489aa75e4d9873bf7bdc4b051955be9c1d48c64439762fb42ecc03030a7f"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the uploaded pictures have the look and the padding that were chosen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.file-dialogs"
+   ],
+   "recipe": "dialogs.mcp_file_dialogs_portal",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:20:58Z",
+   "sentence": "chooser accepted; resident reports a choice; resident confirms the actual backend; resident received the exact typed path; resident autosaved chosen root folder; the chosen folder is saved",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@2acbd8dfaef959570cad46374e1ed691a06f905d",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An agent's request opens the dialog for the save folder, another one closes it, and a folder chosen in the dialog is saved. Tried with the desktop's own dialog. Whether the dialog is open is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the agent's request opened the dialog",
+     "sha256": "42b5f51a4acc866715c23cad69be4fd64fa2c00fc6d46d3a3ca14ed2f40143ea"
+    },
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the agent's request closed the dialog",
+     "sha256": "42b5f51a4acc866715c23cad69be4fd64fa2c00fc6d46d3a3ca14ed2f40143ea"
+    },
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the chosen folder is saved",
+     "sha256": "42b5f51a4acc866715c23cad69be4fd64fa2c00fc6d46d3a3ca14ed2f40143ea"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.file-dialogs"
+   ],
+   "recipe": "dialogs.mcp_file_dialogs_portal",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:23:00Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the agent's request opened the dialog; the agent's request closed the dialog; the chosen folder is saved",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@2acbd8dfaef959570cad46374e1ed691a06f905d",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the agent's request opened the dialog",
+     "sha256": "8227da68774f29c7879da51c3ca7a3b9fc95f2f1ad9e55a08ec41225fb2123a5"
+    },
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the agent's request closed the dialog",
+     "sha256": "8227da68774f29c7879da51c3ca7a3b9fc95f2f1ad9e55a08ec41225fb2123a5"
+    },
+    {
+     "name": "mcp.file-dialogs",
+     "shown_by": "the chosen folder is saved",
+     "sha256": "8227da68774f29c7879da51c3ca7a3b9fc95f2f1ad9e55a08ec41225fb2123a5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.blur-warning"
+   ],
+   "recipe": "editor.blur_warning",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:50:38Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Switch to Redact, in the Blur tool's warning, changes the tool to Redact. That the mark then covers what is under it was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.blur-warning",
+     "shown_by": "drag creates the chosen kind",
+     "sha256": "61e562259169d6b1becada39ae80720f46ea4400ce8279ceb8f69f8c132877ed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.blur-warning"
+   ],
+   "recipe": "editor.blur_warning",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:51:02Z",
+   "sentence": "Expected: drag creates the chosen kind",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.blur-warning",
+     "shown_by": "drag creates the chosen kind"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-redact"
+   ],
+   "recipe": "editor.redact",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:23:28Z",
+   "sentence": "every redacted pixel is black; the rest of the picture is untouched; the picture can be read; the saved file holds nothing of the original but the picture; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@33f0aeb7ebb4573a3e326b456485809538f85b39",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "A redaction, drawn after its button or X, is solid black in the saved picture, and the file carries nothing else of the original. That nothing beside the box changes was right too, but no failure broke that. Drawing over another mark isn't tried here.",
+   "proof": [
+    {
+     "name": "editor.tool-redact",
+     "shown_by": "the saved picture has the drawn area in solid black and nothing else changed",
+     "sha256": "c0b9f6f90e383b47df59d721707cd39c6ddfc66046362fd253fc14c368d978ab"
+    },
+    {
+     "name": "editor.tool-redact",
+     "shown_by": "the saved file holds nothing of the original but the picture",
+     "sha256": "c0410c3b76cf6466b2d8ae22a8a1b867bdd5d7df4c0f75753d8ba5f208bab834"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-redact"
+   ],
+   "recipe": "editor.redact",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:23:51Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the saved picture shows the redact; the saved file holds nothing of the original but the picture: it has the words of the comment, the words of the EXIF, the words of the place,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@33f0aeb7ebb4573a3e326b456485809538f85b39",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-redact",
+     "shown_by": "the saved picture has the drawn area in solid black and nothing else changed",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    },
+    {
+     "name": "editor.tool-redact",
+     "shown_by": "the saved file holds nothing of the original but the picture"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.diagnostics"
+   ],
+   "recipe": "agents.cli_diagnostics",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:56:52Z",
+   "sentence": "the link serves the package; the package goes to the destination that is named; a moment for the clipboard; its link is on the clipboard; put.gd has written logs; logs.clear empties the log files",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "diagnostics.bundle with one upload, with file names, for a day or a minute, uploaded, to a named destination and with the link copied; and logs.clear. diagnostics.reveal is not tried here.",
+   "proof": [
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package on disk opens and is the one the answer names",
+     "sha256": "85ba192c7103798e33afc779af0ac61feb143c8018cca3c41ce2c711b6cec9a3"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package has this upload and hides its file name",
+     "sha256": "85ba192c7103798e33afc779af0ac61feb143c8018cca3c41ce2c711b6cec9a3"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "asked for file names, the package has them",
+     "sha256": "85ba192c7103798e33afc779af0ac61feb143c8018cca3c41ce2c711b6cec9a3"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last day lists the upload",
+     "sha256": "85ba192c7103798e33afc779af0ac61feb143c8018cca3c41ce2c711b6cec9a3"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last minute leaves the older upload out",
+     "sha256": "85ba192c7103798e33afc779af0ac61feb143c8018cca3c41ce2c711b6cec9a3"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the link serves the package",
+     "sha256": "85ba192c7103798e33afc779af0ac61feb143c8018cca3c41ce2c711b6cec9a3"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package goes to the destination that is named",
+     "sha256": "85ba192c7103798e33afc779af0ac61feb143c8018cca3c41ce2c711b6cec9a3"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "85ba192c7103798e33afc779af0ac61feb143c8018cca3c41ce2c711b6cec9a3"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "logs.clear empties the log files",
+     "sha256": "85ba192c7103798e33afc779af0ac61feb143c8018cca3c41ce2c711b6cec9a3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.diagnostics"
+   ],
+   "recipe": "agents.cli_diagnostics",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:59:08Z",
+   "sentence": "Expected: 9 broken in turn, each one missed: the package on disk opens and is the one the answer names; the package has this upload and hides its file name; asked for file names, the package has them; a package of the last day lists the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package on disk opens and is the one the answer names",
+     "sha256": "9a4c509367f1469f59ee8341dc1de21cc7f93f50818c7b7df57ea929f9946734"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package has this upload and hides its file name",
+     "sha256": "9a4c509367f1469f59ee8341dc1de21cc7f93f50818c7b7df57ea929f9946734"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "asked for file names, the package has them",
+     "sha256": "9a4c509367f1469f59ee8341dc1de21cc7f93f50818c7b7df57ea929f9946734"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last day lists the upload",
+     "sha256": "9a4c509367f1469f59ee8341dc1de21cc7f93f50818c7b7df57ea929f9946734"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last minute leaves the older upload out",
+     "sha256": "9a4c509367f1469f59ee8341dc1de21cc7f93f50818c7b7df57ea929f9946734"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the link serves the package",
+     "sha256": "9a4c509367f1469f59ee8341dc1de21cc7f93f50818c7b7df57ea929f9946734"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package goes to the destination that is named",
+     "sha256": "9a4c509367f1469f59ee8341dc1de21cc7f93f50818c7b7df57ea929f9946734"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "9a4c509367f1469f59ee8341dc1de21cc7f93f50818c7b7df57ea929f9946734"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "logs.clear empties the log files",
+     "sha256": "9a4c509367f1469f59ee8341dc1de21cc7f93f50818c7b7df57ea929f9946734"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.history"
+   ],
+   "recipe": "agents.cli_history",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:41:26Z",
+   "sentence": "the link serves the upload before the delete; asking what would be deleted deletes nothing; the delete finishes; the delete completes; the link no longer serves the file",
+   "code": "tools/lab/surface_driver/recipes/agents.py@0b2da852a8f7217692ef0da25b5975302d15bd8c",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "history.copyLink puts the link on the clipboard, and after delete.confirm the link no longer serves the file. The other history and operation commands are checked too, but no failure was tried for them. share.inspect is not tried.",
+   "proof": [
+    {
+     "name": "cli.history",
+     "shown_by": "history.copyLink puts the link on the clipboard",
+     "sha256": "91b878f45e1bdfe8f585a3f29e5b6db645df316ec867b2ed413b3604da8e7d9e"
+    },
+    {
+     "name": "cli.history",
+     "shown_by": "the link no longer serves the file",
+     "sha256": "91b878f45e1bdfe8f585a3f29e5b6db645df316ec867b2ed413b3604da8e7d9e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.history"
+   ],
+   "recipe": "agents.cli_history",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:42:20Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: history.copyLink puts the link on the clipboard; the link no longer serves the file",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@0b2da852a8f7217692ef0da25b5975302d15bd8c",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.history",
+     "shown_by": "history.copyLink puts the link on the clipboard",
+     "sha256": "5e9ed2bd692a954e43f57a30d3b145a4397b88e960960221eab8aebe95de15bd"
+    },
+    {
+     "name": "cli.history",
+     "shown_by": "the link no longer serves the file",
+     "sha256": "5e9ed2bd692a954e43f57a30d3b145a4397b88e960960221eab8aebe95de15bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:59:47Z",
+   "sentence": "ui.fileDialog closes it; ui.quit ends put.gd; no put.gd window is left; private resident releases socket before relaunch; private fixture resident ready; put.gd starts again",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "ui.show settings puts the page Settings into put.gd's window. ui.show history, ui.viewState, ui.history, ui.fileDialog and ui.quit are checked too, but no failure was tried for them. ui.diagnostics and ui.page are not tried.",
+   "proof": [
+    {
+     "name": "cli.ui",
+     "shown_by": "Settings is what the window shows",
+     "sha256": "9ade04ff0bc5d5e87791a51fb8509d9c32a6f1a6386c4086c93fa48795f7fdda"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:00:23Z",
+   "sentence": "Expected: Settings is what the window shows",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.ui",
+     "shown_by": "Settings is what the window shows"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.operations"
+   ],
+   "recipe": "agents.mcp_operations",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:47:42Z",
+   "sentence": "the server has the first parts of the upload; the cancelled upload ends; the server has no part of the cancelled upload and no file; cancel_operation cancels it; the command prints an answer",
+   "code": "tools/lab/surface_driver/recipes/agents.py@0b2da852a8f7217692ef0da25b5975302d15bd8c",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "A failed upload is retried and its link serves the picture, copy_result copies the link, and cancel_operation ends a running upload, with none left open on the server. That no file of it is there was right too, but no failure broke that. Of get_operation only the state is tried.",
+   "proof": [
+    {
+     "name": "mcp.operations",
+     "shown_by": "after retry_operation get_operation says completed",
+     "sha256": "3cb0ace2b19eaf69742e051c0bc7e5d4d0808d280bf38d41983951eaeb1046b5"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "after the retry the link serves the picture",
+     "sha256": "3cb0ace2b19eaf69742e051c0bc7e5d4d0808d280bf38d41983951eaeb1046b5"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "copy_result copies the link",
+     "sha256": "3cb0ace2b19eaf69742e051c0bc7e5d4d0808d280bf38d41983951eaeb1046b5"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "the server has no part of the cancelled upload and no file",
+     "sha256": "3cb0ace2b19eaf69742e051c0bc7e5d4d0808d280bf38d41983951eaeb1046b5"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "cancel_operation cancels it",
+     "sha256": "3cb0ace2b19eaf69742e051c0bc7e5d4d0808d280bf38d41983951eaeb1046b5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.operations"
+   ],
+   "recipe": "agents.mcp_operations",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:50:32Z",
+   "sentence": "Expected: 5 broken in turn, each one missed: after retry_operation get_operation says completed; after the retry the link serves the picture; copy_result copies the link; cancel_operation cancels it; the server has no part of the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@0b2da852a8f7217692ef0da25b5975302d15bd8c",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.operations",
+     "shown_by": "after retry_operation get_operation says completed",
+     "sha256": "13701757f7ba56c23ccf746c8ec29982dc49bf41abe6a5a8d2b30e82b8dfc36f"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "after the retry the link serves the picture",
+     "sha256": "13701757f7ba56c23ccf746c8ec29982dc49bf41abe6a5a8d2b30e82b8dfc36f"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "copy_result copies the link",
+     "sha256": "13701757f7ba56c23ccf746c8ec29982dc49bf41abe6a5a8d2b30e82b8dfc36f"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "cancel_operation cancels it",
+     "sha256": "13701757f7ba56c23ccf746c8ec29982dc49bf41abe6a5a8d2b30e82b8dfc36f"
+    },
+    {
+     "name": "mcp.operations",
+     "shown_by": "the server has no part of the cancelled upload and no file",
+     "sha256": "13701757f7ba56c23ccf746c8ec29982dc49bf41abe6a5a8d2b30e82b8dfc36f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.edit-page"
+   ],
+   "recipe": "albums.back_from_history",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:10:45Z",
+   "sentence": "a cancelled album offers Edit album; a cancelled album; the album window with a cancelled album; Edit album brings back the title, the captions and the order; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Edit album brings back a failed album of two pictures and a cancelled one of one picture, by put.gd's own answer. Title, captions and order were right too, but the failure only empties the whole album.",
+   "proof": [
+    {
+     "name": "history.edit-page",
+     "shown_by": "Edit album brings back the title, the captions and the order",
+     "sha256": "e735a0b996192b8700158f75f8a82d8c5d868f33d01aaa95eeebd95d427eef82"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.edit-page"
+   ],
+   "recipe": "albums.back_from_history",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:12:10Z",
+   "sentence": "Expected: Edit album brings back the title, the captions and the order: an album that failed; a cancelled album",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.edit-page",
+     "shown_by": "Edit album brings back the title, the captions and the order",
+     "sha256": "032652349491381193dde8140dad0a47ee31aeadc81da4b6759f2be1bd7d7bea"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.diagnostics"
+   ],
+   "recipe": "agents.cli_diagnostics",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:50:26Z",
+   "sentence": "the link serves the package; the package goes to the destination that is named; a moment for the clipboard; its link is on the clipboard; put.gd has written logs; logs.clear empties the log files",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "diagnostics.bundle with one upload, with file names, for a day or a minute, uploaded, to a named destination and with the link copied; and logs.clear. diagnostics.reveal is not tried here.",
+   "proof": [
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package on disk opens and is the one the answer names",
+     "sha256": "1bc7b6d8ee2a1e92fa9897cd3f557d7d2a647bc6533b101581f12e739329f46b"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package has this upload and hides its file name",
+     "sha256": "1bc7b6d8ee2a1e92fa9897cd3f557d7d2a647bc6533b101581f12e739329f46b"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "asked for file names, the package has them",
+     "sha256": "1bc7b6d8ee2a1e92fa9897cd3f557d7d2a647bc6533b101581f12e739329f46b"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last day lists the upload",
+     "sha256": "1bc7b6d8ee2a1e92fa9897cd3f557d7d2a647bc6533b101581f12e739329f46b"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last minute leaves the older upload out",
+     "sha256": "1bc7b6d8ee2a1e92fa9897cd3f557d7d2a647bc6533b101581f12e739329f46b"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the link serves the package",
+     "sha256": "1bc7b6d8ee2a1e92fa9897cd3f557d7d2a647bc6533b101581f12e739329f46b"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package goes to the destination that is named",
+     "sha256": "1bc7b6d8ee2a1e92fa9897cd3f557d7d2a647bc6533b101581f12e739329f46b"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "1bc7b6d8ee2a1e92fa9897cd3f557d7d2a647bc6533b101581f12e739329f46b"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "logs.clear empties the log files",
+     "sha256": "1bc7b6d8ee2a1e92fa9897cd3f557d7d2a647bc6533b101581f12e739329f46b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.diagnostics"
+   ],
+   "recipe": "agents.cli_diagnostics",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:53:08Z",
+   "sentence": "Expected: 9 broken in turn, each one missed: the package on disk opens and is the one the answer names; the package has this upload and hides its file name; asked for file names, the package has them; a package of the last day lists the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package on disk opens and is the one the answer names",
+     "sha256": "b483f03a808347cb7fa81987749548c1d3c933eac5109fc11d1c581f91d5f2cf"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package has this upload and hides its file name",
+     "sha256": "b483f03a808347cb7fa81987749548c1d3c933eac5109fc11d1c581f91d5f2cf"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "asked for file names, the package has them",
+     "sha256": "b483f03a808347cb7fa81987749548c1d3c933eac5109fc11d1c581f91d5f2cf"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last day lists the upload",
+     "sha256": "b483f03a808347cb7fa81987749548c1d3c933eac5109fc11d1c581f91d5f2cf"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "a package of the last minute leaves the older upload out",
+     "sha256": "b483f03a808347cb7fa81987749548c1d3c933eac5109fc11d1c581f91d5f2cf"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the link serves the package",
+     "sha256": "b483f03a808347cb7fa81987749548c1d3c933eac5109fc11d1c581f91d5f2cf"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "the package goes to the destination that is named",
+     "sha256": "b483f03a808347cb7fa81987749548c1d3c933eac5109fc11d1c581f91d5f2cf"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "its link is on the clipboard",
+     "sha256": "b483f03a808347cb7fa81987749548c1d3c933eac5109fc11d1c581f91d5f2cf"
+    },
+    {
+     "name": "cli.diagnostics",
+     "shown_by": "logs.clear empties the log files",
+     "sha256": "b483f03a808347cb7fa81987749548c1d3c933eac5109fc11d1c581f91d5f2cf"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:06:25Z",
+   "sentence": "ui.fileDialog closes it; ui.quit ends put.gd; no put.gd window is left; private resident releases socket before relaunch; private fixture resident ready; put.gd starts again",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "ui.show settings puts the page Settings into put.gd's window. ui.show history, ui.viewState, ui.history, ui.fileDialog and ui.quit are checked too, but no failure was tried for them. ui.diagnostics and ui.page are not tried.",
+   "proof": [
+    {
+     "name": "cli.ui",
+     "shown_by": "Settings is what the window shows",
+     "sha256": "ae441d5f7949f5dc87b525ac11bdd53ce67158a0f3cab1a81140766a3787a55a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:06:46Z",
+   "sentence": "Expected: Settings is what the window shows",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.ui",
+     "shown_by": "Settings is what the window shows"
+    }
+   ]
+  }
+ ]
+}
