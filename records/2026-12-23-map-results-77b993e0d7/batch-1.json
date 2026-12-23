@@ -1,0 +1,1658 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.31",
+ "checks": [
+  {
+   "interactions": [
+    "mcp.page-draft",
+    "mcp.page-add-to-draft"
+   ],
+   "recipe": "albums.drafted_by_an_agent",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:56:03Z",
+   "sentence": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "shows": "An agent adds two pictures from History and one from this computer, sets a title, one caption and another order, and empties the album again. What the album holds each time is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "mcp.page-add-to-draft",
+     "shown_by": "the unfinished album holds what the agent added, from History and from this computer",
+     "sha256": "cd8a283395ad60fa670b5bb3a0c3f1e0477a2a2f948485cd74e027d7a275dfd2"
+    },
+    {
+     "name": "mcp.page-draft",
+     "shown_by": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard",
+     "sha256": "cd8a283395ad60fa670b5bb3a0c3f1e0477a2a2f948485cd74e027d7a275dfd2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.page-draft",
+    "mcp.page-add-to-draft"
+   ],
+   "recipe": "albums.drafted_by_an_agent",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:58:43Z",
+   "sentence": "Expected: the unfinished album holds what the agent added, from History and from this computer: add with history_ids; add with paths; and: the unfinished album has the title, the caption and the order the agent set, and is empty after…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.page-add-to-draft",
+     "shown_by": "the unfinished album holds what the agent added, from History and from this computer",
+     "sha256": "555a59a998314d7ea6e958bec40a9364ece8e74c69af92efd3d9998e6025e56b"
+    },
+    {
+     "name": "mcp.page-draft",
+     "shown_by": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard",
+     "sha256": "555a59a998314d7ea6e958bec40a9364ece8e74c69af92efd3d9998e6025e56b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.preview",
+    "history.expand-preview"
+   ],
+   "recipe": "history.preview",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:41:34Z",
+   "sentence": "private fixture resident ready; put.gd has started; the preview failed and offers Retry preview; the picture can be read again; Retry preview shows the picture itself",
+   "code": "tools/lab/surface_driver/recipes/history.py@27fe03d20156f02230dd77f3f5a89daa8a21557b",
+   "source": {
+    "files": "1a811d944d59fb8951d3e0aff64cf6e34f1b856d5c5e8aa47cf1f6abdd38d914",
+    "commit": "77215d90e18542ee18e0cb27dfee243547bb8af7",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.preview",
+     "shown_by": "A click opens the large preview",
+     "sha256": "c0cdd8770bfe213ae3f33ea43f7b1a5db7006724ab193a93fc04c75375bd074a"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "A click shows the picture itself, large",
+     "sha256": "c0cdd8770bfe213ae3f33ea43f7b1a5db7006724ab193a93fc04c75375bd074a"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Esc closes it",
+     "sha256": "bc5b75c8e3efa4ec657bbb9cac2595bbee28ac9b5cfc28a12a06e7af9b6156ab"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Space opens the large preview",
+     "sha256": "127d46c5f9cf497e75da9fb62f5378daffaf31d1c238b7455a15f926cb2398d8"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Space shows the picture itself, large",
+     "sha256": "127d46c5f9cf497e75da9fb62f5378daffaf31d1c238b7455a15f926cb2398d8"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Close preview closes it",
+     "sha256": "232ca124d13ec2d5069d54ae7ac7070e347e2d1de89443fcd3dcfdf096e398e4"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Enter opens the large preview",
+     "sha256": "805eb694feeb59c4cd98392abe2d6faf8ed6bf8417d246d4696ab5654f82146c"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Enter shows the picture itself, large",
+     "sha256": "805eb694feeb59c4cd98392abe2d6faf8ed6bf8417d246d4696ab5654f82146c"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Esc closes it",
+     "sha256": "232ca124d13ec2d5069d54ae7ac7070e347e2d1de89443fcd3dcfdf096e398e4"
+    },
+    {
+     "name": "history.expand-preview",
+     "shown_by": "The small button opens the large preview",
+     "sha256": "918d4961a0a519c59797f3983e03c412cf484e56da39391075b6cf1655fcd0bb"
+    },
+    {
+     "name": "history.expand-preview",
+     "shown_by": "The small button shows the picture itself, large",
+     "sha256": "918d4961a0a519c59797f3983e03c412cf484e56da39391075b6cf1655fcd0bb"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Esc closes it",
+     "sha256": "cc19c08205aeb420ff0d510aca619e565ca5e3d408e8a38b849a35969457eb02"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Retry preview shows the picture itself",
+     "sha256": "1666a3f22953d65cc773bc09b9b5b68cc7911e2590f700177f633bf617816afe"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.preview",
+    "history.expand-preview"
+   ],
+   "recipe": "history.preview",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:48:54Z",
+   "sentence": "Expected: 13 broken in turn, each one missed: A click opens the large preview; A click shows the picture itself, large; Esc closes it; Space opens the large preview; Space shows the picture itself, large; Close preview closes it; Enter…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@27fe03d20156f02230dd77f3f5a89daa8a21557b",
+   "source": {
+    "files": "1a811d944d59fb8951d3e0aff64cf6e34f1b856d5c5e8aa47cf1f6abdd38d914",
+    "commit": "77215d90e18542ee18e0cb27dfee243547bb8af7",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.preview",
+     "shown_by": "A click opens the large preview"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "A click shows the picture itself, large"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Esc closes it"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Space opens the large preview"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Space shows the picture itself, large"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Close preview closes it"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Enter opens the large preview"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Enter shows the picture itself, large"
+    },
+    {
+     "name": "history.expand-preview",
+     "shown_by": "The small button opens the large preview"
+    },
+    {
+     "name": "history.expand-preview",
+     "shown_by": "The small button shows the picture itself, large"
+    },
+    {
+     "name": "history.preview",
+     "shown_by": "Retry preview shows the picture itself"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.title",
+    "page.caption",
+    "page.reorder"
+   ],
+   "recipe": "albums.arranged",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:18:28Z",
+   "sentence": "the album link on the clipboard; the link opens on the server; the album on the server has the title, captions and order given: ; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@f1b8c98939c16a04bc50eabf8a2531fd7c82025e",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "The title, the captions, each way to move a row and Remove are kept in the unfinished album. The count under a long caption and the shared album were right too, but no failure broke them.",
+   "proof": [
+    {
+     "name": "page.title",
+     "shown_by": "the unfinished album has the title that was typed",
+     "sha256": "2a1c94a77adcc539c8274fb921eb811303f3be116c88a170d1dff68549ed814b"
+    },
+    {
+     "name": "page.caption",
+     "shown_by": "the unfinished album has the captions that were typed",
+     "sha256": "2a1c94a77adcc539c8274fb921eb811303f3be116c88a170d1dff68549ed814b"
+    },
+    {
+     "name": "page.reorder",
+     "shown_by": "the rows of the unfinished album stand where each move put them",
+     "sha256": "2a1c94a77adcc539c8274fb921eb811303f3be116c88a170d1dff68549ed814b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.title",
+    "page.caption",
+    "page.reorder"
+   ],
+   "recipe": "albums.arranged",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:20:03Z",
+   "sentence": "Expected: the unfinished album has the title that was typed: the title; and: the unfinished album has the captions that were typed: a caption of two lines; a caption of 900 characters; and: the rows of the unfinished album stand where…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@f1b8c98939c16a04bc50eabf8a2531fd7c82025e",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.title",
+     "shown_by": "the unfinished album has the title that was typed",
+     "sha256": "1a16f4b387e482777b5b9d6744128e31f5f681760838bfd779d0bc4e55ff6963"
+    },
+    {
+     "name": "page.caption",
+     "shown_by": "the unfinished album has the captions that were typed",
+     "sha256": "1a16f4b387e482777b5b9d6744128e31f5f681760838bfd779d0bc4e55ff6963"
+    },
+    {
+     "name": "page.reorder",
+     "shown_by": "the rows of the unfinished album stand where each move put them",
+     "sha256": "1a16f4b387e482777b5b9d6744128e31f5f681760838bfd779d0bc4e55ff6963"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.delete-remote"
+   ],
+   "recipe": "history.delete_remote",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:31:23Z",
+   "sentence": "Cancel preserves remote state; recorded loopback object deleted; deletion preserves history and local copy; the loopback server answers for the object; the object is gone from the server",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "After Delete from destination and Delete 1 file, the picture is gone from an S3 server; the server itself was asked. That Cancel deletes nothing, and that the item and its local copy stay, was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "history.delete-remote",
+     "shown_by": "the object is gone from the server",
+     "sha256": "80086412a64da1a8d7b47efb5286d9dc500eeb6c4912638bd65effcf0cf0bc03"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.delete-remote",
+    "confirm.history-delete"
+   ],
+   "recipe": "history.delete_remote",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:32:01Z",
+   "sentence": "Expected: the object is gone from the server",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.delete-remote",
+     "shown_by": "the object is gone from the server",
+     "sha256": "0997500d26a01f3fc92b740873b8887a1af06ce0640158ee2f14c512e7b3c1ac"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.retry-upload"
+   ],
+   "recipe": "history.retry_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:33:42Z",
+   "sentence": "retry preserves history identity; the loopback server answers for the object; the retried object on the server is the saved file, byte for byte; local save retry preserves its durable operation result",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Retry upload brings the saved file to the server. Retry local save is tried too, but no failure broke that. Finish share link is not tried.",
+   "proof": [
+    {
+     "name": "history.retry-upload",
+     "shown_by": "the retried object on the server is the saved file, byte for byte",
+     "sha256": "2fcb185e56de28ed9b2e95094c41b99e31fca6c2825f4e736fa120a664cf2d70"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.retry-upload"
+   ],
+   "recipe": "history.retry_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:34:30Z",
+   "sentence": "Expected: the retried object on the server is the saved file, byte for byte",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.retry-upload",
+     "shown_by": "the retried object on the server is the saved file, byte for byte",
+     "sha256": "5b3eb43171653ef0a6e5f1b4ddf0fded8173e96a7c2b1451e776655186160862"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.title",
+    "page.caption",
+    "page.reorder"
+   ],
+   "recipe": "albums.arranged",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:16:46Z",
+   "sentence": "the album link on the clipboard; the link opens on the server; the album on the server has the title, captions and order given: ; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "be0da2f50f28510515ebf9b8f708d7d9e3b5e46e241da2edfa7dfb25435f9868",
+    "commit": "fab7bad6a7be6da366879bfce54812fe77777789",
+    "changed": false
+   },
+   "shows": "The title, the captions, each way to move a row and Remove are kept in the unfinished album. The count under a long caption and the shared album were right too, but no failure broke them.",
+   "proof": [
+    {
+     "name": "page.title",
+     "shown_by": "the unfinished album has the title that was typed",
+     "sha256": "d84237e72d583fca18989e92249c027e4c8d6dd066c27e39c5ae1bb7697c1e90"
+    },
+    {
+     "name": "page.caption",
+     "shown_by": "the unfinished album has the captions that were typed",
+     "sha256": "d84237e72d583fca18989e92249c027e4c8d6dd066c27e39c5ae1bb7697c1e90"
+    },
+    {
+     "name": "page.reorder",
+     "shown_by": "the rows of the unfinished album stand where each move put them",
+     "sha256": "d84237e72d583fca18989e92249c027e4c8d6dd066c27e39c5ae1bb7697c1e90"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.title",
+    "page.caption",
+    "page.reorder"
+   ],
+   "recipe": "albums.arranged",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:19:29Z",
+   "sentence": "Expected: the unfinished album has the title that was typed: the title; and: the unfinished album has the captions that were typed: a caption of two lines; a caption of 900 characters; and: the rows of the unfinished album stand where…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "be0da2f50f28510515ebf9b8f708d7d9e3b5e46e241da2edfa7dfb25435f9868",
+    "commit": "fab7bad6a7be6da366879bfce54812fe77777789",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.title",
+     "shown_by": "the unfinished album has the title that was typed",
+     "sha256": "a9d2df04e98783eac4804e8a79caad89681fe62348927cd2ba5c5846aa5defb4"
+    },
+    {
+     "name": "page.caption",
+     "shown_by": "the unfinished album has the captions that were typed",
+     "sha256": "a9d2df04e98783eac4804e8a79caad89681fe62348927cd2ba5c5846aa5defb4"
+    },
+    {
+     "name": "page.reorder",
+     "shown_by": "the rows of the unfinished album stand where each move put them",
+     "sha256": "a9d2df04e98783eac4804e8a79caad89681fe62348927cd2ba5c5846aa5defb4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.header-drag"
+   ],
+   "recipe": "history.header_drag",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:05:24Z",
+   "sentence": "real header drag moves window; drag preserves size; header drag restores original rectangle; a double click on the header maximizes the window; another double click restores it",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Dragging the header moves the window. How far was not compared. That a double click on the header makes the window larger, and another one brings it back, was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "shell.header-drag",
+     "shown_by": "real header drag moves window",
+     "sha256": "86f3e0622c5f51cfb57b04cd6bd3dac8173ff50a530433a7b68c89f9a3f814c0"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.header-drag"
+   ],
+   "recipe": "history.header_drag",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:07:20Z",
+   "sentence": "Expected: real header drag moves window",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.header-drag",
+     "shown_by": "real header drag moves window",
+     "sha256": "ef67367040162d2c7c8ed9a98131042c40246ac511a9b5c2ce6e98bbf4a9d3bb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.save-diagnostics"
+   ],
+   "recipe": "history.save_diagnostics",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:50:39Z",
+   "sentence": "fixture row is selected with real input; diagnostics ZIP manifest, scope and every entry hash validate; row diagnostics written to private archive; saving diagnostics preserves the failed receipt",
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Save diagnostics for a failed upload saves a package that can be opened. That it is about this upload only, and that each file in it matches its checksum, was right too, but no failure broke those alone.",
+   "proof": [
+    {
+     "name": "history.save-diagnostics",
+     "shown_by": "diagnostics ZIP manifest, scope and every entry hash validate",
+     "sha256": "d1ba970320c47fe5581dff15c20d2a82305fdc4ca89a71eda37c313338acd84b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.save-diagnostics"
+   ],
+   "recipe": "history.save_diagnostics",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:52:12Z",
+   "sentence": "Expected: diagnostics ZIP manifest, scope and every entry hash validate",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.save-diagnostics",
+     "shown_by": "diagnostics ZIP manifest, scope and every entry hash validate",
+     "sha256": "bb96feb913f6e4516a4e3269cc98479da2b7519896829d6e0b85ef27f562b388"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.save-copy"
+   ],
+   "recipe": "review.save_copy",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:04:59Z",
+   "sentence": "copy export succeeded; the mp4 h264 file: every frame is right; the clip is saved under the typed name with every picture; saved copy keeps private review open; the picture is new",
+   "code": "tools/lab/surface_driver/recipes/review.py@fead17a0d433fd968bcc5c9bb2fbee8ab29847a2",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "shows": "Save a copy opens put.gd's own file window, and the clip is saved under the name typed there, with every picture. One format was tried, MP4 with H.264; the desktop's own file window was not.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.save-copy",
+     "shown_by": "the button opens the file window",
+     "sha256": "f5aec604c86d0fee087e839295591e84fc4e67f71da92a2d301a04e7b83cc62e"
+    },
+    {
+     "name": "review.save-copy",
+     "shown_by": "the clip is saved under the typed name with every picture",
+     "sha256": "8708680bd115cd4033236fe96461b8fd43db09a6b55b14f36561281a2989e841"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "review.save-copy"
+   ],
+   "recipe": "review.save_copy",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:10:21Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: the button opens the file window; Save a copy… opens the file window; the clip is saved under the typed name with every picture; the mp4 h264 file: 214 frames exported, 244…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/review.py@fead17a0d433fd968bcc5c9bb2fbee8ab29847a2",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "review.save-copy",
+     "shown_by": "the button opens the file window",
+     "sha256": "a539ed35f70c99f32b2dc17893d598dce6ed886ee5d7d319b003c8f5a4d494a4"
+    },
+    {
+     "name": "review.save-copy",
+     "shown_by": "the clip is saved under the typed name with every picture",
+     "sha256": "b8c6b8c1ace313942b5c043b230631e4f73793a777c6f1e803aa2b911bb5b3f6"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.cancel"
+   ],
+   "recipe": "editor.cancel",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:02:05Z",
+   "sentence": "the edit without changes is cancelled and has no picture; the edit without changes has no window any more; the edit without changes leaves nothing in History or in the archive",
+   "code": "tools/lab/surface_driver/recipes/editor.py@33f0aeb7ebb4573a3e326b456485809538f85b39",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "shows": "With an edit, the button says Discard and asks before the edit is lost. Without one, it says Cancel and ends the edit at once. The question is put.gd's own answer. What Discard edits then does isn't shown here.",
+   "proof": [
+    {
+     "name": "editor.cancel",
+     "shown_by": "Cancel with edits asks before it discards them",
+     "sha256": "9c54da37bb9f440353b3f0060271bd787909f323ae494eae7878ffa4c832528c"
+    },
+    {
+     "name": "editor.cancel",
+     "shown_by": "the edit without changes has ended",
+     "sha256": "9c54da37bb9f440353b3f0060271bd787909f323ae494eae7878ffa4c832528c"
+    },
+    {
+     "name": "editor.cancel",
+     "shown_by": "with edits the button says Discard",
+     "sha256": "9c54da37bb9f440353b3f0060271bd787909f323ae494eae7878ffa4c832528c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.cancel"
+   ],
+   "recipe": "editor.cancel",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:03:18Z",
+   "sentence": "Expected: 3 left out or broken in turn, each one missed: Cancel with edits asks before it discards them; with edits the button says Discard; the edit without changes has ended",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@33f0aeb7ebb4573a3e326b456485809538f85b39",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.cancel",
+     "shown_by": "Cancel with edits asks before it discards them",
+     "sha256": "88b99bd5b30405871046ef8d7cc1164cad88bbfe6d9cfc094c46ee775221fbee"
+    },
+    {
+     "name": "editor.cancel",
+     "shown_by": "the edit without changes has ended",
+     "sha256": "88b99bd5b30405871046ef8d7cc1164cad88bbfe6d9cfc094c46ee775221fbee"
+    },
+    {
+     "name": "editor.cancel",
+     "shown_by": "with edits the button says Discard",
+     "sha256": "88b99bd5b30405871046ef8d7cc1164cad88bbfe6d9cfc094c46ee775221fbee"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.colours"
+   ],
+   "recipe": "editor.palette",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:00:09Z",
+   "sentence": "the edited picture keeps its size; the saved picture shows the rectangle; the rest of the picture is untouched; the saved picture has the last chosen colour; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Each of the seven swatches and two recent colours changes the colour of the selected mark, and the saved picture has the last one chosen.",
+   "proof": [
+    {
+     "name": "editor.colours",
+     "shown_by": "the saved picture has the last chosen colour",
+     "sha256": "4a6b9573a122ec42a4055330e73ba27228b56178d0e0049e7aa753471b3fc70a"
+    },
+    {
+     "name": "editor.colours",
+     "shown_by": "the swatch changes the style and the selected mark",
+     "sha256": "69d6629331b6ef86ec5e5edfd0beb5f59f3aab70349f667db22ebb0b21aa5f6f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.colours"
+   ],
+   "recipe": "editor.palette",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:01:58Z",
+   "sentence": "Expected: 10 left out or broken in turn, each one missed: the swatch changes the style and the selected mark; the swatch changes the style and the selected mark; the swatch changes the style and the selected mark; the swatch changes the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.colours",
+     "shown_by": "the saved picture has the last chosen colour",
+     "sha256": "cf5089d5275093f9c071265e0ed8b25a5aad264d86609f78ee88cb394d6c9586"
+    },
+    {
+     "name": "editor.colours",
+     "shown_by": "the swatch changes the style and the selected mark",
+     "sha256": "89d32392fc18e0c4f14fc13993214f2df09f1b60508e09a517cd3051c01d0dad"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.page"
+   ],
+   "recipe": "albums.from_the_command_line",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:44:29Z",
+   "sentence": "the album is shared (encrypted); the album is shared (passphrase); page.addToDraft is accepted; the albums on the server are what the commands named; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Three albums are shared by command: plain, encrypted and with a passphrase from a file. On the server, title, caption and encryption are what the command named. page.addToDraft fills the unfinished album. No failure tried a wrong picture or another --profile.",
+   "proof": [
+    {
+     "name": "cli.page",
+     "shown_by": "the albums on the server are what the commands named",
+     "sha256": "e0c626fa18a8887f02c974fc4ed0eb10ba370799bd8e388a59cbb201e95bd242"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.page"
+   ],
+   "recipe": "albums.from_the_command_line",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:44:51Z",
+   "sentence": "Expected: the albums on the server are what the commands named: plain: the title; plain: item 1: its caption; plain: encrypted is True; plain: page inspect says something else; encrypted: the title; encrypted: item 1: its caption;…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.page",
+     "shown_by": "the albums on the server are what the commands named",
+     "sha256": "4a968eb2bea34785c2a340b1ae14882b4c3cfcfaa1cadeedd9e2d20decef3d55"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.share"
+   ],
+   "recipe": "albums.shared_each_way",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:05:25Z",
+   "sentence": "the album link on the clipboard after Ctrl+Return; the album link on the clipboard after Ctrl+KeypadEnter; each link opens the album that was shared; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An album with one picture is shared with a click, with Ctrl+Return and with Ctrl+Enter on the keypad. Each copied link opens the right picture; a changed one was noticed each time. Only an S3 server was tried.",
+   "proof": [
+    {
+     "name": "page.share",
+     "shown_by": "each link opens the album that was shared",
+     "sha256": "95e855e6c5d83243ebe92722f434645d54fd4634d0bd41119056b10b55e3a44f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.share"
+   ],
+   "recipe": "albums.shared_each_way",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:05:51Z",
+   "sentence": "Expected: each link opens the album that was shared: a click: item 1: its content; Ctrl+Return: item 1: its content; Ctrl+KeypadEnter: item 1: its content",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.share",
+     "shown_by": "each link opens the album that was shared",
+     "sha256": "92dd718f98ecfc9a5ab68a426eee19ab1983d60c9dfe5c9c891a504e7ee03cf0"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.marks-stay-on-image"
+   ],
+   "recipe": "editor.marks_on_image",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:32:37Z",
+   "sentence": "a drag to the inside moves it, and it keeps its size; the mark is still partly outside the crop; the resized corner stops at the edges, and the edge outside the crop stays where it was",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A redaction dragged or resized past the edge, and a rectangle drawn past it, stop there. A redaction partly outside a crop goes no farther out, comes back in, and keeps its outer edge when resized. The places are put.gd's own answer; the saved picture shows the redaction.",
+   "proof": [
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "a drag to the inside moves it, and it keeps its size",
+     "sha256": "20998aa69bc78b99b217668c384e4428d1af5b2282278b94d6887464ee5585ae"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "a drag to the outside leaves the mark where it was",
+     "sha256": "20998aa69bc78b99b217668c384e4428d1af5b2282278b94d6887464ee5585ae"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the dragged mark stops in the corner",
+     "sha256": "20998aa69bc78b99b217668c384e4428d1af5b2282278b94d6887464ee5585ae"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the drawn mark stops at the edges",
+     "sha256": "20998aa69bc78b99b217668c384e4428d1af5b2282278b94d6887464ee5585ae"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the resized corner stops at the edges, and the edge outside the crop stays where it was",
+     "sha256": "20998aa69bc78b99b217668c384e4428d1af5b2282278b94d6887464ee5585ae"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the resized mark stops at the edges",
+     "sha256": "20998aa69bc78b99b217668c384e4428d1af5b2282278b94d6887464ee5585ae"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "1fe096f3daf532e7ccc667ecc146539ecfea91337a64e63e8c38bdecc4236134"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.marks-stay-on-image"
+   ],
+   "recipe": "editor.marks_on_image",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:33:43Z",
+   "sentence": "Expected: 8 left out or broken in turn, each one missed: the dragged mark stops in the corner; the resized mark stops at the edges; the drawn mark stops at the edges; the saved picture shows the redact; a drag to the outside leaves the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "a drag to the inside moves it, and it keeps its size",
+     "sha256": "4608d9d4cb81fdd607e8c9629c212ad4afce0ac36511135b5287b91f45c92b98"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "a drag to the outside leaves the mark where it was",
+     "sha256": "4608d9d4cb81fdd607e8c9629c212ad4afce0ac36511135b5287b91f45c92b98"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the dragged mark stops in the corner",
+     "sha256": "4608d9d4cb81fdd607e8c9629c212ad4afce0ac36511135b5287b91f45c92b98"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the drawn mark stops at the edges",
+     "sha256": "4608d9d4cb81fdd607e8c9629c212ad4afce0ac36511135b5287b91f45c92b98"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the resized corner stops at the edges, and the edge outside the crop stays where it was",
+     "sha256": "4608d9d4cb81fdd607e8c9629c212ad4afce0ac36511135b5287b91f45c92b98"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the resized mark stops at the edges",
+     "sha256": "4608d9d4cb81fdd607e8c9629c212ad4afce0ac36511135b5287b91f45c92b98"
+    },
+    {
+     "name": "editor.marks-stay-on-image",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.place-mark"
+   ],
+   "recipe": "editor.place_mark",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:36:32Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The button and Insert each place a redaction, and with the Text tool the button starts a label. The saved picture shows the button's redaction. That it lies in the middle is compared, but no failure was made for it. Other tools aren't tried.",
+   "proof": [
+    {
+     "name": "editor.place-mark",
+     "shown_by": "Insert places a mark",
+     "sha256": "fc7a9e2cfa163580a3ab9ccea794616114cf25990fd12336ce4023e99f610496"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the button places a mark",
+     "sha256": "fc7a9e2cfa163580a3ab9ccea794616114cf25990fd12336ce4023e99f610496"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the button starts a label",
+     "sha256": "fc7a9e2cfa163580a3ab9ccea794616114cf25990fd12336ce4023e99f610496"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "c81daf861230e9372a4feac9b148dabc0b55f4df039529782c8be5ab5d0500bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.place-mark"
+   ],
+   "recipe": "editor.place_mark",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:36:53Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the button starts a label; Insert places a mark; the button places a mark; the saved picture shows the redact",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.place-mark",
+     "shown_by": "Insert places a mark",
+     "sha256": "253f884f8b09e43f10dd6e3b518971466cd1f5342f23b6c8dd146e7ffa09d015"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the button places a mark",
+     "sha256": "253f884f8b09e43f10dd6e3b518971466cd1f5342f23b6c8dd146e7ffa09d015"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the button starts a label",
+     "sha256": "253f884f8b09e43f10dd6e3b518971466cd1f5342f23b6c8dd146e7ffa09d015"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.retry-upload"
+   ],
+   "recipe": "history.retry_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:56:36Z",
+   "sentence": "Expected: the retried object on the server is the saved file, byte for byte",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/history.py@d5797501708aa95b533c32cac22a17bbd081ec83",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.retry-upload",
+     "shown_by": "the retried object on the server is the saved file, byte for byte",
+     "sha256": "7d5370c9e7bb431c64110412c872e269b7836f47970cb73575052e847c8139af"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.page-draft",
+    "mcp.page-add-to-draft"
+   ],
+   "recipe": "albums.drafted_by_an_agent",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:23:47Z",
+   "sentence": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@1781539df2059d3c1f83fdc22bcab92fd112b543",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "An agent adds two pictures from History and one from this computer, sets a title, one caption and another order, and empties the album again. What the album holds each time is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "mcp.page-add-to-draft",
+     "shown_by": "the unfinished album holds what the agent added, from History and from this computer",
+     "sha256": "66f98113c4e9b53c719133764f7b9509fd1f3d76d45d6a785c0bd065a9f3ce23"
+    },
+    {
+     "name": "mcp.page-draft",
+     "shown_by": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard",
+     "sha256": "66f98113c4e9b53c719133764f7b9509fd1f3d76d45d6a785c0bd065a9f3ce23"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.page-draft",
+    "mcp.page-add-to-draft"
+   ],
+   "recipe": "albums.drafted_by_an_agent",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:25:09Z",
+   "sentence": "Expected: the unfinished album holds what the agent added, from History and from this computer: add with history_ids; add with paths; and: the unfinished album has the title, the caption and the order the agent set, and is empty after…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@1781539df2059d3c1f83fdc22bcab92fd112b543",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.page-add-to-draft",
+     "shown_by": "the unfinished album holds what the agent added, from History and from this computer",
+     "sha256": "7d55835d7b8b70307e0d09f672ef73c1059223897c0cb07b3b4f534dbc720d69"
+    },
+    {
+     "name": "mcp.page-draft",
+     "shown_by": "the unfinished album has the title, the caption and the order the agent set, and is empty after discard",
+     "sha256": "7d55835d7b8b70307e0d09f672ef73c1059223897c0cb07b3b4f534dbc720d69"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.editor-save-copy"
+   ],
+   "recipe": "dialogs.editor_save_copy_fallback",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:42:16Z",
+   "sentence": "resident finished saving edit; editor saved path; the picture is on disk; the saved copy has the size of the picture; every pixel is the edited picture, with its black box",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@98abedbbec74416856727226c7c18d941b5858d3",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "dialog.editor-save-copy",
+     "shown_by": "every pixel is the edited picture, with its black box",
+     "sha256": "1225f503fc1bd7453bbec1715f034199cac7603f241c1d0b3069a5c8eea2478e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "dialog.editor-save-copy"
+   ],
+   "recipe": "dialogs.editor_save_copy_fallback",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:42:39Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: every pixel is the edited picture, with its black box; not at [(4, 6), (4, 7), (4, 8)]",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@98abedbbec74416856727226c7c18d941b5858d3",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "dialog.editor-save-copy",
+     "shown_by": "every pixel is the edited picture, with its black box",
+     "sha256": "4ce3fa99299ef5529af4d4099b805a95939ee124336b42bf0a663199b899a8dd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.editor",
+    "mcp.editor-output"
+   ],
+   "recipe": "editor.mcp_editor",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:25:57Z",
+   "sentence": "the cancelled edit has ended; the cancelled edit is cancelled and has no picture; the cancelled edit has no window any more; the cancelled edit leaves nothing in History or in the archive",
+   "code": "tools/lab/surface_driver/recipes/editor.py@33f0aeb7ebb4573a3e326b456485809538f85b39",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "With the agent tools alone the editor comes to the front, six marks are set, listed, previewed, saved, copied and submitted, the save dialog is opened and closed, and one edit is cancelled. Of drive_editor only choosing a tool is tried.",
+   "proof": [
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the saved copy has the marks that were asked for, and nothing else changed",
+     "sha256": "749f83e535f74d3232db1199ab3ccd4befc86847be96eb269c1ffa376c6bcd9d"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the preview is the picture with the marks",
+     "sha256": "749f83e535f74d3232db1199ab3ccd4befc86847be96eb269c1ffa376c6bcd9d"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the clipboard has the picture with the marks",
+     "sha256": "749f83e535f74d3232db1199ab3ccd4befc86847be96eb269c1ffa376c6bcd9d"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the picture that was stored has the marks",
+     "sha256": "749f83e535f74d3232db1199ab3ccd4befc86847be96eb269c1ffa376c6bcd9d"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the cancelled edit has ended",
+     "sha256": "75342fded5e6e1eb1638dc004664fd1ec860a1e8c80ac8380d9f261141a23741"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the save dialog is closed",
+     "sha256": "75342fded5e6e1eb1638dc004664fd1ec860a1e8c80ac8380d9f261141a23741"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the save dialog is open",
+     "sha256": "75342fded5e6e1eb1638dc004664fd1ec860a1e8c80ac8380d9f261141a23741"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the answer lists the six marks as they were asked for",
+     "sha256": "75342fded5e6e1eb1638dc004664fd1ec860a1e8c80ac8380d9f261141a23741"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the editor has the keyboard",
+     "sha256": "75342fded5e6e1eb1638dc004664fd1ec860a1e8c80ac8380d9f261141a23741"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the window has the asked tool",
+     "sha256": "75342fded5e6e1eb1638dc004664fd1ec860a1e8c80ac8380d9f261141a23741"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "mcp.editor",
+    "mcp.editor-output"
+   ],
+   "recipe": "editor.mcp_editor",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:28:11Z",
+   "sentence": "Expected: 10 left out or broken in turn, each one missed: the editor has the keyboard; the answer lists the six marks as they were asked for; the window has the asked tool; the saved picture shows the redact; the preview is the picture…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@33f0aeb7ebb4573a3e326b456485809538f85b39",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the saved copy has the marks that were asked for, and nothing else changed",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the preview is the picture with the marks",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the clipboard has the picture with the marks"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the picture that was stored has the marks"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the cancelled edit has ended",
+     "sha256": "b14508768e5dde84bb247b598aef3a03b6beac6079c36a7fe2f03a45e9688c7f"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the save dialog is closed",
+     "sha256": "b14508768e5dde84bb247b598aef3a03b6beac6079c36a7fe2f03a45e9688c7f"
+    },
+    {
+     "name": "mcp.editor-output",
+     "shown_by": "the save dialog is open",
+     "sha256": "b14508768e5dde84bb247b598aef3a03b6beac6079c36a7fe2f03a45e9688c7f"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the answer lists the six marks as they were asked for",
+     "sha256": "b14508768e5dde84bb247b598aef3a03b6beac6079c36a7fe2f03a45e9688c7f"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the editor has the keyboard",
+     "sha256": "b14508768e5dde84bb247b598aef3a03b6beac6079c36a7fe2f03a45e9688c7f"
+    },
+    {
+     "name": "mcp.editor",
+     "shown_by": "the window has the asked tool",
+     "sha256": "b14508768e5dde84bb247b598aef3a03b6beac6079c36a7fe2f03a45e9688c7f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.place-mark"
+   ],
+   "recipe": "editor.place_mark",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:03:46Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The button and Insert each place a redaction, and with the Text tool the button starts a label. The saved picture shows the button's redaction. That it lies in the middle is compared, but no failure was made for it. Other tools aren't tried.",
+   "proof": [
+    {
+     "name": "editor.place-mark",
+     "shown_by": "Insert places a mark",
+     "sha256": "76d94e28776432cd0c4137623027a55f7564949b1e090e3e40868cbcd3aa93f9"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the button places a mark",
+     "sha256": "76d94e28776432cd0c4137623027a55f7564949b1e090e3e40868cbcd3aa93f9"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the button starts a label",
+     "sha256": "76d94e28776432cd0c4137623027a55f7564949b1e090e3e40868cbcd3aa93f9"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "c81daf861230e9372a4feac9b148dabc0b55f4df039529782c8be5ab5d0500bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.place-mark"
+   ],
+   "recipe": "editor.place_mark",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:04:13Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the button starts a label; Insert places a mark; the button places a mark; the saved picture shows the redact",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.place-mark",
+     "shown_by": "Insert places a mark",
+     "sha256": "117ed20142ad573d22b015f108f27e32da8d9da489a3c6f6148f3c511568f1a0"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the button places a mark",
+     "sha256": "117ed20142ad573d22b015f108f27e32da8d9da489a3c6f6148f3c511568f1a0"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the button starts a label",
+     "sha256": "117ed20142ad573d22b015f108f27e32da8d9da489a3c6f6148f3c511568f1a0"
+    },
+    {
+     "name": "editor.place-mark",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.format"
+   ],
+   "recipe": "selectors.bar_format",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:46:00Z",
+   "sentence": "the arrow keys reach Animated WebP — silent in the open list; the bar takes webp; the clip is saved as webp; the webp file: every frame is right; the saved webp has every picture of the recording",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@7f4207af24bbfd1b5e75dde320fd76e1a3cef84b",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "The bar takes each of the five formats, and what is saved as WebM, GIF and WebP is that format, with every picture of the recording. The saved MP4 clips were right too, but no failure broke those.",
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes mp4 h264",
+     "sha256": "aed124ed32af75a253315175dbf66b573cef141c5d670304985a2494b848945f"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes mp4 h265",
+     "sha256": "efd075d8f478d7eb248377a6650ee86e9f3dbc363f3ec0e625c7fc88362296d8"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes webm vp9",
+     "sha256": "ebbd31ced7a84d2f0350b0285faa94b9d315dd5dc6e35da9c1902c12f73a0e92"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved webm has every picture of the recording",
+     "sha256": "c4b80f61fc6065e47814ad7fbd7be51d2b73b1ec134069a1db731584804b59f4"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes gif",
+     "sha256": "ed529dc366834e02cf57b7cf38f949c5fb7b6d5df8f74f4f7f7ede33f5459699"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved gif has every picture of the recording",
+     "sha256": "c4b80f61fc6065e47814ad7fbd7be51d2b73b1ec134069a1db731584804b59f4"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes webp",
+     "sha256": "f4187cfb8d549ec4e8ebacaef6e76fe9c24ee1e1f88c08620a78f46665f55163"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved webp has every picture of the recording",
+     "sha256": "c4b80f61fc6065e47814ad7fbd7be51d2b73b1ec134069a1db731584804b59f4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.format"
+   ],
+   "recipe": "selectors.bar_format",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:48:45Z",
+   "sentence": "Expected: 15 left out or broken in turn, each one missed: the bar takes mp4 h264; the picture is new: the clip runs from 1963 to 2506, but the screen went from 2813 to 3334; the bar takes mp4 h265; the picture is new: the clip runs from…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@7f4207af24bbfd1b5e75dde320fd76e1a3cef84b",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "marker",
+     "shown_by": "the picture is new"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes mp4 h264",
+     "sha256": "c1242bc6d9018340571f6502a7a3b23974b2f3a567261e5d79aeda508793901e"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes mp4 h265"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes webm vp9"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved webm has every picture of the recording",
+     "sha256": "21548552d022d6362101e7ed160b00dd70cbdac9c13c2217f274ca3af546d968"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes gif"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved gif has every picture of the recording",
+     "sha256": "21548552d022d6362101e7ed160b00dd70cbdac9c13c2217f274ca3af546d968"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the bar takes webp"
+    },
+    {
+     "name": "bar.format",
+     "shown_by": "the saved webp has every picture of the recording",
+     "sha256": "21548552d022d6362101e7ed160b00dd70cbdac9c13c2217f274ca3af546d968"
+    }
+   ]
+  }
+ ]
+}
