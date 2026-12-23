@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-map-results-923e891727](2026-12-23-map-results-923e891727/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-map-results-f1ce7c5fc7](2026-12-23-map-results-f1ce7c5fc7/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-pr-3226-beside-a-playing-video](2026-12-23-pr-3226-beside-a-playing-video/README.md) | #3226 | #3226: scrolling capture beside a playing video |
 | [2026-12-23-scroll-125-percent-lines](2026-12-23-scroll-125-percent-lines/README.md) | — | Scrolling capture at 125%: a text editor's lines move by 22.5 px, and no single offset fits |
