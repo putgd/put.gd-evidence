@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-old-capture-bugs-guests](2026-12-23-old-capture-bugs-guests/README.md) | — | Old capture bug retried on nightly 10101: auto-scroll that pauses itself |
 | [2026-12-23-scroll-early-missing-rows-capture10](2026-12-23-scroll-early-missing-rows-capture10/README.md) | — | Auto-scroll capture missing 38 rows at the start without warning (Chromium pane, Fedora 45 Plasma Wayland) |
 | [2026-12-23-map-results-41387428b2](2026-12-23-map-results-41387428b2/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-cinnamon-banner-stays](2026-12-23-cinnamon-banner-stays/README.md) | — | A put.gd warning stays on the screen on Cinnamon and holds back later notifications |
