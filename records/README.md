@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-dolphin-9027-and-10101](2026-12-23-dolphin-9027-and-10101/README.md) | #10101 | Dolphin's numbered list: 26.1221.9027 and nightly 26.1223.10101 side by side |
 | [2026-12-23-scroll-order-warning](2026-12-23-scroll-order-warning/README.md) | — | Scrolling capture: a warning when screens may be in the wrong order |
 | [2026-12-23-map-results-3db6f58bec](2026-12-23-map-results-3db6f58bec/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-old-capture-bugs-aurora](2026-12-23-old-capture-bugs-aurora/README.md) | — | Old capture bugs retried on nightly 10101: Dolphin and pinned headers on Aurora |
