@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-map-results-6cd22f0c8b](2026-12-23-map-results-6cd22f0c8b/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-budgie-hidden-pointer-3656](2026-12-23-budgie-hidden-pointer-3656/README.md) | #3656, #3660 | Budgie hidden-pointer notification (#3656 / PR #3660) |
 | [2026-12-23-kate-line-numbers-3263](2026-12-23-kate-line-numbers-3263/README.md) | #3263, #3569 | Kate's line numbers in a scrolling capture (#3263): before and after #3569 |
 | [2026-12-23-gnome-extension-message-cut](2026-12-23-gnome-extension-message-cut/README.md) | — | GNOME cuts put.gd's message about its outdated extension |
