@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-plasma-hotkeys-lost-after-swap](2026-12-22-plasma-hotkeys-lost-after-swap/README.md) | — | Plasma: hotkeys missing after several were changed at once |
 | [2026-12-22-map-results-a9f2f711dc](2026-12-22-map-results-a9f2f711dc/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-results-8edfd79252](2026-12-22-map-results-8edfd79252/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-results-22e692ab96](2026-12-22-map-results-22e692ab96/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
