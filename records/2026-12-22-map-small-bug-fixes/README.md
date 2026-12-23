@@ -123,3 +123,8 @@ own test server failed because the keyring was locked, on Ubuntu 26.04 (GNOME, W
 26.1222.9658, after is test build 26.1223.9960 with putgd/put.gd-desktop#3191.
 cover-click-stable-9027.png (putgd/put.gd-desktop#3117): the same click in the released stable AppImage 26.1221.9027, on Ubuntu
 26.04 (GNOME, Wayland, virtual machine, 1280 × 800), and a frame of the saved MP4. The note is made up.
+scroll-frame-mint.png (putgd/put.gd-desktop#3097): the top of two scrolling captures of a made-up page on a real Linux Mint 22.3
+desktop (Cinnamon, X11). Before is the nightly 26.1222.9826, after is test build 26.1222.9923 with putgd/put.gd-desktop#3143.
+closing-menu-omarchy.png (putgd/put.gd-desktop#3076): Capture monitor from the menu in put.gd's window on Omarchy (Hyprland,
+virtual machine) with animations of 800 ms, and the difference from a picture without any window. Before is the nightly
+26.1222.9658, after is test build 26.1222.9922 with putgd/put.gd-desktop#3141.
