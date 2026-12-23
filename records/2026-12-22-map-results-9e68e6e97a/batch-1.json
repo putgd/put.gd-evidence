@@ -1,0 +1,1326 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.27",
+ "checks": [
+  {
+   "interactions": [
+    "recsel.key-esc"
+   ],
+   "recipe": "selectors.recording_escape",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:29:37Z",
+   "sentence": "recsel owned selector geometry; no click and no key has reached it; recording cancelled; no recording is left behind; selector consent monitor cleanup: []; no put.gd window is left open",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@aa81f647385f0aede05e831ff619e38805589d43",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "2b1cbf7a097df30394500caf5e364593318fe266f0ddeb5004dc72d39eb15e81"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "2b1cbf7a097df30394500caf5e364593318fe266f0ddeb5004dc72d39eb15e81"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "864f4be728fa19fe985918b33ecf6c59a565c6c9e96335bdbc0dc9cceac627bf"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "864f4be728fa19fe985918b33ecf6c59a565c6c9e96335bdbc0dc9cceac627bf"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "cfeba46436ae0e11487069e5093e8d4867b7c2e046e060d646e50d720b2a7a00"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.key-esc"
+   ],
+   "recipe": "selectors.recording_escape",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:30:57Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the window underneath takes a click again; recording cancelled; no click and no key has reached it; no put.gd window is left open; this one is: put.gd (putgd-ui)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@aa81f647385f0aede05e831ff619e38805589d43",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "2b1cbf7a097df30394500caf5e364593318fe266f0ddeb5004dc72d39eb15e81"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "b954109e4b936ed68bad0b3c0663aae641ed8352011143fe334780c93bb291af"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "864f4be728fa19fe985918b33ecf6c59a565c6c9e96335bdbc0dc9cceac627bf"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "f53b4010ac9bc4554131f2deea3ace6cdbf59cba463ebbec0760b12c9b4aa098"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.right-click"
+   ],
+   "recipe": "selectors.recording_right_click",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:24:43Z",
+   "sentence": "recsel owned selector geometry; no click and no key has reached it; recording cancelled; no recording is left behind; selector consent monitor cleanup: []; no put.gd window is left open",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@aa81f647385f0aede05e831ff619e38805589d43",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.right-click",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "2b1cbf7a097df30394500caf5e364593318fe266f0ddeb5004dc72d39eb15e81"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "2b1cbf7a097df30394500caf5e364593318fe266f0ddeb5004dc72d39eb15e81"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "864f4be728fa19fe985918b33ecf6c59a565c6c9e96335bdbc0dc9cceac627bf"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "864f4be728fa19fe985918b33ecf6c59a565c6c9e96335bdbc0dc9cceac627bf"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "de58c2b3c33e0e6a2cc95a39427699c30194d5fd19b357adb12aa44eca0e04c4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.right-click"
+   ],
+   "recipe": "selectors.recording_right_click",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:26:07Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the window underneath takes a click again; recording cancelled; no click and no key has reached it; no put.gd window is left open; this one is: put.gd (putgd-ui)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@aa81f647385f0aede05e831ff619e38805589d43",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.right-click",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "2b1cbf7a097df30394500caf5e364593318fe266f0ddeb5004dc72d39eb15e81"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "a8740b36844cd5532af9b6c02a31dd488f214d9e16980247a92c6622985ac18e"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "864f4be728fa19fe985918b33ecf6c59a565c6c9e96335bdbc0dc9cceac627bf"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "91fcc54bb564ac2bab0abdf709bdec8b0b6f38cff2aff24ee81eeb5c054eb223"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.after-upload"
+   ],
+   "recipe": "settings_effects.capture_after_upload",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:08:09Z",
+   "sentence": "the clipboard holds one list with both links, in the order of the files; neither link was copied by itself; each of the two links was on the clipboard by itself; the last link stays on the clipboard",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@060b87d59987a58bbf2637ceee1ba9a7478aeb56",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.after-upload",
+     "shown_by": "the clipboard holds one list with both links, in the order of the files",
+     "sha256": "731b434660b0e8a63ad0fc3f0e1ea2651edd239631fd5eff7ed46ea51dc42b6a"
+    },
+    {
+     "name": "capture.after-upload",
+     "shown_by": "each of the two links was on the clipboard by itself",
+     "sha256": "731b434660b0e8a63ad0fc3f0e1ea2651edd239631fd5eff7ed46ea51dc42b6a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "capture.after-upload"
+   ],
+   "recipe": "settings_effects.capture_after_upload",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:09:58Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the clipboard holds one list with both links, in the order of the files; each of the two links was on the clipboard by itself",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@060b87d59987a58bbf2637ceee1ba9a7478aeb56",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.after-upload",
+     "shown_by": "the clipboard holds one list with both links, in the order of the files",
+     "sha256": "eec494f9cc36360efd810a99673ac96c0cb81ec04bf662cebf72bb6cdecd072c"
+    },
+    {
+     "name": "capture.after-upload",
+     "shown_by": "each of the two links was on the clipboard by itself",
+     "sha256": "eec494f9cc36360efd810a99673ac96c0cb81ec04bf662cebf72bb6cdecd072c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "about.copy-build-details"
+   ],
+   "recipe": "settings.about_copy_details",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:23:58Z",
+   "sentence": "owned Settings window has live geometry; Settings section General; About window is visible; build disclosure exposes copy action; build JSON copied; copied build details exactly match resident",
+   "code": "tools/lab/surface_driver/recipes/settings.py@380a470ff728d773210710fc294c302ec374a4fa",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Copy build details in About puts the build details on the clipboard.",
+   "proof": [
+    {
+     "name": "about.copy-build-details",
+     "shown_by": "build JSON copied",
+     "sha256": "bcaac4faf197a17a26ade4b243590782940c11d561bcb152d4eb8328a50a82ab"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "about.copy-build-details"
+   ],
+   "recipe": "settings.about_copy_details",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:25:13Z",
+   "sentence": "Expected: build JSON copied",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings.py@380a470ff728d773210710fc294c302ec374a4fa",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "about.copy-build-details",
+     "shown_by": "build JSON copied",
+     "sha256": "2478d0d21acb980a01760052f1c5407164f176e1373b90da99bf51157514c843"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.cancel"
+   ],
+   "recipe": "selectors.bar_cancel",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:50:26Z",
+   "sentence": "the window underneath takes a click again; and the key Esc; the bar is gone; recording cancelled; no recording is left behind; selector consent monitor cleanup: []; no put.gd window is left open",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "bar.cancel",
+     "shown_by": "the same button asks first once it records",
+     "sha256": "c8882d8a457943beec88e62ab85b2511162a52e7fd6713983fae731a92cd3c87"
+    },
+    {
+     "name": "bar.cancel",
+     "shown_by": "the window underneath takes a click where the bar was",
+     "sha256": "f2b2613451a68dd177bdd0ac43b290c5085788d0096c4bbe6dbca7bf20c0bdc1"
+    },
+    {
+     "name": "bar.cancel",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "f2b2613451a68dd177bdd0ac43b290c5085788d0096c4bbe6dbca7bf20c0bdc1"
+    },
+    {
+     "name": "bar.cancel",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "117ed9d7f992f0f2328f4c9dbbcb4f90f56e59803e6d47d9aff941e20b80bd4a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.cancel"
+   ],
+   "recipe": "selectors.bar_cancel",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:51:48Z",
+   "sentence": "Expected: 5 left out or broken in turn, each one missed: Discard… asks first; the window underneath takes a click again; recording cancelled; the bar is gone; no put.gd window is left open; this one is: put.gd (putgd-ui)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "bar.cancel",
+     "shown_by": "the same button asks first once it records",
+     "sha256": "a0fd7e0364faf239c0021fd4d40d875351bf97037b14e55df415e48a7a2fe472"
+    },
+    {
+     "name": "bar.cancel",
+     "shown_by": "the window underneath takes a click where the bar was",
+     "sha256": "19e52d8ec334bc1f443b3072890303b832b7c7f350a11fc99f9473e23968567d"
+    },
+    {
+     "name": "bar.cancel",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "19e52d8ec334bc1f443b3072890303b832b7c7f350a11fc99f9473e23968567d"
+    },
+    {
+     "name": "bar.cancel",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "20369335d3df87b99eff6193e1ced734f31e477ac23628634b5a697b7648caed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.key-esc"
+   ],
+   "recipe": "selectors.bar_escape",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:53:10Z",
+   "sentence": "the recording is still recording; recording paused; Esc answers Keep while paused; the recording is still paused; selector consent monitor cleanup: []; no put.gd window is left open",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Esc cancels a recording that hasn't started, does nothing while it records, and closes the question about discarding, while recording and while paused. That the recording then goes on as it was is looked at in every run, but was not broken on purpose.",
+   "proof": [
+    {
+     "name": "bar.key-esc",
+     "shown_by": "the window underneath takes a click where the bar was",
+     "sha256": "f2b2613451a68dd177bdd0ac43b290c5085788d0096c4bbe6dbca7bf20c0bdc1"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "f2b2613451a68dd177bdd0ac43b290c5085788d0096c4bbe6dbca7bf20c0bdc1"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "Esc while recording does nothing",
+     "sha256": "d057720a6934ded4299193c083e3c9f8cbcc420bed3d8bed72df9135cfa3d5fb"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "Esc closes the question while recording",
+     "sha256": "b2843a84cc65773731235f790ebb9b1b40875c07a6188b7c33f78a1ba358b5db"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "Esc closes the question while paused",
+     "sha256": "27f544dbfd3637cd16c81ec4047e6c553c872bdd8203b16c6948509fb24990e7"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "9f6f0710d9f3976955e9cc5b32bf88d72972e527b244578abef9b62919fa4d4f"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "Esc answers Keep while paused",
+     "sha256": "41a67c8fd10654333ed707cc58bffd044d7c9c8c9e02d2cfbedaf856e73a274b"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "Esc answers Keep while recording",
+     "sha256": "41a67c8fd10654333ed707cc58bffd044d7c9c8c9e02d2cfbedaf856e73a274b"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "it goes on and nothing is asked",
+     "sha256": "41a67c8fd10654333ed707cc58bffd044d7c9c8c9e02d2cfbedaf856e73a274b"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "recording cancelled",
+     "sha256": "41a67c8fd10654333ed707cc58bffd044d7c9c8c9e02d2cfbedaf856e73a274b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.key-esc"
+   ],
+   "recipe": "selectors.bar_escape",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:54:47Z",
+   "sentence": "Expected: 7 left out or broken in turn, each one missed: the window underneath takes a click again; recording cancelled; the bar is gone; it goes on and nothing is asked; Esc answers Keep while recording; Esc answers Keep while paused;…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "bar.key-esc",
+     "shown_by": "the window underneath takes a click where the bar was",
+     "sha256": "19e52d8ec334bc1f443b3072890303b832b7c7f350a11fc99f9473e23968567d"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "19e52d8ec334bc1f443b3072890303b832b7c7f350a11fc99f9473e23968567d"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "Esc while recording does nothing",
+     "sha256": "c4000381cf9bb4842b9bce1453d3e9a6d34ba52cb82b7e5c62458b44b639edbb"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "Esc closes the question while recording",
+     "sha256": "64f5cd96c5447c764018df228c0f9a2577639ad59a950842ac46a7afa7b6c03b"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "Esc closes the question while paused",
+     "sha256": "64e02005ce1066c70b83f28a4edd213715d7a3111ca46626e18c1def15955c33"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "20369335d3df87b99eff6193e1ced734f31e477ac23628634b5a697b7648caed"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "Esc answers Keep while paused",
+     "sha256": "9de9282dfae8c6f1faad5c41e2fdb4bb140c75836e63b1791340471911455bfa"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "Esc answers Keep while recording",
+     "sha256": "9de9282dfae8c6f1faad5c41e2fdb4bb140c75836e63b1791340471911455bfa"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "it goes on and nothing is asked",
+     "sha256": "9de9282dfae8c6f1faad5c41e2fdb4bb140c75836e63b1791340471911455bfa"
+    },
+    {
+     "name": "bar.key-esc",
+     "shown_by": "recording cancelled",
+     "sha256": "9de9282dfae8c6f1faad5c41e2fdb4bb140c75836e63b1791340471911455bfa"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.key-esc"
+   ],
+   "recipe": "selectors.recording_escape",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:55:46Z",
+   "sentence": "recsel owned selector geometry; no click and no key has reached it; recording cancelled; no recording is left behind; selector consent monitor cleanup: []; no put.gd window is left open",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "80b14e611490a2b2d627cd978b9ebc72d907788fb684ce36620c7dc58e77f712"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "80b14e611490a2b2d627cd978b9ebc72d907788fb684ce36620c7dc58e77f712"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "f2b2613451a68dd177bdd0ac43b290c5085788d0096c4bbe6dbca7bf20c0bdc1"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "f2b2613451a68dd177bdd0ac43b290c5085788d0096c4bbe6dbca7bf20c0bdc1"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "51263ab5c2c81fd5c3c23679a2e2695c5d1e2f6fc761c0f2b508c4c69e40a32e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.key-esc"
+   ],
+   "recipe": "selectors.recording_escape",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:56:59Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the window underneath takes a click again; recording cancelled; no click and no key has reached it; no put.gd window is left open; this one is: put.gd (putgd-ui)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "80b14e611490a2b2d627cd978b9ebc72d907788fb684ce36620c7dc58e77f712"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "5ad85f9a0c9454c21ddad2409f33d3089119613770393e806e66b72f86926521"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "f2b2613451a68dd177bdd0ac43b290c5085788d0096c4bbe6dbca7bf20c0bdc1"
+    },
+    {
+     "name": "recsel.key-esc",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "46c88d72a0c6fe3159523f22e1cdf355d8b26711863d9191834a9f8aa3a68858"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.right-click"
+   ],
+   "recipe": "selectors.recording_right_click",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:57:55Z",
+   "sentence": "recsel owned selector geometry; no click and no key has reached it; recording cancelled; no recording is left behind; selector consent monitor cleanup: []; no put.gd window is left open",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.right-click",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "80b14e611490a2b2d627cd978b9ebc72d907788fb684ce36620c7dc58e77f712"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "80b14e611490a2b2d627cd978b9ebc72d907788fb684ce36620c7dc58e77f712"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "f2b2613451a68dd177bdd0ac43b290c5085788d0096c4bbe6dbca7bf20c0bdc1"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "f2b2613451a68dd177bdd0ac43b290c5085788d0096c4bbe6dbca7bf20c0bdc1"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "8ac8a03c362332079b426f74e4fa2ebc17fa851aa8f01ec1c31c605af6ec773b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "recsel.right-click"
+   ],
+   "recipe": "selectors.recording_right_click",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:59:09Z",
+   "sentence": "Expected: 4 left out or broken in turn, each one missed: the window underneath takes a click again; recording cancelled; no click and no key has reached it; no put.gd window is left open; this one is: put.gd (putgd-ui)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@e7f416078b7715bfd470c451a93f08cf29bd5b38",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "recsel.right-click",
+     "shown_by": "the window underneath takes a click again",
+     "sha256": "80b14e611490a2b2d627cd978b9ebc72d907788fb684ce36620c7dc58e77f712"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "the recording is cancelled and nothing of it is kept",
+     "sha256": "5ad85f9a0c9454c21ddad2409f33d3089119613770393e806e66b72f86926521"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "what closes the picker does not reach the window underneath",
+     "sha256": "f2b2613451a68dd177bdd0ac43b290c5085788d0096c4bbe6dbca7bf20c0bdc1"
+    },
+    {
+     "name": "recsel.right-click",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "46c88d72a0c6fe3159523f22e1cdf355d8b26711863d9191834a9f8aa3a68858"
+    }
+   ]
+  },
+  {
+   "key": "scroll.long-page",
+   "interactions": [],
+   "recipe": "scroll.long_page",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:39:02Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "Auto-scroll saves a page of 700 rows in Chrome, 28,000 px tall, with every row once and in order. Longer pages are not tried.",
+   "proof": [
+    {
+     "name": "scroll.long-page",
+     "shown_by": "endReason is end_of_content",
+     "sha256": "873885fd395b74ad646fcc7240875fc9bef898ecd1723c007db0ad484e7574bf"
+    },
+    {
+     "name": "scroll.long-page",
+     "shown_by": "state is done",
+     "sha256": "873885fd395b74ad646fcc7240875fc9bef898ecd1723c007db0ad484e7574bf"
+    },
+    {
+     "name": "scroll.long-page",
+     "shown_by": "the saved picture is right",
+     "sha256": "e74e816268c31aee11d69ff4133497d29042202989789b95543b62f62f43c02e"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the saved picture was written during this capture"
+    }
+   ]
+  },
+  {
+   "key": "scroll.long-page",
+   "interactions": [],
+   "recipe": "scroll.long_page",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:41:40Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the saved picture is right: it is 27880 px tall instead of 28000; rows 600-602 missing; state is done (it is capturing; capturing, paused); endReason is end_of_content (it is None; capturing,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@8e4ee69f4755ea8db5c27270d923d8a9a89ab27b",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "scroll.long-page",
+     "shown_by": "endReason is end_of_content",
+     "sha256": "83536044265bd3b2f3628c9658e11a25cdcbde0759f4fc0fb5e5278fb941eb25"
+    },
+    {
+     "name": "scroll.long-page",
+     "shown_by": "state is done",
+     "sha256": "83536044265bd3b2f3628c9658e11a25cdcbde0759f4fc0fb5e5278fb941eb25"
+    },
+    {
+     "name": "scroll.long-page",
+     "shown_by": "the saved picture is right",
+     "sha256": "b3c6ea09a89ddf7c7460512b1eb8c8c50be6425dc9c28adfd7f99221be37a4c5"
+    }
+   ]
+  },
+  {
+   "key": "scroll.memory",
+   "interactions": [],
+   "recipe": "scroll.memory",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:09:04Z",
+   "sentence": "the saved picture was written during this capture; the capture itself needs memory; the capture's memory is given back: 15 MiB before, 145 during, 12 after; put.gd is under its limit of 40 MiB again",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "Three minutes after one capture less than a tenth of the memory it took is still in use. Counted are put.gd itself and the process that captures, not the process of its windows.",
+   "proof": [
+    {
+     "name": "scroll.memory",
+     "shown_by": "the capture's memory is given back",
+     "sha256": "4adac07ccf1b47e18eed851b79cf41617b4419a18ce28a5c9380e65445b6496b"
+    }
+   ]
+  },
+  {
+   "key": "scroll.memory",
+   "interactions": [],
+   "recipe": "scroll.memory",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:14:17Z",
+   "sentence": "Expected: the capture's memory is given back: 15 MiB before, 145 during, 110 after",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "scroll.memory",
+     "shown_by": "the capture's memory is given back",
+     "sha256": "a0877d65733b395a52c2a68f0702687ec48bd5801065ea7a39ed4ab2565b9054"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll"
+   ],
+   "recipe": "scroll.from_the_window",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:40:03Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "The menu row asks for a scrolling capture of the region that is dragged. The saved picture is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "the capture has the dragged region",
+     "sha256": "6890029073d28f4264fe0b9f66e760847c8b85b29291b32beafc35aa79025a68"
+    },
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "6890029073d28f4264fe0b9f66e760847c8b85b29291b32beafc35aa79025a68"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll"
+   ],
+   "recipe": "scroll.from_the_window",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:42:13Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the scrolling capture is asked for; the capture has the dragged region ([209, 45, 960, 720]); the saved picture is right: it is 3880 px tall instead of 4000; rows 50-52 missing",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "the capture has the dragged region",
+     "sha256": "6a919167e16d881e23d5593c57b99c23b323ecc740aa64b8fb383bd9ccf76d3f"
+    },
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "the scrolling capture is asked for",
+     "sha256": "6a919167e16d881e23d5593c57b99c23b323ecc740aa64b8fb383bd9ccf76d3f"
+    }
+   ]
+  },
+  {
+   "key": "scroll.height-cap",
+   "interactions": [],
+   "recipe": "scroll.height_limit",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:12:50Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "With a limit of 2,000 px the saved picture has the first 2,000 px of the page, and put.gd says that it stopped. The notification is read on its way to the desktop. The rows are compared by their patterns and colours; of the words in them only that some are there.",
+   "proof": [
+    {
+     "name": "scroll.height-cap",
+     "shown_by": "a notification says the capture stopped",
+     "sha256": "78fef77eb012561fe93a8989f740e089df31eff115039ca6ee7759e82d61fa20"
+    },
+    {
+     "name": "scroll.height-cap",
+     "shown_by": "endReason is height_cap",
+     "sha256": "ef53bb7675789fa894615d82dead67194d7f5f5513af23565e78773f995dc934"
+    },
+    {
+     "name": "scroll.height-cap",
+     "shown_by": "the capture says where it stopped",
+     "sha256": "ef53bb7675789fa894615d82dead67194d7f5f5513af23565e78773f995dc934"
+    },
+    {
+     "name": "scroll.height-cap",
+     "shown_by": "the saved picture is right",
+     "sha256": "e07aa820c156981eb4e11b4cb77ff31ad0ee462cefc15c3331645fcd31388733"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the saved picture was written during this capture"
+    }
+   ]
+  },
+  {
+   "key": "scroll.height-cap",
+   "interactions": [],
+   "recipe": "scroll.height_limit",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:14:24Z",
+   "sentence": "Expected: 5 broken in turn, each one missed: endReason is height_cap (it is end_of_content; done, end_of_content); the saved picture is right: it is 4000 px tall instead of 2000; it does not end with row 49; rows 50-99 not the height of…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "scroll.height-cap",
+     "shown_by": "a notification says the capture stopped"
+    },
+    {
+     "name": "scroll.height-cap",
+     "shown_by": "endReason is height_cap",
+     "sha256": "6b04d287a7ef76a2ba82cfcf999c1bd1ed379b55b6e30e24d77222e1e9cbe4da"
+    },
+    {
+     "name": "scroll.height-cap",
+     "shown_by": "the capture says where it stopped",
+     "sha256": "6b04d287a7ef76a2ba82cfcf999c1bd1ed379b55b6e30e24d77222e1e9cbe4da"
+    },
+    {
+     "name": "scroll.height-cap",
+     "shown_by": "the saved picture is right"
+    }
+   ]
+  },
+  {
+   "key": "scroll.lose-and-find",
+   "interactions": [],
+   "recipe": "scroll.lost_and_found",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:08:24Z",
+   "sentence": "the capture notes it lost the page once; a notification says it lost the page once; foundAgain is 3; the capture notes it lost the page 3 times; a notification says it lost the page 3 times",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "put.gd says that it lost the page, once and three times, finds it again, and the saved picture has every row once and in order. The notification is read on its way to the desktop. The rows are compared by their patterns and colours; of the words in them only that some are there.",
+   "proof": [
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "a notification says it lost the page 3 times",
+     "sha256": "9a774dd91f0cf79e924ca1b96512b940436d99d6d22f7761bac47d2c4380d4a0"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "a notification says it lost the page once",
+     "sha256": "9a774dd91f0cf79e924ca1b96512b940436d99d6d22f7761bac47d2c4380d4a0"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "foundAgain is 1",
+     "sha256": "9a774dd91f0cf79e924ca1b96512b940436d99d6d22f7761bac47d2c4380d4a0"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "foundAgain is 3",
+     "sha256": "9a774dd91f0cf79e924ca1b96512b940436d99d6d22f7761bac47d2c4380d4a0"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "the capture notes it lost the page 3 times",
+     "sha256": "9a774dd91f0cf79e924ca1b96512b940436d99d6d22f7761bac47d2c4380d4a0"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "the capture notes it lost the page once",
+     "sha256": "9a774dd91f0cf79e924ca1b96512b940436d99d6d22f7761bac47d2c4380d4a0"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "the saved picture is right",
+     "sha256": "7810a768fe6559d3e4a9cad7b332c72b902cedfaac5cb73576de92d9f8bb0b04"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the saved picture was written during this capture"
+    }
+   ]
+  },
+  {
+   "key": "scroll.lose-and-find",
+   "interactions": [],
+   "recipe": "scroll.lost_and_found",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:11:23Z",
+   "sentence": "Expected: 8 broken in turn, each one missed: foundAgain is 1 (it is 0; done, done); the capture notes it lost the page once (None); a notification says it lost the page once; the capture finds the page again (it is capturing, lost); the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@eebbc7667f107a4e545af4b65e4fd74987c9a107",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "a notification says it lost the page 3 times",
+     "sha256": "95bb5f5b6cd022e1e9ae7a2d5618b4e6b3c2707b8d180418f8f790c340eb3ef6"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "a notification says it lost the page once",
+     "sha256": "95bb5f5b6cd022e1e9ae7a2d5618b4e6b3c2707b8d180418f8f790c340eb3ef6"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "foundAgain is 1",
+     "sha256": "95bb5f5b6cd022e1e9ae7a2d5618b4e6b3c2707b8d180418f8f790c340eb3ef6"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "foundAgain is 3",
+     "sha256": "95bb5f5b6cd022e1e9ae7a2d5618b4e6b3c2707b8d180418f8f790c340eb3ef6"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "the capture notes it lost the page 3 times",
+     "sha256": "95bb5f5b6cd022e1e9ae7a2d5618b4e6b3c2707b8d180418f8f790c340eb3ef6"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "the capture notes it lost the page once",
+     "sha256": "95bb5f5b6cd022e1e9ae7a2d5618b4e6b3c2707b8d180418f8f790c340eb3ef6"
+    },
+    {
+     "name": "scroll.lose-and-find",
+     "shown_by": "the saved picture is right",
+     "sha256": "cd66ce2fd0e62bafd8dee310a8342202ab47b82f003430753f3e35a9a5ec9561"
+    }
+   ]
+  },
+  {
+   "key": "scroll.rearranging-page",
+   "interactions": [],
+   "recipe": "scroll.rearranging_page",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:46:22Z",
+   "sentence": "no put.gd window is left open; the capture's bar and frame are off the screen; the page takes a click where the bar was; no work files are left; no scrolling capture is still open",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@1e622a868cda741e5bc806a83350ea309101d6f8",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "New paragraphs appear at the top of the page while it scrolls. put.gd loses the page, finds it again once it is scrolled back, and after auto-scroll is turned on again the picture has every row once.",
+   "proof": [
+    {
+     "name": "scroll.rearranging-page",
+     "shown_by": "auto-scroll loses the page",
+     "sha256": "75207a6ddcf7e5d3228a4da5da64161ee00e997c33c01d09c5c3ddb7bc48526e"
+    },
+    {
+     "name": "scroll.rearranging-page",
+     "shown_by": "scrolled to where it was, it finds the page again",
+     "sha256": "37d9955d26c4254dcbc02728230e9821a8ef0743c1e76dd25051abf7aefb2d3b"
+    },
+    {
+     "name": "scroll.rearranging-page",
+     "shown_by": "the saved picture is right",
+     "sha256": "4dde8aa8228081b35db507ee6749be0fa5b1f36af393d1691071fc32243718bd"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the saved picture was written during this capture"
+    }
+   ]
+  },
+  {
+   "key": "scroll.rearranging-page",
+   "interactions": [],
+   "recipe": "scroll.rearranging_page",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:47:43Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: auto-scroll loses the page (it is done, end_of_content); scrolled to where it was, it finds the page again (it is capturing, lost); the saved picture is right: it is 3880 px tall instead of…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@1e622a868cda741e5bc806a83350ea309101d6f8",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "scroll.rearranging-page",
+     "shown_by": "auto-scroll loses the page"
+    },
+    {
+     "name": "scroll.rearranging-page",
+     "shown_by": "scrolled to where it was, it finds the page again",
+     "sha256": "b8555b6af76c7a1391217da7df1b29f144cafe035dd9df31664488c46197ed8f"
+    },
+    {
+     "name": "scroll.rearranging-page",
+     "shown_by": "the saved picture is right"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.discard-question"
+   ],
+   "recipe": "selectors.bar_discard",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:22:06Z",
+   "sentence": "recording cancelled; no recording is left behind; the bar is gone; the recording discarded while recording is gone from the disk; no put.gd window is left open",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Keep recording and Keep paused close the question and leave the recording as it was. Discard recording takes the bar off the screen and the file off the disk, asked while recording and while paused.",
+   "proof": [
+    {
+     "name": "bar.discard-question",
+     "shown_by": "Keep recording closes the question",
+     "sha256": "3bb353d5095ae61c1020eb85143239f18c5155c6e00e80397eec837e18ea9a0b"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "after Keep recording the recording is still recording",
+     "sha256": "aec583a9c68653467e7a4773dd0d28a08927d47796ffbbb4c625a9a1c4153945"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "Keep paused closes the question",
+     "sha256": "6366adad45b7edeb0480fb988d8a7451eedc85e089fe383db90be82b420a5b1a"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "after Keep paused the recording is still paused",
+     "sha256": "544bba73345115e8c500a4a71f2c2bd481fb27b262c5b6c1589a2e131af90a96"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the recording discarded while paused is gone from the disk",
+     "sha256": "cd9849cdc619d49f724dfaba3764717dda130a8363102d8c2f1a668dc0123369"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the bar is gone",
+     "sha256": "7c822a221da12942bef954609ead50c9189626a09bae0e74dff06a119b0db31d"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the window underneath takes a click where the bar was",
+     "sha256": "ca3cd250ef64514e7a0bbf17f09dc10cf9eece6331ae6ffa6ba772ad9d7621f1"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the recording discarded while recording is gone from the disk",
+     "sha256": "cd9849cdc619d49f724dfaba3764717dda130a8363102d8c2f1a668dc0123369"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "put.gd leaves no window open",
+     "sha256": "f1582eaf02d7324c6975fa2581d86fe7fa3a0f9447a06ad67bda76221eda5432"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "bar.discard-question"
+   ],
+   "recipe": "selectors.bar_discard",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:23:29Z",
+   "sentence": "Expected: 11 left out or broken in turn, each one missed: Keep recording closes the question; the recording is still recording; Keep paused closes the question; the recording is still paused; the bar is gone; the window underneath takes…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@d5649355b3d8c8dfd6df3a65bfc3cf8c6379fc3c",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "bar.discard-question",
+     "shown_by": "Keep recording closes the question",
+     "sha256": "e8c4a1fb23b08a7c1ae3c9b59b449f9bfbe100a16166069c43da29615bf0b38f"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "after Keep recording the recording is still recording"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "Keep paused closes the question"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "after Keep paused the recording is still paused"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the bar is gone"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the window underneath takes a click where the bar was"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the recording discarded while paused is gone from the disk",
+     "sha256": "1052a6a5a6e50282f37c8e2d2ebbb7c139374198edf786e21a16c56f4bb45712"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "the recording discarded while recording is gone from the disk",
+     "sha256": "1052a6a5a6e50282f37c8e2d2ebbb7c139374198edf786e21a16c56f4bb45712"
+    },
+    {
+     "name": "bar.discard-question",
+     "shown_by": "put.gd leaves no window open"
+    }
+   ]
+  }
+ ]
+}
