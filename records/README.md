@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-kate-line-numbers-3263](2026-12-23-kate-line-numbers-3263/README.md) | #3263, #3569 | Kate's line numbers in a scrolling capture (#3263): before and after #3569 |
 | [2026-12-23-gnome-extension-message-cut](2026-12-23-gnome-extension-message-cut/README.md) | — | GNOME cuts put.gd's message about its outdated extension |
 | [2026-12-23-scrolling-real-pages-2819](2026-12-23-scrolling-real-pages-2819/README.md) | #2819 | Scrolling captures of ten public pages with parts that stay in place (#2819) |
 | [2026-12-23-map-results-0e984cb7fe](2026-12-23-map-results-0e984cb7fe/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
