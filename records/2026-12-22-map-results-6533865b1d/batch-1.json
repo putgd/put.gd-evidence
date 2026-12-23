@@ -1,0 +1,1106 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.33",
+ "checks": [
+  {
+   "key": "text.redact-runaway-pattern",
+   "interactions": [],
+   "recipe": "text.redact_runaway",
+   "desktop": "fedora-gnome-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:32:55Z",
+   "sentence": "closed: no pattern process is left; no-patterns: no pattern process is left; no-list: no pattern process is left; without patterns no such process ever starts; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/text.py@9e7c8ea2c3504d119698876531200eb30c04087f",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.redact-runaway-pattern",
+     "shown_by": "the endless pattern is named, and the address, the ticket and the saved word are gone from the saved picture",
+     "sha256": "4c84cf266b0f019e4175c580fd2cbd152dba66d5fdac45f159d8462ffac4ab09"
+    }
+   ]
+  },
+  {
+   "key": "text.redact-runaway-pattern",
+   "interactions": [],
+   "recipe": "text.redact_runaway",
+   "desktop": "fedora-gnome-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:34:29Z",
+   "sentence": "Expected: the endless pattern is named, and the address, the ticket and the saved word are gone from the saved picture: runaway: the pattern that never finishes is not skipped and named: [] after 2.84 s; runaway: still readable in the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/text.py@9e7c8ea2c3504d119698876531200eb30c04087f",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.redact-runaway-pattern",
+     "shown_by": "the endless pattern is named, and the address, the ticket and the saved word are gone from the saved picture",
+     "sha256": "945dc5c63557bd16efa97588eabd6db9d6f26063561d12edf2b32e86f5a67e23"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.affected-text"
+   ],
+   "recipe": "editor.affected_text",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:42:38Z",
+   "sentence": "crop tool selected by real input; the editor warns that the crop cuts the other label; the button picks the label the crop cuts and keeps the crop; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@182dd13472371691e9b15b7944088158f07f8204",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "shows": "When the edge of the picture or a crop cuts a label off, the editor warns, and its button picks that label. While cropping, the crop stays. Which label is picked is put.gd's own answer. A redaction over a label isn't looked at.",
+   "proof": [
+    {
+     "name": "editor.affected-text",
+     "shown_by": "the button picks the label beyond the edge",
+     "sha256": "8d4530db00bb8d2f02680541564c35c6aaa74c773556de5c5f81e840e7530119"
+    },
+    {
+     "name": "editor.affected-text",
+     "shown_by": "the button picks the label the crop cuts and keeps the crop",
+     "sha256": "8d4530db00bb8d2f02680541564c35c6aaa74c773556de5c5f81e840e7530119"
+    },
+    {
+     "name": "editor.affected-text",
+     "shown_by": "the editor warns that the crop cuts the other label",
+     "sha256": "8d4530db00bb8d2f02680541564c35c6aaa74c773556de5c5f81e840e7530119"
+    },
+    {
+     "name": "editor.affected-text",
+     "shown_by": "the editor warns that the edge cuts a label",
+     "sha256": "8d4530db00bb8d2f02680541564c35c6aaa74c773556de5c5f81e840e7530119"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.affected-text"
+   ],
+   "recipe": "editor.affected_text",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:43:35Z",
+   "sentence": "Expected: 5 left out or broken in turn, each one missed: the editor warns that the edge cuts a label; the button picks the label beyond the edge; Delete removes the label it picked; the editor warns that the crop cuts the other label;…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@182dd13472371691e9b15b7944088158f07f8204",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.affected-text",
+     "shown_by": "the button picks the label beyond the edge",
+     "sha256": "88f030e2d21352703104641c6286e9ec631706912396e0d1b6a2a0ee9b979798"
+    },
+    {
+     "name": "editor.affected-text",
+     "shown_by": "the button picks the label the crop cuts and keeps the crop",
+     "sha256": "88f030e2d21352703104641c6286e9ec631706912396e0d1b6a2a0ee9b979798"
+    },
+    {
+     "name": "editor.affected-text",
+     "shown_by": "the editor warns that the crop cuts the other label",
+     "sha256": "88f030e2d21352703104641c6286e9ec631706912396e0d1b6a2a0ee9b979798"
+    },
+    {
+     "name": "editor.affected-text",
+     "shown_by": "the editor warns that the edge cuts a label",
+     "sha256": "88f030e2d21352703104641c6286e9ec631706912396e0d1b6a2a0ee9b979798"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.editor"
+   ],
+   "recipe": "editor.cli_editor",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:35:03Z",
+   "sentence": "the cancelled edit has ended; the cancelled edit is cancelled and has no picture; the cancelled edit has no window any more; the cancelled edit leaves nothing in History or in the archive",
+   "code": "tools/lab/surface_driver/recipes/editor.py@f8fa02e15307993b7cce8ce5fef6dee4d161b86f",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "Six marks are set, listed, previewed, saved, copied and submitted with putgd-cli alone, and one edit is cancelled. Of editor.view only choosing a tool is tried. Hyprland refused to raise the window and the answer said so, but no failure broke that; a raise that works isn't shown.",
+   "proof": [
+    {
+     "name": "cli.editor",
+     "shown_by": "agent local output completes",
+     "sha256": "58cb3732c3d6606eecba14cdf22ab1a76b5372180f54f38463332f9c04eccd3a"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the answer lists the six marks as they were asked for",
+     "sha256": "58cb3732c3d6606eecba14cdf22ab1a76b5372180f54f38463332f9c04eccd3a"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the cancelled edit has ended",
+     "sha256": "58cb3732c3d6606eecba14cdf22ab1a76b5372180f54f38463332f9c04eccd3a"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the clipboard has a picture",
+     "sha256": "58cb3732c3d6606eecba14cdf22ab1a76b5372180f54f38463332f9c04eccd3a"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the preview is the picture with the marks",
+     "sha256": "58cb3732c3d6606eecba14cdf22ab1a76b5372180f54f38463332f9c04eccd3a"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the save dialog is open",
+     "sha256": "58cb3732c3d6606eecba14cdf22ab1a76b5372180f54f38463332f9c04eccd3a"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "5e5468c890da497e57a81769636dbc7773c19f495bf97c61f7e94385a2f6a82d"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the window has the asked tool",
+     "sha256": "58cb3732c3d6606eecba14cdf22ab1a76b5372180f54f38463332f9c04eccd3a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "cli.editor"
+   ],
+   "recipe": "editor.cli_editor",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:37:05Z",
+   "sentence": "Expected: 11 left out or broken in turn, each one missed: the editor has the keyboard; with the keyboard on the editor the answer says so; the answer lists the six marks as they were asked for; the window has the asked tool; the saved…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@f8fa02e15307993b7cce8ce5fef6dee4d161b86f",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "cli.editor",
+     "shown_by": "agent local output completes",
+     "sha256": "d0b7da245ead52bd97728a7cd765c7906fe17d54550b880006a0075074788098"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the answer lists the six marks as they were asked for",
+     "sha256": "d0b7da245ead52bd97728a7cd765c7906fe17d54550b880006a0075074788098"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the cancelled edit has ended",
+     "sha256": "d0b7da245ead52bd97728a7cd765c7906fe17d54550b880006a0075074788098"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the clipboard has a picture",
+     "sha256": "d0b7da245ead52bd97728a7cd765c7906fe17d54550b880006a0075074788098"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the preview is the picture with the marks",
+     "sha256": "d0b7da245ead52bd97728a7cd765c7906fe17d54550b880006a0075074788098"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the save dialog is open",
+     "sha256": "d0b7da245ead52bd97728a7cd765c7906fe17d54550b880006a0075074788098"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    },
+    {
+     "name": "cli.editor",
+     "shown_by": "the window has the asked tool",
+     "sha256": "d0b7da245ead52bd97728a7cd765c7906fe17d54550b880006a0075074788098"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.key-pan-alt"
+   ],
+   "recipe": "editor.key_pan",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:38:08Z",
+   "sentence": "Alt+Shift+Down pans by 128 screen pixels; the screen shows the canvas moved by the Alt arrows; the visible part of the picture has points to compare; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@ada61162f9b6bfdd5985e3bbfc46d8176f196cf8",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "shows": "After the Alt and the Alt+Shift arrows the screen shows the canvas where put.gd says it is. That each press moves it, and by 32 or 128 pixels, is put.gd's own answer; it was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.key-pan-alt",
+     "shown_by": "the screen shows the canvas moved by the Alt arrows",
+     "sha256": "4120b485720df4a4a4ddc678f56d3d4d992356efe888b5987e50e436c533ea9d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.key-pan-alt"
+   ],
+   "recipe": "editor.key_pan",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:39:04Z",
+   "sentence": "Expected: the screen shows the canvas moved by the Alt arrows",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@ada61162f9b6bfdd5985e3bbfc46d8176f196cf8",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.key-pan-alt",
+     "shown_by": "the screen shows the canvas moved by the Alt arrows",
+     "sha256": "b3c471ddedd0510e112c77d3b04152fb6afd9c69143b3b299edb48327a18d51a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.opens-fit"
+   ],
+   "recipe": "editor.opens_fit",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:45:32Z",
+   "sentence": "the whole picture is on the screen, in its own shape; all four edges of the picture are on the screen; each quarter of the picture is where it belongs; a wider properties panel narrows the canvas",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A picture larger than the canvas opens at Fit, below 100%, and a wider properties panel leaves the canvas less room. The panel is made wider by a command, not by dragging its edge. The zoom and the width of the canvas are put.gd's own answers.",
+   "proof": [
+    {
+     "name": "editor.opens-fit",
+     "shown_by": "a wider properties panel narrows the canvas",
+     "sha256": "2bd705d42a4b4b32430330f045d6def29a425ccacfa67283e9f07e7b31d4aab4"
+    },
+    {
+     "name": "editor.opens-fit",
+     "shown_by": "the editor opens at Fit, below 100%",
+     "sha256": "addd465f34880ee7e5a573fe5f627039e067587136854eb7f39c4dc0c5c79429"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.opens-fit"
+   ],
+   "recipe": "editor.opens_fit",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:46:02Z",
+   "sentence": "Expected: 2 left out or broken in turn, each one missed: a wider properties panel narrows the canvas; the editor opens at Fit, below 100%",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.opens-fit",
+     "shown_by": "a wider properties panel narrows the canvas",
+     "sha256": "96abd3278ce9c4b6fd7906d5a0924a3a1e0d5f4f98657b786d29a0af882ce2d8"
+    },
+    {
+     "name": "editor.opens-fit",
+     "shown_by": "the editor opens at Fit, below 100%",
+     "sha256": "70fcc697044624ebf0fd9b18de5e0f8a577991bfbc64dcd2f0cc4edc55328a03"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.icon-complete"
+   ],
+   "recipe": "tray.icon_complete",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:32:32Z",
+   "sentence": "synthetic tray setup command succeeded; operation settled; the icon was green while put.gd said that the upload is complete; a moment later it was plain again; the upload finished",
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "The icon on the bar is green while put.gd says that the upload is complete; no failure was tried for an icon that stays plain then. That it is plain again a moment later is checked too, also without a failure. That it is all green, and for how long, is not checked exactly.",
+   "proof": [
+    {
+     "name": "tray.icon-complete",
+     "shown_by": "the icon was green while put.gd said that the upload is complete",
+     "sha256": "4f13026372b617ad528a206fcb8ec16953bddd53208e821f8e1d03878661bc05"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.icon-complete"
+   ],
+   "recipe": "tray.icon_complete",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:33:32Z",
+   "sentence": "Expected: the icon was green while put.gd said that the upload is complete",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.icon-complete",
+     "shown_by": "the icon was green while put.gd said that the upload is complete",
+     "sha256": "2c56cab96d9c36fc1ccc16349520f7921cf66688af1882acb89be1e009940213"
+    }
+   ]
+  },
+  {
+   "key": "lifecycle.quit",
+   "interactions": [
+    "tray.menu-quit"
+   ],
+   "recipe": "tray.quit_resident",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:34:01Z",
+   "sentence": "no process of put.gd is left; put.gd's icon is gone from the bar; private resident releases socket before relaunch; private fixture resident ready; fresh authenticated resident PID/start identity",
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "After Quit put.gd in the tray menu no program of put.gd is running.",
+   "proof": [
+    {
+     "name": "tray.menu-quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "fa1aafe8f4153295ca198629867a8ce15c8c0bcbcff0e6dae7f70844299de016"
+    },
+    {
+     "name": "lifecycle.quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "fa1aafe8f4153295ca198629867a8ce15c8c0bcbcff0e6dae7f70844299de016"
+    }
+   ]
+  },
+  {
+   "key": "lifecycle.quit",
+   "interactions": [
+    "tray.menu-quit"
+   ],
+   "recipe": "tray.quit_resident",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:34:45Z",
+   "sentence": "Expected: no process of put.gd is left",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "29f60c2f7212c3c6fcf023d3df61783f12c34fd6b9bf3bff8bcae8c5e636313c"
+    },
+    {
+     "name": "lifecycle.quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "29f60c2f7212c3c6fcf023d3df61783f12c34fd6b9bf3bff8bcae8c5e636313c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.ignored-while-recording"
+   ],
+   "recipe": "tray.recorder_ignores_shortcut",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:35:18Z",
+   "sentence": "Shortcuts page; native shortcut recording ready; the row being recorded says the hotkey is taken; recorded chord admitted no operation; native shortcut recorder leaves operations and history unchanged",
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "While Settings waits for a new hotkey, pressing the hotkey that uploads the clipboard starts nothing. The hotkeys of other actions are not pressed.",
+   "proof": [
+    {
+     "name": "shortcut.ignored-while-recording",
+     "shown_by": "recorded chord admitted no operation",
+     "sha256": "584b406c26cd06dd827bd2b51ce022f48a784c22404b547777ce5a99c177bc9f"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.ignored-while-recording"
+   ],
+   "recipe": "tray.recorder_ignores_shortcut",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:35:49Z",
+   "sentence": "Expected: recorded chord admitted no operation",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcut.ignored-while-recording",
+     "shown_by": "recorded chord admitted no operation",
+     "sha256": "a9cc3153296a3e4f2a9dc0b3e4ab67890fa937b716e07a81447bd7cb6e6095d7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.paused-while-settings-records"
+   ],
+   "recipe": "tray.recorder_releases_grabs",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:07:49Z",
+   "sentence": "the desktop holds none of put.gd's hotkeys during recording; Settings still records the hotkey; put.gd says its hotkeys are back; the desktop holds put.gd's hotkeys again after recording",
+   "code": "tools/lab/surface_driver/recipes/tray.py@748c7d97b8219dfaef0806af0617857addd5d3c8",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "While Settings records a hotkey, Hyprland itself has none of put.gd's hotkeys. That it has all of them again afterwards is checked too, but no failure was tried for that.",
+   "proof": [
+    {
+     "name": "shortcut.paused-while-settings-records",
+     "shown_by": "the desktop holds none of put.gd's hotkeys during recording",
+     "sha256": "4ccdfcfba514735fbab82c6c62ea853f1e9068141668ab72924c26a648d372af"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.paused-while-settings-records"
+   ],
+   "recipe": "tray.recorder_releases_grabs",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:08:57Z",
+   "sentence": "Expected: the desktop holds none of put.gd's hotkeys during recording",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@748c7d97b8219dfaef0806af0617857addd5d3c8",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcut.paused-while-settings-records",
+     "shown_by": "the desktop holds none of put.gd's hotkeys during recording",
+     "sha256": "3e854d146be1b816dc17a1928babe40dfc65d03d939229efdba50891f6a1dfe0"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-monitor"
+   ],
+   "recipe": "tray_rows.capture_monitor",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:15:03Z",
+   "sentence": "operation settled; one picture was captured; the picture is on disk; the picture has the screen's size; the picture covers the compared part of the screen; the picture shows the screen",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@572cad9b429142cd92a660a7a0f3610701ffce19",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "Capture monitor in the tray menu saves a picture in which put.gd's window (its left two thirds) looks as it does on the screen at that moment. That the picture has the size of the screen was right too, but no failure broke that. The rest isn't compared. There was only one screen.",
+   "proof": [
+    {
+     "name": "tray.menu-capture-monitor",
+     "shown_by": "the picture shows the screen",
+     "sha256": "1a1bb78885c416e0ca11edf65578b36eb38995be29ecff87f4bd15096bf96949"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture shows the screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-monitor"
+   ],
+   "recipe": "tray_rows.capture_monitor",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:16:12Z",
+   "sentence": "Expected: the picture shows the screen",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@572cad9b429142cd92a660a7a0f3610701ffce19",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-capture-monitor",
+     "shown_by": "the picture shows the screen",
+     "sha256": "98a5889e310d4c85961f6b7281634b5b96263701b01eaa43a6537097f7f4d70d"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture shows the screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-repeat"
+   ],
+   "recipe": "tray_rows.repeat_region",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:17:14Z",
+   "sentence": "one picture was captured; the repeated capture has the first one's size; the picture covers the compared part of the screen; the repeated capture is what the same part of the screen shows now",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@572cad9b429142cd92a660a7a0f3610701ffce19",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "Repeat last region in the tray menu saves the same part of the screen again, as it looks now and not as it looked the first time.",
+   "proof": [
+    {
+     "name": "tray.menu-repeat",
+     "shown_by": "the repeated capture is what the same part of the screen shows now",
+     "sha256": "158e39c3dc9caf010aeb3d1cb104b8d1793a6f4ae0b35598138dc40ac5c7a594"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the repeated capture is what the same part of the screen shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-repeat"
+   ],
+   "recipe": "tray_rows.repeat_region",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:18:22Z",
+   "sentence": "Expected: the repeated capture is what the same part of the screen shows now",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@572cad9b429142cd92a660a7a0f3610701ffce19",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-repeat",
+     "shown_by": "the repeated capture is what the same part of the screen shows now",
+     "sha256": "4d5b64cbd3cd9928ccb05900ccc4f85d30af283e86e9ee17abf89186f96058ec"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the repeated capture is what the same part of the screen shows now"
+    }
+   ]
+  },
+  {
+   "key": "text.redact-runaway-pattern",
+   "interactions": [],
+   "recipe": "text.redact_runaway",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:21:46Z",
+   "sentence": "closed: no pattern process is left; no-patterns: no pattern process is left; no-list: no pattern process is left; without patterns no such process ever starts; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/text.py@eb761283c85f55dcc196610372f37ffd693aa3a8",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.redact-runaway-pattern",
+     "shown_by": "the endless pattern is named, and the address, the ticket and the saved word are gone from the saved picture",
+     "sha256": "21a506b1f8fbbf81b509c5cfd6608f0e43ba543524eff3216f5232c8eba894f3"
+    }
+   ]
+  },
+  {
+   "key": "text.redact-runaway-pattern",
+   "interactions": [],
+   "recipe": "text.redact_runaway",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:22:20Z",
+   "sentence": "Expected: the endless pattern is named, and the address, the ticket and the saved word are gone from the saved picture: runaway: the pattern that never finishes is not skipped and named: [] after 1.21 s; runaway: still readable in the…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/text.py@eb761283c85f55dcc196610372f37ffd693aa3a8",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "text.redact-runaway-pattern",
+     "shown_by": "the endless pattern is named, and the address, the ticket and the saved word are gone from the saved picture",
+     "sha256": "59296f84f9fde36771392b86e2b3f5dd2079aa23a89fda62368080e2acf7f788"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-edit-clipboard"
+   ],
+   "recipe": "tray.edit_clipboard",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:23:52Z",
+   "sentence": "one operation admitted for one real input; new edit operation; clipboard image editor; the picture is on disk; the editor has the picture that was on the clipboard",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Edit clipboard image gives the editor the copied picture, compared pixel by pixel. One PNG picture of four colours is tried, the same in every run, so an older one isn't ruled out. That the editor's window is on the screen is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "tray.menu-edit-clipboard",
+     "shown_by": "the editor has the picture that was on the clipboard",
+     "sha256": "656de671bd62bd2c09c7a9e2136ee155c01c5653c845911fdeca008550df72f3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-edit-clipboard"
+   ],
+   "recipe": "tray.edit_clipboard",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:24:27Z",
+   "sentence": "Expected: the editor has the picture that was on the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-edit-clipboard",
+     "shown_by": "the editor has the picture that was on the clipboard",
+     "sha256": "f2d373a91990094790ab09ec96053a0a19f6f89e8574ae946538f907dcb26965"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.desktop"
+   ],
+   "recipe": "tray.shortcut_desktop",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:18:18Z",
+   "sentence": "every output saved locally without publication; the picture is on disk; the picture has the screen's size; the picture covers the compared part of the screen; the picture shows the screen",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The hotkey for Capture desktop saves a picture in which put.gd's window (its left two thirds) looks as it does on the screen at that moment. That the picture has the size of the screen was right too, but no failure broke that. The rest isn't compared. There was one screen.",
+   "proof": [
+    {
+     "name": "shortcut.desktop",
+     "shown_by": "the picture shows the screen",
+     "sha256": "c9ad91c199687caf52a8325bfb3fad4b7859255637bb5b484bac6938b2d4571a"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture shows the screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.desktop"
+   ],
+   "recipe": "tray.shortcut_desktop",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:18:44Z",
+   "sentence": "Expected: the picture shows the screen",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcut.desktop",
+     "shown_by": "the picture shows the screen",
+     "sha256": "28008990c38a923476f5a3140dc5e2e8bbbb1e144642808f3c0c89878827d885"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture shows the screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.edit"
+   ],
+   "recipe": "tray.shortcut_edit",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:20:29Z",
+   "sentence": "the picture opens in the editor; the picture is on disk; the picture has the size of the drag; the picture covers the compared part of the screen; the picture is that part of the screen",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The hotkey, once it is set, opens the region selector. That the editor opens after the drag is checked too, but no failure was tried for it. The picture is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "shortcut.edit",
+     "shown_by": "the selector is on the screen",
+     "sha256": "f388f6697b3420d5a5d817c402990824f797e13450575849011f8b41fc043e8b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.edit"
+   ],
+   "recipe": "tray.shortcut_edit",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:20:54Z",
+   "sentence": "Expected: the selector is on the screen",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcut.edit",
+     "shown_by": "the selector is on the screen",
+     "sha256": "d689b3e932db9371a0bbb4a363a736fe5e18f4dab5c9592a4f26074741b2144d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-region-edit"
+   ],
+   "recipe": "tray.tray_menu_capture_region_edit",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:19:23Z",
+   "sentence": "the picture opens in the editor; the picture is on disk; the picture has the size of the drag; the picture covers the compared part of the screen; the picture is that part of the screen",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The menu row opens the region selector. That the editor opens after the drag is checked too, but no failure was tried for it. The picture is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "tray.menu-capture-region-edit",
+     "shown_by": "the selector is on the screen",
+     "sha256": "e4f42df39b7e359124d0214a2f345351797380be1e0951a47ec70e4b42c35548"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-region-edit"
+   ],
+   "recipe": "tray.tray_menu_capture_region_edit",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:20:00Z",
+   "sentence": "Expected: the selector is on the screen",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-capture-region-edit",
+     "shown_by": "the selector is on the screen",
+     "sha256": "6a1843aa39916604178f83519faf45a658a26108872e25a3ee079bf6130fef56"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-monitor"
+   ],
+   "recipe": "tray_rows.capture_monitor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:55:17Z",
+   "sentence": "operation settled; one picture was captured; the picture is on disk; the picture has the screen's size; the picture covers the compared part of the screen; the picture shows the screen",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@572cad9b429142cd92a660a7a0f3610701ffce19",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "Capture monitor in the tray menu saves a picture in which put.gd's window (its left two thirds) looks as it does on the screen at that moment. That the picture has the size of the screen was right too, but no failure broke that. The rest isn't compared. There was only one screen.",
+   "proof": [
+    {
+     "name": "tray.menu-capture-monitor",
+     "shown_by": "the picture shows the screen",
+     "sha256": "8da45c823a2401986e924226ae14b106d674e3ecd96631c4968f3046703a4a2c"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture shows the screen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-monitor"
+   ],
+   "recipe": "tray_rows.capture_monitor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:55:56Z",
+   "sentence": "Expected: the picture shows the screen",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@572cad9b429142cd92a660a7a0f3610701ffce19",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-capture-monitor",
+     "shown_by": "the picture shows the screen",
+     "sha256": "948a69fc3fbb1e2dac5eb83efec10ec9364d8e91c5cb77c1477510ac4cd2baec"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture shows the screen"
+    }
+   ]
+  }
+ ]
+}
