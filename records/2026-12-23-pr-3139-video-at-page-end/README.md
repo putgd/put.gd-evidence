@@ -23,20 +23,23 @@ The page around the video is known to the pixel, so it is compared with what the
 
 | Page | Nightly: empty spots in the video | Nightly: wrong pixels beside the video | Change: empty spots | Change: wrong pixels |
 | --- | --- | --- | --- | --- |
-| 22 rows | page at the wrong place | | page at the wrong place | |
-| 23 rows | 62 | 150 | page at the wrong place | |
+| 22 rows | not judged | | not judged | |
+| 23 rows | 62 | 150 | not judged | |
 | 24 rows | 0 | 0 | 0 | 0 |
-| 25 rows | 0 | 0 | page at the wrong place | |
+| 25 rows | 0 | 0 | not judged | |
 | 26 rows | 51 | 1,440 | 0 | 0 |
 | 27 rows | 375 | 5,528 | 0 | 0 |
-| 28 rows | 0 | 0 | page at the wrong place | |
+| 28 rows | 0 | 0 | not judged | |
 | 29 rows | 44 | 1,368 | 0 | 0 |
 | 30 rows | 126 | 2,700 | 0 | 0 |
 | 31 rows | 0 | 0 | 0 | 0 |
 | 32 rows | 94 | 4,062 | 0 | 0 |
 | 33 rows | 291 | 5,506 | 0 | 0 |
 
-- **Pages at the wrong place** have the wrong height, because a frame was placed hundreds of pixels off. That is a different fault ([#3152](https://github.com/putgd/put.gd-desktop/issues/3152)): the rows look alike and a picture plays among them. It hit 1 page on nightly and 4 with the change. The change can't be the cause, because it only runs once all frames are placed. An earlier run of nightly with another video had it on 2 of 6 pages.
+- **Not judged** are 5 pictures with the wrong height, where put.gd lost its place on the page. That is a different fault ([#3152](https://github.com/putgd/put.gd-desktop/issues/3152)): the rows look alike and a picture plays among them.
+  - With the change, 4 pages have a frame that was placed 159 to 636 px off.
+  - On nightly, 1 capture lost the page and stopped 52 px before its end. An earlier run of nightly with another video had a frame placed 640 px off on 2 of 6 pages.
+  - The change can't be the cause, because it only runs once all frames are placed.
 - **More than one picture of the video** is in some of the saved videos, on both builds. The change doesn't address that.
 
 ## Files
