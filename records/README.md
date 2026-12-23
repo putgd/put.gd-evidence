@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-quick-redact-spelling-line](2026-12-22-quick-redact-spelling-line/README.md) | — | Quick redact covers more email addresses under a red spelling line |
 | [2026-12-22-scroll-quick-holes](2026-12-22-scroll-quick-holes/README.md) | — | Scrolling capture: small pictures get holes when only one frame showed them |
 | [2026-12-23-pr-3139-video-at-page-end](2026-12-23-pr-3139-video-at-page-end/README.md) | #3139 | A playing video at a page's end, nightly against PR #3139 |
 | [2026-12-22-map-results-94ec7d2009](2026-12-22-map-results-94ec7d2009/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
