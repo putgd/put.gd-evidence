@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-auto-scroll-lost-steps](2026-12-23-auto-scroll-lost-steps/README.md) | — | Auto-scroll: lost wheel steps at the end and at the top of a page |
 | [2026-12-23-old-capture-bugs-mint](2026-12-23-old-capture-bugs-mint/README.md) | — | Old capture bug retried on nightly 10101: scrolling Firefox by hand on Linux Mint |
 | [2026-12-23-dolphin-9027-and-10101](2026-12-23-dolphin-9027-and-10101/README.md) | #10101 | Dolphin's numbered list: 26.1221.9027 and nightly 26.1223.10101 side by side |
 | [2026-12-23-scroll-order-warning](2026-12-23-scroll-order-warning/README.md) | — | Scrolling capture: a warning when screens may be in the wrong order |
