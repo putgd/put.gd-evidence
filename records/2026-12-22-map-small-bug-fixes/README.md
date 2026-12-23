@@ -104,3 +104,6 @@ Virtual machines, made-up logins and made-up captures. Before is the nightly 26.
 recording-start-before-after.png (putgd/put.gd-desktop#3100): one recording each, started with the hotkey on Fedora 45 Budgie
 (Wayland, virtual machine). Before is the nightly 26.1222.9658, after is test build 26.1222.9772 with
 putgd/put.gd-desktop#3107. The number and the stripes come from a test page that changes all the time.
+cover-click-ubuntu.png (putgd/put.gd-desktop#3117): the review window of a made-up recording on Ubuntu 26.04 (GNOME, Wayland,
+virtual machine, 1280 × 800), before and after one click on the cover. Before is the nightly 26.1222.9658, after is test build
+26.1223.9926 with putgd/put.gd-desktop#3158.
