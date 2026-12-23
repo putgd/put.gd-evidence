@@ -1,0 +1,106 @@
+<!doctype html><meta charset=utf-8><title>Harbour • field notes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#232730;color:#e1e6ee;font:16px/1.45 system-ui;--pin:#161b26;--muted:#92a6bc}
+body.light{background:white;color:#172131;--pin:#e8edf3;--muted:#486075}
+main{display:grid;height:100vh;grid-template-columns:60px 165px 1fr 170px;grid-template-rows:56px minmax(0,1fr) 62px}
+aside,header,footer,nav{background:var(--pin);padding:14px;white-space:pre-line}
+aside,nav{grid-row:1/4}aside{grid-column:4}header,section,footer{grid-column:3}
+section{overflow:auto;overflow-anchor:none;position:relative}
+article{display:flex;gap:12px;padding:10px 17px;border-left:4px solid transparent;overflow-wrap:anywhere}
+article>div{min-width:0}article.hot{border-color:#f6af30;background:#f6af3019}
+i{flex:none;text-align:center;width:36px;height:36px;line-height:36px;border-radius:50%;color:white}
+small,blockquote{color:var(--muted)}blockquote,pre{margin:4px 0;padding:6px;background:var(--pin);white-space:pre-wrap}
+strong{display:block;text-align:center;background:var(--pin);z-index:2}
+.groups strong{position:sticky;top:0}.groups header{border-bottom:5px solid #517cd9}
+.forum article{margin:20px;border:1px solid #788597;display:block;padding:25px}.forum i{display:inline-block}
+.dm article:nth-of-type(even){flex-direction:row-reverse;background:#547ac91c}
+img{display:block}#cookie{position:fixed;bottom:0;left:0;width:100%;padding:28px;background:#583887;color:white}
+canvas{display:block}
+</style>
+<main><nav>⚓
+<br>🟠<br>🌱<br>🟣</nav><nav>Harbour
+
+# welcome
+# field-notes
+# off-topic
+# releases
+
+🔊 Lounge</nav><aside>Online • 5
+
+🟢 Ada
+🟢 Eli
+🟢 Mo
+🟢 Lyn
+🟢 Kai</aside><header> # field-notes　 /　 Pinned • Expedition schedule</header><section></section><footer>＋　 Message #field-notes　　　　　　　　　🙂　 GIF</footer></main>
+<script>
+const p=new URLSearchParams(location.search), has=k=>p.has(k), s=document.querySelector('section')
+document.body.className=['light','groups','forum','dm'].filter(has).join(' ')
+if(has('frame')){
+ p.delete('frame')
+ const f=document.createElement('iframe');f.style='width:94vw;height:91vh;margin:3vh 2vw';f.src='chat.html?'+p
+ document.body.replaceChildren(f)
+}else{
+const seed=Number(p.get('seed')||37), n=Number(p.get('n')||132)
+let low=has('up')?Math.max(0,n-36):0, high=has('feed')?Math.min(n,36):n
+const events=window.traceLog=[]
+function log(type){events.push([performance.now(),type,low,high,s.scrollTop,s.scrollHeight,s.clientHeight])}
+function message(j){
+ const a=document.createElement('article'),k=(j*31+seed)%5,name=['Ada','Eli','Mo','Lyn','Kai'][k]
+ a.id='m'+j;a.className=j%9?'':'hot'
+ const line=['Found a sheltered landing near the north trail.','Can we move the survey to Friday?','The local preview is ready 🌅','Here are the notes from the second team.','I checked the map twice.'][k]
+ a.innerHTML='<i style="background:hsl('+k*69+' 52% 42%)">'+name[0]+'</i><div><b>'+name+'</b> <small>'+['Lead','Scout','Guest','Mod','Engineer'][k]+' · '+Math.floor(j/60)+':'+String(j%60).padStart(2,'0')+' · #'+j+'</small>'+
+ (j%4?'':'<blockquote>↳ Reply to #'+Math.max(0,j-2)+'<br>Meet at the old pier.</blockquote>')+
+ '<div>'+line.repeat(1+j%3)+'</div>'+(j%7?'':'<pre>for station in route:\n    sample('+j+', station)</pre>')+
+ (j%3?'':' 👍 '+(j%17+1)+'　🚀 3')+(j%8?'':'<blockquote>🗺 Field report '+j+'<br>Wind and tide predictions</blockquote>')+
+ (has('gif')&&j%10===0?'<img src="motion.gif" width="192" height="68">':'')+
+ (has('lazy')&&j%6===0?'<img loading="lazy" width="248" height="90" src="data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="248" height="90"><rect width="248" height="90" fill="teal"/><text x="20" y="48" fill="white">Island '+j+'</text></svg>')+'">':'')+'</div>'
+ return a
+}
+function render(){
+ const b=document.createDocumentFragment()
+ for(let j=low;j<high;j++){
+ if(j%15===0){const h=document.createElement('strong');h.textContent=(j===30?'Unread • ':'')+'Day '+(1+j/15);b.append(h)}
+ b.append(message(j))
+ }
+ s.replaceChildren(b)
+}
+if(has('ruler')){
+ for(let j=0;j<n;j++){
+ let c=document.createElement('canvas');c.width=600;c.height=40;let g=c.getContext('2d')
+ g.fillStyle='white';g.fillRect(0,0,600,40);g.fillStyle='black'
+ for(let i=0;i<16;i++)if(j>>i&1)g.fillRect(10+i*12,0,9,40)
+ g.font='18px monospace';g.fillText('ROW '+j,240,26);g.fillRect(0,0,600,1);s.append(c)
+ }
+}else render()
+if(has('up'))s.scrollTop=s.scrollHeight
+else if(has('mid'))s.scrollTop=(s.scrollHeight-s.clientHeight)/2
+if(has('smooth'))s.style.scrollBehavior='smooth'
+if(has('banner'))document.body.insertAdjacentHTML('beforeend','<div id="cookie">Cookie preferences　 •　 Synthetic notice</div>')
+let busy=false,started=false
+s.onscroll=()=>{
+ log('scroll')
+ if(!started&&has('change')){
+ started=true
+ for(let i=1;i<=4;i++)setTimeout(()=>{
+ const a=[...s.querySelectorAll('article')].find(x=>x.getBoundingClientRect().top>100)
+ if(a){a.lastElementChild.append(' • edited '+i);a.dataset.edited=i}
+ s.append(message(high++));log('edit+append')
+ },i*920)
+ }
+ if(busy)return
+ const up=has('up')&&low>0&&s.scrollTop<300
+ if(!up&&!((has('feed')||has('up'))&&high<n&&s.scrollHeight-s.clientHeight-s.scrollTop<350))return
+ busy=true
+ setTimeout(()=>{
+ const anchor=[...s.querySelectorAll('article')].find(x=>x.getBoundingClientRect().bottom>56)
+ const before=anchor.getBoundingClientRect().top
+ if(up){low=Math.max(0,low-18);high=Math.min(high,low+54)}
+ else {high=Math.min(n,high+18);if(has('up'))low=Math.max(low,high-54)}
+ render()
+ s.scrollTo({top:s.scrollTop+document.getElementById(anchor.id).getBoundingClientRect().top-before,behavior:'instant'})
+ log('load');busy=false
+ },Number(p.get('delay')||160))
+}
+log('ready')
+}
+</script>
