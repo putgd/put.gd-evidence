@@ -1,0 +1,947 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.30",
+ "checks": [
+  {
+   "interactions": [
+    "tray.menu-edit-clipboard"
+   ],
+   "recipe": "tray.edit_clipboard",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:04:49Z",
+   "sentence": "one operation admitted for one real input; new edit operation; clipboard image editor; the picture is on disk; the editor has the picture that was on the clipboard",
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "Edit clipboard image gives the editor the copied picture, compared pixel by pixel. One PNG picture of four colours is tried, the same in every run, so an older one isn't ruled out. That the editor's window is on the screen is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "tray.menu-edit-clipboard",
+     "shown_by": "the editor has the picture that was on the clipboard",
+     "sha256": "60a5f738c60ae90d3bc3e6808306d6f47cb2465c7a3851a3bb193c09aaeb8055"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-edit-clipboard"
+   ],
+   "recipe": "tray.edit_clipboard",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:05:58Z",
+   "sentence": "Expected: the editor has the picture that was on the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-edit-clipboard",
+     "shown_by": "the editor has the picture that was on the clipboard",
+     "sha256": "d4a4e81ab08a64294eeb065dbb3bf14957a51364fab9859f911c7a3a7c4db194"
+    }
+   ]
+  },
+  {
+   "key": "lifecycle.quit",
+   "interactions": [
+    "tray.menu-quit"
+   ],
+   "recipe": "tray.quit_resident",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:00:49Z",
+   "sentence": "no process of put.gd is left; put.gd's icon is gone from the bar; private resident releases socket before relaunch; private fixture resident ready; fresh authenticated resident PID/start identity",
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "After Quit put.gd in the tray menu no program of put.gd is running.",
+   "proof": [
+    {
+     "name": "tray.menu-quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "6cb7306500998c628c2bb092bf0a0c9c7ea7994cbf6a1c46e2fb8a146d0ee933"
+    },
+    {
+     "name": "lifecycle.quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "6cb7306500998c628c2bb092bf0a0c9c7ea7994cbf6a1c46e2fb8a146d0ee933"
+    }
+   ]
+  },
+  {
+   "key": "lifecycle.quit",
+   "interactions": [
+    "tray.menu-quit"
+   ],
+   "recipe": "tray.quit_resident",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:02:20Z",
+   "sentence": "Expected: no process of put.gd is left",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "b2415dc7537771e1142eb742e20d520bcf0fa1730c871f1bf62ecaf65eed3a92"
+    },
+    {
+     "name": "lifecycle.quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "b2415dc7537771e1142eb742e20d520bcf0fa1730c871f1bf62ecaf65eed3a92"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.ignored-while-recording"
+   ],
+   "recipe": "tray.recorder_ignores_shortcut",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:58:45Z",
+   "sentence": "Shortcuts page; native shortcut recording ready; the row being recorded says the hotkey is taken; recorded chord admitted no operation; native shortcut recorder leaves operations and history unchanged",
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "While Settings waits for a new hotkey, pressing the hotkey that uploads the clipboard starts nothing. The hotkeys of other actions are not pressed.",
+   "proof": [
+    {
+     "name": "shortcut.ignored-while-recording",
+     "shown_by": "recorded chord admitted no operation",
+     "sha256": "8f671b1c27c6d418f0931c6e58739a6312a569e2c62e91ac76a7f951522bce06"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shortcut.ignored-while-recording"
+   ],
+   "recipe": "tray.recorder_ignores_shortcut",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:59:27Z",
+   "sentence": "Expected: recorded chord admitted no operation",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shortcut.ignored-while-recording",
+     "shown_by": "recorded chord admitted no operation",
+     "sha256": "0b7272ae010ecdc3ec455c445fe2d6b6dee21e45d55824075eda1cc6dc4aff3c"
+    }
+   ]
+  },
+  {
+   "key": "lifecycle.quit",
+   "interactions": [
+    "tray.menu-quit"
+   ],
+   "recipe": "tray.quit_resident",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:19:44Z",
+   "sentence": "no process of put.gd is left; put.gd's icon is gone from the bar; private resident releases socket before relaunch; private fixture resident ready; fresh authenticated resident PID/start identity",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "After Quit put.gd in the tray menu no program of put.gd is running.",
+   "proof": [
+    {
+     "name": "tray.menu-quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "6a7473163193590897602831542953d33e34a383523c9c4b3751c1325372b7c5"
+    },
+    {
+     "name": "lifecycle.quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "6a7473163193590897602831542953d33e34a383523c9c4b3751c1325372b7c5"
+    }
+   ]
+  },
+  {
+   "key": "lifecycle.quit",
+   "interactions": [
+    "tray.menu-quit"
+   ],
+   "recipe": "tray.quit_resident",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:20:57Z",
+   "sentence": "Expected: no process of put.gd is left",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "937ef2049147cb9be452bb741321f89fc518fd7ba21b4f70e66e4d3193acb380"
+    },
+    {
+     "name": "lifecycle.quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "937ef2049147cb9be452bb741321f89fc518fd7ba21b4f70e66e4d3193acb380"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:01:38Z",
+   "sentence": "The button said why and left the file as it was for 7 reasons: folder, owner, running upload, changed file, missing and wrong signature, no room. While an update waits, Settings offers Restart put.gd in its place.",
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although its folder can not be written to",
+     "sha256": "23fe5fc431875b141e44c6e0feffe9a93ae7777286f4f9649e4f2e46115e373b"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although its folder can not be written to",
+     "sha256": "20d48aa29489c3b9592c24d06b485137cedb12172e99f26217c1f252f3606505"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although the file belongs to another user",
+     "sha256": "2f1accf3815e7497d5bdca3483d191cacba3f4952dd646013bc1c66644299ac9"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although the file belongs to another user",
+     "sha256": "ab4d04c3a545c76b00d2cd483ab5ff135181010553ec0ff477a71d264c4c9176"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although the downloaded file was changed",
+     "sha256": "1d489cec2199526042a7c734c8044cb2ad12fd6dde3a70e7afd60acd9dd551b2"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although the downloaded file was changed",
+     "sha256": "db6904efbd2086bb430363fd3cb21a1e660751ceb67ded8acd910eaf99dd3f98"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although the list of checksums had no signature",
+     "sha256": "afd01d2b2f6aac395f809efdb9981ab56a499ed80dac34133108b82d525e61cc"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although the list of checksums had no signature",
+     "sha256": "8cc070e648ae0a5cd2b706397b4e33f234c0606a28ddc6d8ea40d0385898c4bd"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although the list of checksums was rewritten",
+     "sha256": "caa45e7d4f202162f90846082a1b7276c87de2c16efd87e679b8f5694de4a478"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although the list of checksums was rewritten",
+     "sha256": "37c8890e52df751684095cba10dbad051b713b0a45ac78ee4e8874480cb4cce0"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although an upload was running",
+     "sha256": "0db61539d4b6ce29c8f1855005556d194b42e4191a0546487def4d53496bf439"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although an upload was running",
+     "sha256": "b410901286b857b9da2f48aa0c78950661d2364a530d0c28bca50ea67e539d8e"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "while an installed update waits, Settings offers the restart and not the update",
+     "sha256": "d9382626a3419805dd7e0425a4ea76a8bb742421f545d120daf6b53903b5ed23"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although there was no room for a second copy",
+     "sha256": "b3ec427b475aa0f640a1d22e4910d22eaf80b94422190e3ff49208383dd2755a"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although there was no room for a second copy",
+     "sha256": "bfe2713017dbe9f2838eb47f83fe3f8ec703e7e3c381c6ba4feb5d47c078d182"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:03:30Z",
+   "sentence": "the update was installed although its folder can not be written to",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although its folder can not be written to",
+     "sha256": "e932cd5475e9a19bd796a24dc5b30e15b6e646c5e648ff534ea24bbb34e535d3"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:06:52Z",
+   "sentence": "Settings gave no reason for any of these: folder, owner, image, unsigned, sums, room",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although its folder can not be written to",
+     "sha256": "4798611d0ee4475f809092c19b429a5eeb0c8d99572fca5f36577edccf86de68"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although the file belongs to another user",
+     "sha256": "62794ad4896173fb9638ab0813568e004411261295a57643c90d98d61387b9a7"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although the downloaded file was changed",
+     "sha256": "b13bff537fc261c4010c44a38dd32a6a8dbcd72297da1264de39f92f594f0b61"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although the list of checksums had no signature",
+     "sha256": "8601fd418bb3fa38c527129bfda7aa16d7d02f3f537f9ed7841b8c3643a6d0d7"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although the list of checksums was rewritten",
+     "sha256": "4cc35c9ab3e2c77d55c3a652e65e64810eb7b1f1b4607a4b6f6052963cc59f51"
+    },
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although there was no room for a second copy",
+     "sha256": "e7d49e4b29407ae942eb07da9f28427f8df27f782fd249482affc0f04b8c20d8"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:07:21Z",
+   "sentence": "the update was installed although the file belongs to another user",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although the file belongs to another user",
+     "sha256": "d8c6d2fcc17936cf2d8af16376a5542aa89d1adb8deed8747a260fa619727e9d"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:07:57Z",
+   "sentence": "the update was installed although an upload was running",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although an upload was running",
+     "sha256": "d7343727330313acd5fca7953f4306034c1537a59f5536e8387dd9bc7e4b0072"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:08:51Z",
+   "sentence": "Settings does not say 'An upload is running. Install the update after it finishes', although an upload was running",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "Settings says why it does not install the update although an upload was running",
+     "sha256": "227220753702799493df1572436125260be231539fdaad287a6613492e5d08bd"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:09:21Z",
+   "sentence": "the update was installed although the downloaded file was changed",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although the downloaded file was changed",
+     "sha256": "2e51e541fc65c081a90ec84fc3b2b341f50855359d6231fa4d9c467fa6487cf4"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:09:52Z",
+   "sentence": "the update was installed although the list of checksums had no signature",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although the list of checksums had no signature",
+     "sha256": "3bdb5577ada67bf94cf5637a56827ff1187cfa4f1bde3070b0d87557ed073325"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:10:25Z",
+   "sentence": "the update was installed although the list of checksums was rewritten",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although the list of checksums was rewritten",
+     "sha256": "dbba4c9337c4fb6939206ba48535414266217659e4f3e8e62cd9f0d0ce7ec613"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:10:54Z",
+   "sentence": "Settings still offers the update that waits for the restart",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "while an installed update waits, Settings offers the restart and not the update",
+     "sha256": "62772c4feb6e4f7128ed6c6d5096a951db3e1e848044b1f64b67575c7667e458"
+    }
+   ]
+  },
+  {
+   "key": "update.refusals",
+   "interactions": [],
+   "recipe": "update.refusals",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T15:11:19Z",
+   "sentence": "the update was installed although there was no room for a second copy",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/updates.py@d4a134289845f3458974d165c0255ce59d8810d3",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.refusals",
+     "shown_by": "the button does not install the update although there was no room for a second copy",
+     "sha256": "405e63fba824b75042431a71bd993de1f032ab8c4b8686ee110760c6dd3eaaaf"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.narrow-labels"
+   ],
+   "recipe": "shell_menus.narrow_labels",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:27:45Z",
+   "sentence": "the header has its commands; the narrow window shows shorter command buttons; the main command keeps its words, the last one gives them up; every command is still on one row",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@1187c228cbd478d94d5f3aeb7f20db5187694fcd",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "In a narrow window the later commands in the header get shorter. That all stay on one row passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "shell.narrow-labels",
+     "shown_by": "the narrow window shows shorter command buttons",
+     "sha256": "9757a95d27c42f757fb97b161bddc713b5735e7d282f1ec3b838e561854e7e6c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.narrow-labels"
+   ],
+   "recipe": "shell_menus.narrow_labels",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:28:12Z",
+   "sentence": "Expected: the narrow window shows shorter command buttons",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@1187c228cbd478d94d5f3aeb7f20db5187694fcd",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.narrow-labels",
+     "shown_by": "the narrow window shows shorter command buttons"
+    }
+   ]
+  },
+  {
+   "key": "capture.all-then-edit",
+   "interactions": [],
+   "recipe": "tray.capture_then_edit",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:11:39Z",
+   "sentence": "the blur is in the picture on the server; the rest of the picture on the server is what the screen showed; the server has the same picture as the saved copy; the link is on the clipboard",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The redaction drawn in the editor is black in the saved copy. Which capture lies under it isn't shown: the screen stands still, so an older one from this check would look the same. The other captures, the blur, the server's picture and the copied link are checked too, but no failure tried them.",
+   "proof": [
+    {
+     "name": "capture.all-then-edit",
+     "shown_by": "the redaction is black in the picture in the saved copy",
+     "sha256": "bfe0e1fd63e370c378bbbdd3e4d3d239e765679e36d37f4cd8f33b9fa3681a24"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the redaction is black in the picture in the saved copy"
+    }
+   ]
+  },
+  {
+   "key": "capture.all-then-edit",
+   "interactions": [],
+   "recipe": "tray.capture_then_edit",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:13:04Z",
+   "sentence": "Expected: the redaction is black in the picture in the saved copy",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "capture.all-then-edit",
+     "shown_by": "the redaction is black in the picture in the saved copy",
+     "sha256": "f0f1489e62dc69417f330ac4475d29b7ccb92368c24959a7080a089d45d2a540"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the redaction is black in the picture in the saved copy"
+    }
+   ]
+  },
+  {
+   "key": "lifecycle.quit",
+   "interactions": [
+    "tray.menu-quit"
+   ],
+   "recipe": "tray.quit_resident",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:06:57Z",
+   "sentence": "no process of put.gd is left; put.gd's icon is gone from the bar; private resident releases socket before relaunch; private fixture resident ready; fresh authenticated resident PID/start identity",
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "After Quit put.gd in the tray menu no program of put.gd is running.",
+   "proof": [
+    {
+     "name": "tray.menu-quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "d570619fc3e3af17b7bab0ea663d18fc333475585b59373f879c10c65c060d10"
+    },
+    {
+     "name": "lifecycle.quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "d570619fc3e3af17b7bab0ea663d18fc333475585b59373f879c10c65c060d10"
+    }
+   ]
+  },
+  {
+   "key": "lifecycle.quit",
+   "interactions": [
+    "tray.menu-quit"
+   ],
+   "recipe": "tray.quit_resident",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:07:49Z",
+   "sentence": "Expected: no process of put.gd is left",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@bf8c98e226cd164e188947e243adfc897f44096f",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "1dea3cebfcfbfaeac5bc24aac59db37b805ca1e2516fccdf18b0afac17500cbf"
+    },
+    {
+     "name": "lifecycle.quit",
+     "shown_by": "no process of put.gd is left",
+     "sha256": "1dea3cebfcfbfaeac5bc24aac59db37b805ca1e2516fccdf18b0afac17500cbf"
+    }
+   ]
+  },
+  {
+   "key": "update.desktop-updater",
+   "interactions": [],
+   "recipe": "update.desktop-updater",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:51:20Z",
+   "sentence": "Software Updater lists put.gd and updated it from 26.1222.9554-nightly to 26.1222.9658-nightly, and changed no other package.",
+   "code": "tools/lab/map_suite/checks/repositories.py@b85d49e59e81bf4fdf4e2ed7215903d021d093a0",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.desktop-updater",
+     "shown_by": "the updater of the desktop lists put.gd",
+     "sha256": "0d7e3ad7a00da0acd4e6f37c3281a3547160a72b4dae97e64c018f078ab40b61"
+    },
+    {
+     "name": "update.desktop-updater",
+     "shown_by": "after the update the package manager has the new put.gd",
+     "sha256": "05a89516999890adcd032a63cf7b3e05641370548a615e4d61a1a4db73860d15"
+    },
+    {
+     "name": "update.desktop-updater",
+     "shown_by": "the update changes no other package",
+     "sha256": "05a89516999890adcd032a63cf7b3e05641370548a615e4d61a1a4db73860d15"
+    }
+   ]
+  },
+  {
+   "key": "update.desktop-updater",
+   "interactions": [],
+   "recipe": "update.desktop-updater",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:54:09Z",
+   "sentence": "the desktop's updater does not list put.gd",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/repositories.py@b85d49e59e81bf4fdf4e2ed7215903d021d093a0",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.desktop-updater",
+     "shown_by": "the updater of the desktop lists put.gd",
+     "sha256": "e833ac4f75a55cf6d46e85c6cb07fbb98d44fddfb9268efa70a6f84a3c539847"
+    }
+   ]
+  },
+  {
+   "key": "update.desktop-updater",
+   "interactions": [],
+   "recipe": "update.desktop-updater",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:55:39Z",
+   "sentence": "after the update the package manager has 26.1222.9554~nightly",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/repositories.py@b85d49e59e81bf4fdf4e2ed7215903d021d093a0",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.desktop-updater",
+     "shown_by": "after the update the package manager has the new put.gd",
+     "sha256": "277d69fa2758ba7b8a6f1c41bc7d5e3f377d2afaa0394cbf3f745472273c7cee"
+    }
+   ]
+  },
+  {
+   "key": "update.desktop-updater",
+   "interactions": [],
+   "recipe": "update.desktop-updater",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T14:57:03Z",
+   "sentence": "the update changed other packages as well: less",
+   "red": true,
+   "code": "tools/lab/map_suite/checks/repositories.py@b85d49e59e81bf4fdf4e2ed7215903d021d093a0",
+   "source": {
+    "files": "8a4adb8ff311c25d9e5a545f35ea7bff39b50d7bbbae65c614b470c8a76b5f9d",
+    "commit": "662130bdd0fe9f2dac9a652da0537b8bb55292c4",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "update.desktop-updater",
+     "shown_by": "the update changes no other package",
+     "sha256": "47192ac3b2108a77ec346dac21593348d14b23f4fba6c43f6093d45efaa02f5b"
+    }
+   ]
+  }
+ ]
+}
