@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-scroll-125-percent-lines](2026-12-23-scroll-125-percent-lines/README.md) | — | Scrolling capture at 125%: a text editor's lines move by 22.5 px, and no single offset fits |
 | [2026-12-23-map-results-38dfba6826](2026-12-23-map-results-38dfba6826/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-scroll-quick-holes-fix](2026-12-23-scroll-quick-holes-fix/README.md) | — | Scrolling capture: small pictures seen in one frame only come out whole |
 | [2026-12-23-map-results-5fdf0d36e0](2026-12-23-map-results-5fdf0d36e0/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
