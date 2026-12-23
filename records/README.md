@@ -9,6 +9,19 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-map-results-706155bf6c](2026-12-23-map-results-706155bf6c/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
+| [2026-12-23-map-results-3e2ba39d30](2026-12-23-map-results-3e2ba39d30/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
+| [2026-12-23-map-results-331e425c9d](2026-12-23-map-results-331e425c9d/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
+| [2026-12-23-map-results-2af398211c](2026-12-23-map-results-2af398211c/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
+| [2026-12-22-map-results-b9a9371c50](2026-12-22-map-results-b9a9371c50/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-af97f725f8](2026-12-22-map-results-af97f725f8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-9e68e6e97a](2026-12-22-map-results-9e68e6e97a/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-69964526ae](2026-12-22-map-results-69964526ae/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-5f5fdba140](2026-12-22-map-results-5f5fdba140/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-549bc80c32](2026-12-22-map-results-549bc80c32/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-40114cb048](2026-12-22-map-results-40114cb048/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-3b11b58b87](2026-12-22-map-results-3b11b58b87/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-0381950b09](2026-12-22-map-results-0381950b09/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-about-return-on-mint](2026-12-22-about-return-on-mint/README.md) | — | Return in About opens Build details on Linux Mint |
 | [2026-12-23-map-page](2026-12-23-map-page/README.md) | — | Pictures of the simpler map.put.gd |
 | [2026-12-22-quick-redact-spelling-line](2026-12-22-quick-redact-spelling-line/README.md) | — | Quick redact covers more email addresses under a red spelling line |
