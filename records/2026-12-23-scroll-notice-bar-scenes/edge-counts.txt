@@ -1,0 +1,12 @@
+How often text touched the first or the last row of the picture where #3569 looks for the plain rows around it, and how often that code read outside the picture. Counted with edge-counter.patch on commit 8d6395592.
+
+input                                                        text at row 0   at the last row   reads outside
+drawn scenes, one-fixed-part, 163 captures                             101               731               0
+drawn scenes, short and long steps, 160 captures                        68               715               0
+recording lists-chrome_wiki_continuous, every third frame             1330                 0               0
+recording lists-firefox_python_notch                                  1910                 0               0
+recording lists125-arb125-normal-chromium-1-9027                       813                70               0
+recording lists-chrome_mdn_continuous                                    0                 0               0
+recording lists-chrome_news-aj_notch                                     0                 0               0
+
+Three more recordings never reached this code.

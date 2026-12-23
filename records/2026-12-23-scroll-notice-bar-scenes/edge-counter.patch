@@ -1,0 +1,21 @@
+--- a/src/core/ScrollTracker.cpp
++++ b/src/core/ScrollTracker.cpp
+@@ -1,3 +1,4 @@
++#include <cstdio>
+ // Scrolling capture's matching engine (#1515). See ScrollTracker.h for what it
+ // does, and for the MIT notice of wayscrollshot and mark-shot, whose band
+ // matcher (src/stitch/band, crates/shot-stitch) this file ports:
+@@ -4594,9 +4595,12 @@
+       while (y0 < end && !cur.cellTexRow(y0)[c]) ++y0;
+       while (y1 > y0 && !cur.cellTexRow(y1)[c]) --y1;
+       if (y0 == end) continue;
++      static long edge0 = 0, edgeH = 0, outside = 0;
++      static struct Tell { ~Tell() { std::fprintf(stderr, "EDGE text at row 0: %ld, at the last row: %ld, reads outside: %ld\n", edge0, edgeH, outside); } } tell;
++      edge0 += y0 == 0; edgeH += y1 == H - 1;
+       // Plain is two rows alike: a letter's soft edge shows no texture either.
+       const auto plain = [&](int y, int next) {
+-        return !cur.cellTexRow(y)[c] && !cur.cellTexRow(next)[c] &&
++        return !cur.cellTexRow(y)[c] && !((next < 0 || next >= H) && ++outside) && !cur.cellTexRow(next)[c] &&
+                int(absDiff(cur.cellRow(y)[c], cur.cellRow(next)[c])) <= strict;
+       };
+       const int lo = std::max(1, y0 - 2 * R), hi = std::min(H - 2, y1 + 2 * R);
