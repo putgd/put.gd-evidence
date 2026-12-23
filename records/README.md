@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-map-results-38dfba6826](2026-12-23-map-results-38dfba6826/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-scroll-quick-holes-fix](2026-12-23-scroll-quick-holes-fix/README.md) | — | Scrolling capture: small pictures seen in one frame only come out whole |
 | [2026-12-23-map-results-5fdf0d36e0](2026-12-23-map-results-5fdf0d36e0/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-22-map-results-6533865b1d](2026-12-22-map-results-6533865b1d/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
