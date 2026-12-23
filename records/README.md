@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-map-results-2733ffedb4](2026-12-23-map-results-2733ffedb4/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-old-capture-bugs-round-2](2026-12-23-old-capture-bugs-round-2/README.md) | #2 | Six old scrolling-capture bugs, tried again on nightly 26.1223.10437 |
 | [2026-12-23-map-results-c7435e5d70](2026-12-23-map-results-c7435e5d70/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-old-capture-bugs-guests](2026-12-23-old-capture-bugs-guests/README.md) | — | Old capture bug retried on nightly 10101: auto-scroll that pauses itself |
