@@ -1,0 +1,1668 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.17",
+ "checks": [
+  {
+   "interactions": [
+    "shell.edit-source-menu"
+   ],
+   "recipe": "shell_menus.edit_sources",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:00:48Z",
+   "sentence": "owned runtime menu actions are visible: Edit clipboard image; the entry starts one operation; the clipboard picture opens in the editor; the editor has the picture from the clipboard",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Edit clipboard image in the menu opens the picture on the clipboard in the editor, not the last capture. Edit an image file is not tried.",
+   "proof": [
+    {
+     "name": "shell.edit-source-menu",
+     "shown_by": "the editor has the picture from the clipboard",
+     "sha256": "37a66d383d30f7359371358ec942695806912e34e2ab8670ef9ab02fd2de0f57"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edit-source-menu"
+   ],
+   "recipe": "shell_menus.edit_sources",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:02:03Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: the editor has the picture from the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.edit-source-menu",
+     "shown_by": "the editor has the picture from the clipboard",
+     "sha256": "4826c4edfd2453c6ade6ff79cdc5c14d7902cd127f2f125507d35b4498e792b1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:07:20Z",
+   "sentence": "Capture scrolling region & edit waits for the region to scroll; the scrolling capture starts after the drag; the scrolling capture opens in the editor",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Capture scrolling region and Capture scrolling region & edit each wait for an area to be selected, and with & edit the capture opens in the editor. What the capture shows is not looked at. That Escape cancels passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll",
+     "sha256": "32864bfeeb33c792688802719a6c0c30f8892b9c23f215745c373e60589631df"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll",
+     "sha256": "837b7ffa9374c784e720884fa0035f9a9e54ce2f55463afab18f0b8ac1aeae5a"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor",
+     "sha256": "76e0350771ad822f30388b0aac8ee1f3d3131bcd16a12b0906eefa0cdeb78575"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:09:38Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: Capture scrolling region waits for the region to scroll; Capture scrolling region & edit waits for the region to scroll; the scrolling capture opens in the editor",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.save-diagnostics"
+   ],
+   "recipe": "tray.save_diagnostics",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:50:57Z",
+   "sentence": "package was saved without publication; one valid diagnostics package exists in the selected private folder; the package tells about this very upload",
+   "code": "tools/lab/surface_driver/recipes/tray.py@36c7a6bb200dd96e90d6e4a0764b40df6cdd12c9",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "shows": "The button on the banner Local save failed saves one package in the folder set in put.gd's settings. That it can be read and tells about this very upload was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "notification.save-diagnostics",
+     "shown_by": "one valid diagnostics package exists in the selected private folder",
+     "sha256": "f66bdd56bc951a69d5a49f7cf7d2888fa5aa764f48f7cfd50a80381799bb126d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.save-diagnostics"
+   ],
+   "recipe": "tray.save_diagnostics",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:51:22Z",
+   "sentence": "Expected: one valid diagnostics package exists in the selected private folder",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@36c7a6bb200dd96e90d6e4a0764b40df6cdd12c9",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "notification.save-diagnostics",
+     "shown_by": "one valid diagnostics package exists in the selected private folder"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.saved-locally"
+   ],
+   "recipe": "tray.saved_locally",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:15:55Z",
+   "sentence": "saved-local toast agrees with operation inspection; desktop notification: Saved locally; notification has an observable body or title; drawn shell popup: Saved locally",
+   "code": "tools/lab/surface_driver/recipes/tray.py@85fd7ff9f124bfea0a1f635ddb17c9f2c89ec857",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "The desktop shows the banner Saved locally after a copied text is saved. Its second line is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "notification.saved-locally",
+     "shown_by": "drawn shell popup: Saved locally",
+     "sha256": "19dac6fdfd74795e1358adb630986c0c3528c27e00cd55b80015cc90dfdae8bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.saved-locally"
+   ],
+   "recipe": "tray.saved_locally",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:16:18Z",
+   "sentence": "Expected: drawn shell popup: Saved locally",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@85fd7ff9f124bfea0a1f635ddb17c9f2c89ec857",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "notification.saved-locally",
+     "shown_by": "drawn shell popup: Saved locally",
+     "sha256": "14e037b30c82b9c0e92ebeb2beafcb754d6e3f004def68b1afc063b49e371c2a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:51:50Z",
+   "sentence": "the album has another destination; the window says that the album's own destination can't show it, and Share is off; the list marks it; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "shows": "An album goes to the destination chosen under To. If the usual one can't show albums, the window says so and takes another; if the album's own can't, it says so and Share is off. Tried with two S3 folders and Litterbox.",
+   "proof": [
+    {
+     "name": "page.destination",
+     "shown_by": "the album is on the destination that was chosen",
+     "sha256": "720059fbb374504fc0f3d0f0b74ba75250c6568022af7cb00fa243ea6a8f83e9"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says why the usual destination is not used",
+     "sha256": "a8577fc9363d9b56e479fe875cd4d37cce79dd99f4630cc76357a47595594779"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says that the album's own destination can't show it, and Share is off",
+     "sha256": "366483ff1eec1e2b5f4c02268826c415022d5203aee4d3b2f06805d6ad711924"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:54:11Z",
+   "sentence": "Expected: the album is on the destination that was chosen: it is on another; and: timeout: the window says why the usual destination is not used; and: timeout: the window says that the album's own destination can't show it, and Share is off",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "202dc74d4e46618170c3a89741cbb6497eaf0e495d33b4dd7ee978b047e3d037",
+    "commit": "d67853a54a7f9ea57a22a929e4f7684aa9b286a7",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.destination",
+     "shown_by": "the album is on the destination that was chosen",
+     "sha256": "d765470d5267419a516fb5b83f93a38f78f011450aeeed669304b456a5be1856"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says why the usual destination is not used",
+     "sha256": "5fc2a436dea61c8e593064b0d66b0384d9e0cadfb6d33ccdecb20584d3131f86"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says that the album's own destination can't show it, and Share is off",
+     "sha256": "a2b1f2c62d3bf859e58b94c6a41cf0fc24cd433444ca60692abde8ca28d745f1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.config-file"
+   ],
+   "recipe": "settings_folders.config_file",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:02:11Z",
+   "sentence": "Settings section Advanced; the file manager shows the folder that holds the file; the file manager shows the folder putgd; the folder stays open; the file manager is closed again",
+   "code": "tools/lab/surface_driver/recipes/settings_folders.py@9dd6fed0d3aaffcc58f164eb282c5806ae21e1d1",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "shows": "Only Show in folder: the file manager opens the folder that holds the settings file. Open in editor, Reload from file… and Copy path are not part of this check.",
+   "proof": [
+    {
+     "name": "advanced.config-file",
+     "shown_by": "the file manager shows the folder that holds the file",
+     "sha256": "fd971244325c222fbee5c8b590f3eabc9cb1fc7d96cb729323f8a0ca5090a7ac"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "advanced.config-file"
+   ],
+   "recipe": "settings_folders.config_file",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:06:39Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: the file manager shows the folder that holds the file",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/settings_folders.py@9dd6fed0d3aaffcc58f164eb282c5806ae21e1d1",
+   "source": {
+    "files": "82034ed23bd65da9c864997217792276891665e196d99b685cb6feae33ca57e0",
+    "commit": "b5063c26ddb5ad8e8be6224e3d379ca23ed6089b",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "advanced.config-file",
+     "shown_by": "the file manager shows the folder that holds the file",
+     "sha256": "78b1f6543905ec98ba6e65fe87f6d4f1e651922a8375088af91a65aeac4a6ae5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:23:36Z",
+   "sentence": "Esc closes the window and the album is there again afterwards; the empty album says what to do, and both of its ways lead there; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An album with a title or a caption stays after Cancel and Esc and goes after Discard; one with neither goes at once. Esc closes the window and keeps the album. In the empty album, Add images… and Open History work. What stays and what goes is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "page.discard",
+     "shown_by": "the album goes or stays as the question was answered, and goes at once without a title or captions",
+     "sha256": "8b94dbd2b071cbad6baf81264869ad3244212528ee3863a00aead21bca47c231"
+    },
+    {
+     "name": "page.key-esc",
+     "shown_by": "Esc closes the window and the album is there again afterwards",
+     "sha256": "3755591c8f5c4ebd021bf995ba6ff39a3fa6b20dcd46ebfad924851a8a154e9b"
+    },
+    {
+     "name": "page.empty",
+     "shown_by": "the empty album says what to do, and both of its ways lead there",
+     "sha256": "051854103ed3a8fd2a21080457dc1a2a475feb0384e30bf14a0369deaf10e87d"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:25:29Z",
+   "sentence": "Expected: the album goes or stays as the question was answered, and goes at once without a title or captions: Discard without a title or captions; Cancel, with a title; Esc on the question, with a title; Discard, with a title; Cancel,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.discard",
+     "shown_by": "the album goes or stays as the question was answered, and goes at once without a title or captions",
+     "sha256": "66a50e203b844297c11525ae6f1dcd7b7d4943cae64429a5afd12ade6bc201e2"
+    },
+    {
+     "name": "page.key-esc",
+     "shown_by": "Esc closes the window and the album is there again afterwards",
+     "sha256": "39c970d27c4d6a6bc5e13caf208f6429645bcf4387e34aef3820a693e6ec9b47"
+    },
+    {
+     "name": "page.empty",
+     "shown_by": "the empty album says what to do, and both of its ways lead there",
+     "sha256": "5d9cc5a0bd31d047fbc2d46e77b61ae4c713c961bcced11a4e1f5115e9fbecb3"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.edit-page"
+   ],
+   "recipe": "albums.back_from_history",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:21:01Z",
+   "sentence": "a cancelled album offers Edit album; a cancelled album; the album window with a cancelled album; Edit album brings back the title, the captions and the order; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "be0da2f50f28510515ebf9b8f708d7d9e3b5e46e241da2edfa7dfb25435f9868",
+    "commit": "fab7bad6a7be6da366879bfce54812fe77777789",
+    "changed": false
+   },
+   "shows": "Edit album brings back a failed album of two pictures and a cancelled one of one picture, by put.gd's own answer. Title, captions and order were right too, but the failure only empties the whole album.",
+   "proof": [
+    {
+     "name": "history.edit-page",
+     "shown_by": "Edit album brings back the title, the captions and the order",
+     "sha256": "e735a0b996192b8700158f75f8a82d8c5d868f33d01aaa95eeebd95d427eef82"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "history.edit-page"
+   ],
+   "recipe": "albums.back_from_history",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:22:32Z",
+   "sentence": "Expected: Edit album brings back the title, the captions and the order: an album that failed; a cancelled album",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "be0da2f50f28510515ebf9b8f708d7d9e3b5e46e241da2edfa7dfb25435f9868",
+    "commit": "fab7bad6a7be6da366879bfce54812fe77777789",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "history.edit-page",
+     "shown_by": "Edit album brings back the title, the captions and the order",
+     "sha256": "032652349491381193dde8140dad0a47ee31aeadc81da4b6759f2be1bd7d7bea"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.blocking"
+   ],
+   "recipe": "albums.blocking",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:24:08Z",
+   "sentence": "without it the album can be shared; and only that picture went; Share is off, with the reason, for each thing that stops an album; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "be0da2f50f28510515ebf9b8f708d7d9e3b5e46e241da2edfa7dfb25435f9868",
+    "commit": "fab7bad6a7be6da366879bfce54812fe77777789",
+    "changed": false
+   },
+   "shows": "With an item whose copy is gone, Share is off and the album window says why. An untested destination, a changed copy and more than 64 MB were tried and broken too, but the kept picture doesn't show them. The fix beside each reason worked, but no failure broke it.",
+   "proof": [
+    {
+     "name": "page.blocking",
+     "shown_by": "Share is off, with the reason, for each thing that stops an album",
+     "sha256": "6b35711109420fe7fe3f0fb31f163961670752d506a3b05ac8f48ba45e419d49"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.blocking"
+   ],
+   "recipe": "albums.blocking",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:25:42Z",
+   "sentence": "Expected: Share is off, with the reason, for each thing that stops an album: an untested destination; an item that is gone; an item that changed; more than an album holds",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "be0da2f50f28510515ebf9b8f708d7d9e3b5e46e241da2edfa7dfb25435f9868",
+    "commit": "fab7bad6a7be6da366879bfce54812fe77777789",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.blocking",
+     "shown_by": "Share is off, with the reason, for each thing that stops an album"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:56:50Z",
+   "sentence": "the album has another destination; the window says that the album's own destination can't show it, and Share is off; the list marks it; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An album goes to the destination chosen under To. If the usual one can't show albums, the window says so and takes another; if the album's own can't, it says so and Share is off. Tried with two S3 folders and Litterbox.",
+   "proof": [
+    {
+     "name": "page.destination",
+     "shown_by": "the album is on the destination that was chosen",
+     "sha256": "720059fbb374504fc0f3d0f0b74ba75250c6568022af7cb00fa243ea6a8f83e9"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says why the usual destination is not used",
+     "sha256": "30954043e088f04e569b53b6faa08ddefc1a6578bc7f599d72373e16d83ffe7b"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says that the album's own destination can't show it, and Share is off",
+     "sha256": "f3ca77831d8906858e2b2afa5b3869f400bb02f1f1fbff81c47ceb5e6d67b874"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:57:51Z",
+   "sentence": "Expected: the album is on the destination that was chosen: it is on another; and: timeout: the window says why the usual destination is not used; and: timeout: the window says that the album's own destination can't show it, and Share is off",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.destination",
+     "shown_by": "the album is on the destination that was chosen",
+     "sha256": "d765470d5267419a516fb5b83f93a38f78f011450aeeed669304b456a5be1856"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says why the usual destination is not used",
+     "sha256": "86408b84720bc1ca428073d54a0d9ee3696f96790a297108ad7e19464be6521b"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says that the album's own destination can't show it, and Share is off",
+     "sha256": "86408b84720bc1ca428073d54a0d9ee3696f96790a297108ad7e19464be6521b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:01:36Z",
+   "sentence": "Esc closes the window and the album is there again afterwards; the empty album says what to do, and both of its ways lead there; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "An album with a title or a caption stays after Cancel and Esc and goes after Discard; one with neither goes at once. Esc closes the window and keeps the album. In the empty album, Add images… and Open History work. What stays and what goes is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "page.discard",
+     "shown_by": "the album goes or stays as the question was answered, and goes at once without a title or captions",
+     "sha256": "8b94dbd2b071cbad6baf81264869ad3244212528ee3863a00aead21bca47c231"
+    },
+    {
+     "name": "page.key-esc",
+     "shown_by": "Esc closes the window and the album is there again afterwards",
+     "sha256": "3755591c8f5c4ebd021bf995ba6ff39a3fa6b20dcd46ebfad924851a8a154e9b"
+    },
+    {
+     "name": "page.empty",
+     "shown_by": "the empty album says what to do, and both of its ways lead there",
+     "sha256": "f099acc1e8b7c15e115457cc7bf47b1839a554bd530364942170facb134999d7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:03:49Z",
+   "sentence": "Expected: the album goes or stays as the question was answered, and goes at once without a title or captions: Discard without a title or captions; Cancel, with a title; Esc on the question, with a title; Discard, with a title; Cancel,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.discard",
+     "shown_by": "the album goes or stays as the question was answered, and goes at once without a title or captions",
+     "sha256": "66a50e203b844297c11525ae6f1dcd7b7d4943cae64429a5afd12ade6bc201e2"
+    },
+    {
+     "name": "page.key-esc",
+     "shown_by": "Esc closes the window and the album is there again afterwards",
+     "sha256": "39c970d27c4d6a6bc5e13caf208f6429645bcf4387e34aef3820a693e6ec9b47"
+    },
+    {
+     "name": "page.empty",
+     "shown_by": "the empty album says what to do, and both of its ways lead there",
+     "sha256": "fef452e410e53f2e3d4cd5e549e2d7438f4ebca29f36825546e6851f9c750f46"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.edit",
+    "sensitive.false-alarm",
+    "editor.false-alarm"
+   ],
+   "recipe": "albums.edit_and_false_alarm",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:08:21Z",
+   "sentence": "the upload to finish with a link; the link opens on the server; the picture uploaded from the editor hides the address and nothing else; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Not sensitive saves a report, from the panel and from the editor, and the panel stays open. From the editor the picture goes out with the address covered. That nothing is sent while the panel or the editor is open was right too, but no failure broke that alone.",
+   "proof": [
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "put.gd has a report from the panel, with what was found",
+     "sha256": "df687df80860fb4f258eafd2f55ca1e3de8cab9e4ea7bbf98e5191a8c02b1386"
+    },
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "the panel stays open after Not sensitive, and nothing is sent",
+     "sha256": "d9279b51255ac9a43f169e9e43f141bf5b714afe334071acb8896008765688e0"
+    },
+    {
+     "name": "editor.false-alarm",
+     "shown_by": "put.gd has a report from the editor, with what was found",
+     "sha256": "0082ffa2204644d1832844e6826fda890cf184737f41a1bf2167e8c95e8e2858"
+    },
+    {
+     "name": "sensitive.edit",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else",
+     "sha256": "4ed4342b7f7ee437c56a949fd94d2931ebc52ffb0214141eb87d54f3afb5eda8"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "sensitive.edit",
+    "sensitive.false-alarm",
+    "editor.false-alarm"
+   ],
+   "recipe": "albums.edit_and_false_alarm",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:09:58Z",
+   "sentence": "Expected: a report from the prompt; and: the panel stays open after Not sensitive, and nothing is sent: it went on; and: timeout: a report from the editor; and: the picture uploaded from the editor hides the address and nothing else:…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "put.gd has a report from the panel, with what was found",
+     "sha256": "0902235146628227d9bbbd8a01a48dba38d0b90f122e75faf63c0e0c1f976653"
+    },
+    {
+     "name": "sensitive.false-alarm",
+     "shown_by": "the panel stays open after Not sensitive, and nothing is sent",
+     "sha256": "63f834bb8f4e0f487433a545f1ffad35c2ad3f36352af6dd5d6795a9190d42a5"
+    },
+    {
+     "name": "editor.false-alarm",
+     "shown_by": "put.gd has a report from the editor, with what was found",
+     "sha256": "cef77f3b13322339dfede47a132f1510c0e99ba7050d37e5e7ea6055abd9f7a1"
+    },
+    {
+     "name": "sensitive.edit",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else",
+     "sha256": "3f0a2b7d01d395e76fe375fa1313afbb93dba236cd3b17174ec2f008fe3544f3"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture uploaded from the editor hides the address and nothing else"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edit-source-menu"
+   ],
+   "recipe": "shell_menus.edit_sources",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:32:40Z",
+   "sentence": "owned runtime menu actions are visible: Edit clipboard image; the entry starts one operation; the clipboard picture opens in the editor; the editor has the picture from the clipboard",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Edit clipboard image in the menu opens the picture on the clipboard in the editor, not the last capture. Edit an image file is not tried.",
+   "proof": [
+    {
+     "name": "shell.edit-source-menu",
+     "shown_by": "the editor has the picture from the clipboard",
+     "sha256": "37a66d383d30f7359371358ec942695806912e34e2ab8670ef9ab02fd2de0f57"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edit-source-menu"
+   ],
+   "recipe": "shell_menus.edit_sources",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:33:43Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: the editor has the picture from the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.edit-source-menu",
+     "shown_by": "the editor has the picture from the clipboard",
+     "sha256": "4826c4edfd2453c6ade6ff79cdc5c14d7902cd127f2f125507d35b4498e792b1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu"
+   ],
+   "recipe": "shell_menus.repeat_last_region",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:27:59Z",
+   "sentence": "the picture is on disk; owned runtime menu actions are visible: Repeat last region; the entry starts one operation; one picture is saved; the picture is what the same area shows now",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Repeat last region in the menu saves the area of the last capture as the screen shows it at that moment. Tried with one area on one screen. Of the ways to the menu only one is tried.",
+   "proof": [
+    {
+     "name": "shell.region-menu",
+     "shown_by": "the picture is what the same area shows now",
+     "sha256": "c81ed789a6b6ebeff019003f1908293151f4e6856f3da34c0cad3c5e653dd342"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is what the same area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu"
+   ],
+   "recipe": "shell_menus.repeat_last_region",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:29:17Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the picture is what the same area shows now; the picture is what the same area shows now",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.region-menu",
+     "shown_by": "the picture is what the same area shows now",
+     "sha256": "d02e4ef51bf92117ec290dfa9ef3fcd9cbd0c6376f115ecef7e6e29f7c690571"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is what the same area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.icon-idle"
+   ],
+   "recipe": "tray.idle",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:00:16Z",
+   "sentence": "the icon has the colour of the bar's other icons; synthetic tray setup command succeeded; visible desktop node: Open put.gd; idle menu has no cancel-upload row; idle menu has no attention latch",
+   "code": "tools/lab/surface_driver/recipes/tray.py@748c7d97b8219dfaef0806af0617857addd5d3c8",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "shows": "With nothing to do, put.gd's plain icon is drawn on the bar. That it has no status colour, matches its neighbours, and that its menu has no warning is checked too, but no failure was tried for that.",
+   "proof": [
+    {
+     "name": "tray.icon-idle",
+     "shown_by": "put.gd's own icon is drawn on the bar",
+     "sha256": "18c39ba1d8d68a708b546b13d6004791e60d099ed34f133a55b92f4b83391344"
+    }
+   ]
+  },
+  {
+   "key": "start.tray",
+   "interactions": [
+    "tray.icon-idle"
+   ],
+   "recipe": "tray.idle",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:01:11Z",
+   "sentence": "Expected: put.gd's own icon is drawn on the bar",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@748c7d97b8219dfaef0806af0617857addd5d3c8",
+   "source": {
+    "files": "db75061330dba7b3fe266d1ab41064108f24aefc75cc5f1b6025fa323daf3726",
+    "commit": "f8809c0e84393f2ff18f6f159dd554373ccdaa0e",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.icon-idle",
+     "shown_by": "put.gd's own icon is drawn on the bar"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.blocking"
+   ],
+   "recipe": "albums.blocking",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:46:42Z",
+   "sentence": "without it the album can be shared; and only that picture went; Share is off, with the reason, for each thing that stops an album; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "With an item whose copy is gone, Share is off and the album window says why. An untested destination, a changed copy and more than 64 MB were tried and broken too, but the kept picture doesn't show them. The fix beside each reason worked, but no failure broke it.",
+   "proof": [
+    {
+     "name": "page.blocking",
+     "shown_by": "Share is off, with the reason, for each thing that stops an album",
+     "sha256": "43354943213e6f0b0e01d70814d2f3ab51d1fc7542ae1173bf8d2944e211e2a7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.blocking"
+   ],
+   "recipe": "albums.blocking",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:48:35Z",
+   "sentence": "Expected: Share is off, with the reason, for each thing that stops an album: an untested destination; an item that is gone; an item that changed; more than an album holds",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.blocking",
+     "shown_by": "Share is off, with the reason, for each thing that stops an album"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edit-source-menu"
+   ],
+   "recipe": "shell_menus.edit_sources",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:33:03Z",
+   "sentence": "owned runtime menu actions are visible: Edit clipboard image; the entry starts one operation; the clipboard picture opens in the editor; the editor has the picture from the clipboard",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Edit clipboard image in the menu opens the picture on the clipboard in the editor, not the last capture. Edit an image file is not tried.",
+   "proof": [
+    {
+     "name": "shell.edit-source-menu",
+     "shown_by": "the editor has the picture from the clipboard",
+     "sha256": "37a66d383d30f7359371358ec942695806912e34e2ab8670ef9ab02fd2de0f57"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edit-source-menu"
+   ],
+   "recipe": "shell_menus.edit_sources",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:35:13Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: the editor has the picture from the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.edit-source-menu",
+     "shown_by": "the editor has the picture from the clipboard",
+     "sha256": "4826c4edfd2453c6ade6ff79cdc5c14d7902cd127f2f125507d35b4498e792b1"
+    }
+   ]
+  },
+  {
+   "key": "start.tray",
+   "interactions": [
+    "tray.icon-idle"
+   ],
+   "recipe": "tray.idle",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:24:00Z",
+   "sentence": "the drawn menu settled; the tray menu has the agreed rows, in order, and no other; the menu is on the screen; the icon has no status colour; the icon has the colour of the bar's other icons",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "With nothing to do, the panel shows put.gd's own icon without a status colour, and a right click on it opens its menu. That the icon has the colour of its neighbours is checked too, but no failure was tried for that.",
+   "proof": [
+    {
+     "name": "start.tray",
+     "shown_by": "the bar has put.gd's own icon",
+     "sha256": "36cbcf25b5c2ef696e53054556d5516c6a8eb65a2d839d2fcc27b99eb88d051e"
+    },
+    {
+     "name": "start.tray",
+     "shown_by": "the menu is on the screen",
+     "sha256": "7f1cb589cc8328c9eaaa30cef8e18e684ab13f4351befbc317e0e09479d1760b"
+    },
+    {
+     "name": "tray.icon-idle",
+     "shown_by": "the icon has no status colour",
+     "sha256": "94335b2a27ac5bab32eab066c8e4009300cf27eec95a4b94b8adc3c49506ec64"
+    }
+   ]
+  },
+  {
+   "key": "start.tray",
+   "interactions": [
+    "tray.icon-idle"
+   ],
+   "recipe": "tray.idle",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:26:15Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the bar has put.gd's own icon; the menu is on the screen; the icon has no status colour",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "start.tray",
+     "shown_by": "the bar has put.gd's own icon"
+    },
+    {
+     "name": "start.tray",
+     "shown_by": "the menu is on the screen"
+    },
+    {
+     "name": "tray.icon-idle",
+     "shown_by": "the icon has no status colour"
+    }
+   ]
+  },
+  {
+   "key": "start.tray",
+   "interactions": [
+    "tray.icon-idle"
+   ],
+   "recipe": "tray.idle",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:08:59Z",
+   "sentence": "the menu of an idle put.gd has no row: Capture failed; the menu of an idle put.gd has no row: Action failed; the icon has no status colour; the icon has the colour of the bar's other icons",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "With nothing to do, the panel shows put.gd's own icon without a status colour, and a right click on it opens its menu. That the icon has the colour of its neighbours and that the menu has no warning is checked too, but no failure was tried for that.",
+   "proof": [
+    {
+     "name": "start.tray",
+     "shown_by": "the bar has put.gd's own icon",
+     "sha256": "1e8b7da235e4b88f5303817ddade6e9b3e71217c28ee5539889427296bfb3fc3"
+    },
+    {
+     "name": "start.tray",
+     "shown_by": "the menu is on the screen",
+     "sha256": "3d1a0f1b4a2db00d1519fa5d751ae1baa98d52dba15656f09b3c9d64fb987f7f"
+    },
+    {
+     "name": "tray.icon-idle",
+     "shown_by": "the icon has no status colour",
+     "sha256": "2356ed28c67bc5978a5b1c4820a9d6bac8e0f8ff1a3d72e415c5ecac9625acc8"
+    }
+   ]
+  },
+  {
+   "key": "start.tray",
+   "interactions": [
+    "tray.icon-idle"
+   ],
+   "recipe": "tray.idle",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:10:42Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the bar has put.gd's own icon; the menu is on the screen; the icon has no status colour",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "start.tray",
+     "shown_by": "the bar has put.gd's own icon"
+    },
+    {
+     "name": "start.tray",
+     "shown_by": "the menu is on the screen"
+    },
+    {
+     "name": "tray.icon-idle",
+     "shown_by": "the icon has no status colour"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.blocking"
+   ],
+   "recipe": "albums.blocking",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:29:10Z",
+   "sentence": "without it the album can be shared; and only that picture went; Share is off, with the reason, for each thing that stops an album; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "With an item whose copy is gone, Share is off and the album window says why. An untested destination, a changed copy and more than 64 MB were tried and broken too, but the kept picture doesn't show them. The fix beside each reason worked, but no failure broke it.",
+   "proof": [
+    {
+     "name": "page.blocking",
+     "shown_by": "Share is off, with the reason, for each thing that stops an album",
+     "sha256": "f24c6eb731583e04789feb008c0475289b09de7a7b3d8fc0eb08c6dbdbc36cbd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.blocking"
+   ],
+   "recipe": "albums.blocking",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:30:12Z",
+   "sentence": "Expected: Share is off, with the reason, for each thing that stops an album: an untested destination; an item that is gone; an item that changed; more than an album holds",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@fb395a62e6745cb5d571cc36e399e2e200a4d08f",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.blocking",
+     "shown_by": "Share is off, with the reason, for each thing that stops an album"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edit-source-menu"
+   ],
+   "recipe": "shell_menus.edit_sources",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:02:13Z",
+   "sentence": "owned runtime menu actions are visible: Edit clipboard image; the entry starts one operation; the clipboard picture opens in the editor; the editor has the picture from the clipboard",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Edit clipboard image in the menu opens the picture on the clipboard in the editor, not the last capture. Edit an image file is not tried.",
+   "proof": [
+    {
+     "name": "shell.edit-source-menu",
+     "shown_by": "the editor has the picture from the clipboard",
+     "sha256": "37a66d383d30f7359371358ec942695806912e34e2ab8670ef9ab02fd2de0f57"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.edit-source-menu"
+   ],
+   "recipe": "shell_menus.edit_sources",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:02:47Z",
+   "sentence": "Expected: 1 broken in turn, each one missed: the editor has the picture from the clipboard",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.edit-source-menu",
+     "shown_by": "the editor has the picture from the clipboard",
+     "sha256": "4826c4edfd2453c6ade6ff79cdc5c14d7902cd127f2f125507d35b4498e792b1"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu"
+   ],
+   "recipe": "shell_menus.repeat_last_region",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:00:53Z",
+   "sentence": "the picture is on disk; owned runtime menu actions are visible: Repeat last region; the entry starts one operation; one picture is saved; the picture is what the same area shows now",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Repeat last region in the menu saves the area of the last capture as the screen shows it at that moment. Tried with one area on one screen. Of the ways to the menu only one is tried.",
+   "proof": [
+    {
+     "name": "shell.region-menu",
+     "shown_by": "the picture is what the same area shows now",
+     "sha256": "c81ed789a6b6ebeff019003f1908293151f4e6856f3da34c0cad3c5e653dd342"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is what the same area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.region-menu"
+   ],
+   "recipe": "shell_menus.repeat_last_region",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:01:39Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the picture is what the same area shows now; the picture is what the same area shows now",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.region-menu",
+     "shown_by": "the picture is what the same area shows now",
+     "sha256": "d6215d3281e1c63c0f1dbb809cb63ad797fa2c03db0427a79d1a5134b08aaa72"
+    },
+    {
+     "name": "marker",
+     "shown_by": "the picture is what the same area shows now"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:35:35Z",
+   "sentence": "the album has another destination; the window says that the album's own destination can't show it, and Share is off; the list marks it; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "shows": "An album goes to the destination chosen under To. If the usual one can't show albums, the window says so and takes another; if the album's own can't, it says so and Share is off. Tried with two S3 folders and Litterbox.",
+   "proof": [
+    {
+     "name": "page.destination",
+     "shown_by": "the album is on the destination that was chosen",
+     "sha256": "720059fbb374504fc0f3d0f0b74ba75250c6568022af7cb00fa243ea6a8f83e9"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says why the usual destination is not used",
+     "sha256": "59b6657f8a20cb38a3907e004d14eaf042f0b3c2167ba6321a4dc86356ac1e44"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says that the album's own destination can't show it, and Share is off",
+     "sha256": "e6183cf9f88beb4fe52515b4911931a516b654015ffc483f527852f1d18268b7"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:36:07Z",
+   "sentence": "Expected: the album is on the destination that was chosen: it is on another; and: timeout: the window says why the usual destination is not used; and: timeout: the window says that the album's own destination can't show it, and Share is off",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.destination",
+     "shown_by": "the album is on the destination that was chosen",
+     "sha256": "d765470d5267419a516fb5b83f93a38f78f011450aeeed669304b456a5be1856"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says why the usual destination is not used",
+     "sha256": "083e4ef0e98ebde93dfd48497c3fec7ff689524a3dd1075a0a7206472a4bbc29"
+    },
+    {
+     "name": "page.destination",
+     "shown_by": "the window says that the album's own destination can't show it, and Share is off",
+     "sha256": "083e4ef0e98ebde93dfd48497c3fec7ff689524a3dd1075a0a7206472a4bbc29"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:36:48Z",
+   "sentence": "Esc closes the window and the album is there again afterwards; the empty album says what to do, and both of its ways lead there; the check put back what it changed",
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "shows": "An album with a title or a caption stays after Cancel and Esc and goes after Discard; one with neither goes at once. Esc closes the window and keeps the album. In the empty album, Add images… and Open History work. What stays and what goes is put.gd's own answer.",
+   "proof": [
+    {
+     "name": "page.discard",
+     "shown_by": "the album goes or stays as the question was answered, and goes at once without a title or captions",
+     "sha256": "8b94dbd2b071cbad6baf81264869ad3244212528ee3863a00aead21bca47c231"
+    },
+    {
+     "name": "page.key-esc",
+     "shown_by": "Esc closes the window and the album is there again afterwards",
+     "sha256": "3755591c8f5c4ebd021bf995ba6ff39a3fa6b20dcd46ebfad924851a8a154e9b"
+    },
+    {
+     "name": "page.empty",
+     "shown_by": "the empty album says what to do, and both of its ways lead there",
+     "sha256": "cba5e20c1d7d440f7d5113cf74335ac89fa9cac00d3d86cf754cd0f18f5975bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:37:57Z",
+   "sentence": "Expected: the album goes or stays as the question was answered, and goes at once without a title or captions: Discard without a title or captions; Cancel, with a title; Esc on the question, with a title; Discard, with a title; Cancel,…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/albums.py@6dd4704b7f4aaf2f0e633cebfdb877584d7da7f3",
+   "source": {
+    "files": "770f1df9aab8dc4a84d2a63cf4939609c32fca044cf1ca10c39142da160e992f",
+    "commit": "7378d2ab66e7d48e1f033b7f483b6260e7196e29",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "page.discard",
+     "shown_by": "the album goes or stays as the question was answered, and goes at once without a title or captions",
+     "sha256": "66a50e203b844297c11525ae6f1dcd7b7d4943cae64429a5afd12ade6bc201e2"
+    },
+    {
+     "name": "page.key-esc",
+     "shown_by": "Esc closes the window and the album is there again afterwards",
+     "sha256": "39c970d27c4d6a6bc5e13caf208f6429645bcf4387e34aef3820a693e6ec9b47"
+    },
+    {
+     "name": "page.empty",
+     "shown_by": "the empty album says what to do, and both of its ways lead there",
+     "sha256": "5b2b804b835cfa75badab815fc5f08578c0f34df739ae6026f63f9cea9d1e14c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:07:48Z",
+   "sentence": "Capture scrolling region & edit waits for the region to scroll; the scrolling capture starts after the drag; the scrolling capture opens in the editor",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Capture scrolling region and Capture scrolling region & edit each wait for an area to be selected, and with & edit the capture opens in the editor. What the capture shows is not looked at. That Escape cancels passed without a failure of its own.",
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll",
+     "sha256": "76c191135f8c3ccf399c46e5023427fac0a4973149d60f93cc781fb32c41106f"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll",
+     "sha256": "76c191135f8c3ccf399c46e5023427fac0a4973149d60f93cc781fb32c41106f"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor",
+     "sha256": "255996531616917be26601ea92c31385d1cf6de678dfbbe78c72c348a87c70da"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:09:06Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: Capture scrolling region waits for the region to scroll; Capture scrolling region & edit waits for the region to scroll; the scrolling capture opens in the editor",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@b8a033bdd9dbac40a949c2cd0f2f7df68608bd71",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "shell.command-capture-scroll",
+     "shown_by": "Capture scrolling region waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "Capture scrolling region & edit waits for the region to scroll"
+    },
+    {
+     "name": "shell.edit-menu-scroll",
+     "shown_by": "the scrolling capture opens in the editor"
+    }
+   ]
+  }
+ ]
+}
