@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-23-scrolling-real-pages-2819](2026-12-23-scrolling-real-pages-2819/README.md) | #2819 | Scrolling captures of ten public pages with parts that stay in place (#2819) |
 | [2026-12-23-map-results-0e984cb7fe](2026-12-23-map-results-0e984cb7fe/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
 | [2026-12-23-scroll-notice-bar-scenes](2026-12-23-scroll-notice-bar-scenes/README.md) | #3569 | A notice bar opens during a scrolling capture: drawn scenes, nightly and #3569 |
 | [2026-12-23-auto-scroll-slow-pointer-thread](2026-12-23-auto-scroll-slow-pointer-thread/README.md) | — | Auto-scroll on GNOME while the thread that moves the pointer is slow |
