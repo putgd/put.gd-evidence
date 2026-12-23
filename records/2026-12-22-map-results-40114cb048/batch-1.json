@@ -1,0 +1,1312 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map suite 2026-12-23 batch 2.24",
+ "checks": [
+  {
+   "interactions": [
+    "notification.link-copy-result"
+   ],
+   "recipe": "tray.banner_link_copied",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:49:36Z",
+   "sentence": "notification has an observable body or title; drawn shell popup: Upload complete; the banner is on the screen; the banner says the link was copied; the clipboard has the link of this upload",
+   "code": "tools/lab/surface_driver/recipes/tray.py@85fd7ff9f124bfea0a1f635ddb17c9f2c89ec857",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "shows": "After one uploaded file GNOME shows a banner, put.gd's words for it say Link copied to clipboard, and the clipboard has the link of that upload. The words for albums, and for a link that couldn't be copied, are not tried.",
+   "proof": [
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the banner is on the screen",
+     "sha256": "48db09a9128ce5229ec162951e462efdd89cb31517bcea130d861a3bbf8194d8"
+    },
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the banner says the link was copied",
+     "sha256": "48db09a9128ce5229ec162951e462efdd89cb31517bcea130d861a3bbf8194d8"
+    },
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the clipboard has the link of this upload",
+     "sha256": "48db09a9128ce5229ec162951e462efdd89cb31517bcea130d861a3bbf8194d8"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.link-copy-result"
+   ],
+   "recipe": "tray.banner_link_copied",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T18:50:20Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the banner is on the screen; timeout: drawn shell popup: Upload complete; the banner says the link was copied; the clipboard has the link of this upload",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@85fd7ff9f124bfea0a1f635ddb17c9f2c89ec857",
+   "source": {
+    "files": "44d1c4f68abac09115335d219980db7b3ae28236a42e103e9dd5163857e09c50",
+    "commit": "74d52ca85c6c603409934ae9ce5c041d38415828",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the banner is on the screen",
+     "sha256": "ad3908afcbfdcb0d74f83c176cd9ea5c73f200e6c6180345d1792a0dfafa77bd"
+    },
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the banner says the link was copied",
+     "sha256": "ad3908afcbfdcb0d74f83c176cd9ea5c73f200e6c6180345d1792a0dfafa77bd"
+    },
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the clipboard has the link of this upload",
+     "sha256": "ad3908afcbfdcb0d74f83c176cd9ea5c73f200e6c6180345d1792a0dfafa77bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.preference-off"
+   ],
+   "recipe": "tray.notifications_off",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:01:15Z",
+   "sentence": "new clipboard operation; operation settled; operation still completes with notifications disabled; synthetic tray setup command succeeded; operation toast suppressed",
+   "code": "tools/lab/surface_driver/recipes/tray.py@36c7a6bb200dd96e90d6e4a0764b40df6cdd12c9",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "shows": "With notifications off, a copied text that is saved here sends no banner Saved locally. Other kinds of banner are not tried.",
+   "proof": [
+    {
+     "name": "notification.preference-off",
+     "shown_by": "operation toast suppressed",
+     "sha256": "67c6be9c01949f03f22d7628ef7d2fd94463ca87ac9ef71cd0e1b7500956c6a2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.preference-off"
+   ],
+   "recipe": "tray.notifications_off",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:01:32Z",
+   "sentence": "Expected: operation toast suppressed",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@36c7a6bb200dd96e90d6e4a0764b40df6cdd12c9",
+   "source": {
+    "files": "ba93da3372b7d3b985ad045b0eb03d7c2e34b165530a10553aa23ce9ed9bbbf9",
+    "commit": "2a2e10227cabcac3248588ffbfa1a7cf784087b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "notification.preference-off",
+     "shown_by": "operation toast suppressed",
+     "sha256": "5b0733713a380b55f83b2b933140fc8e5024e9501e21e867f3e66909870e8081"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.qt-fallback"
+   ],
+   "recipe": "tray.qt_fallback",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:22:51Z",
+   "sentence": "new clipboard operation; operation settled; the notice has no button for diagnostics; uniquely drawn desktop tray icon; a click on the tray icon opens History",
+   "code": "tools/lab/surface_driver/recipes/tray.py@c8a8abdcbce1d34b4cf4112f7a8d5cd53dbc5cb0",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "With the plain tray icon, turned on here by the way put.gd is started, a double click on the icon opens History, and the notice that a copied text couldn't be saved has no button for diagnostics. No other notice is tried. Saving the text is started by a command, not by the hotkey.",
+   "proof": [
+    {
+     "name": "tray.qt-fallback",
+     "shown_by": "the notice has no button for diagnostics",
+     "sha256": "9d26b1aaa8f0958c38b652cf4f42c98ed33229bdd6023a45be73da1d453b7764"
+    },
+    {
+     "name": "tray.qt-fallback",
+     "shown_by": "a click on the tray icon opens History",
+     "sha256": "b967c9946e3fb3d83989d8a3d2c7111698487bdfbf50b93d77a9824490c2d77c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.qt-fallback"
+   ],
+   "recipe": "tray.qt_fallback",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:23:33Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the notice has no button for diagnostics; a click on the tray icon opens History",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@c8a8abdcbce1d34b4cf4112f7a8d5cd53dbc5cb0",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.qt-fallback",
+     "shown_by": "the notice has no button for diagnostics",
+     "sha256": "fc580cdabea09d77004093c0a21b8313502fcab24df855ee8761ed6dc351226f"
+    },
+    {
+     "name": "tray.qt-fallback",
+     "shown_by": "a click on the tray icon opens History"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.upload-failed"
+   ],
+   "recipe": "tray.upload_failed_notice",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:56:36Z",
+   "sentence": "failure notice includes a reason; notification has an observable body or title; drawn shell popup: Finished with errors; separate upload was cancelled; cancelled upload emits no failure toast",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "An upload that the server refuses brings the banner Finished with errors. That it gives a reason, and that a cancelled upload brings none, is checked too, but no failure was tried for that. An interrupted upload is not tried.",
+   "proof": [
+    {
+     "name": "notification.upload-failed",
+     "shown_by": "drawn shell popup: Finished with errors",
+     "sha256": "2ffb777e5db43ae3c72c86e9c81116d7a31db53d9b246c4236d05443f07f9c15"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.upload-failed"
+   ],
+   "recipe": "tray.upload_failed_notice",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:57:13Z",
+   "sentence": "Expected: drawn shell popup: Finished with errors",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "notification.upload-failed",
+     "shown_by": "drawn shell popup: Finished with errors"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.remove-mark"
+   ],
+   "recipe": "editor.remove_mark",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:40:07Z",
+   "sentence": "put.gd wrote the edited picture; the edited picture is on disk; the edited picture keeps its size; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@182dd13472371691e9b15b7944088158f07f8204",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "shows": "After the button Remove mark the saved picture is without the mark. Delete and Backspace take it out of put.gd's own list; no failure was made for these two.",
+   "proof": [
+    {
+     "name": "editor.remove-mark",
+     "shown_by": "the rest of the picture is untouched",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.remove-mark"
+   ],
+   "recipe": "editor.remove_mark",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:40:38Z",
+   "sentence": "Expected: the rest of the picture is untouched",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@182dd13472371691e9b15b7944088158f07f8204",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.remove-mark",
+     "shown_by": "the rest of the picture is untouched",
+     "sha256": "c81daf861230e9372a4feac9b148dabc0b55f4df039529782c8be5ab5d0500bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "scrollbar.auto-scroll"
+   ],
+   "recipe": "scroll.button_on_and_off",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:09:09Z",
+   "sentence": "a scrolling capture gets ready; the scrolling capture starts; auto-scroll moves the page past 700 px; auto-scroll goes on; the page stands still after its button was clicked again",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@1e622a868cda741e5bc806a83350ea309101d6f8",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "A click on Auto-scroll in the bar makes the page scroll by itself, more than 700 pixels. That a second click stops it is checked too, but no failure was tried for that.",
+   "proof": [
+    {
+     "name": "scrollbar.auto-scroll",
+     "shown_by": "auto-scroll moves the page past 700 px",
+     "sha256": "9992c690a6d3830f0e9465b121ba3afd9481e0bc3be66a5a4bdbb5bf33a5be4b"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "scrollbar.auto-scroll"
+   ],
+   "recipe": "scroll.button_on_and_off",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:10:35Z",
+   "sentence": "Expected: auto-scroll moves the page past 700 px",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@1e622a868cda741e5bc806a83350ea309101d6f8",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "scrollbar.auto-scroll",
+     "shown_by": "auto-scroll moves the page past 700 px"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-history"
+   ],
+   "recipe": "tray.tray_menu_history",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:43:21Z",
+   "sentence": "uniquely drawn desktop tray icon; visible desktop node: Open put.gd; desktop control is enabled: Open put.gd; History inspector answers; visible desktop node: History; selected main page: History",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "Open put.gd in the tray menu leads to the page History, as put.gd itself says. The window was closed before. That the click opens it is checked too, but no failure was tried for that.",
+   "proof": [
+    {
+     "name": "tray.menu-history",
+     "shown_by": "selected main page: History",
+     "sha256": "01bf6c6da2884b812300b469fa05f49a3e6aa1f0f7833c1cff5afd09a40e2400"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-history"
+   ],
+   "recipe": "tray.tray_menu_history",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:43:58Z",
+   "sentence": "Expected: selected main page: History",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-history",
+     "shown_by": "selected main page: History",
+     "sha256": "54b28ce8ad6e6b2e0d646932e931e17af52fc7266208a28b4cb0ad239fb7d6b0"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-settings"
+   ],
+   "recipe": "tray.tray_menu_settings",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:44:40Z",
+   "sentence": "resident journal is ready; uniquely drawn desktop tray icon; visible desktop node: Open put.gd; visible desktop node: Settings; desktop control is enabled: Settings; selected main page: Settings",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "The window, open on History, goes to Settings. Which section of Settings opens is not part of what is signed here.",
+   "proof": [
+    {
+     "name": "tray.menu-settings",
+     "shown_by": "selected main page: Settings",
+     "sha256": "26f478df556d15a6ad638e0267cb994896a4bd586b9daee63631c4e75abfa0f4"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-settings"
+   ],
+   "recipe": "tray.tray_menu_settings",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T20:45:16Z",
+   "sentence": "Expected: selected main page: Settings",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@5fdf2553981c39d9e3d4961eb59d989e31b9f1d2",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-settings",
+     "shown_by": "selected main page: Settings",
+     "sha256": "20e3e5af5d037b96b4b5cc88db134c63c304ef8285b80521f63651075f8c8e38"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-select"
+   ],
+   "recipe": "editor.select_tool",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:39:03Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "With Select chosen by V, a drag on the picture draws nothing. That the button chooses Select too is put.gd's own answer, and no failure was made for it.",
+   "proof": [
+    {
+     "name": "editor.tool-select",
+     "shown_by": "a drag with Select draws nothing",
+     "sha256": "aad26dbfa4039f920ec37d8360101d62335e3eeaf528189c472ce24dc006545e"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-select"
+   ],
+   "recipe": "editor.select_tool",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:39:21Z",
+   "sentence": "Expected: a drag with Select draws nothing",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-select",
+     "shown_by": "a drag with Select draws nothing"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-step"
+   ],
+   "recipe": "editor.step_tool",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:39:37Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the step; the rest of the picture is untouched; the two marks have different numbers; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "Two clicks with the Step number tool put two marks with different numbers in the saved picture. That they are 1 and 2 is put.gd's own answer. That both the button and N choose the tool was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.tool-step",
+     "shown_by": "the saved picture has two step marks, and each has a number of its own",
+     "sha256": "374658ff747d47646a8e44285a8e23e4e7c947b8e1235e2f401c7ee1b4d6359b"
+    },
+    {
+     "name": "editor.tool-step",
+     "shown_by": "the saved picture shows the step",
+     "sha256": "cf4c3637bae9404350f7b52a6896dacd9e24164a101adedeb5af98c5b7723d69"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-step"
+   ],
+   "recipe": "editor.step_tool",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:39:54Z",
+   "sentence": "Expected: 2 left out or broken in turn, each one missed: the saved picture shows the step; the two marks have different numbers",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-step",
+     "shown_by": "the saved picture has two step marks, and each has a number of its own",
+     "sha256": "6f0aef64a9d55e88158e71db74d4915c25e62a9cbb3962e5d3ba9e9020356c48"
+    },
+    {
+     "name": "editor.tool-step",
+     "shown_by": "the saved picture has two step marks, and each has a number of its own",
+     "sha256": "830c1e733ba29d65665c1fae7de6265490c31382f9fbe9a8b2417b72bf04ad28"
+    },
+    {
+     "name": "editor.tool-step",
+     "shown_by": "the saved picture shows the step",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.style"
+   ],
+   "recipe": "editor.style_image",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:23:01Z",
+   "sentence": "the saved picture has 40 pixels of backdrop; the Look field shows the look that was chosen; the saved picture has 0 pixels of backdrop; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@33f0aeb7ebb4573a3e326b456485809538f85b39",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "The chosen look and padding are in the saved picture, and the Look field keeps the chosen look's name when the padding changes. Of the looks Paper and Amber are chosen; the paddings are small, medium and large.",
+   "proof": [
+    {
+     "name": "editor.style",
+     "shown_by": "the saved picture has the backdrop and padding that were chosen",
+     "sha256": "0c9f5c6e088227e81ece237ff42cb97141b68e4714e6c4fbd936c8e6d16aede8"
+    },
+    {
+     "name": "editor.style",
+     "shown_by": "the Look field shows the look that was chosen",
+     "sha256": "9a3f0d628368617e755c1bac6178b1cbf4bda55e71641f8f0778eeb0ff2226d2"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.style"
+   ],
+   "recipe": "editor.style_image",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:23:29Z",
+   "sentence": "Expected: 8 left out or broken in turn, each one missed: the saved picture has 24 pixels of backdrop; the backdrop has the colour of the chosen look; the saved picture has 16 pixels of backdrop; the saved picture has 40 pixels of…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@33f0aeb7ebb4573a3e326b456485809538f85b39",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.style",
+     "shown_by": "the saved picture has the backdrop and padding that were chosen",
+     "sha256": "f162c76d12660d1885a40c765853bdc2b02c56f40bd3c5859d43b91f6bb22c45"
+    },
+    {
+     "name": "editor.style",
+     "shown_by": "the Look field shows the look that was chosen"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-arrow"
+   ],
+   "recipe": "editor.tool_arrow",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:41:13Z",
+   "sentence": "the saved picture shows the arrow; the rest of the picture is untouched; the arrow has its head where the drag ended; undo restores the empty document; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The Arrow tool, chosen by its button and by its letter, draws an arrow with its head where the drag ended. That the arrow is where the mouse drew it and that nothing else changes was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.tool-arrow",
+     "shown_by": "the saved picture has the arrow where it was drawn, with its head where the drag ended, and nothing else changed",
+     "sha256": "b01cf3108c90ecb5e5762be98610c31b000af4f837d626bf3a2666c95b7e4139"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-arrow"
+   ],
+   "recipe": "editor.tool_arrow",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:42:08Z",
+   "sentence": "Expected: 6 left out or broken in turn, each one missed: one mouse-drawn mark; the saved picture shows the arrow; the arrow has its head where the drag ended; one mouse-drawn mark; the saved picture shows the arrow; the arrow has its…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-arrow",
+     "shown_by": "the saved picture has the arrow where it was drawn, with its head where the drag ended, and nothing else changed",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-highlight"
+   ],
+   "recipe": "editor.tool_highlight",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:42:39Z",
+   "sentence": "the page around the words has the colour of the highlight; the words under the highlight can still be read; undo restores the empty document; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "The Highlight tool, chosen by its button and by H, puts a highlight round the words, and they can still be read. That nothing else in the picture changes was right too, but no failure broke that.",
+   "proof": [
+    {
+     "name": "editor.tool-highlight",
+     "shown_by": "the saved picture has the highlight round the words, they can still be read, and nothing else changed",
+     "sha256": "59f2ef0e29586ec09fb8b5c7bcd661f7a4165b77e9624f1625934f76932902c5"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.tool-highlight"
+   ],
+   "recipe": "editor.tool_highlight",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:43:28Z",
+   "sentence": "Expected: 6 left out or broken in turn, each one missed: one mouse-drawn mark; the page around the words has the colour of the highlight; the words under the highlight can still be read; one mouse-drawn mark; the page around the words…",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@b877cc3ac9d0f3704d9b998f858a1af7cd926a72",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.tool-highlight",
+     "shown_by": "the saved picture has the highlight round the words, they can still be read, and nothing else changed",
+     "sha256": "cd7780a7c75ca6b81f35db99d466d09fb05969468cdb13835e9932eb915df3db"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.qt-fallback"
+   ],
+   "recipe": "tray.qt_fallback",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:28:04Z",
+   "sentence": "new clipboard operation; operation settled; the notice has no button for diagnostics; uniquely drawn desktop tray icon; a click on the tray icon opens History",
+   "code": "tools/lab/surface_driver/recipes/tray.py@c8a8abdcbce1d34b4cf4112f7a8d5cd53dbc5cb0",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "With the plain tray icon, turned on here by the way put.gd is started, a click on the icon opens History, and the notice that a copied text couldn't be saved has no button for diagnostics. No other notice is tried. Saving the text is started by a command, not by the hotkey.",
+   "proof": [
+    {
+     "name": "tray.qt-fallback",
+     "shown_by": "the notice has no button for diagnostics",
+     "sha256": "9d26b1aaa8f0958c38b652cf4f42c98ed33229bdd6023a45be73da1d453b7764"
+    },
+    {
+     "name": "tray.qt-fallback",
+     "shown_by": "a click on the tray icon opens History",
+     "sha256": "06698386fb7fb72238a6076815444304df343e7dc684beaea24e622c18f5c969"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.qt-fallback"
+   ],
+   "recipe": "tray.qt_fallback",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:29:10Z",
+   "sentence": "Expected: 2 broken in turn, each one missed: the notice has no button for diagnostics; a click on the tray icon opens History",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@c8a8abdcbce1d34b4cf4112f7a8d5cd53dbc5cb0",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.qt-fallback",
+     "shown_by": "the notice has no button for diagnostics",
+     "sha256": "fc580cdabea09d77004093c0a21b8313502fcab24df855ee8761ed6dc351226f"
+    },
+    {
+     "name": "tray.qt-fallback",
+     "shown_by": "a click on the tray icon opens History"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.icon-recording"
+   ],
+   "recipe": "tray.recording_icon",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:09:23Z",
+   "sentence": "the red dot is gone while the recording is paused; two bars are drawn where the dot was; the red dot is back once the recording goes on; the icon is plain again after the recording",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "While a recording is paused, the tray icon has no red dot. The dot while it records, the two bars while it is paused and the plain icon afterwards are checked too, but no failure was tried for them.",
+   "proof": [
+    {
+     "name": "tray.icon-recording",
+     "shown_by": "the red dot is gone while the recording is paused",
+     "sha256": "b531a1462bc85282cdff92ce87756c3f7213b268a320d6943c0e0a84c2674159"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.icon-recording"
+   ],
+   "recipe": "tray.recording_icon",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:09:45Z",
+   "sentence": "Expected: the red dot is gone while the recording is paused",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.icon-recording",
+     "shown_by": "the red dot is gone while the recording is paused"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.redo"
+   ],
+   "recipe": "editor.redo",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:29:04Z",
+   "sentence": "the edited picture is on disk; the edited picture keeps its size; the saved picture shows the redact; every redacted pixel is black; the rest of the picture is untouched; editor cleanup cancelled",
+   "code": "tools/lab/surface_driver/recipes/editor.py@47eb24d11aeebc4a9448055a0c072b1aec65161d",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "shows": "After Ctrl+Shift+Z the saved picture has the mark again. The Redo button and Ctrl+Y bring it back in put.gd's own list; no failure was made for these two.",
+   "proof": [
+    {
+     "name": "editor.redo",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "c81daf861230e9372a4feac9b148dabc0b55f4df039529782c8be5ab5d0500bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "editor.redo"
+   ],
+   "recipe": "editor.redo",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T17:29:20Z",
+   "sentence": "Expected: the saved picture shows the redact",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/editor.py@47eb24d11aeebc4a9448055a0c072b1aec65161d",
+   "source": {
+    "files": "4a0f0d5cb12c85332d9cf05de3b278c0ce08829b7981172df07329dd41e847c5",
+    "commit": "6f5f16ecc2a4b59e5844cee4c9b8ece2b4f5f05f",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "editor.redo",
+     "shown_by": "the saved picture shows the redact",
+     "sha256": "4b809b5ca9f1076f378c55ed3500eb219dd427bdf5ff32c30e90d73a660fe2cb"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.action-rejected"
+   ],
+   "recipe": "tray.action_rejected",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:37:00Z",
+   "sentence": "native clipboard binding available; desktop notification: Action failed; notification has an observable body or title; drawn shell popup: Action failed; rejected action admits no operation",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "With no output turned on, the hotkey that uploads the clipboard brings up the banner Action failed. Its message, and that it has no buttons, are not part of what is signed here.",
+   "proof": [
+    {
+     "name": "notification.action-rejected",
+     "shown_by": "drawn shell popup: Action failed",
+     "sha256": "9c77003afb47ffbfe43364ce4e2f696d50104732e9074c482eb688cc49908173"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.action-rejected"
+   ],
+   "recipe": "tray.action_rejected",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:37:23Z",
+   "sentence": "Expected: drawn shell popup: Action failed",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "notification.action-rejected",
+     "shown_by": "drawn shell popup: Action failed"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.link-copy-result"
+   ],
+   "recipe": "tray.banner_link_copied",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:42:56Z",
+   "sentence": "notification has an observable body or title; drawn shell popup: Upload complete; the banner is on the screen; the banner says the link was copied; the clipboard has the link of this upload",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "After one uploaded file Mint shows a banner, put.gd's words for it say Link copied to clipboard, and the clipboard has the link of that upload. The words for albums, and for a link that couldn't be copied, are not tried.",
+   "proof": [
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the banner is on the screen",
+     "sha256": "48db09a9128ce5229ec162951e462efdd89cb31517bcea130d861a3bbf8194d8"
+    },
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the banner says the link was copied",
+     "sha256": "48db09a9128ce5229ec162951e462efdd89cb31517bcea130d861a3bbf8194d8"
+    },
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the clipboard has the link of this upload",
+     "sha256": "48db09a9128ce5229ec162951e462efdd89cb31517bcea130d861a3bbf8194d8"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.link-copy-result"
+   ],
+   "recipe": "tray.banner_link_copied",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T22:43:26Z",
+   "sentence": "Expected: 3 broken in turn, each one missed: the banner is on the screen; timeout: drawn shell popup: Upload complete; the banner says the link was copied; the clipboard has the link of this upload",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the banner is on the screen",
+     "sha256": "ad3908afcbfdcb0d74f83c176cd9ea5c73f200e6c6180345d1792a0dfafa77bd"
+    },
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the banner says the link was copied",
+     "sha256": "ad3908afcbfdcb0d74f83c176cd9ea5c73f200e6c6180345d1792a0dfafa77bd"
+    },
+    {
+     "name": "notification.link-copy-result",
+     "shown_by": "the clipboard has the link of this upload",
+     "sha256": "ad3908afcbfdcb0d74f83c176cd9ea5c73f200e6c6180345d1792a0dfafa77bd"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.recording-stopped"
+   ],
+   "recipe": "tray.recording_stopped",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:43:54Z",
+   "sentence": "desktop notification: Recording stopped; notification has an observable body or title; drawn shell popup: Recording stopped; budget stop retains the exact recording for private review",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "shows": "When a recording reaches the largest file limit, the banner Recording stopped is on the screen. The rest of its text, and that the recording is kept, are not part of what is signed here.",
+   "proof": [
+    {
+     "name": "notification.recording-stopped",
+     "shown_by": "drawn shell popup: Recording stopped",
+     "sha256": "749892e0a82b0fb7a3105f51480be02aacf047c90150fb18d599d4ea45abc4a9"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "notification.recording-stopped"
+   ],
+   "recipe": "tray.recording_stopped",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T21:44:26Z",
+   "sentence": "Expected: drawn shell popup: Recording stopped",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray.py@ca0ce3273d722987414f267a3917573852802a78",
+   "source": {
+    "files": "f1e3f9a22aaee4f848179407d7eb653fc555349c6e1ae67304df0700e6e89ab8",
+    "commit": "9dc074430756348afd5bc205d825532d6f9549b2",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "notification.recording-stopped",
+     "shown_by": "drawn shell popup: Recording stopped",
+     "sha256": "f52ef34b1a91e81ef2e4940e320f2517f59d4f8a47cb9864c195428db99eed2a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-delay"
+   ],
+   "recipe": "tray_rows.capture_delay",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:33:46Z",
+   "sentence": "the menu shows \"Capture monitor\"; one operation admitted for one real input; new monitor operation; the capture is still waiting; operation settled; the capture finishes after the wait",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@4ab05b233d3910a2f25ce097afb7d82ad15f2564",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "shows": "After 3 seconds is chosen, the next capture from the menu is still waiting a second later. How long it waits isn't measured. None, 5 and 10 seconds aren't chosen, and no hotkey is pressed.",
+   "proof": [
+    {
+     "name": "tray.menu-capture-delay",
+     "shown_by": "the capture is still waiting",
+     "sha256": "4cb5c77cef06575ffd76d3046aa0216dd4ac1f13e1f1f9343bae8f26e1f19eff"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-delay"
+   ],
+   "recipe": "tray_rows.capture_delay",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-22T23:34:51Z",
+   "sentence": "Expected: the capture is still waiting",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@4ab05b233d3910a2f25ce097afb7d82ad15f2564",
+   "source": {
+    "files": "d0e4b73f283d5c06172b3b833a4e4e5d83f56a1a455698522f8e85eb55669a89",
+    "commit": "9c828bf78311aea6452ff32b8a8da7829914b735",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-capture-delay",
+     "shown_by": "the capture is still waiting"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "tray_rows.recording_status",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:56:44Z",
+   "sentence": "visible desktop node: Show recording (paused); desktop control is enabled: Show recording (paused); the click brings the recording bar back; the same recording is still paused",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@a857ecc9c0d677995cc70312f03eb2bd69b71930",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "shows": "While a recording is paused the row is Show recording (paused). The row while it records, and that a click brings the bar back, are checked too, but no failure was tried for them.",
+   "proof": [
+    {
+     "name": "tray.menu-recording-status",
+     "shown_by": "visible desktop node: Show recording (paused)",
+     "sha256": "beb1b362d4260cbd23a749b35a869b82d9fb4313ecc11a0976d51d64955d438c"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "tray_rows.recording_status",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T16:57:43Z",
+   "sentence": "Expected: visible desktop node: Show recording (paused)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@a857ecc9c0d677995cc70312f03eb2bd69b71930",
+   "source": {
+    "files": "d418478af3691257c861d53f442590c6e54e7269d29dcedb44acf851fd962f91",
+    "commit": "09f4fb2ba4a158afd4d3f5be5e4d345d52ce78b5",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-recording-status",
+     "shown_by": "visible desktop node: Show recording (paused)"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "tray_rows.recording_status",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:32:56Z",
+   "sentence": "desktop control is enabled: Show recording (paused); the menu shows \"Show recording (paused)\"; the click brings the recording bar back; the same recording is still paused",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@572cad9b429142cd92a660a7a0f3610701ffce19",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "shows": "While a recording is paused the row is Show recording (paused). The row while it records, and that a click brings the bar back, are checked too, but no failure was tried for them.",
+   "proof": [
+    {
+     "name": "tray.menu-recording-status",
+     "shown_by": "visible desktop node: Show recording (paused)",
+     "sha256": "209e75ff203e74abe132a7215f8afa32b68c95c5ce48ab9b367a67144b79571a"
+    }
+   ]
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "tray_rows.recording_status",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9658-nightly",
+   "commit": "9d59db7c1994f408cc317ec7cd265c9704831828",
+   "at": "2026-12-22T19:34:10Z",
+   "sentence": "Expected: visible desktop node: Show recording (paused)",
+   "red": true,
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@572cad9b429142cd92a660a7a0f3610701ffce19",
+   "source": {
+    "files": "cbe9f3502d19b34cc1be892085583db37bbf63a4357c3d47641b94a81e9b7d75",
+    "commit": "c2c533faecfa9b392707aad0fc9c513fea165e03",
+    "changed": false
+   },
+   "proof": [
+    {
+     "name": "tray.menu-recording-status",
+     "shown_by": "visible desktop node: Show recording (paused)"
+    }
+   ]
+  }
+ ]
+}
