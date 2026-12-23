@@ -1,0 +1,2220 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "interactions": [
+    "destinations.autosave"
+   ],
+   "recipe": "destinations.autosave_validation",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:30Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@e654520f9a773a80f49c225bd4d997fa8a504859",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Edits autosave after 400 ms, invalid fields stay local"
+  },
+  {
+   "interactions": [
+    "destinations.test"
+   ],
+   "recipe": "destinations.test_connection",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:48:46Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@37eff11d0b5fd05f2f3497ef872d1dc2f96497e9",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "Test upload and link (S3, Backblaze B2, Cloudflare R2, Google Cloud Storage, Nextcloud, WebDAV, Imgur, custom uploader, SFTP, Google Drive and Dropbox when they make a link) / Test upload (those three without a link) / Test connection (Catbox, Litterbox, Uguu) / Check account and folder (Proton Driv"
+  },
+  {
+   "interactions": [
+    "shell.header-drag"
+   ],
+   "recipe": "history.header_drag",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:49:26Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@0455cf4a9ef2bc52c60c3e8126b5a7378afb589d",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "Drag the header moves, double-click maximizes or restores"
+  },
+  {
+   "key": "release.locked-keyring",
+   "interactions": [],
+   "recipe": "keyring.locked_keyring",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:45:19Z",
+   "code": "tools/lab/surface_driver/recipes/keyring.py@5d0516eecd312cf613cf1d0b7f5dac54acea863d",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "A locked keyring gives a clear message for a Proton Drive upload"
+  },
+  {
+   "interactions": [
+    "confirm.settings-reload"
+   ],
+   "recipe": "settings.reload_confirmation",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:37:07Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Reload settings from file"
+  },
+  {
+   "key": "release.link-shortener",
+   "interactions": [],
+   "recipe": "shorteners.shlink",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:46:13Z",
+   "code": "tools/lab/surface_driver/recipes/shorteners.py@341e9afa5972490cf58206d999a02c6a23b9f389",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "Link shortener"
+  },
+  {
+   "interactions": [
+    "shortcut.region"
+   ],
+   "recipe": "tray.shortcut_region",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:37:38Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ebb32c751b308e40dbe201ae6aaf29fae3beb501",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Capture region"
+  },
+  {
+   "interactions": [
+    "tray.menu-record"
+   ],
+   "recipe": "tray.tray_menu_record",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:38:05Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ebb32c751b308e40dbe201ae6aaf29fae3beb501",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Record screen (swaps in-place with Show recording (<phase>) while active)"
+  },
+  {
+   "interactions": [
+    "cli.settings"
+   ],
+   "recipe": "agents.cli_settings",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:50:16Z",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "putgd-cli settings.* (get, patch, save, validate, reorderProfiles, reload) and setup.*"
+  },
+  {
+   "interactions": [
+    "capture.capture-style",
+    "capture.capture-style-look",
+    "capture.capture-style-custom"
+   ],
+   "recipe": "albums.style_settings",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:34:58Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "Capture style: Style screenshots (off by default) (#1893)"
+  },
+  {
+   "interactions": [
+    "destinations.add",
+    "confirm.add-destination-name"
+   ],
+   "recipe": "destinations.add",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:43:27Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@e654520f9a773a80f49c225bd4d997fa8a504859",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Add destination: Object storage (Amazon S3 / S3-compatible, Backblaze B2, Cloudflare R2, Google Cloud Storage), Cloud drives (Dropbox, Google Drive, Nextcloud, Proton Drive), File servers (SFTP, Uguu, WebDAV), Public file hosts (Catbox, Litterbox (temporary)), Image hosts (Imgur), Custom uploader (H"
+  },
+  {
+   "interactions": [
+    "destinations.b2-links"
+   ],
+   "recipe": "destinations_effects.expiring_links",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:43:20Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "S3, Backblaze B2, Cloudflare R2 and Google Cloud Storage: Who can open files, Links last"
+  },
+  {
+   "interactions": [
+    "dialog.output-folder"
+   ],
+   "recipe": "dialogs.output_folder_portal",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:34:50Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@32e6017e5e64a3191c9b8e09679fc9871265c973",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Choose output folder"
+  },
+  {
+   "interactions": [
+    "editor.tool-select"
+   ],
+   "recipe": "editor.select_tool",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:46:40Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@d2a1d1bed03e143525b655d817bdb9e446a63717",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "Select tool"
+  },
+  {
+   "interactions": [
+    "editor.window-close"
+   ],
+   "recipe": "editor.window_chrome",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:50:32Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2128809e61abd38425d8f06024c94391e7856325",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "Close window asks to discard, Minimize / Maximize"
+  },
+  {
+   "interactions": [
+    "shell.app-menu-capture-help"
+   ],
+   "recipe": "history.capture_help",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:44:01Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "How capture actions work help dialog"
+  },
+  {
+   "interactions": [
+    "history.inspector-more"
+   ],
+   "recipe": "history.inspector_more",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:44:50Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "More file actions: Copy as Markdown, Copy image, Save a copy…, Make an album / Add to unfinished album, Forget key…"
+  },
+  {
+   "interactions": [
+    "history.local-copy-settings"
+   ],
+   "recipe": "history.local_copy_settings",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:45:32Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "Local-copy settings link"
+  },
+  {
+   "interactions": [
+    "shell.output-summary"
+   ],
+   "recipe": "history.output_summary",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:21Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "Capture output summary popup (the default, timing, exceptions, Change output)"
+  },
+  {
+   "interactions": [
+    "review.picture-zoom"
+   ],
+   "recipe": "review.picture_zoom",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:51:09Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@f76cfc8c983f3e743a77dcb535e4a0003b473497",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "Zoom video: Fit · n% / 100%"
+  },
+  {
+   "interactions": [
+    "review.play"
+   ],
+   "recipe": "review.playback",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:34:47Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@f76cfc8c983f3e743a77dcb535e4a0003b473497",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Play / pause the kept footage (silent preview), playback jumps cuts and stops at the trim end"
+  },
+  {
+   "interactions": [
+    "review.status-actions"
+   ],
+   "recipe": "review.status_actions",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:49:32Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@f76cfc8c983f3e743a77dcb535e4a0003b473497",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Status line actions: Copy path, Show in folder, Dismiss, Try again, Use MP4 (H.264), Keep the first N s"
+  },
+  {
+   "interactions": [
+    "diagnostics.save"
+   ],
+   "recipe": "settings_effects.package_save",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:39:14Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@006553af2129712df50bc552377f18579fff9d0d",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Save package / Save and upload (default button)"
+  },
+  {
+   "interactions": [
+    "settings.unlock-at-startup"
+   ],
+   "recipe": "settings_effects.unlock_at_startup",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:39:54Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@fd79a7553de6ffaf61eec177ae0ba859c9586caf",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "settings.update-toggle"
+   ],
+   "recipe": "settings_effects.update_toggle",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:40:53Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@006553af2129712df50bc552377f18579fff9d0d",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Check for updates, channel Stable / Nightly (channel source for DEB/RPM)"
+  },
+  {
+   "interactions": [
+    "capture.sensitive-check"
+   ],
+   "recipe": "settings_pages.sensitive_check",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:36:46Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@970959652125b5b4917a8b7caeed943f764d602a",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "Check captures for sensitive text before uploading"
+  },
+  {
+   "key": "settings.theme-updates",
+   "interactions": [
+    "settings.theme",
+    "settings.update-status"
+   ],
+   "recipe": "settings_updates.theme_and_updates",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:48:52Z",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "Theme switching and the Updates settings"
+  },
+  {
+   "interactions": [
+    "settings.update-commands"
+   ],
+   "recipe": "settings_updates.update_commands",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:41:48Z",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@1fb5b7022199fdab6eb08f01bcfd6636bec1f84d",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "key": "text.redact-own",
+   "interactions": [],
+   "recipe": "text.redact_own",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "failed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:37:28Z",
+   "issue": 2825,
+   "code": "tools/lab/surface_driver/recipes/text.py@002d5111da881bdb09261433af242d70004aff30",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "Quick redact covers your name, word list and patterns"
+  },
+  {
+   "interactions": [
+    "shortcut.ignored-while-recording"
+   ],
+   "recipe": "tray.recorder_ignores_shortcut",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:38:06Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@2463cdc6948799d4634c756e2a3e5c46a08765a0",
+   "source": {
+    "files": "8d707fbdccba871ef8f232b3509af421059a834eeafffe0f3540f9e11f7b3114",
+    "commit": "cb1aec5e535c31f3f3094fbb4f8513fdce70d2f2",
+    "changed": false
+   },
+   "sentence": "Ignored while the Settings shortcut recorder is active"
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_fallback",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:41:53Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@49ad2fce78e79af08e17760fe67ab02973464543",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Edit an image file (open, PNG/JPEG)"
+  },
+  {
+   "interactions": [
+    "editor.mouse-square",
+    "editor.key-pan-space",
+    "editor.mouse-zoom",
+    "editor.mouse-draw"
+   ],
+   "recipe": "editor.held_modifiers",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:45:08Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@d2a1d1bed03e143525b655d817bdb9e446a63717",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Shift+drag squares Redact, Blur, Rectangle and Highlight from the pressed pixel"
+  },
+  {
+   "interactions": [
+    "editor.key-nudge"
+   ],
+   "recipe": "editor.nudge",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:46:22Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@d2a1d1bed03e143525b655d817bdb9e446a63717",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Move the selection or crop 1 px / 10 px"
+  },
+  {
+   "interactions": [
+    "editor.step-number"
+   ],
+   "recipe": "editor.step_numbers",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:47:10Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@d2a1d1bed03e143525b655d817bdb9e446a63717",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Next number (or the selected step's number)"
+  },
+  {
+   "interactions": [
+    "event.ui-helper-crash"
+   ],
+   "recipe": "events.ui_helper_crash",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:47:45Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@9c4fa57a9b8f36198600bd6325f0c550404f6cbd",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "UI helper crash: failure toast"
+  },
+  {
+   "interactions": [
+    "cli.launcher-history",
+    "cli.second-launch"
+   ],
+   "recipe": "history.launcher_history",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:48:54Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "putgd --history / --activity opens History"
+  },
+  {
+   "key": "notification.open-browser",
+   "interactions": [
+    "notification.open-in-browser"
+   ],
+   "recipe": "links.notification_open",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:49:44Z",
+   "code": "tools/lab/surface_driver/recipes/links.py@b794331a4759e08a2f325bdaef0d764d2f55b3fe",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "about.key-esc"
+   ],
+   "recipe": "settings.about_key_esc",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:02Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Close"
+  },
+  {
+   "interactions": [
+    "about.modeless"
+   ],
+   "recipe": "settings.about_modeless",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:44Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Modeless: the main window stays usable"
+  },
+  {
+   "interactions": [
+    "about.version"
+   ],
+   "recipe": "settings.about_version",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:36:28Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Version text (selectable)"
+  },
+  {
+   "interactions": [
+    "about.window-close"
+   ],
+   "recipe": "settings.about_window_close",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:37:18Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Close window (custom frame, the only window control here)"
+  },
+  {
+   "interactions": [
+    "advanced.debug-logging"
+   ],
+   "recipe": "settings.advanced_debug_logging",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:39:15Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Keep detailed debug logs for 24 hours"
+  },
+  {
+   "interactions": [
+    "capture.browse"
+   ],
+   "recipe": "settings.browse",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:40:12Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Browse… (folder chooser, failure strip with Try again)"
+  },
+  {
+   "interactions": [
+    "tray.icon-complete"
+   ],
+   "recipe": "tray.icon_complete",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:34:53Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ebb32c751b308e40dbe201ae6aaf29fae3beb501",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Upload complete: solid green for ~600 ms, then idle"
+  },
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_portal",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:51Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@32e6017e5e64a3191c9b8e09679fc9871265c973",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Save diagnostics packages to"
+  },
+  {
+   "interactions": [
+    "dialog.output-folder"
+   ],
+   "recipe": "dialogs.output_folder_portal",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:04Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@32e6017e5e64a3191c9b8e09679fc9871265c973",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Choose output folder"
+  },
+  {
+   "interactions": [
+    "review.upload"
+   ],
+   "recipe": "review.upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:47:11Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@f76cfc8c983f3e743a77dcb535e4a0003b473497",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "Upload (export, then publish), Ctrl+Enter uploads the acknowledged revision, a plain Enter uploads only with Upload focused"
+  },
+  {
+   "interactions": [
+    "review.upload-instead",
+    "review.destination-switch"
+   ],
+   "recipe": "review.upload_instead",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:48:22Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@f76cfc8c983f3e743a77dcb535e4a0003b473497",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "Upload to <destination> instead: chooses a saved destination that takes the clip and uploads there"
+  },
+  {
+   "interactions": [
+    "bar.record"
+   ],
+   "recipe": "selectors.bar_record",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:39:54Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@504d9f093cb4f350399fea9a2c7ed99fad074699",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Start recording"
+  },
+  {
+   "interactions": [
+    "region.to-upload"
+   ],
+   "recipe": "selectors.region_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:44:23Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@504d9f093cb4f350399fea9a2c7ed99fad074699",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "Release → upload straight away (link on clipboard, notification)"
+  },
+  {
+   "interactions": [
+    "tray.icon-complete"
+   ],
+   "recipe": "tray.icon_complete",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:38:06Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ebb32c751b308e40dbe201ae6aaf29fae3beb501",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Upload complete: solid green for ~600 ms, then idle"
+  },
+  {
+   "interactions": [
+    "mcp.editor-destination"
+   ],
+   "recipe": "agents.mcp_editor_destination",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:40:07Z",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "choose_editor_destination: the saved destination an edit uploads to, when it won't fit its own"
+  },
+  {
+   "interactions": [
+    "capture.capture-style",
+    "capture.capture-style-look",
+    "capture.capture-style-custom"
+   ],
+   "recipe": "albums.style_settings",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:27Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@46b99a34fa9834413209b3a37c0a5de2379c4af8",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Capture style: Style screenshots (off by default) (#1893)"
+  },
+  {
+   "interactions": [
+    "destinations.conflict"
+   ],
+   "recipe": "destinations.conflict",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:45:11Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@37eff11d0b5fd05f2f3497ef872d1dc2f96497e9",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "Conflict banner: Reload from file…, Retry saving"
+  },
+  {
+   "interactions": [
+    "destinations.key-move"
+   ],
+   "recipe": "destinations.select_and_key_reorder",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:46:29Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@e654520f9a773a80f49c225bd4d997fa8a504859",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Move the selected destination"
+  },
+  {
+   "interactions": [
+    "destinations.unlock-credentials"
+   ],
+   "recipe": "destinations.unlock_credentials",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:47:35Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@e654520f9a773a80f49c225bd4d997fa8a504859",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "history.key-esc"
+   ],
+   "recipe": "history.escape_details",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:50:18Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@c0ca7a43364a2c2d78f1f4c1b93aaa56d70dd522",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Close an open filter editor or the expanded preview, else close details, else clear a multi-selection"
+  },
+  {
+   "interactions": [
+    "history.save-diagnostics"
+   ],
+   "recipe": "history.save_diagnostics",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:37:35Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@c0ca7a43364a2c2d78f1f4c1b93aaa56d70dd522",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Save diagnostics for this upload"
+  },
+  {
+   "key": "history.copy-delete",
+   "interactions": [
+    "history.delete-remote"
+   ],
+   "recipe": "history_copy_delete.copy_and_delete",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:46:48Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1113908a0bdc60e63b0a5c5b2cc3a4704bda130a",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "History shows previews, copies the image and deletes the upload"
+  },
+  {
+   "interactions": [
+    "history.filter-chips"
+   ],
+   "recipe": "history_view.filter_chips",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:48:59Z",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@a7f842f20968587110e42e81c782ff2065c83308",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Filter chips under the header: each opens its filter's editor, × removes it, +N more opens every filter, Clear filters (at most two lines)"
+  },
+  {
+   "interactions": [
+    "history.row-primary"
+   ],
+   "recipe": "history_view.row_primary",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:41:29Z",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@a7f842f20968587110e42e81c782ff2065c83308",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Row primary action: Retry upload / Retry local save / Copy link / Copy result / Retry deletion / Edit album (an album that failed before it was built, or was cancelled)"
+  },
+  {
+   "interactions": [
+    "history.open-link"
+   ],
+   "recipe": "links.history_open_link",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:25Z",
+   "code": "tools/lab/surface_driver/recipes/links.py@2aa1e3f9811d0308095c4328d45f05d60f5ff3e0",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Open in browser (portal OpenURI, else gio open)"
+  },
+  {
+   "interactions": [
+    "about.build-details"
+   ],
+   "recipe": "settings.about_details",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:36:23Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Build details disclosure"
+  },
+  {
+   "interactions": [
+    "advanced.reset-limits",
+    "confirm.reset-limits"
+   ],
+   "recipe": "settings.reset_limits",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:49:02Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@2a18d242b60d1fba48aff99d188caad1c2b57d80",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "Reset resource and history limits… (confirm)"
+  },
+  {
+   "interactions": [
+    "capture.after-upload"
+   ],
+   "recipe": "settings_effects.capture_after_upload",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:50:30Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@006553af2129712df50bc552377f18579fff9d0d",
+   "source": {
+    "files": "832b9cb6962625ccee9a9ec55e3dc7050d70b8dc83d3bbbc2a79b76091d5bce5",
+    "commit": "47c87cd649458c879f86cbeab7a0c8741dbc7c6c",
+    "changed": false
+   },
+   "sentence": "After uploading (clipboard behaviour)"
+  },
+  {
+   "key": "text.hidden",
+   "interactions": [],
+   "recipe": "text.hidden",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:44:27Z",
+   "code": "tools/lab/surface_driver/recipes/text.py@002d5111da881bdb09261433af242d70004aff30",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Hidden text is not copied"
+  },
+  {
+   "key": "text.redact-final",
+   "interactions": [],
+   "recipe": "text.redact_final",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:45:23Z",
+   "code": "tools/lab/surface_driver/recipes/text.py@002d5111da881bdb09261433af242d70004aff30",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "A redacted word can not be selected or copied"
+  },
+  {
+   "interactions": [
+    "tray.icon-complete"
+   ],
+   "recipe": "tray.icon_complete",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:36:18Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ebb32c751b308e40dbe201ae6aaf29fae3beb501",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Upload complete: solid green for ~600 ms, then idle"
+  },
+  {
+   "interactions": [
+    "tray.menu-update-available"
+   ],
+   "recipe": "tray_rows.update_row",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:39:01Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@4ab05b233d3910a2f25ce097afb7d82ad15f2564",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Update: X.Y.Z (stable channel)"
+  },
+  {
+   "interactions": [
+    "destinations.actions-menu"
+   ],
+   "recipe": "destinations.actions_menu",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:48:24Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@e654520f9a773a80f49c225bd4d997fa8a504859",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Destination actions: Rename, Storage service ▸, Remove…, Move up, Move down, Copy details"
+  },
+  {
+   "interactions": [
+    "dialog.editor-save-copy"
+   ],
+   "recipe": "dialogs.editor_save_copy_fallback",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:39:48Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@32e6017e5e64a3191c9b8e09679fc9871265c973",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Save a copy (editor, PNG)"
+  },
+  {
+   "interactions": [
+    "dialog.failure-strip"
+   ],
+   "recipe": "dialogs.failure_strip_portal",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:18Z",
+   "issue": 671,
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@32e6017e5e64a3191c9b8e09679fc9871265c973",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "The test needs another setup, such as a second monitor or a virtual machine of its own."
+  },
+  {
+   "interactions": [
+    "dialog.history-save-as"
+   ],
+   "recipe": "dialogs.history_save_as_fallback",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:41:08Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@32e6017e5e64a3191c9b8e09679fc9871265c973",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Save original file as"
+  },
+  {
+   "interactions": [
+    "history.delete-remote",
+    "confirm.history-delete"
+   ],
+   "recipe": "history.delete_remote",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:34:48Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@c0ca7a43364a2c2d78f1f4c1b93aaa56d70dd522",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Delete from destination… (confirm with technical details)"
+  },
+  {
+   "interactions": [
+    "history.key-enter"
+   ],
+   "recipe": "history.enter_details",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:38:24Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@c0ca7a43364a2c2d78f1f4c1b93aaa56d70dd522",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Open details for the single selected row"
+  },
+  {
+   "interactions": [
+    "scrollbar.auto-scroll"
+   ],
+   "recipe": "scroll.button_on_and_off",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:36:43Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@d998cf10b0908cafccde9edbf03fefbaa9d62bdf",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Auto-scroll: put.gd turns the page, or hands it back (a toggle, on waits until the mouse is still)"
+  },
+  {
+   "interactions": [
+    "recsel.key-esc"
+   ],
+   "recipe": "selectors.recording_escape",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:44:01Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@504d9f093cb4f350399fea9a2c7ed99fad074699",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Cancel"
+  },
+  {
+   "interactions": [
+    "notification.link-copy-result"
+   ],
+   "recipe": "tray.banner_link_copied",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:45:04Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ebb32c751b308e40dbe201ae6aaf29fae3beb501",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Link copied to clipboard. / Album link copied to clipboard. / Encrypted album link copied to clipboard. / Couldn't copy the link. / Link not copied because your clipboard changed. Copy it from History."
+  },
+  {
+   "interactions": [
+    "cli.diagnostics"
+   ],
+   "recipe": "agents.cli_diagnostics",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:18Z",
+   "code": "tools/lab/surface_driver/recipes/agents.py@74c918d3625969894ff0322e98232ef1b611d33b",
+   "source": {
+    "files": "9877ea9739f145a5e4845a6cf15a896655ebf35be19c3746e9826dfa903df8f8",
+    "commit": "83dd6c1613af962bc4a953b4b11d6979f268058d",
+    "changed": false
+   },
+   "sentence": "putgd-cli diagnostics.bundle (--operation --since --include-names --output --upload --profile --copy-link), diagnostics.reveal, logs.clear"
+  },
+  {
+   "interactions": [
+    "destinations.credential-mode"
+   ],
+   "recipe": "destinations.credential_mode",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:47:19Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@e654520f9a773a80f49c225bd4d997fa8a504859",
+   "source": {
+    "files": "9877ea9739f145a5e4845a6cf15a896655ebf35be19c3746e9826dfa903df8f8",
+    "commit": "83dd6c1613af962bc4a953b4b11d6979f268058d",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "destinations.advanced-connection"
+   ],
+   "recipe": "destinations_effects.advanced_connection",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:36:28Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Advanced connection settings: endpoint, storage class, timeouts, minimum speed, addressing, Reset"
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:41:44Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "9877ea9739f145a5e4845a6cf15a896655ebf35be19c3746e9826dfa903df8f8",
+    "commit": "83dd6c1613af962bc4a953b4b11d6979f268058d",
+    "changed": false
+   },
+   "sentence": "Bucket"
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_fallback",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:38:10Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@32e6017e5e64a3191c9b8e09679fc9871265c973",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Edit an image file (open, PNG/JPEG)"
+  },
+  {
+   "interactions": [
+    "dialog.editor-save-copy"
+   ],
+   "recipe": "dialogs.editor_save_copy_fallback",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:50:13Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@49ad2fce78e79af08e17760fe67ab02973464543",
+   "source": {
+    "files": "9877ea9739f145a5e4845a6cf15a896655ebf35be19c3746e9826dfa903df8f8",
+    "commit": "83dd6c1613af962bc4a953b4b11d6979f268058d",
+    "changed": false
+   },
+   "sentence": "Save a copy (editor, PNG)"
+  },
+  {
+   "interactions": [
+    "dialog.editor-save-copy"
+   ],
+   "recipe": "dialogs.editor_save_copy_portal",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:49:02Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@49ad2fce78e79af08e17760fe67ab02973464543",
+   "source": {
+    "files": "9877ea9739f145a5e4845a6cf15a896655ebf35be19c3746e9826dfa903df8f8",
+    "commit": "83dd6c1613af962bc4a953b4b11d6979f268058d",
+    "changed": false
+   },
+   "sentence": "Save a copy (editor, PNG)"
+  },
+  {
+   "interactions": [
+    "mcp.file-dialogs"
+   ],
+   "recipe": "dialogs.mcp_file_dialogs_fallback",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:39:53Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@32e6017e5e64a3191c9b8e09679fc9871265c973",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "drive_file_dialog (open, inspect, cancel)"
+  },
+  {
+   "interactions": [
+    "dialog.review-save-copy"
+   ],
+   "recipe": "dialogs.review_save_copy_fallback",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:41:52Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@32e6017e5e64a3191c9b8e09679fc9871265c973",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Save a copy (review, recording.ext)"
+  },
+  {
+   "interactions": [
+    "editor.tool-blur"
+   ],
+   "recipe": "editor.blur",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:42:34Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@dcf99024bbcce74b6c133f3b5156f949a02c7806",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Blur tool (with reversibility warning)"
+  },
+  {
+   "interactions": [
+    "editor.compact"
+   ],
+   "recipe": "editor.compact",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:43:29Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@dcf99024bbcce74b6c133f3b5156f949a02c7806",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Compact layout at 1060 px: stacked shortcuts, steppers"
+  },
+  {
+   "interactions": [
+    "editor.double-click-text"
+   ],
+   "recipe": "editor.double_click",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:44:10Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@dcf99024bbcce74b6c133f3b5156f949a02c7806",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Double-click a text label edits it"
+  },
+  {
+   "interactions": [
+    "editor.marks-stay-on-image"
+   ],
+   "recipe": "editor.marks_on_image",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:46:02Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@dcf99024bbcce74b6c133f3b5156f949a02c7806",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Pointer edits stay on the image, outside edges keep their margin"
+  },
+  {
+   "interactions": [
+    "editor.key-nudge"
+   ],
+   "recipe": "editor.nudge",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:47:11Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@dcf99024bbcce74b6c133f3b5156f949a02c7806",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Move the selection or crop 1 px / 10 px"
+  },
+  {
+   "interactions": [
+    "editor.place-mark"
+   ],
+   "recipe": "editor.place_mark",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:47:52Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@dcf99024bbcce74b6c133f3b5156f949a02c7806",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Place the tool's mark in the middle (or start a text label)"
+  },
+  {
+   "interactions": [
+    "editor.step-number"
+   ],
+   "recipe": "editor.step_numbers",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:48:37Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@dcf99024bbcce74b6c133f3b5156f949a02c7806",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Next number (or the selected step's number)"
+  },
+  {
+   "interactions": [
+    "editor.tool-style"
+   ],
+   "recipe": "editor.style_tool",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:49:13Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@dcf99024bbcce74b6c133f3b5156f949a02c7806",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Style tool"
+  },
+  {
+   "interactions": [
+    "editor.upload"
+   ],
+   "recipe": "editor.upload",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:50:35Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@dcf99024bbcce74b6c133f3b5156f949a02c7806",
+   "source": {
+    "files": "33fb09243f63ab661f84049423f9b10ffda05b2390622f77f3dea319bad91027",
+    "commit": "9891a0e8104a1be292d682f7c495dd14d6e6bbdc",
+    "changed": false
+   },
+   "sentence": "Upload (sends only the sanitised result)"
+  },
+  {
+   "interactions": [
+    "history.categories"
+   ],
+   "recipe": "history.categories",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:34:50Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Category menu: All items, Images, Recordings, Shortened links, Other files, Failed uploads"
+  },
+  {
+   "interactions": [
+    "history.clear-filters"
+   ],
+   "recipe": "history.clear_filters",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:40:10Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "9877ea9739f145a5e4845a6cf15a896655ebf35be19c3746e9826dfa903df8f8",
+    "commit": "83dd6c1613af962bc4a953b4b11d6979f268058d",
+    "changed": false
+   },
+   "sentence": "Clear filters"
+  },
+  {
+   "interactions": [
+    "shell.command-capture-region"
+   ],
+   "recipe": "history.command_region",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:35:21Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Capture region (lead split button)"
+  },
+  {
+   "interactions": [
+    "history.inspector-more"
+   ],
+   "recipe": "history.inspector_more",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:36:23Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "9877ea9739f145a5e4845a6cf15a896655ebf35be19c3746e9826dfa903df8f8",
+    "commit": "83dd6c1613af962bc4a953b4b11d6979f268058d",
+    "changed": false
+   },
+   "sentence": "More file actions: Copy as Markdown, Copy image, Save a copy…, Make an album / Add to unfinished album, Forget key…"
+  },
+  {
+   "interactions": [
+    "shell.window-maximize"
+   ],
+   "recipe": "history.maximize",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:36:04Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Maximize / Restore"
+  },
+  {
+   "interactions": [
+    "mcp.inspect"
+   ],
+   "recipe": "history.mcp_inspect",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:36:55Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "inspect, get_view_state"
+  },
+  {
+   "interactions": [
+    "shell.output-summary"
+   ],
+   "recipe": "history.output_summary",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:37:51Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Capture output summary popup (the default, timing, exceptions, Change output)"
+  },
+  {
+   "interactions": [
+    "history.receipt-details"
+   ],
+   "recipe": "history.receipt_details",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:39:49Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@cfbaac192fc1999592760341bfb59c5959b4a4d4",
+   "source": {
+    "files": "b6ec5ca11f6058a5b9ffbcbee423d77311ada3941db476b85df7fa55002d0350",
+    "commit": "457c8ab5460e5a25017652e7e0caea959499a318",
+    "changed": false
+   },
+   "sentence": "Advanced file details (receipt, previous link)"
+  },
+  {
+   "key": "history.copy-delete",
+   "interactions": [
+    "history.delete-remote"
+   ],
+   "recipe": "history_copy_delete.copy_and_delete",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T02:39:11Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@fb28f6e2208f99c0fb45a5c074ce13bb3b68131b",
+   "source": {
+    "files": "9877ea9739f145a5e4845a6cf15a896655ebf35be19c3746e9826dfa903df8f8",
+    "commit": "83dd6c1613af962bc4a953b4b11d6979f268058d",
+    "changed": false
+   },
+   "sentence": "History shows previews, copies the image and deletes the upload"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "about_website.website",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:47:46Z"
+  },
+  {
+   "recipe": "tray.shortcut_record",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:50:11Z"
+  },
+  {
+   "recipe": "review.window_close",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:36:35Z"
+  },
+  {
+   "recipe": "dialogs.output_folder_portal",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:42:50Z"
+  },
+  {
+   "recipe": "recording.tray_menu_status",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:43:19Z"
+  },
+  {
+   "recipe": "settings_effects.capture_after_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:36:57Z"
+  },
+  {
+   "recipe": "settings.about_close",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:47:57Z"
+  },
+  {
+   "recipe": "tray.show_in_folder",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:50:57Z"
+  },
+  {
+   "recipe": "recording.controls_shown_again",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:42:38Z"
+  },
+  {
+   "recipe": "dialogs.cancel_portal",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:48:46Z"
+  },
+  {
+   "recipe": "scroll.auto_midway",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:42:58Z"
+  },
+  {
+   "recipe": "settings_effects.capture_after_upload",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "build": "v26.1222.9898-nightly",
+   "at": "2026-12-23T02:37:38Z"
+  }
+ ]
+}
