@@ -9,6 +9,11 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-22-map-results-94ec7d2009](2026-12-22-map-results-94ec7d2009/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-904155d0bb](2026-12-22-map-results-904155d0bb/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-808f9db435](2026-12-22-map-results-808f9db435/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-16717a8b27](2026-12-22-map-results-16717a8b27/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| [2026-12-22-map-results-108c0da60f](2026-12-22-map-results-108c0da60f/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-results-4998bea3f7](2026-12-22-map-results-4998bea3f7/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-results-3c5b1029ec](2026-12-22-map-results-3c5b1029ec/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-results-0be6b38901](2026-12-22-map-results-0be6b38901/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
