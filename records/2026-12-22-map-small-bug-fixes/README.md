@@ -118,3 +118,6 @@ the review window, on the same two systems. Before is the nightly 26.1222.9658, 
 putgd/put.gd-desktop#3193.
 history-open-browser-forward.png (putgd/put.gd-desktop#3127): a click on Open in History with Firefox behind put.gd, on the same
 two systems. Before is the nightly 26.1222.9658, after is test build 26.1222.9921 with putgd/put.gd-desktop#3146.
+error-log-unlock-gnome.png (putgd/put.gd-desktop#3125): Unlock saved credentials in the Error log after an upload to the guest's
+own test server failed because the keyring was locked, on Ubuntu 26.04 (GNOME, Wayland, virtual machine). Before is the nightly
+26.1222.9658, after is test build 26.1223.9960 with putgd/put.gd-desktop#3191.
