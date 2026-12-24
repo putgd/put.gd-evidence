@@ -1,0 +1,313 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "interactions": [
+    "review.upload-limit-estimate"
+   ],
+   "recipe": "upload_estimate.upload_estimate",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:08:30Z",
+   "code": "tools/lab/surface_driver/recipes/upload_estimate.py@51c1234b390458cf15bae9053187b269b104fd12",
+   "source": {
+    "files": "d74c416a07b7b47ca3d81a4c34d6e17c7eb42d4acdabfe1510c672ad7ecde542",
+    "commit": "bbdaf66b26fcd4dd41e64c54a7e56c2ceb128a90",
+    "changed": false
+   },
+   "sentence": "Before the export, a video that may be over its destination's limit is said above Upload with \"may be about\", and Upload stays on"
+  },
+  {
+   "interactions": [
+    "event.incomplete-uploads-kept"
+   ],
+   "recipe": "events.incomplete_uploads_kept",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T20:04:13Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@ca9c2e0659e05cb5a10256f62404f2387f1f43fd",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Cleanup could not abort uploads: incomplete uploads toast"
+  },
+  {
+   "interactions": [
+    "event.keyring-unlock"
+   ],
+   "recipe": "keyring.asked_at_startup",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:59:41Z",
+   "code": "tools/lab/surface_driver/recipes/keyring.py@93375d72b1a7084ce2d9565e27f400b05ce6aae4",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Keyring unlock prompt 3 s after startup (when enabled)"
+  },
+  {
+   "interactions": [
+    "destinations.proton-folder"
+   ],
+   "recipe": "proton.folder",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:54:36Z",
+   "code": "tools/lab/map_suite/checks/proton.py@d70bcef3a40307546c685e9075a2c259a1380ee1",
+   "source": {
+    "files": "1c636cfd9fca223ec574a011bf6e5c7fc751243cb74dabe0d5d2734435448aa9",
+    "commit": "ea06b89c0d5c2dcf5e66e5908f0a36675567983f",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "history.proton-sharing",
+    "confirm.revoke-link"
+   ],
+   "recipe": "proton.history-link",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:56:56Z",
+   "code": "tools/lab/map_suite/checks/proton.py@d70bcef3a40307546c685e9075a2c259a1380ee1",
+   "source": {
+    "files": "1c636cfd9fca223ec574a011bf6e5c7fc751243cb74dabe0d5d2734435448aa9",
+    "commit": "ea06b89c0d5c2dcf5e66e5908f0a36675567983f",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "destinations.proton-sharing"
+   ],
+   "recipe": "proton.sharing",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:56:55Z",
+   "code": "tools/lab/map_suite/checks/proton.py@d70bcef3a40307546c685e9075a2c259a1380ee1",
+   "source": {
+    "files": "1c636cfd9fca223ec574a011bf6e5c7fc751243cb74dabe0d5d2734435448aa9",
+    "commit": "ea06b89c0d5c2dcf5e66e5908f0a36675567983f",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "shortcut.locked-session"
+   ],
+   "recipe": "tray.locked_session",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:58:29Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@f5c07eac40d379e21dacd285dd31e25fc8ee850a",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Ignored while the session is locked"
+  },
+  {
+   "interactions": [
+    "event.incomplete-uploads-kept"
+   ],
+   "recipe": "events.incomplete_uploads_kept",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T20:29:59Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@ca9c2e0659e05cb5a10256f62404f2387f1f43fd",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Cleanup could not abort uploads: incomplete uploads toast"
+  },
+  {
+   "interactions": [
+    "shortcut.locked-session"
+   ],
+   "recipe": "tray.locked_session",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T20:20:10Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@f5c07eac40d379e21dacd285dd31e25fc8ee850a",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Ignored while the session is locked"
+  },
+  {
+   "interactions": [
+    "event.incomplete-uploads-kept"
+   ],
+   "recipe": "events.incomplete_uploads_kept",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T20:17:23Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@ca9c2e0659e05cb5a10256f62404f2387f1f43fd",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Cleanup could not abort uploads: incomplete uploads toast"
+  },
+  {
+   "interactions": [
+    "shortcut.locked-session"
+   ],
+   "recipe": "tray.locked_session",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T20:04:25Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@f5c07eac40d379e21dacd285dd31e25fc8ee850a",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Ignored while the session is locked"
+  },
+  {
+   "interactions": [
+    "errors.unlock"
+   ],
+   "recipe": "error_log.unlock",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:58:45Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "editor.key-ctrl-cursor"
+   ],
+   "recipe": "editor.ctrl_cursor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T19:14:05Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@17623325f2b558bc41c690cafa0e945204ee0811",
+   "source": {
+    "files": "77f417eb6b692857cf11e2d365edb353f52cebd2dc08a54d4b2d8b7a18710a43",
+    "commit": "49bf9453a68d3fe4e56b4123d76654e353980f88",
+    "changed": false
+   },
+   "sentence": "Ctrl held: draw-over cursor"
+  },
+  {
+   "interactions": [
+    "editor.key-ctrl-cursor"
+   ],
+   "recipe": "editor.ctrl_cursor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:20:50Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@17623325f2b558bc41c690cafa0e945204ee0811",
+   "source": {
+    "files": "77f417eb6b692857cf11e2d365edb353f52cebd2dc08a54d4b2d8b7a18710a43",
+    "commit": "49bf9453a68d3fe4e56b4123d76654e353980f88",
+    "changed": false
+   },
+   "sentence": "Ctrl held: draw-over cursor"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "keyring.asked_at_startup",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "build": "v26.1224.11580-nightly",
+   "at": "2026-12-24T20:28:02Z"
+  },
+  {
+   "recipe": "keyring.asked_at_startup",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "build": "v26.1224.11580-nightly",
+   "at": "2026-12-24T20:15:09Z"
+  },
+  {
+   "recipe": "editor.ctrl_cursor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "build": "v26.1224.11523-nightly",
+   "at": "2026-12-24T18:21:35Z"
+  }
+ ]
+}
