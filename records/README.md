@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-scroll-logitech-bose](2026-12-24-scroll-logitech-bose/README.md) | — | Scrolling capture defects seen on Logitech and Bose product pages |
 | [2026-12-24-orca-status-line-3009](2026-12-24-orca-status-line-3009/README.md) | #3009 | Orca 46.1 reads the Settings and Destinations status line on Linux Mint (#3009) |
 | [2026-12-24-scroll-reviews-white-block](2026-12-24-scroll-reviews-white-block/README.md) | — | Scrolling capture silent white block over Customer Reviews |
 | [2026-12-24-scroll-colour-switch-3657](2026-12-24-scroll-colour-switch-3657/README.md) | #3657 | Scrolling capture white-to-black colour switch (#3657) |
