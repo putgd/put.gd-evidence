@@ -1,0 +1,187 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "interactions": [
+    "shell.command-capture-edit"
+   ],
+   "recipe": "history.command_edit",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11302-nightly",
+   "commit": "693b64b7bf06c6dd7cd3c4b127ecfe60641d1b4c",
+   "at": "2026-12-24T08:03:40Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@338208cc7fbd4d6185799b47969050241ab55f2f",
+   "source": {
+    "files": "d0838f6cc407706f8f458370bd6ad2d4a8d1b98092ef33d1c883b4568ea3e54e",
+    "commit": "98f243a85663adf3e64826c96558e3231caca93b",
+    "changed": false
+   },
+   "sentence": "Capture region & edit (split button)"
+  },
+  {
+   "key": "history.copy-delete",
+   "interactions": [
+    "history.delete-remote"
+   ],
+   "recipe": "history_copy_delete.copy_and_delete",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1223.10952-nightly",
+   "commit": "eaf976f28b5d695bd9c0d1978cd1d0182e006b68",
+   "at": "2026-12-23T22:30:59Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1113908a0bdc60e63b0a5c5b2cc3a4704bda130a",
+   "source": {
+    "files": "187fe1d1004aadc1215132b2d198b5c96b68094c0c964ad6be62a85131c8fffd",
+    "commit": "e1aa1c1ae7418be4caebd675c12207edf737baee",
+    "changed": false
+   },
+   "sentence": "History shows previews, copies the image and deletes the upload"
+  },
+  {
+   "interactions": [
+    "diagnostics.save"
+   ],
+   "recipe": "settings_effects.package_save",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1223.10952-nightly",
+   "commit": "eaf976f28b5d695bd9c0d1978cd1d0182e006b68",
+   "at": "2026-12-23T21:36:55Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@5afb2afe4e11d156da03f72fd4f5536eb5ad0e04",
+   "source": {
+    "files": "187fe1d1004aadc1215132b2d198b5c96b68094c0c964ad6be62a85131c8fffd",
+    "commit": "e1aa1c1ae7418be4caebd675c12207edf737baee",
+    "changed": false
+   },
+   "sentence": "Save package / Save and upload (default button)"
+  },
+  {
+   "interactions": [
+    "editor.upload"
+   ],
+   "recipe": "editor.upload",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11302-nightly",
+   "commit": "693b64b7bf06c6dd7cd3c4b127ecfe60641d1b4c",
+   "at": "2026-12-24T09:02:51Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@f6bddbd321455fc39151c55f6bf0e169bb305e3a",
+   "source": {
+    "files": "f84591d2b1a76264df3e58c3a56d2320fad88c3e4461381393887a8bf283b9c6",
+    "commit": "de69bbce53344043857c942c716452a7e0115438",
+    "changed": false
+   },
+   "sentence": "Upload (sends only the sanitised result)"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1223.10820-nightly",
+   "commit": "a623851a515a49133a830a5d6ac445498017f218",
+   "at": "2026-12-23T18:52:45Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@2f4b5dbf0a32f701a7278cd964612985e844c5a6",
+   "source": {
+    "files": "f715e3830e9deaa1ca1b6a26ec124d4a9b71543a8ef76006ee9c95527c2bb750",
+    "commit": "1302ddb2b398502b7941352676276bc207014eac",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "diagnostics.save"
+   ],
+   "recipe": "settings_effects.package_save",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1223.11065-nightly",
+   "commit": "ce0581721423ba8677ad49915a9b97d2c58995b4",
+   "at": "2026-12-23T23:54:17Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@5afb2afe4e11d156da03f72fd4f5536eb5ad0e04",
+   "source": {
+    "files": "5835fdd7e4f9ba11a99bc7feec0bf86884a3071dfbb51a564c6400af7148a07c",
+    "commit": "81dabec463fb96d0d0609f1f2bd34690d5179ef2",
+    "changed": false
+   },
+   "sentence": "Save package / Save and upload (default button)"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1223.11065-nightly",
+   "commit": "ce0581721423ba8677ad49915a9b97d2c58995b4",
+   "at": "2026-12-23T23:57:03Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@45f5f5f31adeafac94825008e9fef389b71c11f9",
+   "source": {
+    "files": "5835fdd7e4f9ba11a99bc7feec0bf86884a3071dfbb51a564c6400af7148a07c",
+    "commit": "81dabec463fb96d0d0609f1f2bd34690d5179ef2",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11354-nightly",
+   "commit": "fc1d321f9d10bb40ddfe49c0e1393ca7d7024bcf",
+   "at": "2026-12-24T09:47:10Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@07e2c5e5379799ffc83bbba52bf3edc6141aed30",
+   "source": {
+    "files": "abcd5a61263a19720817b13d45547ea5776ef06fbe2f43e8a6a2adcbec8b7f8e",
+    "commit": "70484f1ea61ec16532c1689fed6e0e9a652c87f3",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "diagnostics.save"
+   ],
+   "recipe": "settings_effects.package_save",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1223.10820-nightly",
+   "commit": "a623851a515a49133a830a5d6ac445498017f218",
+   "at": "2026-12-23T19:36:20Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@5afb2afe4e11d156da03f72fd4f5536eb5ad0e04",
+   "source": {
+    "files": "c042682af3b5a465571395e5512626ea57855c88fa4129d299eba4f49e5e4084",
+    "commit": "2b9452b6a006e3273b7ed4ea026220764cdbe8d4",
+    "changed": false
+   },
+   "sentence": "Save package / Save and upload (default button)"
+  }
+ ]
+}
