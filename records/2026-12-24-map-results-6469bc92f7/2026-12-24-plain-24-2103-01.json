@@ -1,0 +1,186 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "interactions": [
+    "notification.in-flight-limit"
+   ],
+   "recipe": "tray.in_flight_limit",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T20:38:35Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@02c4544cdfc5b474c876ea02f86896e214ef2fde",
+   "source": {
+    "files": "edf5f4bfbbdf4f52aa368588032da647a9198d7d046c1583d517b0e34b19a41a",
+    "commit": "cbe8f067a4ac4393ebeff763ae34ab12f0aa988c",
+    "changed": false
+   },
+   "sentence": "At most 8 notifications in flight"
+  },
+  {
+   "interactions": [
+    "notification.in-flight-limit"
+   ],
+   "recipe": "tray.in_flight_limit",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T20:36:51Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@02c4544cdfc5b474c876ea02f86896e214ef2fde",
+   "source": {
+    "files": "6e4f766243a13fcf6845cd3caac2aa6814dc5ee2abe36e255c01d9c81cd8630c",
+    "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+    "changed": false
+   },
+   "sentence": "At most 8 notifications in flight"
+  },
+  {
+   "interactions": [
+    "bar.long-monitor-recording"
+   ],
+   "recipe": "recording_long.whole_monitor",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:16:24Z",
+   "code": "tools/lab/surface_driver/recipes/recording_long.py@e2beda48824468916714f3f04bfed95af823ccdc",
+   "source": {
+    "files": "1d8d90b0af9f4d8b4444a3113e581e5674aaa81c87412751dc4215f255e568ea",
+    "commit": "c18429cd2bfb941434a803a048c990c626daaf9d",
+    "changed": false
+   },
+   "sentence": "A recording of a whole monitor, which only a program can ask for, start and stop by command, goes on for minutes while the machine is busy with other work: its picture and its sound last to the end"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:26:14Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@9ca85adeeed79bd46819289a8a7c905a135855e3",
+   "source": {
+    "files": "1d8d90b0af9f4d8b4444a3113e581e5674aaa81c87412751dc4215f255e568ea",
+    "commit": "c18429cd2bfb941434a803a048c990c626daaf9d",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T19:49:29Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@23bf3b2810ef420cd88a3d246a50c918b7444451",
+   "source": {
+    "files": "65150783099f9f1b5750755437717419bf592e94fa1ce5ebf40d20ddd74d5375",
+    "commit": "7a1f74e17f3df25defdaaa9489639f910531eac5",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "settings.open-software-updates"
+   ],
+   "recipe": "update.open-updater",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:39:46Z",
+   "code": "tools/lab/map_suite/checks/updates.py@8bd03a17d7376ed4a3fee7f10fa2eaf34605c981",
+   "source": {
+    "files": "1a20423cbe22da4d74b40f206521f3753dda10e33e9201ac7f5675ff76f42d04",
+    "commit": "5c3150e257dd5f2cf221e41309726063a6840bd5",
+    "changed": false
+   },
+   "sentence": "Open software updates (Update Manager / Discover / GNOME Software / Software Updater)"
+  },
+  {
+   "interactions": [
+    "settings.open-software-updates"
+   ],
+   "recipe": "update.open-updater",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T20:41:34Z",
+   "code": "tools/lab/map_suite/checks/updates.py@dd546c543b7a22f1777423e850ed9077f98e148a",
+   "source": {
+    "files": "8f898f9eacef3484143cdb57198d1c17786f0e5796e444fd191036f801d82d50",
+    "commit": "0ec0a58696a0aa826efb8159559788fcf4790e66",
+    "changed": false
+   },
+   "sentence": "Open software updates (Update Manager / Discover / GNOME Software / Software Updater)"
+  },
+  {
+   "interactions": [
+    "settings.open-software-updates"
+   ],
+   "recipe": "update_buttons.open_updater",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:10:56Z",
+   "code": "tools/lab/surface_driver/recipes/update_buttons.py@6c8633dc91c7ec860e78e113d30daa916627d2e3",
+   "source": {
+    "files": "1a20423cbe22da4d74b40f206521f3753dda10e33e9201ac7f5675ff76f42d04",
+    "commit": "5c3150e257dd5f2cf221e41309726063a6840bd5",
+    "changed": false
+   },
+   "sentence": "Open software updates (Update Manager / Discover / GNOME Software / Software Updater)"
+  },
+  {
+   "interactions": [
+    "review.upload-limit-estimate"
+   ],
+   "recipe": "upload_estimate.upload_estimate",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T20:59:44Z",
+   "code": "tools/lab/surface_driver/recipes/upload_estimate.py@f66dfdafa87ea4df56fd30be251810c87cd463c3",
+   "source": {
+    "files": "aa8c4deae96194a77adcacc252b2fb5cf38fae0baf73c086088af816bd251a98",
+    "commit": "3419cead3e2e923001b5d0d68aca4f75d88f7fca",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  }
+ ]
+}
