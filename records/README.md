@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-map-results-4384632a72](2026-12-24-map-results-4384632a72/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-map-automation-3962](2026-12-24-map-automation-3962/README.md) | #3962 | Automated runs on the put.gd test map |
 | [2026-12-24-plasma63-list-buttons](2026-12-24-plasma63-list-buttons/README.md) | — | A failed save's notification in Plasma 6.3's list |
 | [2026-12-24-scroll-first-step-3510](2026-12-24-scroll-first-step-3510/README.md) | #3510 | Issue #3510 — Hand-scrolled look-alike list joins (before and after) |
