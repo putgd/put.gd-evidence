@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-issue-3960-plasma63-notification-buttons](2026-12-24-issue-3960-plasma63-notification-buttons/README.md) | — | Issue 3960: Plasma 6.3 and 6.6 notification list buttons |
 | [2026-12-24-map-results-4384632a72](2026-12-24-map-results-4384632a72/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-map-automation-3962](2026-12-24-map-automation-3962/README.md) | #3962 | Automated runs on the put.gd test map |
 | [2026-12-24-plasma63-list-buttons](2026-12-24-plasma63-list-buttons/README.md) | — | A failed save's notification in Plasma 6.3's list |
