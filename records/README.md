@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-scroll-first-step-3510](2026-12-24-scroll-first-step-3510/README.md) | #3510 | Issue #3510 — Hand-scrolled look-alike list joins (before and after) |
 | [2026-12-24-map-results-cd6b3a8865](2026-12-24-map-results-cd6b3a8865/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-scroll-sticky-lines-3862](2026-12-24-scroll-sticky-lines-3862/README.md) | #3862, #3936 | Live scrolling capture before/after for #3862 (PR #3936) |
 | [2026-12-24-appimage-notifications-3941](2026-12-24-appimage-notifications-3941/README.md) | #3941 | AppImage notifications kept in Plasma's notification list (#3941) |
