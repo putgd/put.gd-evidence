@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-map-results-dbba2add43](2026-12-24-map-results-dbba2add43/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-budgie-tray-menu-hotkey](2026-12-24-budgie-tray-menu-hotkey/README.md) | — | The region hotkey while put.gd's tray menu is open, on Budgie |
 | [2026-12-24-fedora-without-a-tray](2026-12-24-fedora-without-a-tray/README.md) | — | put.gd on Fedora GNOME without a tray icon |
 | [2026-12-24-destination-list-ready-to-test](2026-12-24-destination-list-ready-to-test/README.md) | — | The destination list says "Ready to test" for destinations without credentials |
