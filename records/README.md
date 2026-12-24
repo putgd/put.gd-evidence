@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-oo7-keyring-unlock-3969](2026-12-24-oo7-keyring-unlock-3969/README.md) | #3969 | Unlocking locked oo7 keyring after automatic login (#3969) |
 | [2026-12-24-map-results-538874000d](2026-12-24-map-results-538874000d/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-map-results-6469bc92f7](2026-12-24-map-results-6469bc92f7/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-scroll-erased-block-3937](2026-12-24-scroll-erased-block-3937/README.md) | #3937 | Scrolling capture #3937 before/after evidence (Keychron Q1 Max) |
