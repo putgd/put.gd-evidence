@@ -1,0 +1,355 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "interactions": [
+    "scrollbar.states"
+   ],
+   "recipe": "scroll.states",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:08:52Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "States in words: Scroll the page, Following, Lost the page, Scrolling to the top, Auto-scrolling, Auto-scroll in a moment, Paused, Saving, height so far (the check doesn't read Auto-scrolling and Scrolling to the top, where the mouse rests on the words, nor Saving, which is over at once)"
+  },
+  {
+   "interactions": [
+    "region.backends"
+   ],
+   "recipe": "selector_owner.selector_of_this_desktop",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:06:42Z",
+   "code": "tools/lab/surface_driver/recipes/selector_owner.py@3e6b1ca6cd739bbd5f207f6cd87d7bdfe325cd1a",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "The machine was too busy, or short of memory or disk space."
+  },
+  {
+   "interactions": [
+    "tray.tooltip"
+   ],
+   "recipe": "tray_rows.tooltip",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:10:18Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@f24d3043b7012042d0c57d1a59ebb6009e562d87",
+   "source": {
+    "files": "7cc957c306da7c8aa3ca1a89a92ce18627e5ad9e7a88cc927c0e5ce2859ea342",
+    "commit": "7e99785915706b1d07dd807f8ab491aaa81f6a04",
+    "changed": false
+   },
+   "sentence": "Tooltip title (put.gd / Uploading / Upload complete / Last action failed) and activity body with MB/GB progress"
+  },
+  {
+   "interactions": [
+    "page.privacy-warning"
+   ],
+   "recipe": "albums.private_elsewhere",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:02:43Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "Warning when the album isn't encrypted but holds items that were private where they were uploaded: items uploaded encrypted, and items uploaded to Proton Drive, each named (This album isn't encrypted. Anyone with the link can open it.)"
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:54:34Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "confirm.remove-destination"
+   ],
+   "recipe": "destinations.remove_question",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:56:48Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "Remove destination"
+  },
+  {
+   "key": "lifecycle.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "lifecycle.login",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:10:48Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@8a28825b9dc050799492c95d8b70e2e1799fe647",
+   "source": {
+    "files": "27167f1d3ab31a0222561979a299fae999c02fa9f654cd58b1e4a5db4b3887d9",
+    "commit": "3191f4bb3fc0f450affdc6876e7e08a6d2ae0857",
+    "changed": false
+   },
+   "sentence": "Starts at login after a real logout"
+  },
+  {
+   "interactions": [
+    "event.session-logout"
+   ],
+   "recipe": "lifecycle.logout",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:11:42Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@8a28825b9dc050799492c95d8b70e2e1799fe647",
+   "source": {
+    "files": "27167f1d3ab31a0222561979a299fae999c02fa9f654cd58b1e4a5db4b3887d9",
+    "commit": "3191f4bb3fc0f450affdc6876e7e08a6d2ae0857",
+    "changed": false
+   },
+   "sentence": "Session logout or X connection lost: resident quits quietly"
+  },
+  {
+   "interactions": [
+    "shortcut.closes-tray-menu"
+   ],
+   "recipe": "menu_shortcut.closes_tray_menu",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:07:42Z",
+   "code": "tools/lab/surface_driver/recipes/menu_shortcut.py@962d3ebe43e582ec81948a8754e817a268954116",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "A shortcut closes the open tray menu first (not for window/desktop), on Mint, which lets no app close it, put.gd asks to close it and the shortcut works then"
+  },
+  {
+   "interactions": [
+    "scrollbar.states"
+   ],
+   "recipe": "scroll.states",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:51:14Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "States in words: Scroll the page, Following, Lost the page, Scrolling to the top, Auto-scrolling, Auto-scroll in a moment, Paused, Saving, height so far (the check doesn't read Auto-scrolling and Scrolling to the top, where the mouse rests on the words, nor Saving, which is over at once)"
+  },
+  {
+   "interactions": [
+    "shortcut.over-open-menu"
+   ],
+   "recipe": "tray.other_client_menu",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:06:02Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@775f7bd0e46863613f42cfae549673c7b36173df",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "Fires while another client holds the keyboard (X11 raw XI2, GNOME POPUP mode)"
+  },
+  {
+   "key": "update.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "update.login",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:13:23Z",
+   "code": "tools/lab/map_suite/checks/updates.py@487bb0e253bef73d36e1b1f2dde8f5b0da7882f7",
+   "source": {
+    "files": "27167f1d3ab31a0222561979a299fae999c02fa9f654cd58b1e4a5db4b3887d9",
+    "commit": "3191f4bb3fc0f450affdc6876e7e08a6d2ae0857",
+    "changed": false
+   },
+   "sentence": "Starts at login after an update"
+  },
+  {
+   "interactions": [
+    "scrollbar.states"
+   ],
+   "recipe": "scroll.states",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:54:37Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "States in words: Scroll the page, Following, Lost the page, Scrolling to the top, Auto-scrolling, Auto-scroll in a moment, Paused, Saving, height so far (the check doesn't read Auto-scrolling and Scrolling to the top, where the mouse rests on the words, nor Saving, which is over at once)"
+  },
+  {
+   "interactions": [
+    "bar.handle"
+   ],
+   "recipe": "selectors.bar_handle",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:04:52Z",
+   "issue": 1246,
+   "code": "tools/lab/surface_driver/recipes/selectors.py@b19c0cd9dc05bafa7150e6da5723497c3ae5f8b8",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "This check isn’t for this desktop or package."
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:09:14Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@c0b755903672a160579026328ab2fab9276614e4",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "confirm.switch-older"
+   ],
+   "recipe": "update_buttons.switch_older",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:51:57Z",
+   "code": "tools/lab/surface_driver/recipes/update_buttons.py@6c8633dc91c7ec860e78e113d30daa916627d2e3",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "Switch to an older version"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "upload_limit.upload_limit",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "build": "v26.1224.11523-nightly",
+   "at": "2026-12-24T17:57:14Z"
+  },
+  {
+   "recipe": "upload_limit.upload_limit",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "build": "v26.1224.11523-nightly",
+   "at": "2026-12-24T18:02:26Z"
+  },
+  {
+   "recipe": "scroll.hotkey_and_drag",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "build": "v26.1224.11523-nightly",
+   "at": "2026-12-24T17:55:27Z"
+  }
+ ]
+}
