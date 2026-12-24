@@ -9,6 +9,9 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-pr3903-hotkeys-no-capture-3102](2026-12-24-pr3903-hotkeys-no-capture-3102/README.md) | #3102, #3903 | PR #3903: Hotkeys notice on no-capture desktop (#3102) |
+| [2026-12-24-pr3878-editor-style-panel-3752](2026-12-24-pr3878-editor-style-panel-3752/README.md) | #3752, #3878 | PR #3878: Keep Style panel separate from selected marks (#3752) |
+| [2026-12-24-pr3874-split-card-small-text-3240](2026-12-24-pr3874-split-card-small-text-3240/README.md) | #2921, #3240, #3874 | PR #3874: Split unspaced card numbers in small text (#2921 / #3240) |
 | [2026-12-24-destination-list-credentials-3916](2026-12-24-destination-list-credentials-3916/README.md) | #3916 | Destinations list credential state on open (#3916) |
 | [2026-12-24-ubuntu-software-updater-486](2026-12-24-ubuntu-software-updater-486/README.md) | #486 | Ubuntu Software Updater (`update-manager`) for Open software updates (#486) |
 | [2026-12-24-map-results-dbba2add43](2026-12-24-map-results-dbba2add43/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
