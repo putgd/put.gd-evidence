@@ -9,6 +9,9 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-pr3899-recording-color-emoji-3781](2026-12-24-pr3899-recording-color-emoji-3781/README.md) | #3781, #3899 | PR #3899: Render color emoji in recording text labels (#3781) |
+| [2026-12-24-pr3887-linux-text-field-emoji-3801](2026-12-24-pr3887-linux-text-field-emoji-3801/README.md) | #3801, #3887 | PR #3887: Render color emoji in text fields on Linux (#3801) |
+| [2026-12-24-pr3868-updates-channel-commands-3773](2026-12-24-pr3868-updates-channel-commands-3773/README.md) | #3773, #3868 | PR #3868: Left-align and wrap channel-switch commands in Updates (#3773) |
 | [2026-12-24-pr3865-history-failed-search-counts-3771](2026-12-24-pr3865-history-failed-search-counts-3771/README.md) | #3771, #3865 | PR #3865: Include failed captures in History search and day counts (#3771) |
 | [2026-12-24-pr3871-gnome-hint-below-bar-3764](2026-12-24-pr3871-gnome-hint-below-bar-3764/README.md) | #3764, #3871 | PR #3871: Place GNOME region selector hint below top bar (#3764) |
 | [2026-12-24-pr3864-destinations-scroll-top-3770](2026-12-24-pr3864-destinations-scroll-top-3770/README.md) | #3770, #3864 | PR #3864: Scroll Destinations form to top on add or switch (#3770) |
