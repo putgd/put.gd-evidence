@@ -9,6 +9,9 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-pr3819-half-tiled-laptop-widths-3768](2026-12-24-pr3819-half-tiled-laptop-widths-3768/README.md) | #3768, #3819 | PR #3819: Fit main window in half-tiled laptop widths (#3768) |
+| [2026-12-24-pr3818-history-saved-copy-footer-3772](2026-12-24-pr3818-history-saved-copy-footer-3772/README.md) | #3772, #3818 | PR #3818: Move History Saved copy banner into footer (#3772) |
+| [2026-12-24-pr3816-gnome-relogin-notice-3767](2026-12-24-pr3816-gnome-relogin-notice-3767/README.md) | #3767, #3816 | PR #3816: GNOME re-login notice in main window (#3767) |
 | [2026-12-24-pr3899-recording-color-emoji-3781](2026-12-24-pr3899-recording-color-emoji-3781/README.md) | #3781, #3899 | PR #3899: Render color emoji in recording text labels (#3781) |
 | [2026-12-24-pr3887-linux-text-field-emoji-3801](2026-12-24-pr3887-linux-text-field-emoji-3801/README.md) | #3801, #3887 | PR #3887: Render color emoji in text fields on Linux (#3801) |
 | [2026-12-24-pr3868-updates-channel-commands-3773](2026-12-24-pr3868-updates-channel-commands-3773/README.md) | #3773, #3868 | PR #3868: Left-align and wrap channel-switch commands in Updates (#3773) |
