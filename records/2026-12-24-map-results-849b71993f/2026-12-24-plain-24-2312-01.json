@@ -1,0 +1,476 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "key": "lifecycle.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "lifecycle.login",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T21:35:04Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@b81c5a59a83b33dd5882a3469eeff20821bd97d2",
+   "source": {
+    "files": "bd19252217e7406c24510ebe968394c9c974a206d28f4ee9c021621c21d94f47",
+    "commit": "f758411af934216029885ac2bfd132a1074cf939",
+    "changed": false
+   },
+   "sentence": "Starts at login after a real logout"
+  },
+  {
+   "interactions": [
+    "event.session-logout"
+   ],
+   "recipe": "lifecycle.logout",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T21:37:23Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@b81c5a59a83b33dd5882a3469eeff20821bd97d2",
+   "source": {
+    "files": "bd19252217e7406c24510ebe968394c9c974a206d28f4ee9c021621c21d94f47",
+    "commit": "f758411af934216029885ac2bfd132a1074cf939",
+    "changed": false
+   },
+   "sentence": "Session logout or X connection lost: resident quits quietly"
+  },
+  {
+   "key": "update.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "update.login",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T21:49:56Z",
+   "code": "tools/lab/map_suite/checks/updates.py@487bb0e253bef73d36e1b1f2dde8f5b0da7882f7",
+   "source": {
+    "files": "bd19252217e7406c24510ebe968394c9c974a206d28f4ee9c021621c21d94f47",
+    "commit": "f758411af934216029885ac2bfd132a1074cf939",
+    "changed": false
+   },
+   "sentence": "Starts at login after an update"
+  },
+  {
+   "interactions": [
+    "scrollbar.inside"
+   ],
+   "recipe": "scroll_inside.no_room",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T21:55:29Z",
+   "code": "tools/lab/surface_driver/recipes/scroll_inside.py@dfb6b98353cea9578dc663add73b2c2a6d3df8d3",
+   "source": {
+    "files": "4a37ac4ecf3ce8b547f651844c8891530760aef010c0ff25a1ce97a3b79d0f3e",
+    "commit": "e614bba4208d34175738433da07842a4b7d161f5",
+    "changed": false
+   },
+   "sentence": "No room beside the region: the bar sits inside its corner and its rows stay out of the image"
+  },
+  {
+   "key": "update.appimage-in-app",
+   "interactions": [
+    "settings.update-install",
+    "settings.update-restart"
+   ],
+   "recipe": "update.appimage-in-app",
+   "desktop": "debian-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T23:06:03Z",
+   "code": "tools/lab/map_suite/checks/updates.py@dd546c543b7a22f1777423e850ed9077f98e148a",
+   "source": {
+    "files": "4a37ac4ecf3ce8b547f651844c8891530760aef010c0ff25a1ce97a3b79d0f3e",
+    "commit": "e614bba4208d34175738433da07842a4b7d161f5",
+    "changed": false
+   },
+   "sentence": "The AppImage updates itself"
+  },
+  {
+   "interactions": [
+    "settings.open-software-updates"
+   ],
+   "recipe": "update_buttons.open_updater",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T22:03:23Z",
+   "code": "tools/lab/surface_driver/recipes/update_buttons.py@6c8633dc91c7ec860e78e113d30daa916627d2e3",
+   "source": {
+    "files": "4a37ac4ecf3ce8b547f651844c8891530760aef010c0ff25a1ce97a3b79d0f3e",
+    "commit": "e614bba4208d34175738433da07842a4b7d161f5",
+    "changed": false
+   },
+   "sentence": "Open software updates (Update Manager / Discover / GNOME Software / Software Updater)"
+  },
+  {
+   "interactions": [
+    "event.resident-retired"
+   ],
+   "recipe": "lifecycle.left_over",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T21:11:11Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@b81c5a59a83b33dd5882a3469eeff20821bd97d2",
+   "source": {
+    "files": "8363e51cb343b7f90003afc55b915796301f30dabb151b5f6840c0797e28256c",
+    "commit": "f6be3f78781267caa57dd68f12a7733739ae7ee5",
+    "changed": false
+   },
+   "sentence": "A resident left from an ended login session is retired (#490)"
+  },
+  {
+   "interactions": [
+    "event.session-logout"
+   ],
+   "recipe": "lifecycle.logout",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T20:59:54Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@b81c5a59a83b33dd5882a3469eeff20821bd97d2",
+   "source": {
+    "files": "8363e51cb343b7f90003afc55b915796301f30dabb151b5f6840c0797e28256c",
+    "commit": "f6be3f78781267caa57dd68f12a7733739ae7ee5",
+    "changed": false
+   },
+   "sentence": "Session logout or X connection lost: resident quits quietly"
+  },
+  {
+   "interactions": [
+    "event.resident-retired"
+   ],
+   "recipe": "next_login.one_putgd",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T21:00:41Z",
+   "code": "tools/lab/map_suite/checks/next_login.py@3c6d56198c602e463f796c681819c822562ab8d2",
+   "source": {
+    "files": "8363e51cb343b7f90003afc55b915796301f30dabb151b5f6840c0797e28256c",
+    "commit": "f6be3f78781267caa57dd68f12a7733739ae7ee5",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "key": "update.appimage-in-app",
+   "interactions": [
+    "settings.update-install",
+    "settings.update-restart"
+   ],
+   "recipe": "update.appimage-in-app",
+   "desktop": "fedora-budgie-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T23:11:10Z",
+   "code": "tools/lab/map_suite/checks/updates.py@dd546c543b7a22f1777423e850ed9077f98e148a",
+   "source": {
+    "files": "4a37ac4ecf3ce8b547f651844c8891530760aef010c0ff25a1ce97a3b79d0f3e",
+    "commit": "e614bba4208d34175738433da07842a4b7d161f5",
+    "changed": false
+   },
+   "sentence": "The AppImage updates itself"
+  },
+  {
+   "key": "lifecycle.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "lifecycle.login",
+   "desktop": "fedora-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T21:09:06Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@b81c5a59a83b33dd5882a3469eeff20821bd97d2",
+   "source": {
+    "files": "bd19252217e7406c24510ebe968394c9c974a206d28f4ee9c021621c21d94f47",
+    "commit": "f758411af934216029885ac2bfd132a1074cf939",
+    "changed": false
+   },
+   "sentence": "Starts at login after a real logout"
+  },
+  {
+   "interactions": [
+    "event.session-logout"
+   ],
+   "recipe": "lifecycle.logout",
+   "desktop": "fedora-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T21:10:12Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@b81c5a59a83b33dd5882a3469eeff20821bd97d2",
+   "source": {
+    "files": "bd19252217e7406c24510ebe968394c9c974a206d28f4ee9c021621c21d94f47",
+    "commit": "f758411af934216029885ac2bfd132a1074cf939",
+    "changed": false
+   },
+   "sentence": "Session logout or X connection lost: resident quits quietly"
+  },
+  {
+   "interactions": [
+    "event.resident-retired"
+   ],
+   "recipe": "next_login.one_putgd",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T22:22:43Z",
+   "code": "tools/lab/map_suite/checks/next_login.py@e944fd1e4f588e0a18731e2b94d1a1797ebc12a9",
+   "source": {
+    "files": "41789c45db416fed00d3dd6baf83819c5815e94ecdbbdf7aa2ad9c61678a0338",
+    "commit": "c5e338aaf5f231abb40525e3846722c885726b6d",
+    "changed": false
+   },
+   "sentence": "A resident left from an ended login session is retired (#490)"
+  },
+  {
+   "key": "update.appimage-in-app",
+   "interactions": [
+    "settings.update-install",
+    "settings.update-restart"
+   ],
+   "recipe": "update.appimage-in-app",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T22:57:27Z",
+   "code": "tools/lab/map_suite/checks/updates.py@dd546c543b7a22f1777423e850ed9077f98e148a",
+   "source": {
+    "files": "4a37ac4ecf3ce8b547f651844c8891530760aef010c0ff25a1ce97a3b79d0f3e",
+    "commit": "e614bba4208d34175738433da07842a4b7d161f5",
+    "changed": false
+   },
+   "sentence": "The AppImage updates itself"
+  },
+  {
+   "key": "lifecycle.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "lifecycle.login",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T22:07:52Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@b81c5a59a83b33dd5882a3469eeff20821bd97d2",
+   "source": {
+    "files": "e60b8e38b88393e299b4d2bc8c291f5f8b255cb9dc4618376428ee4c935bd635",
+    "commit": "fc359d8eb1e1df3eb1fe8d419465278fb2366c56",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "event.session-logout"
+   ],
+   "recipe": "lifecycle.logout",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T22:12:06Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@b81c5a59a83b33dd5882a3469eeff20821bd97d2",
+   "source": {
+    "files": "e60b8e38b88393e299b4d2bc8c291f5f8b255cb9dc4618376428ee4c935bd635",
+    "commit": "fc359d8eb1e1df3eb1fe8d419465278fb2366c56",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "notification.in-flight-limit"
+   ],
+   "recipe": "tray.in_flight_limit",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T22:12:33Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@02c4544cdfc5b474c876ea02f86896e214ef2fde",
+   "source": {
+    "files": "4a37ac4ecf3ce8b547f651844c8891530760aef010c0ff25a1ce97a3b79d0f3e",
+    "commit": "e614bba4208d34175738433da07842a4b7d161f5",
+    "changed": false
+   },
+   "sentence": "At most 8 notifications in flight"
+  },
+  {
+   "interactions": [
+    "notification.resident-close"
+   ],
+   "recipe": "tray.resident_close",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T21:40:21Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@775f7bd0e46863613f42cfae549673c7b36173df",
+   "source": {
+    "files": "4e0efbb82d5d79651fc17418210ea510353eae8ccc72bbb53f8272646a0610ca",
+    "commit": "942e35e8803f7468391071e6e7d0dc92503ac6d4",
+    "changed": false
+   },
+   "sentence": "Notifications with buttons are resident (timeout 0) off GNOME/Plasma and closed by put.gd after use"
+  },
+  {
+   "interactions": [
+    "notification.resident-close"
+   ],
+   "recipe": "tray.resident_close",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T22:22:55Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@0f30bef3c052f9e350b3f943b8d09d5d0db3a55b",
+   "source": {
+    "files": "ca4cdf5061bb5ba38321e295b919e2dc2057d2500b174cb1c771bcb2d817583b",
+    "commit": "9c6e43a2fa532e2836936181a68c8c9ec9262d42",
+    "changed": false
+   },
+   "sentence": "Notifications with buttons are resident (timeout 0) off GNOME/Plasma and closed by put.gd after use"
+  },
+  {
+   "interactions": [
+    "event.resident-retired"
+   ],
+   "recipe": "next_login.one_putgd",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T18:19:33Z",
+   "code": "tools/lab/map_suite/checks/next_login.py@2b6d3569c8dd54b06312f00fc0eafcbb55d66f60",
+   "source": {
+    "files": "89d69780f7d8bafedff3f2836729c1c893a92e5f2386505832afca40e3d54e30",
+    "commit": "17709676d1892ed75ae6b7443fbb86e43fde79e0",
+    "changed": false
+   },
+   "sentence": "A resident left from an ended login session is retired (#490)"
+  },
+  {
+   "interactions": [
+    "event.resident-retired"
+   ],
+   "recipe": "next_login.one_putgd",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11604-nightly",
+   "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+   "at": "2026-12-24T22:55:28Z",
+   "code": "tools/lab/map_suite/checks/next_login.py@e944fd1e4f588e0a18731e2b94d1a1797ebc12a9",
+   "source": {
+    "files": "41789c45db416fed00d3dd6baf83819c5815e94ecdbbdf7aa2ad9c61678a0338",
+    "commit": "c5e338aaf5f231abb40525e3846722c885726b6d",
+    "changed": false
+   },
+   "sentence": "A resident left from an ended login session is retired (#490)"
+  },
+  {
+   "key": "update.appimage-in-app",
+   "interactions": [
+    "settings.update-install",
+    "settings.update-restart"
+   ],
+   "recipe": "update.appimage-in-app",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11668-nightly",
+   "commit": "d67714f1355eb9d82c5430b08b75ca292fcbb2f2",
+   "at": "2026-12-24T23:02:30Z",
+   "code": "tools/lab/map_suite/checks/updates.py@dd546c543b7a22f1777423e850ed9077f98e148a",
+   "source": {
+    "files": "4a37ac4ecf3ce8b547f651844c8891530760aef010c0ff25a1ce97a3b79d0f3e",
+    "commit": "e614bba4208d34175738433da07842a4b7d161f5",
+    "changed": false
+   },
+   "sentence": "The AppImage updates itself"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "update.login",
+   "desktop": "fedora-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "build": "v26.1224.11668-nightly",
+   "at": "2026-12-24T21:21:53Z"
+  },
+  {
+   "recipe": "scroll_inside.no_room",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "build": "v26.1224.11668-nightly",
+   "at": "2026-12-24T22:14:15Z"
+  }
+ ]
+}
