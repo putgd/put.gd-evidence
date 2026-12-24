@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-map-results-51decd3058](2026-12-24-map-results-51decd3058/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-map-results-2304419373](2026-12-24-map-results-2304419373/README.md) | #2304419373 | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-scroll-lines-under-side-column](2026-12-24-scroll-lines-under-side-column/README.md) | — | Loose lines under a side column in a scrolling capture |
 | [2026-12-24-scroll-see-through-header-3842](2026-12-24-scroll-see-through-header-3842/README.md) | #3842 | Words under a see-through header in a scrolling capture (#3842) |
