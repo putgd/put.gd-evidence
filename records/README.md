@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-pr3859-gnome-window-popups-3762](2026-12-24-pr3859-gnome-window-popups-3762/README.md) | #3762, #3859 | PR #3859: Include open menus and tooltips in GNOME window captures (#3762) |
 | [2026-12-24-map-results-4dea2920aa](2026-12-24-map-results-4dea2920aa/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-pr3873-editor-text-hint-3753](2026-12-24-pr3873-editor-text-hint-3753/README.md) | #3753, #3873 | PR #3873: Show full hint in empty editor text box (#3753) |
 | [2026-12-24-pr3872-history-filmstrip-icons-3754](2026-12-24-pr3872-history-filmstrip-icons-3754/README.md) | #3754, #3872 | PR #3872: History Filmstrip fallback icons (#3754) |
