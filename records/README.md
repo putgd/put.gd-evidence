@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-map-results-b8a3a03127](2026-12-24-map-results-b8a3a03127/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-pr3900-budgie-light-panel-tray-3891](2026-12-24-pr3900-budgie-light-panel-tray-3891/README.md) | #3891, #3900 | PR #3900: Tint tray icon for light and dark Budgie panels (#3891) |
 | [2026-12-24-pr3875-dismiss-own-banners-3856](2026-12-24-pr3875-dismiss-own-banners-3856/README.md) | #3856, #3875 | PR #3875: Dismiss put.gd banners before capture on Plasma (#3856) |
 | [2026-12-24-pr3880-error-log-retained-record-3845](2026-12-24-pr3880-error-log-retained-record-3845/README.md) | #3845, #3880 | PR #3880: Hide Remove from History only when record is retained (#3845) |
