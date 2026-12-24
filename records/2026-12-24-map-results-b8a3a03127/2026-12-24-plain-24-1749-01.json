@@ -1,0 +1,983 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "interactions": [
+    "recsel.to-bar"
+   ],
+   "recipe": "area_to_bar.area_to_bar",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:26:38Z",
+   "code": "tools/lab/surface_driver/recipes/area_to_bar.py@a7c54fb960ca8c609ef7d77f4fdcc765de7d5463",
+   "source": {
+    "files": "99c6357a0b8f95bf049ed9c0eca2e468ecc25164e77710d726e23d4213cc1266",
+    "commit": "9668c115064e0cdf755e700e56301a414c6315d8",
+    "changed": false
+   },
+   "sentence": "Area chosen → control bar ready"
+  },
+  {
+   "interactions": [
+    "editor.key-ctrl-cursor"
+   ],
+   "recipe": "editor.ctrl_cursor",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T17:14:06Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@266dfbb2ca281e4bb2d3d44451503e1b9281b8ef",
+   "source": {
+    "files": "6038854ae735c6d4b74eea9b46f8be7d85612d5d0f93b5582cfbd2d4b7a3f7f3",
+    "commit": "ad50a17d3cf4007f82bcc6fe8d354f326ed402e5",
+    "changed": false
+   },
+   "sentence": "Ctrl held: draw-over cursor"
+  },
+  {
+   "interactions": [
+    "shortcut.closes-tray-menu"
+   ],
+   "recipe": "menu_shortcut.closes_tray_menu",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:18:13Z",
+   "code": "tools/lab/surface_driver/recipes/menu_shortcut.py@c2cf7ac1ec8d5df7b2498cf01dc31bf6947a1e9c",
+   "source": {
+    "files": "a3ca68e2fc58fab8e71a14ef6e698d30a2235088ff32ff91c3e44eb67419c13b",
+    "commit": "25b48a1e71b0e69afe3aaea526e6a76e113d2845",
+    "changed": false
+   },
+   "sentence": "A shortcut closes the open tray menu first (not for window/desktop), on Mint, which lets no app close it, put.gd asks to close it and the shortcut works then"
+  },
+  {
+   "interactions": [
+    "shortcut.closes-tray-menu"
+   ],
+   "recipe": "menu_shortcut.closes_tray_menu",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T17:20:25Z",
+   "code": "tools/lab/surface_driver/recipes/menu_shortcut.py@962d3ebe43e582ec81948a8754e817a268954116",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "A shortcut closes the open tray menu first (not for window/desktop), on Mint, which lets no app close it, put.gd asks to close it and the shortcut works then"
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:16:13Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@07e2c5e5379799ffc83bbba52bf3edc6141aed30",
+   "source": {
+    "files": "a3ca68e2fc58fab8e71a14ef6e698d30a2235088ff32ff91c3e44eb67419c13b",
+    "commit": "25b48a1e71b0e69afe3aaea526e6a76e113d2845",
+    "changed": false
+   },
+   "sentence": "In-place swap over Record screen during a recording: Show recording (<phase>), which raises the bar or the review window"
+  },
+  {
+   "interactions": [
+    "scrollbar.inside"
+   ],
+   "recipe": "scroll_inside.no_room",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:55:13Z",
+   "code": "tools/lab/surface_driver/recipes/scroll_inside.py@94d09ed166ad420699b241d13f41b8079f519abf",
+   "source": {
+    "files": "5c31299907d5ececbeb1f456812773223a5ed6ff18caf2000d1bbdd0e229689e",
+    "commit": "db4ac8dee0f6eecd136a625840087c6771f9df69",
+    "changed": false
+   },
+   "sentence": "A program or data file that the test needs isn’t on this machine."
+  },
+  {
+   "interactions": [
+    "tray.tooltip"
+   ],
+   "recipe": "tray_rows.tooltip",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:25:33Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@f24d3043b7012042d0c57d1a59ebb6009e562d87",
+   "source": {
+    "files": "7cc957c306da7c8aa3ca1a89a92ce18627e5ad9e7a88cc927c0e5ce2859ea342",
+    "commit": "7e99785915706b1d07dd807f8ab491aaa81f6a04",
+    "changed": false
+   },
+   "sentence": "The machine was too busy, or short of memory or disk space."
+  },
+  {
+   "interactions": [
+    "review.upload-limit"
+   ],
+   "recipe": "upload_limit.upload_limit",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:22:22Z",
+   "code": "tools/lab/surface_driver/recipes/upload_limit.py@6bcf7ffa8b4081429fcddcb4710612d5a596dfcd",
+   "source": {
+    "files": "a3ca68e2fc58fab8e71a14ef6e698d30a2235088ff32ff91c3e44eb67419c13b",
+    "commit": "25b48a1e71b0e69afe3aaea526e6a76e113d2845",
+    "changed": false
+   },
+   "sentence": "A clip over its destination's limit, or of a type it doesn't take, is said above Upload with its size and the limit, an exact refusal keeps Upload to that destination off"
+  },
+  {
+   "interactions": [
+    "shortcut.closes-tray-menu"
+   ],
+   "recipe": "menu_shortcut.closes_tray_menu",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:16:55Z",
+   "code": "tools/lab/surface_driver/recipes/menu_shortcut.py@c2cf7ac1ec8d5df7b2498cf01dc31bf6947a1e9c",
+   "source": {
+    "files": "a8ae0be970369af91ed02be3324db65fddc6fc687961c543999cd266cac85ffd",
+    "commit": "cd130e7f8112cd16313fb4691369d307c432dd7a",
+    "changed": false
+   },
+   "sentence": "A shortcut closes the open tray menu first (not for window/desktop), on Mint, which lets no app close it, put.gd asks to close it and the shortcut works then"
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:16:28Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@07e2c5e5379799ffc83bbba52bf3edc6141aed30",
+   "source": {
+    "files": "a8ae0be970369af91ed02be3324db65fddc6fc687961c543999cd266cac85ffd",
+    "commit": "cd130e7f8112cd16313fb4691369d307c432dd7a",
+    "changed": false
+   },
+   "sentence": "In-place swap over Record screen during a recording: Show recording (<phase>), which raises the bar or the review window"
+  },
+  {
+   "interactions": [
+    "tray.icon-attention",
+    "tray.menu-attention"
+   ],
+   "recipe": "tray_rows.attention",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:43:51Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@cf971a5bf62cff9e80927b10a91cfe9243f532d8",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "Last action failed: danger glyph with a ! badge, the badge leaves by itself after 8 seconds, the menu row stays until it is opened"
+  },
+  {
+   "interactions": [
+    "review.upload-limit"
+   ],
+   "recipe": "upload_limit.upload_limit",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:19:24Z",
+   "code": "tools/lab/surface_driver/recipes/upload_limit.py@0debd9afc62f6985ab311aa414232126ef4ee7d8",
+   "source": {
+    "files": "a8ae0be970369af91ed02be3324db65fddc6fc687961c543999cd266cac85ffd",
+    "commit": "cd130e7f8112cd16313fb4691369d307c432dd7a",
+    "changed": false
+   },
+   "sentence": "A clip over its destination's limit, or of a type it doesn't take, is said above Upload with its size and the limit, an exact refusal keeps Upload to that destination off"
+  },
+  {
+   "interactions": [
+    "shell.edit-chooser-failure"
+   ],
+   "recipe": "history.edit_chooser_failure",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T17:35:23Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@20cde0ef4a5d8bb354adf8a03993836d836399e8",
+   "source": {
+    "files": "6038854ae735c6d4b74eea9b46f8be7d85612d5d0f93b5582cfbd2d4b7a3f7f3",
+    "commit": "ad50a17d3cf4007f82bcc6fe8d354f326ed402e5",
+    "changed": false
+   },
+   "sentence": "Edit image chooser failure strip: Try again / dismiss"
+  },
+  {
+   "interactions": [
+    "shortcut.closes-tray-menu"
+   ],
+   "recipe": "menu_shortcut.closes_tray_menu",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:41:29Z",
+   "code": "tools/lab/surface_driver/recipes/menu_shortcut.py@c2cf7ac1ec8d5df7b2498cf01dc31bf6947a1e9c",
+   "source": {
+    "files": "a3ca68e2fc58fab8e71a14ef6e698d30a2235088ff32ff91c3e44eb67419c13b",
+    "commit": "25b48a1e71b0e69afe3aaea526e6a76e113d2845",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "region.backends"
+   ],
+   "recipe": "selector_owner.selector_of_this_desktop",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:08:36Z",
+   "code": "tools/lab/surface_driver/recipes/selector_owner.py@3e6b1ca6cd739bbd5f207f6cd87d7bdfe325cd1a",
+   "source": {
+    "files": "319c99587aff0031d910ceb4b65351eeb3dbf9b9cf90f32fe64bb374e96a8fea",
+    "commit": "72ee38d8bdeb9538ba40f9ab4e3fd17ea5d1f7a6",
+    "changed": false
+   },
+   "sentence": "Backend per desktop: Qt overlay (X11), xcb native (Cinnamon), layer-shell (KDE, Budgie, Hyprland), GNOME Shell extension"
+  },
+  {
+   "interactions": [
+    "review.upload-limit"
+   ],
+   "recipe": "upload_limit.upload_limit",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:44:03Z",
+   "code": "tools/lab/surface_driver/recipes/upload_limit.py@6bcf7ffa8b4081429fcddcb4710612d5a596dfcd",
+   "source": {
+    "files": "a3ca68e2fc58fab8e71a14ef6e698d30a2235088ff32ff91c3e44eb67419c13b",
+    "commit": "25b48a1e71b0e69afe3aaea526e6a76e113d2845",
+    "changed": false
+   },
+   "sentence": "A clip over its destination's limit, or of a type it doesn't take, is said above Upload with its size and the limit, an exact refusal keeps Upload to that destination off"
+  },
+  {
+   "interactions": [
+    "scrollbar.inside"
+   ],
+   "recipe": "scroll_inside.no_room",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:18:52Z",
+   "code": "tools/lab/surface_driver/recipes/scroll_inside.py@84d03ce7c2d58f62b07bc788f00a7beab5508eb4",
+   "source": {
+    "files": "8675971c9dcfa26ecaed6636907d3bfac92956109fc1957761a1a13fac66be80",
+    "commit": "3d79d660745d89aa0e06f671dbc2d0c80afe7003",
+    "changed": false
+   },
+   "sentence": "No room beside the region: the bar sits inside its corner and its rows stay out of the image"
+  },
+  {
+   "key": "start.no-tray",
+   "interactions": [],
+   "recipe": "start.no-tray",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T16:38:07Z",
+   "code": "tools/lab/map_suite/checks/no_tray.py@fe77881a3c5880bde5e4bb203afe474e2498a10b",
+   "source": {
+    "files": "f6cbf61ed09d068fd9b2baea5c136ba1f86df5e282834c823b0d05f1d3f4633d",
+    "commit": "f2cd31f138119a6efdbc9304d8af05b492b12b25",
+    "changed": false
+   },
+   "sentence": "Without a tray icon, as on a new Fedora: closing the window, the hotkey, opening it again, Quit and Launch at login"
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:22:28Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@07e2c5e5379799ffc83bbba52bf3edc6141aed30",
+   "source": {
+    "files": "0169f346b717633046dcd7a8bfc00d02a5f1da559024c3d44ad7c69a9e8ee520",
+    "commit": "d5156291ea8d205400934685e3536f2600ea5378",
+    "changed": false
+   },
+   "sentence": "In-place swap over Record screen during a recording: Show recording (<phase>), which raises the bar or the review window"
+  },
+  {
+   "interactions": [
+    "scrollbar.states"
+   ],
+   "recipe": "scroll.states",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:15:05Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "0169f346b717633046dcd7a8bfc00d02a5f1da559024c3d44ad7c69a9e8ee520",
+    "commit": "d5156291ea8d205400934685e3536f2600ea5378",
+    "changed": false
+   },
+   "sentence": "States in words: Scroll the page, Following, Lost the page, Scrolling to the top, Auto-scrolling, Auto-scroll in a moment, Paused, Saving, height so far (the check doesn't read Auto-scrolling and Scrolling to the top, where the mouse rests on the words, nor Saving, which is over at once)"
+  },
+  {
+   "interactions": [
+    "scrollbar.inside"
+   ],
+   "recipe": "scroll_inside.no_room",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T16:58:45Z",
+   "code": "tools/lab/surface_driver/recipes/scroll_inside.py@84d03ce7c2d58f62b07bc788f00a7beab5508eb4",
+   "source": {
+    "files": "8675971c9dcfa26ecaed6636907d3bfac92956109fc1957761a1a13fac66be80",
+    "commit": "3d79d660745d89aa0e06f671dbc2d0c80afe7003",
+    "changed": false
+   },
+   "sentence": "No room beside the region: the bar sits inside its corner and its rows stay out of the image"
+  },
+  {
+   "interactions": [
+    "region.backends"
+   ],
+   "recipe": "selector_owner.selector_of_this_desktop",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:04:05Z",
+   "code": "tools/lab/surface_driver/recipes/selector_owner.py@3e6b1ca6cd739bbd5f207f6cd87d7bdfe325cd1a",
+   "source": {
+    "files": "319c99587aff0031d910ceb4b65351eeb3dbf9b9cf90f32fe64bb374e96a8fea",
+    "commit": "72ee38d8bdeb9538ba40f9ab4e3fd17ea5d1f7a6",
+    "changed": false
+   },
+   "sentence": "Backend per desktop: Qt overlay (X11), xcb native (Cinnamon), layer-shell (KDE, Budgie, Hyprland), GNOME Shell extension"
+  },
+  {
+   "interactions": [
+    "tray.icon-attention",
+    "tray.menu-attention"
+   ],
+   "recipe": "tray_rows.attention",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:17:44Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@994fcc510506009d38de94b26d66c42e6e9fe391",
+   "source": {
+    "files": "c137b109590b09954a82792e92f884a6d7faece71ba4cdff55461cc7e88b7188",
+    "commit": "e6f2ebc7c36e7bafe7aa5e429fdcf254e277f1e6",
+    "changed": false
+   },
+   "sentence": "Last action failed: danger glyph with a ! badge, the badge leaves by itself after 8 seconds, the menu row stays until it is opened"
+  },
+  {
+   "interactions": [
+    "tray.icon-attention",
+    "tray.menu-attention"
+   ],
+   "recipe": "tray_rows.attention",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:31:50Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@cf971a5bf62cff9e80927b10a91cfe9243f532d8",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "Last action failed: danger glyph with a ! badge, the badge leaves by itself after 8 seconds, the menu row stays until it is opened"
+  },
+  {
+   "interactions": [
+    "tray.tooltip"
+   ],
+   "recipe": "tray_rows.tooltip",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:04:00Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@994fcc510506009d38de94b26d66c42e6e9fe391",
+   "source": {
+    "files": "c137b109590b09954a82792e92f884a6d7faece71ba4cdff55461cc7e88b7188",
+    "commit": "e6f2ebc7c36e7bafe7aa5e429fdcf254e277f1e6",
+    "changed": false
+   },
+   "sentence": "Tooltip title (put.gd / Uploading / Upload complete / Last action failed) and activity body with MB/GB progress"
+  },
+  {
+   "interactions": [
+    "scrollbar.states"
+   ],
+   "recipe": "scroll.states",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:11:57Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "0169f346b717633046dcd7a8bfc00d02a5f1da559024c3d44ad7c69a9e8ee520",
+    "commit": "d5156291ea8d205400934685e3536f2600ea5378",
+    "changed": false
+   },
+   "sentence": "States in words: Scroll the page, Following, Lost the page, Scrolling to the top, Auto-scrolling, Auto-scroll in a moment, Paused, Saving, height so far (the check doesn't read Auto-scrolling and Scrolling to the top, where the mouse rests on the words, nor Saving, which is over at once)"
+  },
+  {
+   "interactions": [
+    "scrollbar.states"
+   ],
+   "recipe": "scroll.states",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:22:47Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "States in words: Scroll the page, Following, Lost the page, Scrolling to the top, Auto-scrolling, Auto-scroll in a moment, Paused, Saving, height so far (the check doesn't read Auto-scrolling and Scrolling to the top, where the mouse rests on the words, nor Saving, which is over at once)"
+  },
+  {
+   "interactions": [
+    "scrollbar.inside"
+   ],
+   "recipe": "scroll_inside.no_room",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T16:54:09Z",
+   "code": "tools/lab/surface_driver/recipes/scroll_inside.py@84d03ce7c2d58f62b07bc788f00a7beab5508eb4",
+   "source": {
+    "files": "8675971c9dcfa26ecaed6636907d3bfac92956109fc1957761a1a13fac66be80",
+    "commit": "3d79d660745d89aa0e06f671dbc2d0c80afe7003",
+    "changed": false
+   },
+   "sentence": "No room beside the region: the bar sits inside its corner and its rows stay out of the image"
+  },
+  {
+   "interactions": [
+    "region.backends"
+   ],
+   "recipe": "selector_owner.selector_of_this_desktop",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:00:24Z",
+   "code": "tools/lab/surface_driver/recipes/selector_owner.py@3e6b1ca6cd739bbd5f207f6cd87d7bdfe325cd1a",
+   "source": {
+    "files": "319c99587aff0031d910ceb4b65351eeb3dbf9b9cf90f32fe64bb374e96a8fea",
+    "commit": "72ee38d8bdeb9538ba40f9ab4e3fd17ea5d1f7a6",
+    "changed": false
+   },
+   "sentence": "Backend per desktop: Qt overlay (X11), xcb native (Cinnamon), layer-shell (KDE, Budgie, Hyprland), GNOME Shell extension"
+  },
+  {
+   "interactions": [
+    "tray.tooltip"
+   ],
+   "recipe": "tray_rows.tooltip",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:08:41Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@f24d3043b7012042d0c57d1a59ebb6009e562d87",
+   "source": {
+    "files": "7cc957c306da7c8aa3ca1a89a92ce18627e5ad9e7a88cc927c0e5ce2859ea342",
+    "commit": "7e99785915706b1d07dd807f8ab491aaa81f6a04",
+    "changed": false
+   },
+   "sentence": "Tooltip title (put.gd / Uploading / Upload complete / Last action failed) and activity body with MB/GB progress"
+  },
+  {
+   "interactions": [
+    "recsel.to-bar"
+   ],
+   "recipe": "area_to_bar.area_to_bar",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:29:33Z",
+   "code": "tools/lab/surface_driver/recipes/area_to_bar.py@92783161458712bb73d482015097604e76170377",
+   "source": {
+    "files": "a3ca68e2fc58fab8e71a14ef6e698d30a2235088ff32ff91c3e44eb67419c13b",
+    "commit": "25b48a1e71b0e69afe3aaea526e6a76e113d2845",
+    "changed": false
+   },
+   "sentence": "Area chosen → control bar ready"
+  },
+  {
+   "interactions": [
+    "scrollbar.inside"
+   ],
+   "recipe": "scroll_inside.no_room",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T17:09:35Z",
+   "code": "tools/lab/surface_driver/recipes/scroll_inside.py@84d03ce7c2d58f62b07bc788f00a7beab5508eb4",
+   "source": {
+    "files": "8675971c9dcfa26ecaed6636907d3bfac92956109fc1957761a1a13fac66be80",
+    "commit": "3d79d660745d89aa0e06f671dbc2d0c80afe7003",
+    "changed": false
+   },
+   "sentence": "No room beside the region: the bar sits inside its corner and its rows stay out of the image"
+  },
+  {
+   "interactions": [
+    "tray.icon-attention",
+    "tray.menu-attention"
+   ],
+   "recipe": "tray_rows.attention",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:36:54Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@f24d3043b7012042d0c57d1a59ebb6009e562d87",
+   "source": {
+    "files": "7cc957c306da7c8aa3ca1a89a92ce18627e5ad9e7a88cc927c0e5ce2859ea342",
+    "commit": "7e99785915706b1d07dd807f8ab491aaa81f6a04",
+    "changed": false
+   },
+   "sentence": "Last action failed: danger glyph with a ! badge, the badge leaves by itself after 8 seconds, the menu row stays until it is opened"
+  },
+  {
+   "interactions": [
+    "tray.tooltip"
+   ],
+   "recipe": "tray_rows.tooltip",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:26:20Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@f24d3043b7012042d0c57d1a59ebb6009e562d87",
+   "source": {
+    "files": "7cc957c306da7c8aa3ca1a89a92ce18627e5ad9e7a88cc927c0e5ce2859ea342",
+    "commit": "7e99785915706b1d07dd807f8ab491aaa81f6a04",
+    "changed": false
+   },
+   "sentence": "Tooltip title (put.gd / Uploading / Upload complete / Last action failed) and activity body with MB/GB progress"
+  },
+  {
+   "interactions": [
+    "page.privacy-warning"
+   ],
+   "recipe": "albums.private_elsewhere",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:48:36Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "Warning when the album isn't encrypted but holds items that were private where they were uploaded: items uploaded encrypted, and items uploaded to Proton Drive, each named (This album isn't encrypted. Anyone with the link can open it.)"
+  },
+  {
+   "interactions": [
+    "recsel.to-bar"
+   ],
+   "recipe": "area_to_bar.area_to_bar",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:51:43Z",
+   "code": "tools/lab/surface_driver/recipes/area_to_bar.py@a7c54fb960ca8c609ef7d77f4fdcc765de7d5463",
+   "source": {
+    "files": "99c6357a0b8f95bf049ed9c0eca2e468ecc25164e77710d726e23d4213cc1266",
+    "commit": "9668c115064e0cdf755e700e56301a414c6315d8",
+    "changed": false
+   },
+   "sentence": "Area chosen → control bar ready"
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:42:15Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "confirm.remove-destination"
+   ],
+   "recipe": "destinations.remove_question",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:45:23Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "Remove destination"
+  },
+  {
+   "interactions": [
+    "editor.key-ctrl-cursor"
+   ],
+   "recipe": "editor.ctrl_cursor",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:35:09Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@266dfbb2ca281e4bb2d3d44451503e1b9281b8ef",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "shortcut.closes-tray-menu"
+   ],
+   "recipe": "menu_shortcut.closes_tray_menu",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:57:17Z",
+   "code": "tools/lab/surface_driver/recipes/menu_shortcut.py@c2cf7ac1ec8d5df7b2498cf01dc31bf6947a1e9c",
+   "source": {
+    "files": "99c6357a0b8f95bf049ed9c0eca2e468ecc25164e77710d726e23d4213cc1266",
+    "commit": "9668c115064e0cdf755e700e56301a414c6315d8",
+    "changed": false
+   },
+   "sentence": "A shortcut closes the open tray menu first (not for window/desktop), on Mint, which lets no app close it, put.gd asks to close it and the shortcut works then"
+  },
+  {
+   "interactions": [
+    "shortcut.closes-tray-menu"
+   ],
+   "recipe": "menu_shortcut.closes_tray_menu",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:37:17Z",
+   "code": "tools/lab/surface_driver/recipes/menu_shortcut.py@962d3ebe43e582ec81948a8754e817a268954116",
+   "source": {
+    "files": "a97736e9b8f47646b8b6f6f0f89436c6ef169ce116623473df1b0024bc447305",
+    "commit": "fd70f518defb7b69abb7706e25fd05910ff49c0c",
+    "changed": false
+   },
+   "sentence": "A shortcut closes the open tray menu first (not for window/desktop), on Mint, which lets no app close it, put.gd asks to close it and the shortcut works then"
+  },
+  {
+   "interactions": [
+    "bar.handle"
+   ],
+   "recipe": "selectors.bar_handle",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T17:02:11Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@b19c0cd9dc05bafa7150e6da5723497c3ae5f8b8",
+   "source": {
+    "files": "99c6357a0b8f95bf049ed9c0eca2e468ecc25164e77710d726e23d4213cc1266",
+    "commit": "9668c115064e0cdf755e700e56301a414c6315d8",
+    "changed": false
+   },
+   "sentence": "Collapsed handle: dot plus Stop / Resume"
+  },
+  {
+   "interactions": [
+    "bar.handle"
+   ],
+   "recipe": "selectors.bar_handle",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:11:14Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@b19c0cd9dc05bafa7150e6da5723497c3ae5f8b8",
+   "source": {
+    "files": "99c6357a0b8f95bf049ed9c0eca2e468ecc25164e77710d726e23d4213cc1266",
+    "commit": "9668c115064e0cdf755e700e56301a414c6315d8",
+    "changed": false
+   },
+   "sentence": "Collapsed handle: dot plus Stop / Resume"
+  },
+  {
+   "interactions": [
+    "tray.tooltip"
+   ],
+   "recipe": "tray_rows.tooltip",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:30:35Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@994fcc510506009d38de94b26d66c42e6e9fe391",
+   "source": {
+    "files": "c137b109590b09954a82792e92f884a6d7faece71ba4cdff55461cc7e88b7188",
+    "commit": "e6f2ebc7c36e7bafe7aa5e429fdcf254e277f1e6",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "review.upload-limit"
+   ],
+   "recipe": "upload_limit.upload_limit",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:05:13Z",
+   "code": "tools/lab/surface_driver/recipes/upload_limit.py@6bcf7ffa8b4081429fcddcb4710612d5a596dfcd",
+   "source": {
+    "files": "99c6357a0b8f95bf049ed9c0eca2e468ecc25164e77710d726e23d4213cc1266",
+    "commit": "9668c115064e0cdf755e700e56301a414c6315d8",
+    "changed": false
+   },
+   "sentence": "A clip over its destination's limit, or of a type it doesn't take, is said above Upload with its size and the limit, an exact refusal keeps Upload to that destination off"
+  },
+  {
+   "interactions": [
+    "region.backends"
+   ],
+   "recipe": "selector_owner.selector_of_this_desktop",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:23:57Z",
+   "code": "tools/lab/surface_driver/recipes/selector_owner.py@3e6b1ca6cd739bbd5f207f6cd87d7bdfe325cd1a",
+   "source": {
+    "files": "319c99587aff0031d910ceb4b65351eeb3dbf9b9cf90f32fe64bb374e96a8fea",
+    "commit": "72ee38d8bdeb9538ba40f9ab4e3fd17ea5d1f7a6",
+    "changed": false
+   },
+   "sentence": "Backend per desktop: Qt overlay (X11), xcb native (Cinnamon), layer-shell (KDE, Budgie, Hyprland), GNOME Shell extension"
+  },
+  {
+   "interactions": [
+    "shortcuts-page.unsupported-desktop"
+   ],
+   "recipe": "shortcuts.no-support",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T17:40:58Z",
+   "code": "tools/lab/map_suite/checks/sway.py@58d24a26cf891475fcc0ba615baf8082870a8b24",
+   "source": {
+    "files": "6038854ae735c6d4b74eea9b46f8be7d85612d5d0f93b5582cfbd2d4b7a3f7f3",
+    "commit": "ad50a17d3cf4007f82bcc6fe8d354f326ed402e5",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "area_to_bar.area_to_bar",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "build": "v26.1224.11411-nightly",
+   "at": "2026-12-24T15:16:57Z"
+  },
+  {
+   "recipe": "area_to_bar.area_to_bar",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "build": "v26.1224.11411-nightly",
+   "at": "2026-12-24T15:40:22Z"
+  },
+  {
+   "recipe": "tray_rows.tooltip",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "build": "v26.1224.11411-nightly",
+   "at": "2026-12-24T15:05:35Z"
+  },
+  {
+   "recipe": "tray_rows.tooltip",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "build": "v26.1224.11411-nightly",
+   "at": "2026-12-24T15:33:53Z"
+  }
+ ]
+}
