@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-map-results-a2c22c9ee2](2026-12-24-map-results-a2c22c9ee2/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-map-results-dbaff55a88](2026-12-24-map-results-dbaff55a88/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-editor-fixes-d69-verify](2026-12-24-editor-fixes-d69-verify/README.md) | #3747, #3748, #3749, #3751 | Real-desktop before/after verification on d69 (#3748, #3747, #3749, #3751) |
 | [2026-12-24-quick-redact-wrapped-github-pat](2026-12-24-quick-redact-wrapped-github-pat/README.md) | — | Quick redact leaves wrapped GitHub fine-grained token tail readable in git remote output |
