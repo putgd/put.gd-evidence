@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-pr3871-gnome-hint-below-bar-3764](2026-12-24-pr3871-gnome-hint-below-bar-3764/README.md) | #3764, #3871 | PR #3871: Place GNOME region selector hint below top bar (#3764) |
+| [2026-12-24-pr3864-destinations-scroll-top-3770](2026-12-24-pr3864-destinations-scroll-top-3770/README.md) | #3770, #3864 | PR #3864: Scroll Destinations form to top on add or switch (#3770) |
 | [2026-12-24-pr3859-gnome-window-popups-3762](2026-12-24-pr3859-gnome-window-popups-3762/README.md) | #3762, #3859 | PR #3859: Include open menus and tooltips in GNOME window captures (#3762) |
 | [2026-12-24-map-results-4dea2920aa](2026-12-24-map-results-4dea2920aa/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-pr3873-editor-text-hint-3753](2026-12-24-pr3873-editor-text-hint-3753/README.md) | #3753, #3873 | PR #3873: Show full hint in empty editor text box (#3753) |
