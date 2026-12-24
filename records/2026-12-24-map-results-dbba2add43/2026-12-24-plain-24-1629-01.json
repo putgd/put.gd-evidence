@@ -1,0 +1,1061 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "interactions": [
+    "page.privacy-warning"
+   ],
+   "recipe": "albums.private_elsewhere",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11354-nightly",
+   "commit": "fc1d321f9d10bb40ddfe49c0e1393ca7d7024bcf",
+   "at": "2026-12-24T09:37:56Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@1bb296d2587c1a06a7150f3de31b9f95826664ec",
+   "source": {
+    "files": "42bb93635ed09fe312ed8ecd99b3ad783a93490283bb025b7abe52f0fdd54f72",
+    "commit": "12b4409fbfe16e5f3cfecd6c9443c0f6a3502cb5",
+    "changed": false
+   },
+   "sentence": "Warning when the album isn't encrypted but holds items that were private where they were uploaded: items uploaded encrypted, and items uploaded to Proton Drive, each named (This album isn't encrypted. Anyone with the link can open it.)"
+  },
+  {
+   "interactions": [
+    "page.privacy-warning"
+   ],
+   "recipe": "albums.private_elsewhere",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:33:32Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6e8aa940756d46b3ce92ac365f31e5a146801c5fb129e1f4df5f8d391ad933f1",
+    "commit": "d780fad582ae4a163327d3ad2641e0aa68f4c291",
+    "changed": false
+   },
+   "sentence": "Warning when the album isn't encrypted but holds items that were private where they were uploaded: items uploaded encrypted, and items uploaded to Proton Drive, each named (This album isn't encrypted. Anyone with the link can open it.)"
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11354-nightly",
+   "commit": "fc1d321f9d10bb40ddfe49c0e1393ca7d7024bcf",
+   "at": "2026-12-24T09:35:22Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@38391464396a226ab859d26f581a8dd71f64130b",
+   "source": {
+    "files": "1d34854b0ff946dfd49694d0de115b10247681519271a636378413c7098c8467",
+    "commit": "99ae523ed82681eca3734779868e6035cf29d651",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:30:33Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "6e8aa940756d46b3ce92ac365f31e5a146801c5fb129e1f4df5f8d391ad933f1",
+    "commit": "d780fad582ae4a163327d3ad2641e0aa68f4c291",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "confirm.remove-destination"
+   ],
+   "recipe": "destinations.remove_question",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11354-nightly",
+   "commit": "fc1d321f9d10bb40ddfe49c0e1393ca7d7024bcf",
+   "at": "2026-12-24T09:29:32Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@38391464396a226ab859d26f581a8dd71f64130b",
+   "source": {
+    "files": "be779ff2aaa1b855273d55910afd07dd789775286edf1aa6e232acce77c64f38",
+    "commit": "2562ca7f15a4e81a84765227aaf9086e0e959a30",
+    "changed": false
+   },
+   "sentence": "Remove destination"
+  },
+  {
+   "interactions": [
+    "confirm.remove-destination"
+   ],
+   "recipe": "destinations.remove_question",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:36:49Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "6e8aa940756d46b3ce92ac365f31e5a146801c5fb129e1f4df5f8d391ad933f1",
+    "commit": "d780fad582ae4a163327d3ad2641e0aa68f4c291",
+    "changed": false
+   },
+   "sentence": "Remove destination"
+  },
+  {
+   "interactions": [
+    "shell.app-menu-check-updates"
+   ],
+   "recipe": "settings_updates.menu_check",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:52:59Z",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@0f118b4b86cdf60412e31460d99358b7fcfaff07",
+   "source": {
+    "files": "6e8aa940756d46b3ce92ac365f31e5a146801c5fb129e1f4df5f8d391ad933f1",
+    "commit": "d780fad582ae4a163327d3ad2641e0aa68f4c291",
+    "changed": false
+   },
+   "sentence": "Check for updates (opens Updates and clicks Check now)"
+  },
+  {
+   "interactions": [
+    "shortcut.over-open-menu"
+   ],
+   "recipe": "tray.other_client_menu",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11302-nightly",
+   "commit": "693b64b7bf06c6dd7cd3c4b127ecfe60641d1b4c",
+   "at": "2026-12-24T09:12:44Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ad072524f39ad7250347773d85746c6743e9de51",
+   "source": {
+    "files": "0e474a2bd4633de2e94f37fe867b2a2867a6dfca00dda47203d7e49ee1a408d3",
+    "commit": "0184607a3433d98b0b7397b04075dab63c8391b7",
+    "changed": false
+   },
+   "sentence": "Fires while another client holds the keyboard (X11 raw XI2, GNOME POPUP mode)"
+  },
+  {
+   "interactions": [
+    "dialog.failure-strip"
+   ],
+   "recipe": "dialogs.failure_strip_portal",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:55:52Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@248b0641a82a241b7749e2582bbca490624e0497",
+   "source": {
+    "files": "e0733affc38f17fd790d8098060df9ea19e2b8d8171efe2481c9d2299e5b0209",
+    "commit": "cc997925d7d8da8d3a001c0aa7fad8fdfcb0a675",
+    "changed": false
+   },
+   "sentence": "Chooser failed strip: Try again / dismiss"
+  },
+  {
+   "interactions": [
+    "editor.key-ctrl-cursor"
+   ],
+   "recipe": "editor.ctrl_cursor",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:43:56Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@266dfbb2ca281e4bb2d3d44451503e1b9281b8ef",
+   "source": {
+    "files": "398b8c7624758f565de08b25b08d75b98a0ef8423e48aafbeb3a5652b47c86df",
+    "commit": "7246afa8882e8fe461c8cc52812df393835ac72e",
+    "changed": false
+   },
+   "sentence": "Ctrl held: draw-over cursor"
+  },
+  {
+   "interactions": [
+    "shell.edit-chooser-failure"
+   ],
+   "recipe": "history.edit_chooser_failure",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:55:02Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@20cde0ef4a5d8bb354adf8a03993836d836399e8",
+   "source": {
+    "files": "e0733affc38f17fd790d8098060df9ea19e2b8d8171efe2481c9d2299e5b0209",
+    "commit": "cc997925d7d8da8d3a001c0aa7fad8fdfcb0a675",
+    "changed": false
+   },
+   "sentence": "Edit image chooser failure strip: Try again / dismiss"
+  },
+  {
+   "interactions": [
+    "event.display-changed"
+   ],
+   "recipe": "monitors.display_changed",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:55:51Z",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@79654391c7079b0cf16269b0375bb0b8fe3060e9",
+   "source": {
+    "files": "80b11ce630a84f105e99b18fbaf70220fe86a7ed48518a0a741d5e49134321eb",
+    "commit": "263c6f4c62819d278b756555ae09e012e2ec5554",
+    "changed": false
+   },
+   "sentence": "Display topology changed during selection: selection cancelled (display_changed)"
+  },
+  {
+   "interactions": [
+    "editor.key-ctrl-cursor"
+   ],
+   "recipe": "editor.ctrl_cursor",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:44:33Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@266dfbb2ca281e4bb2d3d44451503e1b9281b8ef",
+   "source": {
+    "files": "398b8c7624758f565de08b25b08d75b98a0ef8423e48aafbeb3a5652b47c86df",
+    "commit": "7246afa8882e8fe461c8cc52812df393835ac72e",
+    "changed": false
+   },
+   "sentence": "Ctrl held: draw-over cursor"
+  },
+  {
+   "key": "lifecycle.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "lifecycle.login",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:50:25Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@8a28825b9dc050799492c95d8b70e2e1799fe647",
+   "source": {
+    "files": "27167f1d3ab31a0222561979a299fae999c02fa9f654cd58b1e4a5db4b3887d9",
+    "commit": "3191f4bb3fc0f450affdc6876e7e08a6d2ae0857",
+    "changed": false
+   },
+   "sentence": "Starts at login after a real logout"
+  },
+  {
+   "interactions": [
+    "event.session-logout"
+   ],
+   "recipe": "lifecycle.logout",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:51:18Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@8a28825b9dc050799492c95d8b70e2e1799fe647",
+   "source": {
+    "files": "27167f1d3ab31a0222561979a299fae999c02fa9f654cd58b1e4a5db4b3887d9",
+    "commit": "3191f4bb3fc0f450affdc6876e7e08a6d2ae0857",
+    "changed": false
+   },
+   "sentence": "Session logout or X connection lost: resident quits quietly"
+  },
+  {
+   "interactions": [
+    "shortcut.over-open-menu"
+   ],
+   "recipe": "tray.other_client_menu",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11302-nightly",
+   "commit": "693b64b7bf06c6dd7cd3c4b127ecfe60641d1b4c",
+   "at": "2026-12-24T09:11:00Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ad072524f39ad7250347773d85746c6743e9de51",
+   "source": {
+    "files": "0e474a2bd4633de2e94f37fe867b2a2867a6dfca00dda47203d7e49ee1a408d3",
+    "commit": "0184607a3433d98b0b7397b04075dab63c8391b7",
+    "changed": false
+   },
+   "sentence": "Fires while another client holds the keyboard (X11 raw XI2, GNOME POPUP mode)"
+  },
+  {
+   "interactions": [
+    "confirm.switch-older"
+   ],
+   "recipe": "update_buttons.switch_older",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:51:49Z",
+   "code": "tools/lab/surface_driver/recipes/update_buttons.py@d618e999f93e29b1c34b613c8b23a964d3b75cb4",
+   "source": {
+    "files": "51e0189782b319dc358a223e219268d40db04dacab929905c762a2b5f92b4d9b",
+    "commit": "09971fc4eb4299bdb2a4ed6c5b8ed6a50265baec",
+    "changed": false
+   },
+   "sentence": "Switch to an older version"
+  },
+  {
+   "interactions": [
+    "page.privacy-warning"
+   ],
+   "recipe": "albums.private_elsewhere",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11354-nightly",
+   "commit": "fc1d321f9d10bb40ddfe49c0e1393ca7d7024bcf",
+   "at": "2026-12-24T09:38:36Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@1bb296d2587c1a06a7150f3de31b9f95826664ec",
+   "source": {
+    "files": "42bb93635ed09fe312ed8ecd99b3ad783a93490283bb025b7abe52f0fdd54f72",
+    "commit": "12b4409fbfe16e5f3cfecd6c9443c0f6a3502cb5",
+    "changed": false
+   },
+   "sentence": "Warning when the album isn't encrypted but holds items that were private where they were uploaded: items uploaded encrypted, and items uploaded to Proton Drive, each named (This album isn't encrypted. Anyone with the link can open it.)"
+  },
+  {
+   "interactions": [
+    "page.privacy-warning"
+   ],
+   "recipe": "albums.private_elsewhere",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T13:47:08Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6e8aa940756d46b3ce92ac365f31e5a146801c5fb129e1f4df5f8d391ad933f1",
+    "commit": "d780fad582ae4a163327d3ad2641e0aa68f4c291",
+    "changed": false
+   },
+   "sentence": "Warning when the album isn't encrypted but holds items that were private where they were uploaded: items uploaded encrypted, and items uploaded to Proton Drive, each named (This album isn't encrypted. Anyone with the link can open it.)"
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11354-nightly",
+   "commit": "fc1d321f9d10bb40ddfe49c0e1393ca7d7024bcf",
+   "at": "2026-12-24T09:37:13Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@38391464396a226ab859d26f581a8dd71f64130b",
+   "source": {
+    "files": "1d34854b0ff946dfd49694d0de115b10247681519271a636378413c7098c8467",
+    "commit": "99ae523ed82681eca3734779868e6035cf29d651",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T13:43:18Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "6e8aa940756d46b3ce92ac365f31e5a146801c5fb129e1f4df5f8d391ad933f1",
+    "commit": "d780fad582ae4a163327d3ad2641e0aa68f4c291",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "confirm.remove-destination"
+   ],
+   "recipe": "destinations.remove_question",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11354-nightly",
+   "commit": "fc1d321f9d10bb40ddfe49c0e1393ca7d7024bcf",
+   "at": "2026-12-24T09:35:46Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@38391464396a226ab859d26f581a8dd71f64130b",
+   "source": {
+    "files": "1d34854b0ff946dfd49694d0de115b10247681519271a636378413c7098c8467",
+    "commit": "99ae523ed82681eca3734779868e6035cf29d651",
+    "changed": false
+   },
+   "sentence": "Remove destination"
+  },
+  {
+   "interactions": [
+    "confirm.remove-destination"
+   ],
+   "recipe": "destinations.remove_question",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T13:52:17Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "6e8aa940756d46b3ce92ac365f31e5a146801c5fb129e1f4df5f8d391ad933f1",
+    "commit": "d780fad582ae4a163327d3ad2641e0aa68f4c291",
+    "changed": false
+   },
+   "sentence": "Remove destination"
+  },
+  {
+   "key": "lifecycle.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "lifecycle.login",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:44:04Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@8a28825b9dc050799492c95d8b70e2e1799fe647",
+   "source": {
+    "files": "27167f1d3ab31a0222561979a299fae999c02fa9f654cd58b1e4a5db4b3887d9",
+    "commit": "3191f4bb3fc0f450affdc6876e7e08a6d2ae0857",
+    "changed": false
+   },
+   "sentence": "Starts at login after a real logout"
+  },
+  {
+   "interactions": [
+    "event.session-logout"
+   ],
+   "recipe": "lifecycle.logout",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:44:56Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@8a28825b9dc050799492c95d8b70e2e1799fe647",
+   "source": {
+    "files": "27167f1d3ab31a0222561979a299fae999c02fa9f654cd58b1e4a5db4b3887d9",
+    "commit": "3191f4bb3fc0f450affdc6876e7e08a6d2ae0857",
+    "changed": false
+   },
+   "sentence": "Session logout or X connection lost: resident quits quietly"
+  },
+  {
+   "interactions": [
+    "tray.menu-failed-uploads"
+   ],
+   "recipe": "tray.failed_uploads_row",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:18:14Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@466291edef7d6aebc826ff9cb9e97a2848cc7bf5",
+   "source": {
+    "files": "8291d1481b5381293aaae70fb2968ad75f84f038263e48132b05bcc58a690025",
+    "commit": "3328c3331dad8ff423fb4324a12b389667d6a4ae",
+    "changed": false
+   },
+   "sentence": "Failed uploads (N) row while uploads failed, it opens them in History, and then it is gone"
+  },
+  {
+   "interactions": [
+    "tray.icon-attention",
+    "tray.menu-attention"
+   ],
+   "recipe": "tray_rows.attention",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:54:11Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@ecea79d35588ca1f56cc13b784fbda13bd2f58b9",
+   "source": {
+    "files": "2a6bf906b9486c10a35bb8649bf735c115487f96b1923c1b74d4ab1e7c2dac65",
+    "commit": "e0dadd6599907a5160d06e07c7a5660164ea39d3",
+    "changed": false
+   },
+   "sentence": "Last action failed: danger glyph with a ! badge, the badge leaves by itself after 8 seconds, the menu row stays until it is opened"
+  },
+  {
+   "key": "update.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "update.login",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:46:54Z",
+   "code": "tools/lab/map_suite/checks/updates.py@487bb0e253bef73d36e1b1f2dde8f5b0da7882f7",
+   "source": {
+    "files": "27167f1d3ab31a0222561979a299fae999c02fa9f654cd58b1e4a5db4b3887d9",
+    "commit": "3191f4bb3fc0f450affdc6876e7e08a6d2ae0857",
+    "changed": false
+   },
+   "sentence": "Starts at login after an update"
+  },
+  {
+   "interactions": [
+    "settings.open-software-updates"
+   ],
+   "recipe": "update_buttons.open_updater",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:25:43Z",
+   "code": "tools/lab/surface_driver/recipes/update_buttons.py@af071adc176f67ae693cbb3b6c157dcd30c6fe82",
+   "source": {
+    "files": "9662dea921c90765198efbe621ab9e7f904592a8e47f67f48c23582eea2cd979",
+    "commit": "6ce6f9017a42a20e6f8c3a52284bbce3a52910d3",
+    "changed": false
+   },
+   "sentence": "Open software updates (Update Manager / Discover / GNOME Software)"
+  },
+  {
+   "interactions": [
+    "shortcut.closes-tray-menu"
+   ],
+   "recipe": "menu_shortcut.closes_tray_menu",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:57:39Z",
+   "code": "tools/lab/surface_driver/recipes/menu_shortcut.py@a97662277beb876cb46ed5c4558b1ffb5ac4d185",
+   "source": {
+    "files": "a984e477f79baf98a4bb12511c8751a69fa356bcea74a01a3634e126840d9bd3",
+    "commit": "45cd1ca109119459da57173d3dba24046a3a1ab1",
+    "changed": false
+   },
+   "sentence": "A shortcut closes the open tray menu first (not for window/desktop)"
+  },
+  {
+   "interactions": [
+    "event.display-changed"
+   ],
+   "recipe": "monitors.display_changed",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:07:30Z",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@a197bbc14c1ca6f09c7cdab40557fbfb72348072",
+   "source": {
+    "files": "a984e477f79baf98a4bb12511c8751a69fa356bcea74a01a3634e126840d9bd3",
+    "commit": "45cd1ca109119459da57173d3dba24046a3a1ab1",
+    "changed": false
+   },
+   "sentence": "Display topology changed during selection: selection cancelled (display_changed)"
+  },
+  {
+   "key": "update.appimage-in-app",
+   "interactions": [
+    "settings.update-install",
+    "settings.update-restart"
+   ],
+   "recipe": "update.appimage-in-app",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T16:27:54Z",
+   "code": "tools/lab/map_suite/checks/updates.py@487bb0e253bef73d36e1b1f2dde8f5b0da7882f7",
+   "source": {
+    "files": "1b038fc0370c9eba72a2f244e1514f082e5a8cf01090aed4d1ecac4dcf67c73c",
+    "commit": "fa615a4d28a0dcf42d4b9d4ddf6416b6c5e70499",
+    "changed": false
+   },
+   "sentence": "The AppImage updates itself"
+  },
+  {
+   "interactions": [
+    "settings.open-software-updates"
+   ],
+   "recipe": "update_buttons.open_updater",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:46:03Z",
+   "code": "tools/lab/surface_driver/recipes/update_buttons.py@d862d380b5ed9bf75a10fc17665ad88303f7824c",
+   "source": {
+    "files": "bfce8d11c62af8d95b0f5fb5ac156731eb97b0e313b385c83a334a751c27a1c6",
+    "commit": "5888d109f9727c6c47e81dfa69f2aca7755a58c3",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11302-nightly",
+   "commit": "693b64b7bf06c6dd7cd3c4b127ecfe60641d1b4c",
+   "at": "2026-12-24T09:08:56Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@22f26be0f567b1230b0220849c33e21d3e49be35",
+   "source": {
+    "files": "0e474a2bd4633de2e94f37fe867b2a2867a6dfca00dda47203d7e49ee1a408d3",
+    "commit": "0184607a3433d98b0b7397b04075dab63c8391b7",
+    "changed": false
+   },
+   "sentence": "In-place swap over Record screen during a recording: Show recording (<phase>), which raises the bar or the review window"
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:52:35Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@bfa2d76a5027e6c7adbdb047898eb6c129f68918",
+   "source": {
+    "files": "fa4b48fb775d41eb74d533f44423852a4f3028de9ad9d658af1cbebcaacc0717",
+    "commit": "15f418af3d8ec0e4ec002b96ffd235713a15711b",
+    "changed": false
+   },
+   "sentence": "In-place swap over Record screen during a recording: Show recording (<phase>), which raises the bar or the review window"
+  },
+  {
+   "interactions": [
+    "scrollbar.states"
+   ],
+   "recipe": "scroll.states",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:40:20Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "6a5e4715bfa22e65c97863a053aab1bfef9befee6a0ceeff169c62811e2e6e96",
+    "commit": "a834243a3cf44585e2241b2df5e31729d554def2",
+    "changed": false
+   },
+   "sentence": "States in words: Scroll the page, Following, Lost the page, Scrolling to the top, Auto-scrolling, Auto-scroll in a moment, Paused, Saving, height so far (the check doesn't read Auto-scrolling and Scrolling to the top, where the mouse rests on the words, nor Saving, which is over at once)"
+  },
+  {
+   "interactions": [
+    "shortcut.over-open-menu"
+   ],
+   "recipe": "tray.other_client_menu",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11302-nightly",
+   "commit": "693b64b7bf06c6dd7cd3c4b127ecfe60641d1b4c",
+   "at": "2026-12-24T09:05:54Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@ad072524f39ad7250347773d85746c6743e9de51",
+   "source": {
+    "files": "0e474a2bd4633de2e94f37fe867b2a2867a6dfca00dda47203d7e49ee1a408d3",
+    "commit": "0184607a3433d98b0b7397b04075dab63c8391b7",
+    "changed": false
+   },
+   "sentence": "Fires while another client holds the keyboard (X11 raw XI2, GNOME POPUP mode)"
+  },
+  {
+   "interactions": [
+    "shortcut.over-open-menu"
+   ],
+   "recipe": "tray.other_client_menu",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:28:39Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@7c1619fc9fd80f32db7793cb7c5ecddf8708dbb6",
+   "source": {
+    "files": "3a7afe6548c9defd3b89d8918e343f69a367da5798b4086c9aaecac753db7aa6",
+    "commit": "8e2d1a27e330c7020310898017b178932e1fcc92",
+    "changed": false
+   },
+   "sentence": "Fires while another client holds the keyboard (X11 raw XI2, GNOME POPUP mode)"
+  },
+  {
+   "interactions": [
+    "tray.icon-attention",
+    "tray.menu-attention"
+   ],
+   "recipe": "tray_rows.attention",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:40:57Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@11cf0e2106d3f37c30217290557301b080434e61",
+   "source": {
+    "files": "6a5e4715bfa22e65c97863a053aab1bfef9befee6a0ceeff169c62811e2e6e96",
+    "commit": "a834243a3cf44585e2241b2df5e31729d554def2",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "settings.open-software-updates"
+   ],
+   "recipe": "update_buttons.open_updater",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "arch",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:41:44Z",
+   "code": "tools/lab/surface_driver/recipes/update_buttons.py@d862d380b5ed9bf75a10fc17665ad88303f7824c",
+   "source": {
+    "files": "bfce8d11c62af8d95b0f5fb5ac156731eb97b0e313b385c83a334a751c27a1c6",
+    "commit": "5888d109f9727c6c47e81dfa69f2aca7755a58c3",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "recsel.to-bar"
+   ],
+   "recipe": "area_to_bar.area_to_bar",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:40:26Z",
+   "code": "tools/lab/surface_driver/recipes/area_to_bar.py@dafde139f45a46a260df62291ab15e6fd994fb4c",
+   "source": {
+    "files": "a984e477f79baf98a4bb12511c8751a69fa356bcea74a01a3634e126840d9bd3",
+    "commit": "45cd1ca109119459da57173d3dba24046a3a1ab1",
+    "changed": false
+   },
+   "sentence": "Area chosen → control bar ready"
+  },
+  {
+   "interactions": [
+    "dialog.failure-strip"
+   ],
+   "recipe": "dialogs.failure_strip_portal",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:01:49Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@248b0641a82a241b7749e2582bbca490624e0497",
+   "source": {
+    "files": "e0733affc38f17fd790d8098060df9ea19e2b8d8171efe2481c9d2299e5b0209",
+    "commit": "cc997925d7d8da8d3a001c0aa7fad8fdfcb0a675",
+    "changed": false
+   },
+   "sentence": "Chooser failed strip: Try again / dismiss"
+  },
+  {
+   "interactions": [
+    "editor.key-ctrl-cursor"
+   ],
+   "recipe": "editor.ctrl_cursor",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T14:46:32Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@266dfbb2ca281e4bb2d3d44451503e1b9281b8ef",
+   "source": {
+    "files": "398b8c7624758f565de08b25b08d75b98a0ef8423e48aafbeb3a5652b47c86df",
+    "commit": "7246afa8882e8fe461c8cc52812df393835ac72e",
+    "changed": false
+   },
+   "sentence": "Ctrl held: draw-over cursor"
+  },
+  {
+   "interactions": [
+    "shell.edit-chooser-failure"
+   ],
+   "recipe": "history.edit_chooser_failure",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:01:07Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@20cde0ef4a5d8bb354adf8a03993836d836399e8",
+   "source": {
+    "files": "e0733affc38f17fd790d8098060df9ea19e2b8d8171efe2481c9d2299e5b0209",
+    "commit": "cc997925d7d8da8d3a001c0aa7fad8fdfcb0a675",
+    "changed": false
+   },
+   "sentence": "Edit image chooser failure strip: Try again / dismiss"
+  },
+  {
+   "key": "lifecycle.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "lifecycle.login",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:15:34Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@58a7ce8df6c835e1d05579d1ee60a2068261c290",
+   "source": {
+    "files": "0f4705b07acfa60391aa0fcf4f43505c8e0e79b60e97a4094c6de2b97386a072",
+    "commit": "9704eb7be6ba650db7b3b5c586f71fc48595d47e",
+    "changed": false
+   },
+   "sentence": "Starts at login after a real logout"
+  },
+  {
+   "interactions": [
+    "event.session-logout"
+   ],
+   "recipe": "lifecycle.logout",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:00:04Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@8a28825b9dc050799492c95d8b70e2e1799fe647",
+   "source": {
+    "files": "27167f1d3ab31a0222561979a299fae999c02fa9f654cd58b1e4a5db4b3887d9",
+    "commit": "3191f4bb3fc0f450affdc6876e7e08a6d2ae0857",
+    "changed": false
+   },
+   "sentence": "Session logout or X connection lost: resident quits quietly"
+  },
+  {
+   "interactions": [
+    "shortcut.closes-tray-menu"
+   ],
+   "recipe": "menu_shortcut.closes_tray_menu",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:43:47Z",
+   "code": "tools/lab/surface_driver/recipes/menu_shortcut.py@a97662277beb876cb46ed5c4558b1ffb5ac4d185",
+   "source": {
+    "files": "a984e477f79baf98a4bb12511c8751a69fa356bcea74a01a3634e126840d9bd3",
+    "commit": "45cd1ca109119459da57173d3dba24046a3a1ab1",
+    "changed": false
+   },
+   "sentence": "A shortcut closes the open tray menu first (not for window/desktop)"
+  },
+  {
+   "interactions": [
+    "event.display-changed"
+   ],
+   "recipe": "monitors.display_changed",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:16:56Z",
+   "code": "tools/lab/surface_driver/recipes/monitors.py@a197bbc14c1ca6f09c7cdab40557fbfb72348072",
+   "source": {
+    "files": "a984e477f79baf98a4bb12511c8751a69fa356bcea74a01a3634e126840d9bd3",
+    "commit": "45cd1ca109119459da57173d3dba24046a3a1ab1",
+    "changed": false
+   },
+   "sentence": "Display topology changed during selection: selection cancelled (display_changed)"
+  },
+  {
+   "key": "update.login",
+   "interactions": [
+    "event.autostart-login"
+   ],
+   "recipe": "update.login",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:18:48Z",
+   "code": "tools/lab/map_suite/checks/updates.py@487bb0e253bef73d36e1b1f2dde8f5b0da7882f7",
+   "source": {
+    "files": "0f4705b07acfa60391aa0fcf4f43505c8e0e79b60e97a4094c6de2b97386a072",
+    "commit": "9704eb7be6ba650db7b3b5c586f71fc48595d47e",
+    "changed": false
+   },
+   "sentence": "Starts at login after an update"
+  },
+  {
+   "interactions": [
+    "settings.open-software-updates"
+   ],
+   "recipe": "update_buttons.open_updater",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:22:49Z",
+   "code": "tools/lab/surface_driver/recipes/update_buttons.py@d618e999f93e29b1c34b613c8b23a964d3b75cb4",
+   "source": {
+    "files": "eb6227c2d8c60ec435e7a052e893aed238692d0c369996b99b046b274cc21f62",
+    "commit": "3f1d97d147ec07d43be93e1eb4722db8f59b03dd",
+    "changed": false
+   },
+   "sentence": "The machine was too busy, or short of memory or disk space."
+  },
+  {
+   "interactions": [
+    "review.upload-limit"
+   ],
+   "recipe": "upload_limit.upload_limit",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T15:01:23Z",
+   "code": "tools/lab/surface_driver/recipes/upload_limit.py@8432b8c2880f1bea1665ff7cf2f79f05defb46a7",
+   "source": {
+    "files": "a984e477f79baf98a4bb12511c8751a69fa356bcea74a01a3634e126840d9bd3",
+    "commit": "45cd1ca109119459da57173d3dba24046a3a1ab1",
+    "changed": false
+   },
+   "sentence": "A clip over its destination's limit, or of a type it doesn't take, is said above Upload with its size and the limit, an exact refusal keeps Upload to that destination off"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "destinations.none_left",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "build": "v26.1224.11354-nightly",
+   "at": "2026-12-24T09:30:37Z"
+  },
+  {
+   "recipe": "area_to_bar.area_to_bar",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "build": "v26.1224.11411-nightly",
+   "at": "2026-12-24T14:56:47Z"
+  },
+  {
+   "recipe": "upload_limit.upload_limit",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "build": "v26.1224.11411-nightly",
+   "at": "2026-12-24T15:01:42Z"
+  }
+ ]
+}
