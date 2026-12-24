@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-gnome-own-notice-3763](2026-12-24-gnome-own-notice-3763/README.md) | #3763 | GNOME own notification banner dismissal before capture (#3763) |
 | [2026-12-24-map-results-a2c22c9ee2](2026-12-24-map-results-a2c22c9ee2/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-map-results-dbaff55a88](2026-12-24-map-results-dbaff55a88/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-editor-fixes-d69-verify](2026-12-24-editor-fixes-d69-verify/README.md) | #3747, #3748, #3749, #3751 | Real-desktop before/after verification on d69 (#3748, #3747, #3749, #3751) |
