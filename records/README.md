@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-editor-albums-history-qa-d69](2026-12-24-editor-albums-history-qa-d69/README.md) | — | Image editor, albums, and History manual QA on Debian 13 Plasma Wayland |
 | [2026-12-23-recording-preview-colorspace-3683](2026-12-23-recording-preview-colorspace-3683/README.md) | #3683 | Recording preview, filmstrip, and poster colorspace fix (#3683) |
 | [2026-12-23-gnome-outdated-notice-3663](2026-12-23-gnome-outdated-notice-3663/README.md) | #3663 | GNOME outdated extension notification (#3663) |
 | [2026-12-23-map-results-6cd22f0c8b](2026-12-23-map-results-6cd22f0c8b/README.md) | — | Results of automated runs for map.put.gd, 2026-12-23 |
