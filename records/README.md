@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-appimage-notifications-3941](2026-12-24-appimage-notifications-3941/README.md) | #3941 | AppImage notifications kept in Plasma's notification list (#3941) |
 | [2026-12-24-map-results-39cfed07ab](2026-12-24-map-results-39cfed07ab/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-scroll-logitech-bose](2026-12-24-scroll-logitech-bose/README.md) | — | Scrolling capture defects seen on Logitech and Bose product pages |
 | [2026-12-24-orca-status-line-3009](2026-12-24-orca-status-line-3009/README.md) | #3009 | Orca 46.1 reads the Settings and Destinations status line on Linux Mint (#3009) |
