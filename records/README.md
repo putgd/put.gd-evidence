@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-scroll-see-through-header-3842](2026-12-24-scroll-see-through-header-3842/README.md) | #3842 | Words under a see-through header in a scrolling capture (#3842) |
 | [2026-12-24-map-results-6a2441134c](2026-12-24-map-results-6a2441134c/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-gnome-own-notice-3763](2026-12-24-gnome-own-notice-3763/README.md) | #3763 | GNOME own notification banner dismissal before capture (#3763) |
 | [2026-12-24-map-results-a2c22c9ee2](2026-12-24-map-results-a2c22c9ee2/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
