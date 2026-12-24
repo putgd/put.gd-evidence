@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-pr3875-dismiss-own-banners-3856](2026-12-24-pr3875-dismiss-own-banners-3856/README.md) | #3856, #3875 | PR #3875: Dismiss put.gd banners before capture on Plasma (#3856) |
 | [2026-12-24-pr3880-error-log-retained-record-3845](2026-12-24-pr3880-error-log-retained-record-3845/README.md) | #3845, #3880 | PR #3880: Hide Remove from History only when record is retained (#3845) |
 | [2026-12-24-pr3879-editor-hide-keep-in-archive-3823](2026-12-24-pr3879-editor-hide-keep-in-archive-3823/README.md) | #3823, #3879 | PR #3879: Hide Keep in archive when no output is enabled (#3823) |
 | [2026-12-24-pr3819-half-tiled-laptop-widths-3768](2026-12-24-pr3819-half-tiled-laptop-widths-3768/README.md) | #3768, #3819 | PR #3819: Fit main window in half-tiled laptop widths (#3768) |
