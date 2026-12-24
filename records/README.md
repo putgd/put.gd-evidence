@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-destination-list-ready-to-test](2026-12-24-destination-list-ready-to-test/README.md) | — | The destination list says "Ready to test" for destinations without credentials |
 | [2026-12-24-map-results-a9ae4d38b4](2026-12-24-map-results-a9ae4d38b4/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-map-results-365886e60f](2026-12-24-map-results-365886e60f/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-map-results-e63bc11696](2026-12-24-map-results-e63bc11696/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
