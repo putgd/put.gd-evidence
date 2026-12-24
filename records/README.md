@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-pr3873-editor-text-hint-3753](2026-12-24-pr3873-editor-text-hint-3753/README.md) | #3753, #3873 | PR #3873: Show full hint in empty editor text box (#3753) |
+| [2026-12-24-pr3872-history-filmstrip-icons-3754](2026-12-24-pr3872-history-filmstrip-icons-3754/README.md) | #3754, #3872 | PR #3872: History Filmstrip fallback icons (#3754) |
 | [2026-12-24-pr3903-hotkeys-no-capture-3102](2026-12-24-pr3903-hotkeys-no-capture-3102/README.md) | #3102, #3903 | PR #3903: Hotkeys notice on no-capture desktop (#3102) |
 | [2026-12-24-pr3878-editor-style-panel-3752](2026-12-24-pr3878-editor-style-panel-3752/README.md) | #3752, #3878 | PR #3878: Keep Style panel separate from selected marks (#3752) |
 | [2026-12-24-pr3874-split-card-small-text-3240](2026-12-24-pr3874-split-card-small-text-3240/README.md) | #2921, #3240, #3874 | PR #3874: Split unspaced card numbers in small text (#2921 / #3240) |
