@@ -1,0 +1,1138 @@
+{
+ "schemaVersion": 2,
+ "campaign": "map-suite",
+ "checks": [
+  {
+   "interactions": [
+    "region.backends"
+   ],
+   "recipe": "selector_owner.selector_of_this_desktop",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:18:51Z",
+   "code": "tools/lab/surface_driver/recipes/selector_owner.py@3e6b1ca6cd739bbd5f207f6cd87d7bdfe325cd1a",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Backend per desktop: Qt overlay (X11), xcb native (Cinnamon), layer-shell (KDE, Budgie, Hyprland), GNOME Shell extension"
+  },
+  {
+   "interactions": [
+    "review.upload-limit-estimate"
+   ],
+   "recipe": "upload_estimate.upload_estimate",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T19:01:35Z",
+   "code": "tools/lab/surface_driver/recipes/upload_estimate.py@6b065b073b95e230df37e99d7c9b2ad8fcd97bea",
+   "source": {
+    "files": "01903f96e21cc0e9dbbe148d2d2452433b079b16efc0b4c56a24749185a3bfc1",
+    "commit": "7524b9dfbb082d4997e24a95900f35828866d88f",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "page.privacy-warning"
+   ],
+   "recipe": "albums.private_elsewhere",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:55:39Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Warning when the album isn't encrypted but holds items that were private where they were uploaded: items uploaded encrypted, and items uploaded to Proton Drive, each named (This album isn't encrypted. Anyone with the link can open it.)"
+  },
+  {
+   "interactions": [
+    "recsel.to-bar"
+   ],
+   "recipe": "area_to_bar.area_to_bar",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T18:26:52Z",
+   "code": "tools/lab/surface_driver/recipes/area_to_bar.py@a7c54fb960ca8c609ef7d77f4fdcc765de7d5463",
+   "source": {
+    "files": "99c6357a0b8f95bf049ed9c0eca2e468ecc25164e77710d726e23d4213cc1266",
+    "commit": "9668c115064e0cdf755e700e56301a414c6315d8",
+    "changed": false
+   },
+   "sentence": "Area chosen → control bar ready"
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:43:04Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "confirm.remove-destination"
+   ],
+   "recipe": "destinations.remove_question",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:48:19Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Remove destination"
+  },
+  {
+   "interactions": [
+    "event.panel-theme-changed"
+   ],
+   "recipe": "events.panel_theme_changed",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T18:20:14Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@dd26a3b69ecc96b645e3b1149d9644b9f4b4083a",
+   "source": {
+    "files": "6038854ae735c6d4b74eea9b46f8be7d85612d5d0f93b5582cfbd2d4b7a3f7f3",
+    "commit": "ad50a17d3cf4007f82bcc6fe8d354f326ed402e5",
+    "changed": false
+   },
+   "sentence": "Panel theme changed: tray icon and menu recoloured"
+  },
+  {
+   "interactions": [
+    "shortcuts-page.refresh"
+   ],
+   "recipe": "hotkey_back.by_itself",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T19:06:16Z",
+   "code": "tools/lab/surface_driver/recipes/hotkey_back.py@21709793821133c2979d386dbcc128f6c6bc6b6e",
+   "source": {
+    "files": "43af281220076fa67aa7204c2e297f2fecc4b0f6cfe4c42869159b015ab13a04",
+    "commit": "b02b76f721cf1762ed395e7628a9efe6cbfd301c",
+    "changed": false
+   },
+   "sentence": "Check again, on Budgie, where put.gd gets a freed hotkey back by itself, that it does"
+  },
+  {
+   "interactions": [
+    "scrollbar.states"
+   ],
+   "recipe": "scroll.states",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:36:40Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "States in words: Scroll the page, Following, Lost the page, Scrolling to the top, Auto-scrolling, Auto-scroll in a moment, Paused, Saving, height so far (the check doesn't read Auto-scrolling and Scrolling to the top, where the mouse rests on the words, nor Saving, which is over at once)"
+  },
+  {
+   "interactions": [
+    "scrollbar.inside"
+   ],
+   "recipe": "scroll_inside.no_room",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11448-nightly",
+   "commit": "a2ef419f807180d591c764e9416a2595279d42e6",
+   "at": "2026-12-24T18:36:09Z",
+   "code": "tools/lab/surface_driver/recipes/scroll_inside.py@dfb6b98353cea9578dc663add73b2c2a6d3df8d3",
+   "source": {
+    "files": "b9d13676a2080a46a3570c33ae8737382237b35024200202149df11b6b956cbc",
+    "commit": "2e2901b80402e5b945b9221cb2c4d46aee165ea9",
+    "changed": false
+   },
+   "sentence": "No room beside the region: the bar sits inside its corner and its rows stay out of the image"
+  },
+  {
+   "interactions": [
+    "tray.icon-attention",
+    "tray.menu-attention"
+   ],
+   "recipe": "tray_rows.attention",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:25:36Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@f24d3043b7012042d0c57d1a59ebb6009e562d87",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Last action failed: danger glyph with a ! badge, the badge leaves by itself after 8 seconds, the menu row stays until it is opened"
+  },
+  {
+   "interactions": [
+    "review.upload-limit-estimate"
+   ],
+   "recipe": "upload_estimate.upload_estimate",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T19:31:09Z",
+   "code": "tools/lab/surface_driver/recipes/upload_estimate.py@6b065b073b95e230df37e99d7c9b2ad8fcd97bea",
+   "source": {
+    "files": "01903f96e21cc0e9dbbe148d2d2452433b079b16efc0b4c56a24749185a3bfc1",
+    "commit": "7524b9dfbb082d4997e24a95900f35828866d88f",
+    "changed": false
+   },
+   "sentence": "Before the export, a video that may be over its destination's limit is said above Upload with \"may be about\", and Upload stays on"
+  },
+  {
+   "interactions": [
+    "page.privacy-warning"
+   ],
+   "recipe": "albums.private_elsewhere",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:29:04Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Warning when the album isn't encrypted but holds items that were private where they were uploaded: items uploaded encrypted, and items uploaded to Proton Drive, each named (This album isn't encrypted. Anyone with the link can open it.)"
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:21:26Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "confirm.remove-destination"
+   ],
+   "recipe": "destinations.remove_question",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:25:07Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Remove destination"
+  },
+  {
+   "interactions": [
+    "editor.key-ctrl-cursor"
+   ],
+   "recipe": "editor.ctrl_cursor",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:57:05Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@266dfbb2ca281e4bb2d3d44451503e1b9281b8ef",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Ctrl held: draw-over cursor"
+  },
+  {
+   "interactions": [
+    "scrollbar.states"
+   ],
+   "recipe": "scroll.states",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:52:10Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "States in words: Scroll the page, Following, Lost the page, Scrolling to the top, Auto-scrolling, Auto-scroll in a moment, Paused, Saving, height so far (the check doesn't read Auto-scrolling and Scrolling to the top, where the mouse rests on the words, nor Saving, which is over at once)"
+  },
+  {
+   "interactions": [
+    "region.backends"
+   ],
+   "recipe": "selector_owner.selector_of_this_desktop",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:47:21Z",
+   "code": "tools/lab/surface_driver/recipes/selector_owner.py@3e6b1ca6cd739bbd5f207f6cd87d7bdfe325cd1a",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Backend per desktop: Qt overlay (X11), xcb native (Cinnamon), layer-shell (KDE, Budgie, Hyprland), GNOME Shell extension"
+  },
+  {
+   "interactions": [
+    "notification.in-flight-limit"
+   ],
+   "recipe": "tray.in_flight_limit",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T18:58:49Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@02c4544cdfc5b474c876ea02f86896e214ef2fde",
+   "source": {
+    "files": "edf5f4bfbbdf4f52aa368588032da647a9198d7d046c1583d517b0e34b19a41a",
+    "commit": "cbe8f067a4ac4393ebeff763ae34ab12f0aa988c",
+    "changed": false
+   },
+   "sentence": "At most 8 notifications in flight"
+  },
+  {
+   "interactions": [
+    "shortcut.over-open-menu"
+   ],
+   "recipe": "tray.other_client_menu",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T19:22:24Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@0afc2352edc4c221559f69c7749f5db299bf55b5",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "tray.icon-attention",
+    "tray.menu-attention"
+   ],
+   "recipe": "tray_rows.attention",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T19:16:33Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@f24d3043b7012042d0c57d1a59ebb6009e562d87",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "The machine was too busy, or short of memory or disk space."
+  },
+  {
+   "interactions": [
+    "review.upload-limit-estimate"
+   ],
+   "recipe": "upload_estimate.upload_estimate",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T19:44:21Z",
+   "code": "tools/lab/surface_driver/recipes/upload_estimate.py@6b065b073b95e230df37e99d7c9b2ad8fcd97bea",
+   "source": {
+    "files": "01903f96e21cc0e9dbbe148d2d2452433b079b16efc0b4c56a24749185a3bfc1",
+    "commit": "7524b9dfbb082d4997e24a95900f35828866d88f",
+    "changed": false
+   },
+   "sentence": "Before the export, a video that may be over its destination's limit is said above Upload with \"may be about\", and Upload stays on"
+  },
+  {
+   "interactions": [
+    "event.incomplete-uploads-kept"
+   ],
+   "recipe": "events.incomplete_uploads_kept",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:56:36Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@83e64e0a0673b1e7f7ab52638aee0b9294f980df",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "Cleanup could not abort uploads: incomplete uploads toast"
+  },
+  {
+   "interactions": [
+    "event.incomplete-uploads-kept"
+   ],
+   "recipe": "events.incomplete_uploads_kept",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:30:06Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@ca9c2e0659e05cb5a10256f62404f2387f1f43fd",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Cleanup could not abort uploads: incomplete uploads toast"
+  },
+  {
+   "interactions": [
+    "event.keyring-unlock"
+   ],
+   "recipe": "keyring.asked_at_startup",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:30:23Z",
+   "code": "tools/lab/surface_driver/recipes/keyring.py@93375d72b1a7084ce2d9565e27f400b05ce6aae4",
+   "source": {
+    "files": "1743ea5b5151b2fb4b290a3fb70e5db631e44710c894023a14442b3a65447890",
+    "commit": "44c8ec6b83fa184c65e6c3c7c547f65222f21b29",
+    "changed": false
+   },
+   "sentence": "Keyring unlock prompt 3 s after startup (when enabled)"
+  },
+  {
+   "interactions": [
+    "event.keyring-unlock"
+   ],
+   "recipe": "keyring.asked_at_startup",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:27:19Z",
+   "code": "tools/lab/surface_driver/recipes/keyring.py@93375d72b1a7084ce2d9565e27f400b05ce6aae4",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Keyring unlock prompt 3 s after startup (when enabled)"
+  },
+  {
+   "interactions": [
+    "destinations.proton-folder"
+   ],
+   "recipe": "proton.folder",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:31:11Z",
+   "code": "tools/lab/map_suite/checks/proton.py@39b09c6da7d6b9f0e1c70f91ef01cf3314430c55",
+   "source": {
+    "files": "3bbb9831bd4109a7d015e6a13278a955a7e39c13d64623200ef6d362eea65536",
+    "commit": "afbb3d515fc54719f4f6ea11b52c8284e42abfde",
+    "changed": false
+   },
+   "sentence": "Upload folder, Refresh folders, New folder…"
+  },
+  {
+   "interactions": [
+    "destinations.proton-folder"
+   ],
+   "recipe": "proton.folder",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:42:30Z",
+   "code": "tools/lab/map_suite/checks/proton.py@201140a0b09eed732b960fbbfb88a11661b86c44",
+   "source": {
+    "files": "b8c0d91768e6def6f20101194a28fed0df2b4f90a17cc3a07dd0510db5dc1e3c",
+    "commit": "2c0d9f09242c2221dc47990350b9f77108ce1b68",
+    "changed": false
+   },
+   "sentence": "Upload folder, Refresh folders, New folder…"
+  },
+  {
+   "interactions": [
+    "destinations.proton-sharing"
+   ],
+   "recipe": "proton.sharing",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1222.9898-nightly",
+   "commit": "b452be0fce6058181dd4ad26236c370ceead77c2",
+   "at": "2026-12-23T00:39:32Z",
+   "code": "tools/lab/map_suite/checks/proton.py@39b09c6da7d6b9f0e1c70f91ef01cf3314430c55",
+   "source": {
+    "files": "3bbb9831bd4109a7d015e6a13278a955a7e39c13d64623200ef6d362eea65536",
+    "commit": "afbb3d515fc54719f4f6ea11b52c8284e42abfde",
+    "changed": false
+   },
+   "sentence": "Keep private / Create a share link, link expiration, request deadline, link password (Store link password / Use no link password)"
+  },
+  {
+   "interactions": [
+    "destinations.proton-sharing"
+   ],
+   "recipe": "proton.sharing",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T17:51:35Z",
+   "code": "tools/lab/map_suite/checks/proton.py@201140a0b09eed732b960fbbfb88a11661b86c44",
+   "source": {
+    "files": "b8c0d91768e6def6f20101194a28fed0df2b4f90a17cc3a07dd0510db5dc1e3c",
+    "commit": "2c0d9f09242c2221dc47990350b9f77108ce1b68",
+    "changed": false
+   },
+   "sentence": "Keep private / Create a share link, link expiration, request deadline, link password (Store link password / Use no link password)"
+  },
+  {
+   "interactions": [
+    "notification.in-flight-limit"
+   ],
+   "recipe": "tray.in_flight_limit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:28:45Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@5e4e1885d29fc34106543a7f3e82dc070401bdcd",
+   "source": {
+    "files": "1743ea5b5151b2fb4b290a3fb70e5db631e44710c894023a14442b3a65447890",
+    "commit": "44c8ec6b83fa184c65e6c3c7c547f65222f21b29",
+    "changed": false
+   },
+   "sentence": "At most 8 notifications in flight"
+  },
+  {
+   "interactions": [
+    "notification.in-flight-limit"
+   ],
+   "recipe": "tray.in_flight_limit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T18:51:05Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@02c4544cdfc5b474c876ea02f86896e214ef2fde",
+   "source": {
+    "files": "edf5f4bfbbdf4f52aa368588032da647a9198d7d046c1583d517b0e34b19a41a",
+    "commit": "cbe8f067a4ac4393ebeff763ae34ab12f0aa988c",
+    "changed": false
+   },
+   "sentence": "At most 8 notifications in flight"
+  },
+  {
+   "interactions": [
+    "shortcut.locked-session"
+   ],
+   "recipe": "tray.locked_session",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:54:07Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@59a6b90f3507057c6623791be265b6e31dff9f4e",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "Ignored while the session is locked"
+  },
+  {
+   "interactions": [
+    "shortcut.locked-session"
+   ],
+   "recipe": "tray.locked_session",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:25:17Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@f5c07eac40d379e21dacd285dd31e25fc8ee850a",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Ignored while the session is locked"
+  },
+  {
+   "interactions": [
+    "review.upload-limit-estimate"
+   ],
+   "recipe": "upload_estimate.upload_estimate",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:32:38Z",
+   "code": "tools/lab/surface_driver/recipes/upload_estimate.py@6b065b073b95e230df37e99d7c9b2ad8fcd97bea",
+   "source": {
+    "files": "01903f96e21cc0e9dbbe148d2d2452433b079b16efc0b4c56a24749185a3bfc1",
+    "commit": "7524b9dfbb082d4997e24a95900f35828866d88f",
+    "changed": false
+   },
+   "sentence": "Before the export, a video that may be over its destination's limit is said above Upload with \"may be about\", and Upload stays on"
+  },
+  {
+   "interactions": [
+    "event.incomplete-uploads-kept"
+   ],
+   "recipe": "events.incomplete_uploads_kept",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:29:55Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@83e64e0a0673b1e7f7ab52638aee0b9294f980df",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "Cleanup could not abort uploads: incomplete uploads toast"
+  },
+  {
+   "interactions": [
+    "event.keyring-unlock"
+   ],
+   "recipe": "keyring.asked_at_startup",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:33:41Z",
+   "code": "tools/lab/surface_driver/recipes/keyring.py@3452e48a9c43e3328d979253195c762f7e57f850",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "Keyring unlock prompt 3 s after startup (when enabled)"
+  },
+  {
+   "interactions": [
+    "event.resident-retired"
+   ],
+   "recipe": "lifecycle.left_over",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:41:17Z",
+   "code": "tools/lab/map_suite/checks/lifecycle.py@b81c5a59a83b33dd5882a3469eeff20821bd97d2",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "A resident left from an ended login session is retired (#490)"
+  },
+  {
+   "interactions": [
+    "notification.in-flight-limit"
+   ],
+   "recipe": "tray.in_flight_limit",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:25:22Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@59a6b90f3507057c6623791be265b6e31dff9f4e",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "At most 8 notifications in flight"
+  },
+  {
+   "interactions": [
+    "shortcut.locked-session"
+   ],
+   "recipe": "tray.locked_session",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T16:26:57Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@59a6b90f3507057c6623791be265b6e31dff9f4e",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "Ignored while the session is locked"
+  },
+  {
+   "interactions": [
+    "confirm.switch-older"
+   ],
+   "recipe": "update_buttons.switch_older",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:22:01Z",
+   "code": "tools/lab/surface_driver/recipes/update_buttons.py@6c8633dc91c7ec860e78e113d30daa916627d2e3",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Switch to an older version"
+  },
+  {
+   "interactions": [
+    "review.upload-limit-estimate"
+   ],
+   "recipe": "upload_estimate.upload_estimate",
+   "desktop": "mint-cinnamon-x11",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:36:28Z",
+   "code": "tools/lab/surface_driver/recipes/upload_estimate.py@6b065b073b95e230df37e99d7c9b2ad8fcd97bea",
+   "source": {
+    "files": "01903f96e21cc0e9dbbe148d2d2452433b079b16efc0b4c56a24749185a3bfc1",
+    "commit": "7524b9dfbb082d4997e24a95900f35828866d88f",
+    "changed": false
+   },
+   "sentence": "Before the export, a video that may be over its destination's limit is said above Upload with \"may be about\", and Upload stays on"
+  },
+  {
+   "interactions": [
+    "bar.long-monitor-recording"
+   ],
+   "recipe": "recording_long.whole_monitor",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "couldnt-run",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:47:48Z",
+   "code": "tools/lab/surface_driver/recipes/recording_long.py@216bbbd6fb30970591f23abe762d5bc00c0d82bb",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:20:35Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@c0b755903672a160579026328ab2fab9276614e4",
+   "source": {
+    "files": "79bd5073515d36bd0b1358062ecc8011c5db770b2969f00bcf9b3b5e5810e414",
+    "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.upload-limit-estimate"
+   ],
+   "recipe": "upload_estimate.upload_estimate",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T19:02:13Z",
+   "code": "tools/lab/surface_driver/recipes/upload_estimate.py@6b065b073b95e230df37e99d7c9b2ad8fcd97bea",
+   "source": {
+    "files": "01903f96e21cc0e9dbbe148d2d2452433b079b16efc0b4c56a24749185a3bfc1",
+    "commit": "7524b9dfbb082d4997e24a95900f35828866d88f",
+    "changed": false
+   },
+   "sentence": "Before the export, a video that may be over its destination's limit is said above Upload with \"may be about\", and Upload stays on"
+  },
+  {
+   "interactions": [
+    "event.incomplete-uploads-kept"
+   ],
+   "recipe": "events.incomplete_uploads_kept",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T18:57:25Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@ca9c2e0659e05cb5a10256f62404f2387f1f43fd",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Cleanup could not abort uploads: incomplete uploads toast"
+  },
+  {
+   "interactions": [
+    "event.keyring-unlock"
+   ],
+   "recipe": "keyring.asked_at_startup",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "couldnt-run",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T19:08:20Z",
+   "code": "tools/lab/surface_driver/recipes/keyring.py@93375d72b1a7084ce2d9565e27f400b05ce6aae4",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "shortcut.locked-session"
+   ],
+   "recipe": "tray.locked_session",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11580-nightly",
+   "commit": "bd24f74c9406ee25abcd1c76261f63674860b889",
+   "at": "2026-12-24T18:49:34Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@f5c07eac40d379e21dacd285dd31e25fc8ee850a",
+   "source": {
+    "files": "30925510d1b8aeedd79845b1e6ecc643e865d4b84ea07767c848ac7826ae18a5",
+    "commit": "13967636c8743a5b60a044e97f406ec7bce37cd3",
+    "changed": false
+   },
+   "sentence": "Ignored while the session is locked"
+  },
+  {
+   "interactions": [
+    "tray.tooltip"
+   ],
+   "recipe": "tray_rows.tooltip",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:55:10Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@0e6e768dedfa15bfe4a1ce31c46d590403ddd142",
+   "source": {
+    "files": "f92c0d12fb24fa1c865f7ed288457474947ec607503f8d9f4dee8179704055a1",
+    "commit": "50176ef2cc8b0384983b25f82d913cd30c929db1",
+    "changed": false
+   },
+   "sentence": "Tooltip title (put.gd / Uploading / Upload complete / Last action failed) and activity body with MB/GB progress"
+  },
+  {
+   "interactions": [
+    "tray.tooltip"
+   ],
+   "recipe": "tray_rows.tooltip",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11523-nightly",
+   "commit": "2977741379b3ed6695f44bc1aaa55ea94b709e8c",
+   "at": "2026-12-24T18:27:56Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@4c797f7a99327cd58bcc77f5f4cee624365ea372",
+   "source": {
+    "files": "8cd3548f6e6b7906af1de735db6afdc0c69b942cb731bf358d32e2da5e4b6e29",
+    "commit": "73f2875630e3276bca027a5337a032f6aab294bb",
+    "changed": false
+   },
+   "sentence": "Tooltip title (put.gd / Uploading / Upload complete / Last action failed) and activity body with MB/GB progress"
+  },
+  {
+   "interactions": [
+    "event.incomplete-uploads-kept"
+   ],
+   "recipe": "events.incomplete_uploads_kept",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:09:58Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@83e64e0a0673b1e7f7ab52638aee0b9294f980df",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "Cleanup could not abort uploads: incomplete uploads toast"
+  },
+  {
+   "interactions": [
+    "event.keyring-unlock"
+   ],
+   "recipe": "keyring.asked_at_startup",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:14:00Z",
+   "code": "tools/lab/surface_driver/recipes/keyring.py@3452e48a9c43e3328d979253195c762f7e57f850",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "Keyring unlock prompt 3 s after startup (when enabled)"
+  },
+  {
+   "interactions": [
+    "notification.in-flight-limit"
+   ],
+   "recipe": "tray.in_flight_limit",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:05:25Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@59a6b90f3507057c6623791be265b6e31dff9f4e",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "At most 8 notifications in flight"
+  },
+  {
+   "interactions": [
+    "shortcut.locked-session"
+   ],
+   "recipe": "tray.locked_session",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "result": "passed",
+   "build": "v26.1224.11411-nightly",
+   "commit": "503695b66e6d8010c0954bda73a1ffec0811820e",
+   "at": "2026-12-24T17:07:03Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@59a6b90f3507057c6623791be265b6e31dff9f4e",
+   "source": {
+    "files": "a739e6aca7130d8de87c84d0dd82605178121547a374b0bc5ec298a240b89927",
+    "commit": "a657153e1f7f6ebc66dfe9b2003c18290b1549d8",
+    "changed": false
+   },
+   "sentence": "Ignored while the session is locked"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "update.appimage-in-app",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "guest",
+   "build": "v26.1224.11448-nightly",
+   "at": "2026-12-24T19:01:26Z"
+  },
+  {
+   "recipe": "upload_estimate.upload_estimate",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "physical",
+   "build": "v26.1224.11580-nightly",
+   "at": "2026-12-24T19:01:32Z"
+  },
+  {
+   "recipe": "menu_shortcut.closes_tray_menu",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "build": "v26.1224.11523-nightly",
+   "at": "2026-12-24T19:03:05Z"
+  },
+  {
+   "recipe": "tray.other_client_menu",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "build": "v26.1224.11523-nightly",
+   "at": "2026-12-24T19:01:22Z"
+  },
+  {
+   "recipe": "tray_rows.tooltip",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "guest",
+   "build": "v26.1224.11523-nightly",
+   "at": "2026-12-24T18:46:21Z"
+  },
+  {
+   "recipe": "keyring.asked_at_startup",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "guest",
+   "build": "v26.1224.11411-nightly",
+   "at": "2026-12-24T16:58:56Z"
+  }
+ ]
+}
