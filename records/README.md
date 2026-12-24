@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-quick-redact-wrapped-github-pat](2026-12-24-quick-redact-wrapped-github-pat/README.md) | — | Quick redact leaves wrapped GitHub fine-grained token tail readable in git remote output |
 | [2026-12-24-new-user-ubuntu2604](2026-12-24-new-user-ubuntu2604/README.md) | — | New-user walkthrough on Ubuntu 26.04 GNOME Wayland (2026-12-24) |
 | [2026-12-24-gnome-ordinary-capture-qa-f44](2026-12-24-gnome-ordinary-capture-qa-f44/README.md) | — | Ordinary screen capture QA on GNOME Wayland (f44) |
 | [2026-12-24-editor-albums-history-qa-d69](2026-12-24-editor-albums-history-qa-d69/README.md) | — | Image editor, albums, and History manual QA on Debian 13 Plasma Wayland |
