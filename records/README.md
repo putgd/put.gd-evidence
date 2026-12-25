@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-24-map-results-eeb9a5855c](2026-12-24-map-results-eeb9a5855c/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-issue-3942-returning-header](2026-12-24-issue-3942-returning-header/README.md) | #3942 | Issue #3942 — Returning top header in scrolling captures |
 | [2026-12-24-map-results-849b71993f](2026-12-24-map-results-849b71993f/README.md) | — | Results of automated runs for map.put.gd, 2026-12-24 |
 | [2026-12-24-oo7-keyring-unlock-3969](2026-12-24-oo7-keyring-unlock-3969/README.md) | #3969 | Unlocking locked oo7 keyring after automatic login (#3969) |
