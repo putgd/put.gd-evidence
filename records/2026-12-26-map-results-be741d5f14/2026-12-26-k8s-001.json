@@ -1,0 +1,67 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "history.link-field"
+   ],
+   "recipe": "links.history_link_field",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T09:19:59Z",
+   "code": "tools/lab/surface_driver/recipes/links.py@8e8df3cfad053284373b498a6793284da7f33ba6",
+   "source": {
+    "files": "50c9f56a8f1b78de615a5c866b74136955701163bf5909bd2e919bbacf4c679d",
+    "commit": "daf8f73b71dbdd53ab8a7015fc0b7569ea6456c9",
+    "changed": false
+   },
+   "sentence": "Link field and expiry"
+  },
+  {
+   "interactions": [
+    "history.open-link"
+   ],
+   "recipe": "links.history_open_link",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T09:20:44Z",
+   "code": "tools/lab/surface_driver/recipes/links.py@8e8df3cfad053284373b498a6793284da7f33ba6",
+   "source": {
+    "files": "50c9f56a8f1b78de615a5c866b74136955701163bf5909bd2e919bbacf4c679d",
+    "commit": "daf8f73b71dbdd53ab8a7015fc0b7569ea6456c9",
+    "changed": false
+   },
+   "sentence": "Open in browser (portal OpenURI, else gio open)"
+  },
+  {
+   "interactions": [
+    "shell.version-link"
+   ],
+   "recipe": "links.shell_version_link",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T09:19:43Z",
+   "issue": 814,
+   "code": "tools/lab/surface_driver/recipes/links.py@8e8df3cfad053284373b498a6793284da7f33ba6",
+   "source": {
+    "files": "50c9f56a8f1b78de615a5c866b74136955701163bf5909bd2e919bbacf4c679d",
+    "commit": "daf8f73b71dbdd53ab8a7015fc0b7569ea6456c9",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  }
+ ]
+}
