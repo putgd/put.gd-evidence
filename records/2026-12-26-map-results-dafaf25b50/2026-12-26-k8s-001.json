@@ -1,0 +1,46 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "review.frame-step"
+   ],
+   "recipe": "review.frame_steps",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:46:52Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d3f4ae72a58d287cac7c48300a2085925a9f5220",
+   "source": {
+    "files": "3e5e8a98bb013d7833d1b4ca2498cebd7458db8f848c9662de2083ef782b9a74",
+    "commit": "84ce5256a24b2f2bcaa6ef6167628bb55ce2bddc",
+    "changed": false
+   },
+   "sentence": "Previous / next frame"
+  },
+  {
+   "interactions": [
+    "review.key-timeline"
+   ],
+   "recipe": "review.key_timeline",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:47:35Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d3f4ae72a58d287cac7c48300a2085925a9f5220",
+   "source": {
+    "files": "3e5e8a98bb013d7833d1b4ca2498cebd7458db8f848c9662de2083ef782b9a74",
+    "commit": "84ce5256a24b2f2bcaa6ef6167628bb55ce2bddc",
+    "changed": false
+   },
+   "sentence": "Step one frame / 1 s, J steps back 1 s and K pauses, Up / Down go to the previous / next edit point, Home / End go to the selected cover's first / last kept frame, else the kept ends"
+  }
+ ]
+}
