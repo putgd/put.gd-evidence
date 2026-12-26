@@ -1,0 +1,207 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "capture.capture-style-custom"
+   ],
+   "recipe": "capture_style.custom",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:15:18Z",
+   "code": "tools/lab/surface_driver/recipes/capture_style.py@e8e224b6dd5b3421d1238a0af880be3a90664eb1",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Custom backdrop: colour, gradient, picture or none"
+  },
+  {
+   "interactions": [
+    "capture.capture-style-look"
+   ],
+   "recipe": "capture_style.look",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:13:16Z",
+   "code": "tools/lab/surface_driver/recipes/capture_style.py@e8e224b6dd5b3421d1238a0af880be3a90664eb1",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Capture style look: Graphite, Amber, Paper, Clear or Custom, with padding, corners and shadow"
+  },
+  {
+   "interactions": [
+    "destinations.advanced-connection"
+   ],
+   "recipe": "destinations_effects.advanced_connection",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:15:59Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Advanced connection settings: endpoint, storage class, timeouts, minimum speed, addressing, Reset"
+  },
+  {
+   "interactions": [
+    "advanced.history-retention"
+   ],
+   "recipe": "settings_effects.advanced_history_retention",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:12:29Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Keep history for (Forever, 30, 90 days, 1 year)"
+  },
+  {
+   "interactions": [
+    "settings.launch-at-login"
+   ],
+   "recipe": "settings_effects.launch_at_login",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:13:02Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Launch at login"
+  },
+  {
+   "interactions": [
+    "capture.naming"
+   ],
+   "recipe": "settings_effects.naming",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:10:50Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Naming, When a name exists, Custom file-name pattern"
+  },
+  {
+   "interactions": [
+    "diagnostics.include-names"
+   ],
+   "recipe": "settings_effects.package_names",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:13:47Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Include file names"
+  },
+  {
+   "interactions": [
+    "tray.menu-failed-uploads"
+   ],
+   "recipe": "tray.failed_uploads_row",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:11:30Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@7e86e4708b5d12e88d090907f4aec984595ade18",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Failed uploads (N) row while uploads failed, it opens them in History, and then it is gone"
+  },
+  {
+   "interactions": [
+    "tray.icon-attention",
+    "tray.menu-attention"
+   ],
+   "recipe": "tray_rows.attention",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:13:48Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@438476281ced335dac87b2dca3df8174255fe66e",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Last action failed: danger glyph with a ! badge, the badge leaves by itself after 8 seconds, the menu row stays until it is opened"
+  },
+  {
+   "interactions": [
+    "tray.tooltip"
+   ],
+   "recipe": "tray_rows.tooltip",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:15:13Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@438476281ced335dac87b2dca3df8174255fe66e",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Tooltip title (put.gd / Uploading / Upload complete / Last action failed) and activity body with MB/GB progress"
+  }
+ ]
+}
