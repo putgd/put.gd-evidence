@@ -1,0 +1,147 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "dialog.cancel"
+   ],
+   "recipe": "dialogs.cancel_portal",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:07:45Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@248b0641a82a241b7749e2582bbca490624e0497",
+   "source": {
+    "files": "5fe3488efe0b28bcfaea088b9e10ae0eccafa5bb3f1b4b75aaca5a11e12fad85",
+    "commit": "1d87db9548c76eb789585d37b3fd81178d4f2572",
+    "changed": false
+   },
+   "sentence": "Cancel returns to the window unchanged"
+  },
+  {
+   "interactions": [
+    "recsel.key-arrows"
+   ],
+   "recipe": "selectors.recording_keyboard",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:06:54Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@f87048a0789a2377b91b3fd447a790ce68dd6b01",
+   "source": {
+    "files": "5fe3488efe0b28bcfaea088b9e10ae0eccafa5bb3f1b4b75aaca5a11e12fad85",
+    "commit": "1d87db9548c76eb789585d37b3fd81178d4f2572",
+    "changed": false
+   },
+   "sentence": "Move / resize / switch display as in the screenshot selector"
+  },
+  {
+   "interactions": [
+    "shortcuts-page.record"
+   ],
+   "recipe": "settings_effects.shortcut_recording",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:05:18Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "5fe3488efe0b28bcfaea088b9e10ae0eccafa5bb3f1b4b75aaca5a11e12fad85",
+    "commit": "1d87db9548c76eb789585d37b3fd81178d4f2572",
+    "changed": false
+   },
+   "sentence": "Keycap starts recording a chord, click again cancels"
+  },
+  {
+   "interactions": [
+    "destinations.add",
+    "confirm.add-destination-name"
+   ],
+   "recipe": "destinations.add",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:04:44Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "5fe3488efe0b28bcfaea088b9e10ae0eccafa5bb3f1b4b75aaca5a11e12fad85",
+    "commit": "1d87db9548c76eb789585d37b3fd81178d4f2572",
+    "changed": false
+   },
+   "sentence": "Add destination: Object storage (Amazon S3 / S3-compatible, Backblaze B2, Cloudflare R2, Google Cloud Storage), Cloud drives (Dropbox, Google Drive, Nextcloud, Proton Drive), File servers (SFTP, Uguu, WebDAV), Public file hosts (Catbox, Litterbox (temporary)), Image hosts (Imgur), Custom uploader (H"
+  },
+  {
+   "interactions": [
+    "shell.header-context-menu"
+   ],
+   "recipe": "history.header_context_menu",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:05:15Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@9ac81bfdb1b0d068bec3536c022a43eb72645803",
+   "source": {
+    "files": "5fe3488efe0b28bcfaea088b9e10ae0eccafa5bb3f1b4b75aaca5a11e12fad85",
+    "commit": "1d87db9548c76eb789585d37b3fd81178d4f2572",
+    "changed": false
+   },
+   "sentence": "Right-click the header: Minimize / Maximize / Close"
+  },
+  {
+   "interactions": [
+    "review.key-timeline"
+   ],
+   "recipe": "review.key_timeline",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:06:58Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "5fe3488efe0b28bcfaea088b9e10ae0eccafa5bb3f1b4b75aaca5a11e12fad85",
+    "commit": "1d87db9548c76eb789585d37b3fd81178d4f2572",
+    "changed": false
+   },
+   "sentence": "Step one frame / 1 s, J steps back 1 s and K pauses, Up / Down go to the previous / next edit point, Home / End go to the selected cover's first / last kept frame, else the kept ends"
+  },
+  {
+   "interactions": [
+    "diagnostics.folder"
+   ],
+   "recipe": "settings_pages.package_folder",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:05:55Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "5fe3488efe0b28bcfaea088b9e10ae0eccafa5bb3f1b4b75aaca5a11e12fad85",
+    "commit": "1d87db9548c76eb789585d37b3fd81178d4f2572",
+    "changed": false
+   },
+   "sentence": "Choose folder… / Use default / Try again"
+  }
+ ]
+}
