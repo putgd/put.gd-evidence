@@ -108,13 +108,14 @@ jobs:
       - name: Update the records index
         run: |
           python3 tools/index.py
+          python3 tools/index.py --check
           if git diff --quiet -- records/README.md; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add records/README.md
-          git commit --quiet -m 'Update the records index' -m 'Add rows for records published since the last index run.'
+          git commit --quiet -m 'Update the records index' -m 'Reconcile record rows and index links with main.'
           for attempt in 1 2 3 4 5; do
             if git push origin HEAD:main; then
               exit 0
