@@ -1,0 +1,47 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "shell.edge-resize"
+   ],
+   "recipe": "history.edge_resize",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T04:46:12Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@d3222c13a0ee362d7ba3bb3e749603149c63d4e8",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Drag an edge resizes (custom frame)"
+  },
+  {
+   "interactions": [
+    "review.upload-instead",
+    "review.destination-switch"
+   ],
+   "recipe": "review.upload_instead",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T04:48:05Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Upload to <destination> instead: chooses a saved destination that takes the clip and uploads there"
+  }
+ ]
+}
