@@ -1,0 +1,26 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "event.file-manager-upload"
+   ],
+   "recipe": "outcomes.file_manager_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:34:01Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@68630d23ef3cb1d1e6b7529aa268e461f2e423b7",
+   "source": {
+    "files": "070b2b96d81eb7fa9e770ab35d5d9f19263206b8fa5911fe16b13dd2a8537566",
+    "commit": "3195046e3be5d3da5ac576d25b10ddb13e80cccf",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload with put.gd: uploads right away, link on clipboard, notification"
+  }
+ ]
+}
