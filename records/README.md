@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-26-map-results-5a8654da6c](2026-12-26-map-results-5a8654da6c/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-map-results-f17027d76a](2026-12-26-map-results-f17027d76a/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-map-results-4e3f171755](2026-12-26-map-results-4e3f171755/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-gnome-buttons-11794](2026-12-26-gnome-buttons-11794/README.md) | #11794 | Window buttons on Fedora 44 GNOME Wayland |
