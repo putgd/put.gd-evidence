@@ -1,0 +1,216 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "page.blocking"
+   ],
+   "recipe": "albums.blocking",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:10:01Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "What stops Share, with its fix: an item that changed or is gone (Remove it), over the destination's limit (Remove the item that pushes it over), a destination that needs Test upload and link (Open Destinations)"
+  },
+  {
+   "interactions": [
+    "mcp.page-composer"
+   ],
+   "recipe": "albums.driven_by_an_agent",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:12:03Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "drive_page_composer open | inspect | add (history_ids or paths) | move | remove | removeUnavailable | replaceEarlier | caption | title | destination | encrypt | discard | share | editPage | close (#2179)"
+  },
+  {
+   "interactions": [
+    "page.privacy-warning"
+   ],
+   "recipe": "albums.private_elsewhere",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:10:35Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Warning when the album isn't encrypted but holds items that were private where they were uploaded: items uploaded encrypted, and items uploaded to Proton Drive, each named (This album isn't encrypted. Anyone with the link can open it.)"
+  },
+  {
+   "interactions": [
+    "editor.save-copy"
+   ],
+   "recipe": "editor.save_copy",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:10:53Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cb52f68cd8d1d3ac8247b5edd704e352f9db7012",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Save a copy…"
+  },
+  {
+   "interactions": [
+    "event.clipboard-changed"
+   ],
+   "recipe": "events.clipboard_changed",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:11:24Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@9b47768702bcae7888c1447d0c35563c5e278faa",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Clipboard owner changed during upload: link copy suppressed, toast says so"
+  },
+  {
+   "interactions": [
+    "event.config-changed"
+   ],
+   "recipe": "events.config_changed",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:11:02Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@9b47768702bcae7888c1447d0c35563c5e278faa",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Config file changed externally: settings refresh, shortcuts rebound, login entry reapplied"
+  },
+  {
+   "interactions": [
+    "event.network-stall"
+   ],
+   "recipe": "events.server_stall",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:13:10Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@9b47768702bcae7888c1447d0c35563c5e278faa",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Network stall (low-speed limit / Proton deadline): upload fails, toast, attention latch"
+  },
+  {
+   "interactions": [
+    "event.single-instance"
+   ],
+   "recipe": "events.single_instance",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:11:11Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@9b47768702bcae7888c1447d0c35563c5e278faa",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Second resident sees session_running and activates the first"
+  },
+  {
+   "interactions": [
+    "history.unlock-link-credentials"
+   ],
+   "recipe": "history_links.unlock_for_a_link",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:10:18Z",
+   "code": "tools/lab/surface_driver/recipes/history_links.py@f3e360fefa1378ce89eaf5e5666e7b139e77656f",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "settings.unlock-at-startup"
+   ],
+   "recipe": "settings_effects.unlock_at_startup",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:09:48Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "dialogs.output_folder_fallback",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "build": "v26.1225.11794-nightly",
+   "at": "2026-12-26T06:12:42Z"
+  }
+ ]
+}
