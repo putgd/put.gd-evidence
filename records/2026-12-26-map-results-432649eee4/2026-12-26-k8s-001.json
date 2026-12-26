@@ -1,0 +1,55 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "key": "scroll.full-region",
+   "interactions": [],
+   "recipe": "scroll.full_screen",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "failed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:48:17Z",
+   "issue": 2821,
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "A region that fills the screen"
+  },
+  {
+   "key": "scroll.rearranging-page",
+   "interactions": [],
+   "recipe": "scroll.rearranging_page",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:49:24Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Auto-scroll a page that rearranges itself"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "tray_rows.capture_delay",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "arch",
+   "placement": "container",
+   "build": "v26.1225.11794-nightly",
+   "at": "2026-12-26T05:47:40Z"
+  }
+ ]
+}
