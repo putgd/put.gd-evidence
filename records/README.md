@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-25-nightly-migration-trials](2026-12-25-nightly-migration-trials/README.md) | — | Kubernetes desktop trials before the nightly switch |
 | [2026-12-25-nightly-26.1225.11794](2026-12-25-nightly-26.1225.11794/README.md) | — | Nightly checks for v26.1225.11794-nightly |
 | [2026-12-25-nightly-history](2026-12-25-nightly-history/README.md) | — | Nightly desktop history through December 25, 2026 |
 | [2026-12-24-pr3987-long-recording-export](2026-12-24-pr3987-long-recording-export/README.md) | #3981, #3987 | PR #3987 — Long recording export stall-based deadline (#3981) |
