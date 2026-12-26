@@ -1,0 +1,248 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "capture.no-output"
+   ],
+   "recipe": "capture_routes.no_output",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:09:39Z",
+   "code": "tools/lab/surface_driver/recipes/capture_routes.py@6f3c1d16d783a7aef1a54c79ad51e29058f3cb43",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "No output block: Keep a local copy / Choose a destination"
+  },
+  {
+   "interactions": [
+    "destinations.rename"
+   ],
+   "recipe": "destinations.rename",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:07:30Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "Destination name (editable title)"
+  },
+  {
+   "interactions": [
+    "confirm.setting-help"
+   ],
+   "recipe": "history.capture_help_close",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:07:59Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "Help: a setting's or command's explanation, Close"
+  },
+  {
+   "interactions": [
+    "history.compact"
+   ],
+   "recipe": "history.compact_details",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:08:58Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "Compact layout: Back to list / Back to gallery, details replace the list"
+  },
+  {
+   "interactions": [
+    "cli.launcher-history",
+    "cli.second-launch"
+   ],
+   "recipe": "history.launcher_history",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:09:52Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "putgd --history / --activity opens History"
+  },
+  {
+   "interactions": [
+    "history.selection-header"
+   ],
+   "recipe": "history_view.selection_header",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:10:37Z",
+   "code": "tools/lab/surface_driver/recipes/history_view.py@90c585d207b3860df5d1dab277d0f8ed164802aa",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "Details closed and several rows selected: N selected, its size and states, Copy N links, Delete from destination…, ⋯, Clear selection in the header"
+  },
+  {
+   "interactions": [
+    "about.key-esc"
+   ],
+   "recipe": "settings.about_key_esc",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:08:02Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@12e62580016166557ce25f1257c3384d71630d4d",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "Close"
+  },
+  {
+   "interactions": [
+    "about.modeless"
+   ],
+   "recipe": "settings.about_modeless",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:08:40Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@12e62580016166557ce25f1257c3384d71630d4d",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "Modeless: the main window stays usable"
+  },
+  {
+   "interactions": [
+    "capture.browse"
+   ],
+   "recipe": "settings.browse",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:10:06Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@12e62580016166557ce25f1257c3384d71630d4d",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "Browse… (folder chooser, failure strip with Try again)"
+  },
+  {
+   "interactions": [
+    "capture.default-sharing"
+   ],
+   "recipe": "settings.default_sharing",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:09:32Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@12e62580016166557ce25f1257c3384d71630d4d",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "Sharing: Destination default / Create a share link / Keep private"
+  },
+  {
+   "interactions": [
+    "advanced.reset-limits",
+    "confirm.reset-limits"
+   ],
+   "recipe": "settings.reset_limits",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:08:53Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@12e62580016166557ce25f1257c3384d71630d4d",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "Reset resource and history limits… (confirm)"
+  },
+  {
+   "interactions": [
+    "shortcuts-page.focus-loss"
+   ],
+   "recipe": "settings_pages.recording_left",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:10:41Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "93704ceb5bb31031b573ea34d348a64c1c3fece4bd63026b11b9199004a2a710",
+    "commit": "92c69c3e431d5bdc4c3835812d98947e552c73d7",
+    "changed": false
+   },
+   "sentence": "Focus loss, hide or deactivation cancels recording"
+  }
+ ]
+}
