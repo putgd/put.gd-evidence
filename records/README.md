@@ -2,7 +2,7 @@
 
 The records in this repository certify the source identities and workloads written
 inside them, not every later commit. See
-[retention and restoration](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/testing/evidence-retention.md)
+[retention and restoration](https://github.com/putgd/test-harness/blob/trunk/docs/testing/evidence-retention.md)
 for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/testing/verification.md) for limitations.
 
 ## December 2026
@@ -318,13 +318,13 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 | [2026-12-22-moved-recording-controls](2026-12-22-moved-recording-controls/README.md) | — | Moved recording controls go back to the corner on Pause (GNOME) |
 | [2026-12-22-map-results-2341513c21](2026-12-22-map-results-2341513c21/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-diagnostics-window-return-key](2026-12-22-diagnostics-window-return-key/README.md) | — | Diagnostics package window: Return cancels when the window is opened again |
-| [2026-12-22-map-results-150fb33622](2026-12-22-map-results-150fb33622/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
-| [2026-12-22-map-results-9a9f18b6da](2026-12-22-map-results-9a9f18b6da/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-150fb33622` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-9a9f18b6da` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-recording-handle](2026-12-22-map-recording-handle/README.md) | — | The paused recording handle on Fedora GNOME |
 | [2026-12-22-quick-redact-ordinary-windows](2026-12-22-quick-redact-ordinary-windows/README.md) | — | Quick redact on ordinary windows |
-| [2026-12-22-map-results-c8f83b3f51](2026-12-22-map-results-c8f83b3f51/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-c8f83b3f51` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-gnome-login-warning-fixed](2026-12-22-gnome-login-warning-fixed/README.md) | #2879 | The false "couldn't start the put.gd extension" warning on GNOME, before and after the fix (#2879) |
-| [2026-12-22-map-results-a136625343](2026-12-22-map-results-a136625343/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-a136625343` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-appimage-dock-icon-fixed](2026-12-22-appimage-dock-icon-fixed/README.md) | #2932 | The AppImage's dock icon on GNOME, before and after #2932 |
 | [2026-12-22-quick-redact-second-desktop](2026-12-22-quick-redact-second-desktop/README.md) | — | Quick redact on a second picture of a whole desktop |
 | [2026-12-22-check-now-orca](2026-12-22-check-now-orca/README.md) | — | Orca says nothing about the result of Check now |
@@ -334,29 +334,29 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 | [2026-12-22-map-guest-desktops](2026-12-22-map-guest-desktops/README.md) | — | The map's checks in the Budgie and Ubuntu guests |
 | [2026-12-22-omarchy-file-menu-check](2026-12-22-omarchy-file-menu-check/README.md) | — | Omarchy: the file manager's menu and put.gd's folder dialog, read by a check |
 | [2026-12-22-default-engine-small-text-and-hostnames](2026-12-22-default-engine-small-text-and-hostnames/README.md) | — | What Copy text reads from a 3 px line and from hostnames |
-| [2026-12-22-map-results-5c22dfcbe8](2026-12-22-map-results-5c22dfcbe8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
-| [2026-12-22-map-results-152e2060a8](2026-12-22-map-results-152e2060a8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-5c22dfcbe8` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-152e2060a8` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-issue-2820-budgie-text-views](2026-12-22-issue-2820-budgie-text-views/README.md) | — | Auto-scroll says "Nothing scrolled here" on Budgie after eight working wheel steps |
 | [2026-12-22-countdown-monitor](2026-12-22-countdown-monitor/README.md) | — | The countdown on the wrong monitor, on KDE Plasma |
 | [2026-12-22-album-row-drag-crash](2026-12-22-album-row-drag-crash/README.md) | — | Dragging an album row closes the album window |
-| [2026-12-22-map-results-93a19466ee](2026-12-22-map-results-93a19466ee/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-93a19466ee` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-hyprland-light-bar-icon](2026-12-22-hyprland-light-bar-icon/README.md) | — | put.gd's tray icon on Omarchy's light bar |
 | [2026-12-22-map-update-checks-9186](2026-12-22-map-update-checks-9186/README.md) | #9186 | The map's update checks on Ubuntu GNOME |
 | [2026-12-22-region-enter-plasma](2026-12-22-region-enter-plasma/README.md) | — | The region selector's hint on the wrong monitor, on KDE Plasma |
-| [2026-12-22-map-results-af4e17c1ea](2026-12-22-map-results-af4e17c1ea/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-af4e17c1ea` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-small-bug-fixes](2026-12-22-map-small-bug-fixes/README.md) | — | Small bugs from the map tests: before and after |
 | [2026-12-22-pr-map-unproven-passes](2026-12-22-pr-map-unproven-passes/README.md) | — | Map: automated passes that were never seen to fail |
 | [2026-12-22-quick-redact-says-it-stopped-early](2026-12-22-quick-redact-says-it-stopped-early/README.md) | — | Quick redact says when it stopped before checking every line |
 | [2026-12-22-map-update-checks](2026-12-22-map-update-checks/README.md) | — | The map's update checks on Ubuntu GNOME |
-| [2026-12-22-map-results-ec126d44a9](2026-12-22-map-results-ec126d44a9/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-ec126d44a9` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-editor-checks-hyprland](2026-12-22-editor-checks-hyprland/README.md) | — | Image editor checks on a real Hyprland desktop, 2026-12-22 |
 | [2026-12-22-nixos-checks](2026-12-22-nixos-checks/README.md) | — | put.gd on NixOS with Hyprland |
-| [2026-12-22-map-results-202f41fa35](2026-12-22-map-results-202f41fa35/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-202f41fa35` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-appimage-dock-icon-blank](2026-12-22-appimage-dock-icon-blank/README.md) | — | The AppImage's dock icon goes blank after put.gd is started again |
 | [2026-12-22-kde-file-chooser](2026-12-22-kde-file-chooser/README.md) | — | Choosing a file in KDE's file chooser, before and after the test driver was fixed |
 | [2026-12-22-map-repository-checks](2026-12-22-map-repository-checks/README.md) | — | Repository checks of the map: first runs in a disposable Fedora desktop |
 | [2026-12-22-issue-2851-ordinary-capture-waits](2026-12-22-issue-2851-ordinary-capture-waits/README.md) | — | The wait on ordinary captures before and after full-size reading |
-| [2026-12-22-map-results-c02bc0f618](2026-12-22-map-results-c02bc0f618/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-c02bc0f618` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-map-guest-mode](2026-12-22-map-guest-mode/README.md) | — | Map checks in a virtual machine: first red run on Ubuntu GNOME |
 | [2026-12-22-issue-2851-full-size-reading](2026-12-22-issue-2851-full-size-reading/README.md) | — | Quick redact and the check before an upload read small text at full size |
 | [2026-12-22-recording-tiny-drag](2026-12-22-recording-tiny-drag/README.md) | — | A 3-pixel drag in the recording region picker on KDE Plasma |
@@ -373,7 +373,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 | [2026-12-22-issue-2852-two-columns](2026-12-22-issue-2852-two-columns/README.md) | — | Two columns copied line by line with the default text engine (issue 2852) |
 | [2026-12-22-map-front-page](2026-12-22-map-front-page/README.md) | — | The front page of map.put.gd: towers of checks |
 | [2026-12-22-hyprland-window-recording](2026-12-22-hyprland-window-recording/README.md) | — | Recording a window on Hyprland |
-| [2026-12-22-map-results-4176f10059](2026-12-22-map-results-4176f10059/README.md) | — | Results of automated runs for map.put.gd, 2026-12-22 |
+| `2026-12-22-map-results-4176f10059` (absent at `8ea3e8b4bc29`) | — | Results of automated runs for map.put.gd, 2026-12-22 |
 | [2026-12-22-gnome-region-hint](2026-12-22-gnome-region-hint/README.md) | — | GNOME region selector without its hint when animations are off |
 | [2026-12-22-region-enter-monitor](2026-12-22-region-enter-monitor/README.md) | — | Region selector starts on monitor 1 while the pointer is on monitor 2 |
 | [2026-12-22-map-scrolling](2026-12-22-map-scrolling/README.md) | — | Scrolling capture checks on a real desktop |
@@ -1165,7 +1165,7 @@ matrix and release documentation for new work.
 ## Retired experiment records
 
 These records describe app versions that no longer exist and are kept per
-[evidence retention](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/testing/evidence-retention.md).
+[evidence retention](https://github.com/putgd/test-harness/blob/trunk/docs/testing/evidence-retention.md).
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
