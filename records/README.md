@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-26-map-results-c6ea5b531e](2026-12-26-map-results-c6ea5b531e/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-nightly-screenshots-26.1225.11794](2026-12-26-nightly-screenshots-26.1225.11794/README.md) | — | Nightly desktop screenshots for v26.1225.11794-nightly |
 | [2026-12-25-nightly-migration-trials](2026-12-25-nightly-migration-trials/README.md) | — | Kubernetes desktop trials before the nightly switch |
 | [2026-12-25-nightly-26.1225.11794](2026-12-25-nightly-26.1225.11794/README.md) | — | Nightly checks for v26.1225.11794-nightly |
