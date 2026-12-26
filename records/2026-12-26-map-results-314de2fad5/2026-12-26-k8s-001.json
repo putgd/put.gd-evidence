@@ -1,0 +1,46 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "history.retry-deletion"
+   ],
+   "recipe": "history_copy_delete.retry_deletion",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:58:33Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@b4fcf8b3279df31046914e64344f5b1ca245b8e3",
+   "source": {
+    "files": "d42ae41eb97795bd1521d8750fbaaa9cd2cf2b81b259f4fe224697a6b1bd8ba5",
+    "commit": "6b02f45f4f08dd4db1d77240e0133f6b0ed6b424",
+    "changed": false
+   },
+   "sentence": "Retry deletion / Cancel deletion"
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:59:15Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@1ce40e8041c63c6e35a1a7a4f08d9ec05f9ad34d",
+   "source": {
+    "files": "d42ae41eb97795bd1521d8750fbaaa9cd2cf2b81b259f4fe224697a6b1bd8ba5",
+    "commit": "6b02f45f4f08dd4db1d77240e0133f6b0ed6b424",
+    "changed": false
+   },
+   "sentence": "Edits toggle in the transport bar: opens or closes the Band 2 Edits rail"
+  }
+ ]
+}
