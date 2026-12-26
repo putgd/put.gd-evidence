@@ -1,0 +1,46 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "event.disk-full-import"
+   ],
+   "recipe": "events.disk_full_import",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T10:13:05Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@ed9eb9d748ac28196dffceef24e61ed1ce368922",
+   "source": {
+    "files": "f37ca73db96332af49c279410b41fe65a3ad6ead452646a76c4aaf5dc10b92c9",
+    "commit": "8968b12c0c021793b6520fd5b25705114199dadd",
+    "changed": false
+   },
+   "sentence": "Disk full on import: action error, toast, attention latch"
+  },
+  {
+   "interactions": [
+    "event.disk-full-record"
+   ],
+   "recipe": "events.disk_full_record",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T10:13:15Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@ed9eb9d748ac28196dffceef24e61ed1ce368922",
+   "source": {
+    "files": "f37ca73db96332af49c279410b41fe65a3ad6ead452646a76c4aaf5dc10b92c9",
+    "commit": "8968b12c0c021793b6520fd5b25705114199dadd",
+    "changed": false
+   },
+   "sentence": "Disk full at record prepare (disk_space_insufficient)"
+  }
+ ]
+}
