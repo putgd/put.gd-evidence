@@ -1,0 +1,28 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "tray.context-menu",
+    "tray.menu-capture-region"
+   ],
+   "recipe": "outcomes.tray_menu",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T09:26:11Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@68630d23ef3cb1d1e6b7529aa268e461f2e423b7",
+   "source": {
+    "files": "f4a8c98388c3f5d67ddb27dda3ce645867a7dfe513d525673917b82cfe1fe4a6",
+    "commit": "cf96f95c232288bf1358a2b98299f49baf6abec0",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  }
+ ]
+}
