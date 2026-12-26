@@ -1,10 +1,11 @@
 # put.gd evidence
 
-Test receipts, screenshots and raw logs behind put.gd releases. The app lives in
-[put.gd-desktop](https://github.com/putgd/put.gd-desktop).
+Public, sanitized test results for put.gd releases and [map.put.gd](https://map.put.gd/).
+Each record covers the exact source, build and workload it names.
 
-Each record certifies the source identities and workloads written inside it, not
-every later commit.
+- [put.gd-desktop](https://github.com/putgd/put.gd-desktop) contains the app and its release process.
+- [test-harness](https://github.com/putgd/test-harness) defines the desktop checks, map and [retention rules](https://github.com/putgd/test-harness/blob/trunk/docs/testing/evidence-retention.md).
+- [lab](https://github.com/putgd/lab) runs Kubernetes jobs and the nightly publisher. See the [testing guide](https://github.com/putgd/lab/blob/main/docs/bug-checks.md).
 
 ## Layout
 
@@ -23,7 +24,7 @@ every later commit.
 - New record names are `YYYY-MM-DD-slug`: lowercase letters, digits, dots and
   hyphens.
 - A new record is a directory with a `README.md` that has a `# ` title and states
-  what was tested, on which host and session, and the exact source or build
+  what was tested, the desktop profile and session type, and the exact source or build
   identity.
 - Never commit credentials, protected login values or private payloads. Forbidden
   file names, symlinks, Python bytecode and files over 50 MiB are refused, and every
@@ -35,7 +36,8 @@ stays on `main`, the job fails and GitHub notifies the owner.
 
 ## Publish
 
-From a put.gd-desktop checkout:
+The nightly controller publishes its own results. For a reviewed manual record,
+use a trusted put.gd-desktop checkout in the lab.
 
 ```
 python3 tools/maintenance/evidence.py publish <dir>
