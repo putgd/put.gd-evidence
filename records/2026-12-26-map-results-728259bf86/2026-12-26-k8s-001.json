@@ -1,0 +1,217 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "page.title",
+    "page.caption",
+    "page.reorder"
+   ],
+   "recipe": "albums.arranged",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:06:46Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Title (optional), one line"
+  },
+  {
+   "interactions": [
+    "history.edit-page"
+   ],
+   "recipe": "albums.back_from_history",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:09:04Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Edit album on an album that failed before it was built or was cancelled: it comes back in the composer as the unfinished album"
+  },
+  {
+   "interactions": [
+    "page.discard",
+    "page.key-esc",
+    "page.empty"
+   ],
+   "recipe": "albums.discarded",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:09:29Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Discard album (asks first, as Discard album…, when it has a title or captions)"
+  },
+  {
+   "interactions": [
+    "history.page-row",
+    "history.page-inspector"
+   ],
+   "recipe": "albums.in_the_history",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:08:21Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "A shared album is one row in Other files: its title (or Album · N items), the page glyph and, when encrypted, the lock, in the gallery too"
+  },
+  {
+   "interactions": [
+    "history.share-page",
+    "page.unfinished"
+   ],
+   "recipe": "albums.into_the_album",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:07:44Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Make an album (none unfinished) / Add to unfinished album (one exists): adds the selected items and opens the composer, disabled with the reason when nothing selected can go in an album"
+  },
+  {
+   "interactions": [
+    "page.remove-row",
+    "confirm.page-remove-captioned"
+   ],
+   "recipe": "albums.removed",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:08:34Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Remove from album (the row menu's Remove too), a row with a caption asks first"
+  },
+  {
+   "interactions": [
+    "history.preview",
+    "history.expand-preview"
+   ],
+   "recipe": "history.preview",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:07:08Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@d3222c13a0ee362d7ba3bb3e749603149c63d4e8",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Preview (Space/Enter or click expands, Retry preview on failure)"
+  },
+  {
+   "key": "recording.review-export",
+   "interactions": [
+    "cli.recording",
+    "dialog.review-save-copy"
+   ],
+   "recipe": "recording.cli_recording",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:07:51Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@6367f9d55d68da77517f8e74395c99e2d01ef45f",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Record, pause, trim, cut, redact and export a clip"
+  },
+  {
+   "interactions": [
+    "settings.update-toggle"
+   ],
+   "recipe": "settings_effects.update_toggle",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:08:10Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Check for updates, channel Stable / Nightly (channel source for DEB/RPM)"
+  },
+  {
+   "key": "notification.open-browser",
+   "interactions": [
+    "notification.open-in-browser"
+   ],
+   "recipe": "links.notification_open",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "arch",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:06:07Z",
+   "code": "tools/lab/surface_driver/recipes/links.py@8468832dcffd1451ae320fe5325d3a272508b8b1",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Clicking the upload notification opens the picture in the browser"
+  }
+ ]
+}
