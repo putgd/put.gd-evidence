@@ -1,0 +1,46 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "tray.menu-update-available"
+   ],
+   "recipe": "tray_rows.update_row",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:12:49Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@e359a101c1597ec0ff996e8f2731faabcef198c2",
+   "source": {
+    "files": "47fbba02b700eae4e7c789205374c84ab829fd643aa7292b5afeb20a5585c2dd",
+    "commit": "8ef09c5d4099580bf988ff8dc4079028051746b7",
+    "changed": false
+   },
+   "sentence": "Update: X.Y.Z (stable channel)"
+  },
+  {
+   "interactions": [
+    "confirm.switch-older"
+   ],
+   "recipe": "update_buttons.switch_older",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:13:43Z",
+   "code": "tools/lab/surface_driver/recipes/update_buttons.py@37d2a4170668ac16ee3e0e1c42acb3c87e8d030c",
+   "source": {
+    "files": "47fbba02b700eae4e7c789205374c84ab829fd643aa7292b5afeb20a5585c2dd",
+    "commit": "8ef09c5d4099580bf988ff8dc4079028051746b7",
+    "changed": false
+   },
+   "sentence": "Switch to an older version"
+  }
+ ]
+}
