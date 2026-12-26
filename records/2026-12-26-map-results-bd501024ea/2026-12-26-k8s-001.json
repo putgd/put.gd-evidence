@@ -1,0 +1,339 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "event.incomplete-uploads-kept"
+   ],
+   "recipe": "events.incomplete_uploads_kept",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:19:08Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@9b47768702bcae7888c1447d0c35563c5e278faa",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Cleanup could not abort uploads: incomplete uploads toast"
+  },
+  {
+   "interactions": [
+    "event.recording-budget-stop"
+   ],
+   "recipe": "events.recording_budget_stop",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:17:46Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@9b47768702bcae7888c1447d0c35563c5e278faa",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Recording stopped at the largest-file limit: toast, review opens"
+  },
+  {
+   "interactions": [
+    "event.ui-helper-crash"
+   ],
+   "recipe": "events.ui_helper_crash",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:17:21Z",
+   "code": "tools/lab/surface_driver/recipes/events.py@9b47768702bcae7888c1447d0c35563c5e278faa",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "UI helper crash: failure toast"
+  },
+  {
+   "interactions": [
+    "bar.long-recording"
+   ],
+   "recipe": "recording_long.whole_screen",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:20:55Z",
+   "code": "tools/lab/surface_driver/recipes/recording_long.py@e2beda48824468916714f3f04bfed95af823ccdc",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "A recording of the whole screen goes on for minutes: its picture and its sound last to the end"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:20:15Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@c4592b611c7e1b4640a0da27ef10b68be9ecb98f",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:20:13Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@c4592b611c7e1b4640a0da27ef10b68be9ecb98f",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.advice",
+    "confirm.review-error-advice"
+   ],
+   "recipe": "review.advice",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:22:22Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Export failed / Recording error dialog"
+  },
+  {
+   "interactions": [
+    "review.annotate"
+   ],
+   "recipe": "review.annotate",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:21:59Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Annotate: Arrow, Rectangle, Ellipse, Line, Pen, Highlighter, Text and Step. Draw consecutive marks, edit color, size and text, drag endpoints, and retime in the inspector or lanes."
+  },
+  {
+   "interactions": [
+    "review.add-mask"
+   ],
+   "recipe": "review.arm_covers",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:16:58Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Redact X / Blur B: arm sticky cover placement for the time selection (whole frames) or the whole recording, stays active for consecutive covers until Select, re-clicking the active tool, or Esc"
+  },
+  {
+   "interactions": [
+    "review.cut"
+   ],
+   "recipe": "review.cut_flow",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:15:07Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Cut the selected time"
+  },
+  {
+   "interactions": [
+    "review.format"
+   ],
+   "recipe": "review.formats",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:15:34Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Format and sound: MP4 H.264 / H.265, WebM, GIF, WebP with limits, include the recorded audio"
+  },
+  {
+   "interactions": [
+    "review.status-actions"
+   ],
+   "recipe": "review.status_actions",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:19:58Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Status line actions: Copy path, Show in folder, Dismiss, Try again, Use MP4 (H.264), Keep the first N s"
+  },
+  {
+   "interactions": [
+    "bar.format"
+   ],
+   "recipe": "selectors.bar_format",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:18:45Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@f87048a0789a2377b91b3fd447a790ce68dd6b01",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Format: MP4 H.264, MP4 H.265, WebM VP9, GIF, WebP"
+  },
+  {
+   "interactions": [
+    "advanced.failed-artifact"
+   ],
+   "recipe": "settings_effects.failed_artifact",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:17:07Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Keep files for retry"
+  },
+  {
+   "interactions": [
+    "review.upload-limit"
+   ],
+   "recipe": "upload_limit.upload_limit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:22:55Z",
+   "code": "tools/lab/surface_driver/recipes/upload_limit.py@6bcf7ffa8b4081429fcddcb4710612d5a596dfcd",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "A clip over its destination's limit, or of a type it doesn't take, is said above Upload with its size and the limit, an exact refusal keeps Upload to that destination off"
+  },
+  {
+   "interactions": [
+    "too-large.upload",
+    "too-large.save",
+    "too-large.discard"
+   ],
+   "recipe": "albums.too_large",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:19:55Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "6544aea2eab535fca81e4c9f4d2412545e0d05755b35e5be749cfedcf452624a",
+    "commit": "6b157af369781504bb49cac615981878fd29d2a2",
+    "changed": false
+   },
+   "sentence": "Upload without editing (Keep in archive on a local-only route)"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "outcomes.file_manager_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "build": "v26.1225.11794-nightly",
+   "at": "2026-12-26T06:20:31Z"
+  }
+ ]
+}
