@@ -59,6 +59,168 @@ class IndexTool(RepoTestCase):
         self.run_index()
         self.assertEqual(self.text(), BASE_INDEX)
 
+    def test_removed_record_keeps_its_row_without_a_live_link(self):
+        name = "2026-11-01-old"
+        self.commit()
+        (self.repo / f"records/{name}/log.txt").unlink()
+        removed = self.commit()
+        # Even an untracked copy cannot establish presence in the commit.
+        self.write(f"records/{name}/README.md", "# Untracked\n")
+        result = self.run_index("--check", expect=1)
+        self.assertIn(f"{name} absent from HEAD", result.stderr)
+        self.assertEqual(self.text(), BASE_INDEX)
+        self.run_index()
+        historical = BASE_INDEX.replace(
+            f"[{name}]({name}/README.md)", f"`{name}` (absent at `{removed[:12]}`)")
+        self.assertEqual(self.text(), historical)
+        self.run_index("--check")
+        self.run_index()
+        self.assertEqual(self.text(), historical)
+
+        # A later record with this name gets its own row and title.
+        self.write(f"records/{name}/README.md", "# Different result\n")
+        self.commit()
+        self.run_index()
+        new = f"| [{name}]({name}/README.md) | — | Different result |\n"
+        self.assertEqual(self.text(), historical.replace(HEAD, HEAD + new, 1))
+        self.run_index("--check")
+
+    def test_repairs_and_additions_preserve_custom_links(self):
+        custom = (
+            "| [Report](2026-11-03-gone/README.md) | — | Custom label |\n"
+            "| [2026-11-04-note](2026-11-04-note/other.md) | — | Nested |\n"
+            "| [2026-11-05-site](https://example.org/) | — | External |\n"
+            "| [2026-11-06-more](2026-11-06-more/) and [other](other/) | — | More |\n"
+        )
+        gone = "| [2026-11-03-gone](2026-11-03-gone/README.md) | #7 | Original |\n"
+        original = BASE_INDEX.replace(HEAD, HEAD + custom + gone, 1) + "\n" + HEAD + gone
+        self.write("records/README.md", original)
+        self.write("records/2026-11-02-new/README.md", "# New\n")
+        revision = self.commit()
+        result = self.run_index("--check", expect=1)
+        self.assertIn("2026-11-03-gone absent from HEAD", result.stderr)
+        self.assertIn("no row for 2026-11-02-new", result.stderr)
+        self.assertEqual(self.text(), original)
+        self.run_index()
+        added = "| [2026-11-02-new](2026-11-02-new/README.md) | — | New |\n"
+        kept = f"| `2026-11-03-gone` (absent at `{revision[:12]}`) | #7 | Original |\n"
+        self.assertEqual(self.text(), original.replace(custom + gone, added + custom + kept))
+        self.run_index("--check")
+
+    def test_fenced_month_tables_are_examples(self):
+        row = "| [2026-11-30-example](2026-11-30-example/) | #7 | Fixture |\n"
+        example = f"## November 2026\n\n{HEAD}{row}"
+        examples = (BASE_INDEX + "\n## Usage\n\n"
+                    f"```markdown\n{example}```\n\n"
+                    f"   ~~~~markdown\n~~~\n````\n~~~~ more\n{example}  ~~~~~\t\n\n")
+        unclosed = f"## More examples\n\n```\n{example}"
+        self.write("records/README.md", examples + unclosed)
+        revision = self.commit()
+        self.run_index("--check")
+        self.run_index()
+        self.assertEqual(self.text(), examples + unclosed)
+
+        # The same table outside a fence still needs exactly one repair.
+        self.write("records/README.md", examples + example + "\n" + unclosed)
+        result = self.run_index("--check", expect=1)
+        self.assertEqual(result.stderr.count("2026-11-30-example absent from HEAD"), 1)
+        self.run_index()
+        repaired = example.replace("[2026-11-30-example](2026-11-30-example/)",
+                                   f"`2026-11-30-example` (absent at `{revision[:12]}`)")
+        self.assertEqual(self.text(), examples + repaired + "\n" + unclosed)
+        self.run_index("--check")
+
+    def test_only_matching_month_is_in_a_fenced_example(self):
+        example = f"## Usage\n\n```markdown\n## October 2026\n\n{HEAD}```\n"
+        original = "# Index\n\n" + example
+        self.replace_index(original)
+        self.write("records/2026-10-01-new/README.md", "# New\n")
+        self.commit()
+        self.run_index("--check", expect=1)
+        self.assertEqual(self.text(), original)
+        self.run_index()
+        row = "| [2026-10-01-new](2026-10-01-new/README.md) | — | New |\n"
+        expected = f"# Index\n\n## October 2026\n\n{HEAD}{row}\n{example}"
+        self.assertEqual(self.text(), expected)
+        self.run_index("--check")
+        self.run_index()
+        self.assertEqual(self.text(), expected)
+
+    def test_fenced_link_does_not_supply_a_row_for_a_real_record(self):
+        name = "2026-11-02-new"
+        example = (f"   ~~~~md\n~~~\n## November 2026\n\n{HEAD}"
+                   f"| [{name}]({name}/) | #7 | Example |\n  ~~~~~\t\n")
+        original = BASE_INDEX.replace("Intro.", example)
+        self.write("records/README.md", original)
+        self.write(f"records/{name}/README.md", "# Real title\n")
+        self.commit()
+        result = self.run_index("--check", expect=1)
+        self.assertIn(f"no row for {name}", result.stderr)
+        self.assertEqual(self.text(), original)
+        self.run_index()
+        row = f"| [{name}]({name}/README.md) | — | Real title |\n"
+        self.assertEqual(self.text(), BASE_INDEX.replace(HEAD, HEAD + row, 1).replace("Intro.", example))
+        self.run_index("--check")
+
+    def test_insertion_skips_fenced_table_rules_and_section_boundaries(self):
+        before = f"# Index\n\n## November 2026\n\n```md\n{HEAD}\n## Usage\n```\n\n"
+        kept = "| [Report](../report.md) | #1 | Hand written |\n"
+        self.replace_index(before + HEAD + kept)
+        self.write("records/2026-11-02-new/README.md", "# New\n")
+        self.commit()
+        self.run_index()
+        row = "| [2026-11-02-new](2026-11-02-new/README.md) | — | New |\n"
+        self.assertEqual(self.text(), before + HEAD + row + kept)
+        self.run_index("--check")
+
+    def test_new_sections_go_before_an_unclosed_fence(self):
+        example = f"```md\n## January 2025\n\n{HEAD}\n## Related\n"
+        self.replace_index("# Index\n\n" + example)
+        self.write("records/2026-11-02-new/README.md", "# New\n")
+        self.write("records/notes/README.md", "# Notes\n")
+        self.commit()
+        self.run_index()
+        dated = "| [2026-11-02-new](2026-11-02-new/README.md) | — | New |\n"
+        undated = "| [notes](notes/README.md) | — | Notes |\n"
+        self.assertEqual(self.text(), (
+            f"# Index\n\n## November 2026\n\n{HEAD}{dated}\n"
+            f"## Undated\n\n{HEAD}{undated}\n{example}"
+        ))
+        self.run_index("--check")
+
+    def test_repairs_resume_in_the_original_section_after_a_fence(self):
+        old = "https://github.com/putgd/put.gd-desktop/blob/nightly/docs/testing/evidence-retention.md"
+        new = "https://github.com/putgd/test-harness/blob/trunk/docs/testing/evidence-retention.md"
+        intro = f"[retention and restoration]({old})"
+        example = (f"~~~~md\n{intro}\n## Retired experiment records\n\n"
+                   f"[evidence retention]({old}).\n~~~~~\n")
+        original = BASE_INDEX.replace("Intro.", example + intro)
+        self.write("records/README.md", original)
+        self.commit()
+        result = self.run_index("--check", expect=1)
+        self.assertEqual(result.stderr.count("outdated retention link"), 1)
+        self.assertEqual(self.text(), original)
+        self.run_index()
+        self.assertEqual(self.text(), BASE_INDEX.replace("Intro.", example + intro.replace(old, new)))
+        self.run_index("--check")
+
+    def test_only_the_two_index_retention_links_move(self):
+        old = "https://github.com/putgd/put.gd-desktop/blob/nightly/docs/testing/evidence-retention.md"
+        new = "https://github.com/putgd/test-harness/blob/trunk/docs/testing/evidence-retention.md"
+        original = BASE_INDEX.replace("Intro.", f"[retention and restoration]({old})")
+        original = original.replace("## Retired experiment records",
+                                    f"## Retired experiment records\n\n[evidence retention]({old}).")
+        custom = (f"\nA [custom reference]({old}) stays as written.\n"
+                  f"\n## Other references\n\n[evidence retention]({old}).\n")
+        self.write("records/README.md", original + custom)
+        self.commit()
+        result = self.run_index("--check", expect=1)
+        self.assertEqual(result.stderr.count("outdated retention link"), 2)
+        self.assertEqual(self.text(), original + custom)
+        self.run_index()
+        self.assertEqual(self.text(), original.replace(old, new) + custom)
+        self.run_index("--check")
+
     def test_row_goes_on_top_of_its_month(self):
         self.write("records/2026-11-02-new/README.md", "# New record (#42, #7) | piped\n")
         self.commit()
@@ -221,7 +383,8 @@ class IndexTool(RepoTestCase):
 
     def test_works_in_a_sparse_blobless_clone(self):
         self.write("records/2026-11-02-new/README.md", "# New\n")
-        self.commit()
+        (self.repo / "records/2026-10-01-old/log.txt").unlink()
+        revision = self.commit()
         self.git("config", "uploadpack.allowFilter", "true")
         clone = self.scratch / "clone"
         self.git("clone", "-q", "--filter=blob:none", "--no-checkout",
@@ -234,6 +397,11 @@ class IndexTool(RepoTestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         text = (clone / "records/README.md").read_text(encoding="utf-8")
         self.assertIn("| [2026-11-02-new](2026-11-02-new/README.md) | — | New |", text)
+        self.assertIn("| [2026-11-01-old](2026-11-01-old/README.md) |", text)
+        self.assertIn(f"| `2026-10-01-old` (absent at `{revision[:12]}`) | — | Hand written |", text)
+        self.assertEqual(text.count("absent at"), 1)
+        result = run_tool(INDEX, "--check", cwd=clone)
+        self.assertEqual(result.returncode, 0, result.stderr)
         # Only the README it needed was downloaded.
         missing = self.git("rev-list", "--objects", "--all", "--missing=print", cwd=clone)
         unrelated = self.git("rev-parse", "HEAD:records/retired-raw/log.txt")
