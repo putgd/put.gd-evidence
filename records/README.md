@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-26-map-results-9d935c0333](2026-12-26-map-results-9d935c0333/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-mint-recording-11794](2026-12-26-mint-recording-11794/README.md) | #11794 | Linux Mint system audio and recording timing, 26 December 2026 |
 | [2026-12-26-map-results-bd501024ea](2026-12-26-map-results-bd501024ea/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-map-results-d4e7ff7bfb](2026-12-26-map-results-d4e7ff7bfb/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
