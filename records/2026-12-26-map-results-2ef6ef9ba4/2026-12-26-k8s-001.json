@@ -1,0 +1,25 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "key": "release.locked-keyring",
+   "interactions": [],
+   "recipe": "keyring.locked_keyring",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T04:02:39Z",
+   "code": "tools/lab/surface_driver/recipes/keyring.py@d4015c58310ff9b76845556cf345bb4a50534db8",
+   "source": {
+    "files": "fd8f57641dcbd6dc9304e7a0262bca98344de2e0a786b1a4d5e9f5d10515b395",
+    "commit": "1290eb8c7d3da98897ee6bca5cb6d9710a36afe4",
+    "changed": false
+   },
+   "sentence": "A locked keyring gives a clear message for a Proton Drive upload"
+  }
+ ]
+}
