@@ -1,0 +1,398 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:34:46Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "To: the destination (a destination that can't show an album says why)"
+  },
+  {
+   "interactions": [
+    "page.drop"
+   ],
+   "recipe": "albums.dropped",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:33:48Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Drop image files from a file manager on the album window to add them, as Add images… does (council 2026-12-02)"
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:32:35Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Upload anyway"
+  },
+  {
+   "interactions": [
+    "capture.exceptions"
+   ],
+   "recipe": "capture_routes.exceptions",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:35:53Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/capture_routes.py@6f3c1d16d783a7aef1a54c79ad51e29058f3cb43",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:22:33Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "destinations.remove"
+   ],
+   "recipe": "destinations.remove",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:21:48Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Remove destination… (confirm)"
+  },
+  {
+   "interactions": [
+    "mcp.file-dialogs"
+   ],
+   "recipe": "dialogs.mcp_file_dialogs_portal",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:36:52Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@248b0641a82a241b7749e2582bbca490624e0497",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "drive_file_dialog (open, inspect, cancel)"
+  },
+  {
+   "interactions": [
+    "editor.tool-select"
+   ],
+   "recipe": "editor.select_tool",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:27:39Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cb52f68cd8d1d3ac8247b5edd704e352f9db7012",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Select tool"
+  },
+  {
+   "interactions": [
+    "shell.nav"
+   ],
+   "recipe": "history.navigation",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:23:31Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@d3222c13a0ee362d7ba3bb3e749603149c63d4e8",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "History / Destinations / Settings tabs (arrow keys switch)"
+  },
+  {
+   "interactions": [
+    "review.speed"
+   ],
+   "recipe": "review.speeds",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:38:19Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Speed 0.5× / 1× / 2× / 4× in the menu beside Play, L plays, and again plays faster"
+  },
+  {
+   "interactions": [
+    "review.timeline-zoom"
+   ],
+   "recipe": "review.timeline_zoom",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:39:32Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Zoom the timeline: its menu offers Fit and every level of the recording's ladder, = / - and Ctrl+= / Ctrl+- zoom at the playhead, Shift+Z fits (Ctrl+wheel zooms around the pointer)"
+  },
+  {
+   "interactions": [
+    "recsel.key-esc"
+   ],
+   "recipe": "selectors.recording_escape",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:26:21Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@f87048a0789a2377b91b3fd447a790ce68dd6b01",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Cancel"
+  },
+  {
+   "interactions": [
+    "region.key-resize"
+   ],
+   "recipe": "selectors.region_key_resize",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:25:03Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@f87048a0789a2377b91b3fd447a790ce68dd6b01",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Resize from the right/bottom edge 1 px / 10 px"
+  },
+  {
+   "interactions": [
+    "region.screenshot-first"
+   ],
+   "recipe": "selectors.region_mode_screenshot_first",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:25:34Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@f87048a0789a2377b91b3fd447a790ce68dd6b01",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Screenshot-first mode (frozen frames, #629)"
+  },
+  {
+   "interactions": [
+    "about.build-details"
+   ],
+   "recipe": "settings.about_details",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:20:42Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@12e62580016166557ce25f1257c3384d71630d4d",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Build details disclosure"
+  },
+  {
+   "interactions": [
+    "capture.help-toggles"
+   ],
+   "recipe": "settings.capture_help",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:21:19Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@12e62580016166557ce25f1257c3384d71630d4d",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "ⓘ per-setting help"
+  },
+  {
+   "interactions": [
+    "settings.notifications"
+   ],
+   "recipe": "settings_effects.notifications",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:24:12Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Show desktop notifications"
+  },
+  {
+   "interactions": [
+    "tray.menu-edit-clipboard"
+   ],
+   "recipe": "tray.edit_clipboard",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:31:26Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@a07ed55fcd7c8354ea557b99b909d26be32b4a27",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Edit image ▸ Edit clipboard image"
+  },
+  {
+   "interactions": [
+    "tray.menu-record"
+   ],
+   "recipe": "tray.tray_menu_record",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T05:28:57Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@a07ed55fcd7c8354ea557b99b909d26be32b4a27",
+   "source": {
+    "files": "fffab435a92d3aa3b2982d98b13d631c2cdf6935b4b572e5806e49239599a4cd",
+    "commit": "8c3802782a43fc686afb3e27cf520627385261aa",
+    "changed": false
+   },
+   "sentence": "Record screen (swaps in-place with Show recording (<phase>) while active)"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "history.categories",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "build": "v26.1225.11794-nightly",
+   "at": "2026-12-26T05:22:56Z"
+  }
+ ]
+}
