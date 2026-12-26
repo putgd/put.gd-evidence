@@ -1,0 +1,28 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "key": "text.three-ways",
+   "interactions": [
+    "tray.menu-copy-text",
+    "shell.command-copy-text"
+   ],
+   "recipe": "text.three_ways",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T10:41:56Z",
+   "code": "tools/lab/surface_driver/recipes/text.py@2b5512b19e30c2e85092c2a1bd71f6a195db9378",
+   "source": {
+    "files": "5f3bf7e387596ef906aaf616610a6ee29b1b97bd3cd99498527a2b663c902f6c",
+    "commit": "98e1eb9f46398148a77cdfe90c843e9350db4445",
+    "changed": false
+   },
+   "sentence": "Copy text from the hotkey, the tray and the window"
+  }
+ ]
+}
