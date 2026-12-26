@@ -1,0 +1,66 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "mcp.editor-destination"
+   ],
+   "recipe": "agents.mcp_editor_destination",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:45:32Z",
+   "code": "tools/lab/surface_driver/recipes/agents.py@c957f1e7040b138ac5998466b7a57a58a3603c33",
+   "source": {
+    "files": "82a40b554027e81c123c68124b248b30183817fbcdbb451b38fd2dd94cdca434",
+    "commit": "3a5147bcd88ad58a1decac1b3b50e2ac00b083e9",
+    "changed": false
+   },
+   "sentence": "choose_editor_destination: the saved destination an edit uploads to, when it won't fit its own"
+  },
+  {
+   "interactions": [
+    "shell.first-launch"
+   ],
+   "recipe": "history.first_launch",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:42:48Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@445da5c269fd2a2b9423da8993b72f410dc09415",
+   "source": {
+    "files": "82a40b554027e81c123c68124b248b30183817fbcdbb451b38fd2dd94cdca434",
+    "commit": "3a5147bcd88ad58a1decac1b3b50e2ac00b083e9",
+    "changed": false
+   },
+   "sentence": "First launch (no config) opens on Settings with the no-output notices"
+  },
+  {
+   "interactions": [
+    "tray.activate"
+   ],
+   "recipe": "tray.activate",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:43:48Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@fab89364374634d13b23fc78ff4b0048e129f6eb",
+   "source": {
+    "files": "82a40b554027e81c123c68124b248b30183817fbcdbb451b38fd2dd94cdca434",
+    "commit": "3a5147bcd88ad58a1decac1b3b50e2ac00b083e9",
+    "changed": false
+   },
+   "sentence": "Left click (Activate) opens the main window on History, as Open put.gd does"
+  }
+ ]
+}
