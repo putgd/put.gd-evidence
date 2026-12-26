@@ -1,0 +1,589 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "mcp.editor-destination"
+   ],
+   "recipe": "agents.mcp_editor_destination",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:01:50Z",
+   "code": "tools/lab/surface_driver/recipes/agents.py@c957f1e7040b138ac5998466b7a57a58a3603c33",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "choose_editor_destination: the saved destination an edit uploads to, when it won't fit its own"
+  },
+  {
+   "interactions": [
+    "dialog.cancel"
+   ],
+   "recipe": "dialogs.cancel_portal",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:02:48Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@e5286fb453b569749ee1f0c86c0bd470cf15b498",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Cancel returns to the window unchanged"
+  },
+  {
+   "interactions": [
+    "shell.first-launch"
+   ],
+   "recipe": "history.first_launch",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:57:05Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "First launch (no config) opens on Settings with the no-output notices"
+  },
+  {
+   "interactions": [
+    "recsel.key-arrows"
+   ],
+   "recipe": "selectors.recording_keyboard",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:00:31Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@f87048a0789a2377b91b3fd447a790ce68dd6b01",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Move / resize / switch display as in the screenshot selector"
+  },
+  {
+   "interactions": [
+    "shortcuts-page.record"
+   ],
+   "recipe": "settings_effects.shortcut_recording",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:58:49Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Keycap starts recording a chord, click again cancels"
+  },
+  {
+   "interactions": [
+    "tray.activate"
+   ],
+   "recipe": "tray.activate",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:01:03Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@8dd3ab74a6b3766d5bc0f25bff7472b02bda5b9e",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Left click (Activate) opens the main window on History, as Open put.gd does"
+  },
+  {
+   "interactions": [
+    "history.categories"
+   ],
+   "recipe": "history.categories",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:59:20Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Category menu: All items, Images, Recordings, Shortened links, Other files, Failed uploads"
+  },
+  {
+   "interactions": [
+    "notification.action-rejected"
+   ],
+   "recipe": "tray.action_rejected",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:59:43Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@8dd3ab74a6b3766d5bc0f25bff7472b02bda5b9e",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Action rejected toast (error message, no buttons)"
+  },
+  {
+   "interactions": [
+    "dialog.output-folder"
+   ],
+   "recipe": "dialogs.output_folder_fallback",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:00:31Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@e5286fb453b569749ee1f0c86c0bd470cf15b498",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Choose output folder"
+  },
+  {
+   "interactions": [
+    "history.categories"
+   ],
+   "recipe": "history.categories",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:00:33Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Category menu: All items, Images, Recordings, Shortened links, Other files, Failed uploads"
+  },
+  {
+   "interactions": [
+    "shell.edge-resize"
+   ],
+   "recipe": "history.edge_resize",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:58:06Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Drag an edge resizes (custom frame)"
+  },
+  {
+   "interactions": [
+    "review.upload-instead",
+    "review.destination-switch"
+   ],
+   "recipe": "review.upload_instead",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:59:14Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d3f4ae72a58d287cac7c48300a2085925a9f5220",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Upload to <destination> instead: chooses a saved destination that takes the clip and uploads there"
+  },
+  {
+   "interactions": [
+    "destinations.add",
+    "confirm.add-destination-name"
+   ],
+   "recipe": "destinations.add",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:57:48Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Add destination: Object storage (Amazon S3 / S3-compatible, Backblaze B2, Cloudflare R2, Google Cloud Storage), Cloud drives (Dropbox, Google Drive, Nextcloud, Proton Drive), File servers (SFTP, Uguu, WebDAV), Public file hosts (Catbox, Litterbox (temporary)), Image hosts (Imgur), Custom uploader (H"
+  },
+  {
+   "interactions": [
+    "shell.edge-resize"
+   ],
+   "recipe": "history.edge_resize",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:59:25Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Drag an edge resizes (custom frame)"
+  },
+  {
+   "interactions": [
+    "shell.header-context-menu"
+   ],
+   "recipe": "history.header_context_menu",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:58:33Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Right-click the header: Minimize / Maximize / Close"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload"
+   ],
+   "recipe": "outcomes.file_manager_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:58:27Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@68630d23ef3cb1d1e6b7529aa268e461f2e423b7",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload with put.gd: uploads right away, link on clipboard, notification"
+  },
+  {
+   "interactions": [
+    "review.frame-step"
+   ],
+   "recipe": "review.frame_steps",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:01:18Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d3f4ae72a58d287cac7c48300a2085925a9f5220",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Previous / next frame"
+  },
+  {
+   "interactions": [
+    "review.key-timeline"
+   ],
+   "recipe": "review.key_timeline",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:02:39Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d3f4ae72a58d287cac7c48300a2085925a9f5220",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Step one frame / 1 s, J steps back 1 s and K pauses, Up / Down go to the previous / next edit point, Home / End go to the selected cover's first / last kept frame, else the kept ends"
+  },
+  {
+   "interactions": [
+    "diagnostics.folder"
+   ],
+   "recipe": "settings_pages.package_folder",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:00:14Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Choose folder… / Use default / Try again"
+  },
+  {
+   "interactions": [
+    "errors.unlock"
+   ],
+   "recipe": "error_log.unlock",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:00:06Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "errors.retry-local-copy"
+   ],
+   "recipe": "everyday.retry_local_copy",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:00:54Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@4636154e70ca46117153522d97a9d8c00335421f",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Retry local copy (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "history.saved-copy-strip"
+   ],
+   "recipe": "history.saved_copy_strip",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:58:11Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Saved copy strip: Show in folder / Copy path / dismiss"
+  },
+  {
+   "interactions": [
+    "history.retry-deletion"
+   ],
+   "recipe": "history_copy_delete.retry_deletion",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:00:36Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@b4fcf8b3279df31046914e64344f5b1ca245b8e3",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Retry deletion / Cancel deletion"
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:00:15Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d3f4ae72a58d287cac7c48300a2085925a9f5220",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Edits toggle in the transport bar: opens or closes the Band 2 Edits rail"
+  },
+  {
+   "interactions": [
+    "review.key-timeline"
+   ],
+   "recipe": "review.key_timeline",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:59:30Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d3f4ae72a58d287cac7c48300a2085925a9f5220",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Step one frame / 1 s, J steps back 1 s and K pauses, Up / Down go to the previous / next edit point, Home / End go to the selected cover's first / last kept frame, else the kept ends"
+  },
+  {
+   "interactions": [
+    "capture.link-format"
+   ],
+   "recipe": "settings_effects.capture_link_format",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:58:57Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Link format: Plain link, Markdown or HTML for copied links (#2180)"
+  },
+  {
+   "interactions": [
+    "shortcuts-page.key-esc"
+   ],
+   "recipe": "settings_effects.shortcut_escape",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:59:30Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "notification.recording-stopped"
+   ],
+   "recipe": "tray.recording_stopped",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:58:20Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@8dd3ab74a6b3766d5bc0f25bff7472b02bda5b9e",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Recording stopped (largest file limit)"
+  },
+  {
+   "interactions": [
+    "shortcut.window"
+   ],
+   "recipe": "tray.shortcut_window",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:57:53Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@8dd3ab74a6b3766d5bc0f25bff7472b02bda5b9e",
+   "source": {
+    "files": "ede211fdec991a28a0e7d60646c0e0b56729aa6c2175f07216094a7cd9d3514b",
+    "commit": "6ff68ba7a8874e2b75d8585d7966d79876c7c423",
+    "changed": false
+   },
+   "sentence": "Capture window"
+  }
+ ]
+}
