@@ -1,0 +1,373 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T02:01:04Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@519885e91648f4b5ae86ef5d0d9e78a5ed557514",
+   "source": {
+    "files": "4b031f78be14139a0ceebf41f82dd1ed10b156ff3d0616ca250e7bac3ae2f3d4",
+    "commit": "7824d3cb4dd874f68814e5058005e922dfdb997b",
+    "changed": false
+   },
+   "sentence": "Undo"
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T02:09:12Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@519885e91648f4b5ae86ef5d0d9e78a5ed557514",
+   "source": {
+    "files": "4b031f78be14139a0ceebf41f82dd1ed10b156ff3d0616ca250e7bac3ae2f3d4",
+    "commit": "7824d3cb4dd874f68814e5058005e922dfdb997b",
+    "changed": false
+   },
+   "sentence": "Undo"
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T02:02:08Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@519885e91648f4b5ae86ef5d0d9e78a5ed557514",
+   "source": {
+    "files": "4b031f78be14139a0ceebf41f82dd1ed10b156ff3d0616ca250e7bac3ae2f3d4",
+    "commit": "7824d3cb4dd874f68814e5058005e922dfdb997b",
+    "changed": false
+   },
+   "sentence": "Undo"
+  },
+  {
+   "interactions": [
+    "editor.upload",
+    "editor.mouse-draw",
+    "editor.text-typing"
+   ],
+   "recipe": "outcomes.edit_upload",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:41:25Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@bea45753242c8eb2a2f0a7b22828c761b7b68b11",
+   "source": {
+    "files": "bd2836a10941d8c4ecef1a7811d16697b4cb89de5025683aefc88bc30b569166",
+    "commit": "1259d5a2ca32dd1c2f0bbfc0732fa53c46000fdc",
+    "changed": false
+   },
+   "sentence": "Upload (sends only the sanitised result)"
+  },
+  {
+   "interactions": [
+    "review.trim-in",
+    "review.trim-out"
+   ],
+   "recipe": "review.trim",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:43:52Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "bd2836a10941d8c4ecef1a7811d16697b4cb89de5025683aefc88bc30b569166",
+    "commit": "1259d5a2ca32dd1c2f0bbfc0732fa53c46000fdc",
+    "changed": false
+   },
+   "sentence": "Trim start at the playhead"
+  },
+  {
+   "interactions": [
+    "advanced.config-file"
+   ],
+   "recipe": "settings_folders.config_file",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:42:27Z",
+   "code": "tools/lab/surface_driver/recipes/settings_folders.py@004ac1a069038d47739ddfd6405e4dfeb895c5e7",
+   "source": {
+    "files": "bd2836a10941d8c4ecef1a7811d16697b4cb89de5025683aefc88bc30b569166",
+    "commit": "1259d5a2ca32dd1c2f0bbfc0732fa53c46000fdc",
+    "changed": false
+   },
+   "sentence": "Config file: Show in folder, Open in editor, Reload from file…, Copy path"
+  },
+  {
+   "interactions": [
+    "mcp.inspect"
+   ],
+   "recipe": "history.mcp_inspect",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:47:18Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@17f93babc4ac2d3e87e1642966c79e098456df3f",
+   "source": {
+    "files": "4b031f78be14139a0ceebf41f82dd1ed10b156ff3d0616ca250e7bac3ae2f3d4",
+    "commit": "5c412312e6e7158334f4f8517ff0d160f03503cd",
+    "changed": false
+   },
+   "sentence": "inspect, get_view_state"
+  },
+  {
+   "key": "scroll.hotkey-drag",
+   "interactions": [
+    "shortcut.scroll"
+   ],
+   "recipe": "scroll.hotkey_and_drag",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:42:14Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@2402bb6da60748df0523f1e64f4f91c2d816597e",
+   "source": {
+    "files": "44d3a58e762a690550ebcb3111ecde3232ff8132894b2eb2cf9ee5d936423a45",
+    "commit": "5b3bf98a099e101167ab329404c9575fe8eb165c",
+    "changed": false
+   },
+   "sentence": "Start with the hotkey and drag the region"
+  },
+  {
+   "interactions": [
+    "advanced.config-file"
+   ],
+   "recipe": "settings_folders.config_file",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:38:54Z",
+   "code": "tools/lab/surface_driver/recipes/settings_folders.py@004ac1a069038d47739ddfd6405e4dfeb895c5e7",
+   "source": {
+    "files": "bd2836a10941d8c4ecef1a7811d16697b4cb89de5025683aefc88bc30b569166",
+    "commit": "1259d5a2ca32dd1c2f0bbfc0732fa53c46000fdc",
+    "changed": false
+   },
+   "sentence": "Config file: Show in folder, Open in editor, Reload from file…, Copy path"
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:56:09Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@519885e91648f4b5ae86ef5d0d9e78a5ed557514",
+   "source": {
+    "files": "4b031f78be14139a0ceebf41f82dd1ed10b156ff3d0616ca250e7bac3ae2f3d4",
+    "commit": "7824d3cb4dd874f68814e5058005e922dfdb997b",
+    "changed": false
+   },
+   "sentence": "Undo"
+  },
+  {
+   "interactions": [
+    "editor.upload",
+    "editor.mouse-draw",
+    "editor.text-typing"
+   ],
+   "recipe": "outcomes.edit_upload",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:39:12Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@bea45753242c8eb2a2f0a7b22828c761b7b68b11",
+   "source": {
+    "files": "bd2836a10941d8c4ecef1a7811d16697b4cb89de5025683aefc88bc30b569166",
+    "commit": "1259d5a2ca32dd1c2f0bbfc0732fa53c46000fdc",
+    "changed": false
+   },
+   "sentence": "Upload (sends only the sanitised result)"
+  },
+  {
+   "interactions": [
+    "review.trim-in",
+    "review.trim-out"
+   ],
+   "recipe": "review.trim",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:40:26Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d51bcd429fb2aae86e5ab9dac199f1bc40e47e31",
+   "source": {
+    "files": "bd2836a10941d8c4ecef1a7811d16697b4cb89de5025683aefc88bc30b569166",
+    "commit": "1259d5a2ca32dd1c2f0bbfc0732fa53c46000fdc",
+    "changed": false
+   },
+   "sentence": "Trim start at the playhead"
+  },
+  {
+   "interactions": [
+    "advanced.config-file"
+   ],
+   "recipe": "settings_folders.config_file",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:39:42Z",
+   "code": "tools/lab/surface_driver/recipes/settings_folders.py@004ac1a069038d47739ddfd6405e4dfeb895c5e7",
+   "source": {
+    "files": "bd2836a10941d8c4ecef1a7811d16697b4cb89de5025683aefc88bc30b569166",
+    "commit": "1259d5a2ca32dd1c2f0bbfc0732fa53c46000fdc",
+    "changed": false
+   },
+   "sentence": "Config file: Show in folder, Open in editor, Reload from file…, Copy path"
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T02:03:02Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@519885e91648f4b5ae86ef5d0d9e78a5ed557514",
+   "source": {
+    "files": "4b031f78be14139a0ceebf41f82dd1ed10b156ff3d0616ca250e7bac3ae2f3d4",
+    "commit": "7824d3cb4dd874f68814e5058005e922dfdb997b",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:57:57Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@519885e91648f4b5ae86ef5d0d9e78a5ed557514",
+   "source": {
+    "files": "4b031f78be14139a0ceebf41f82dd1ed10b156ff3d0616ca250e7bac3ae2f3d4",
+    "commit": "7824d3cb4dd874f68814e5058005e922dfdb997b",
+    "changed": false
+   },
+   "sentence": "Undo"
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:57:57Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@519885e91648f4b5ae86ef5d0d9e78a5ed557514",
+   "source": {
+    "files": "4b031f78be14139a0ceebf41f82dd1ed10b156ff3d0616ca250e7bac3ae2f3d4",
+    "commit": "7824d3cb4dd874f68814e5058005e922dfdb997b",
+    "changed": false
+   },
+   "sentence": "Undo"
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:57:07Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@519885e91648f4b5ae86ef5d0d9e78a5ed557514",
+   "source": {
+    "files": "4b031f78be14139a0ceebf41f82dd1ed10b156ff3d0616ca250e7bac3ae2f3d4",
+    "commit": "7824d3cb4dd874f68814e5058005e922dfdb997b",
+    "changed": false
+   },
+   "sentence": "Undo"
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T01:55:50Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@519885e91648f4b5ae86ef5d0d9e78a5ed557514",
+   "source": {
+    "files": "4b031f78be14139a0ceebf41f82dd1ed10b156ff3d0616ca250e7bac3ae2f3d4",
+    "commit": "7824d3cb4dd874f68814e5058005e922dfdb997b",
+    "changed": false
+   },
+   "sentence": "Undo"
+  }
+ ]
+}
