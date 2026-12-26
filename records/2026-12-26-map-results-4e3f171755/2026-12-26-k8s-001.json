@@ -1,0 +1,46 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "shell.drop-image"
+   ],
+   "recipe": "shell_window.drop_image",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:33:08Z",
+   "code": "tools/lab/surface_driver/recipes/shell_window.py@08573466e274b1210c28ef9e8dba07521d38a8df",
+   "source": {
+    "files": "ec6c9b8a4e06c1fb55f84005c66d749ee85d3c1976988176151baa5777b7d742",
+    "commit": "dc84b7d3cc23faaef6f55ee1759b74e5faa3a272",
+    "changed": false
+   },
+   "sentence": "Drop one PNG/JPEG on the edit button opens the editor"
+  },
+  {
+   "interactions": [
+    "cli.launcher-background"
+   ],
+   "recipe": "history.launcher_background",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T07:33:41Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@5b2f016aa6a465728f076b9343583116fe2d0451",
+   "source": {
+    "files": "ec6c9b8a4e06c1fb55f84005c66d749ee85d3c1976988176151baa5777b7d742",
+    "commit": "dc84b7d3cc23faaef6f55ee1759b74e5faa3a272",
+    "changed": false
+   },
+   "sentence": "putgd --background starts the resident, Settings opens after 10 s without a tray"
+  }
+ ]
+}
