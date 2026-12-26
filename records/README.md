@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-26-map-results-74e1d9465b](2026-12-26-map-results-74e1d9465b/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-map-results-bd7e21fdf5](2026-12-26-map-results-bd7e21fdf5/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-map-results-191407b44d](2026-12-26-map-results-191407b44d/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-map-results-369ddc8bee](2026-12-26-map-results-369ddc8bee/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
