@@ -1,0 +1,26 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "review.frame"
+   ],
+   "recipe": "review.viewer_covers",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T11:03:44Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@46ce11dd84c7ea57837869fe754e77a7b0d39e0b",
+   "source": {
+    "files": "7667eb48c4c7d22e7365e458387e61a9b46eab9e3d110b0899dc92ba0d17ac2a",
+    "commit": "3fef3c6886706707b08a66c8dfbcaac5455b88f0",
+    "changed": false
+   },
+   "sentence": "Viewer: draw covers consecutively while Redact or Blur is sticky (micro-drags ignored, Ctrl draws over existing covers), select a cover and move or resize it via its eight handles without leaving the tool (3 px dead zone, Esc or a right press reverts), the effect follows the box while it moves, at 1"
+  }
+ ]
+}
