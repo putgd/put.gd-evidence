@@ -1,0 +1,47 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "tray.context-menu",
+    "tray.menu-capture-region"
+   ],
+   "recipe": "outcomes.tray_menu",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:41:16Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@68630d23ef3cb1d1e6b7529aa268e461f2e423b7",
+   "source": {
+    "files": "22ef168a5f93cc337c93358f5cbbda69b7dbe8091fb21973dce8fbd06bcf6da1",
+    "commit": "d292a93c99201edf3e3f703b2c6228879d23ac58",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-region-edit"
+   ],
+   "recipe": "tray.tray_menu_capture_region_edit",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T08:40:58Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@93d9bf4b14a977af39c7b14033d11915ba4f970c",
+   "source": {
+    "files": "22ef168a5f93cc337c93358f5cbbda69b7dbe8091fb21973dce8fbd06bcf6da1",
+    "commit": "d292a93c99201edf3e3f703b2c6228879d23ac58",
+    "changed": false
+   },
+   "sentence": "Capture region & edit"
+  }
+ ]
+}
