@@ -1,0 +1,67 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "confirm.review-discard",
+    "review.discard"
+   ],
+   "recipe": "review.discard",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T09:44:20Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d3f4ae72a58d287cac7c48300a2085925a9f5220",
+   "source": {
+    "files": "48d51360a1df0a71a06c15ad126ee8f4f4f8b6f400c270533b03628e82e7ecf7",
+    "commit": "6d4689237d222371baf2855c53386acb5cc1987b",
+    "changed": false
+   },
+   "sentence": "Discard recording / Keep reviewing"
+  },
+  {
+   "interactions": [
+    "review.skim-toggle"
+   ],
+   "recipe": "review.skim_toggle",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T09:43:16Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@d3f4ae72a58d287cac7c48300a2085925a9f5220",
+   "source": {
+    "files": "48d51360a1df0a71a06c15ad126ee8f4f4f8b6f400c270533b03628e82e7ecf7",
+    "commit": "6d4689237d222371baf2855c53386acb5cc1987b",
+    "changed": false
+   },
+   "sentence": "Skim: the viewer shows the exact frame under a resting pointer (on by default, off, hover shows only the hairline and time)"
+  },
+  {
+   "interactions": [
+    "bar.record"
+   ],
+   "recipe": "selectors.bar_record",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T09:41:45Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@f87048a0789a2377b91b3fd447a790ce68dd6b01",
+   "source": {
+    "files": "48d51360a1df0a71a06c15ad126ee8f4f4f8b6f400c270533b03628e82e7ecf7",
+    "commit": "6d4689237d222371baf2855c53386acb5cc1987b",
+    "changed": false
+   },
+   "sentence": "Start recording"
+  }
+ ]
+}
