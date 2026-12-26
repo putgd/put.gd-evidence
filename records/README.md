@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-26-map-results-2ef6ef9ba4](2026-12-26-map-results-2ef6ef9ba4/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-map-results-365c858b0e](2026-12-26-map-results-365c858b0e/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-map-results-7712cbb12c](2026-12-26-map-results-7712cbb12c/README.md) | — | Results of automated runs for map.put.gd, 2026-12-26 |
 | [2026-12-26-map-warning-4002](2026-12-26-map-warning-4002/README.md) | #4002 | Unconfirmed automated failures on the test map |
