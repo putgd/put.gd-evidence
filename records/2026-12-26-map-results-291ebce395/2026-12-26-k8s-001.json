@@ -1,0 +1,150 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "history.active-banner"
+   ],
+   "recipe": "history.active_banner",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:01:32Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@17f93babc4ac2d3e87e1642966c79e098456df3f",
+   "source": {
+    "files": "4336284e68b4fdd93ab900b00eaf676d6dcbc200e454d1506a9ac4fa511bdc59",
+    "commit": "472c00625e90de34c93e88bc184764d9b7c1ca5d",
+    "changed": false
+   },
+   "sentence": "Active banner: progress, N more active, Cancel this upload, Cancel all (N)…"
+  },
+  {
+   "interactions": [
+    "history.cancel-all-dialog",
+    "confirm.history-cancel-all"
+   ],
+   "recipe": "history.cancel_all",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:02:08Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@17f93babc4ac2d3e87e1642966c79e098456df3f",
+   "source": {
+    "files": "4336284e68b4fdd93ab900b00eaf676d6dcbc200e454d1506a9ac4fa511bdc59",
+    "commit": "472c00625e90de34c93e88bc184764d9b7c1ca5d",
+    "changed": false
+   },
+   "sentence": "Cancel all N active uploads? Keep uploading / Cancel N uploads"
+  },
+  {
+   "interactions": [
+    "history.receipt-details"
+   ],
+   "recipe": "history.receipt_details",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:01:06Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@17f93babc4ac2d3e87e1642966c79e098456df3f",
+   "source": {
+    "files": "4336284e68b4fdd93ab900b00eaf676d6dcbc200e454d1506a9ac4fa511bdc59",
+    "commit": "472c00625e90de34c93e88bc184764d9b7c1ca5d",
+    "changed": false
+   },
+   "sentence": "Advanced file details (receipt, previous link)"
+  },
+  {
+   "interactions": [
+    "settings.update-status",
+    "advanced.unclean-exit"
+   ],
+   "recipe": "settings_updates.read_aloud",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:02:15Z",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@0f118b4b86cdf60412e31460d99358b7fcfaff07",
+   "source": {
+    "files": "4336284e68b4fdd93ab900b00eaf676d6dcbc200e454d1506a9ac4fa511bdc59",
+    "commit": "472c00625e90de34c93e88bc184764d9b7c1ca5d",
+    "changed": false
+   },
+   "sentence": "Update status and Check now"
+  },
+  {
+   "key": "settings.theme-updates",
+   "interactions": [
+    "settings.theme",
+    "settings.update-status"
+   ],
+   "recipe": "settings_updates.theme_and_updates",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:01:05Z",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@0f118b4b86cdf60412e31460d99358b7fcfaff07",
+   "source": {
+    "files": "4336284e68b4fdd93ab900b00eaf676d6dcbc200e454d1506a9ac4fa511bdc59",
+    "commit": "472c00625e90de34c93e88bc184764d9b7c1ca5d",
+    "changed": false
+   },
+   "sentence": "Theme switching and the Updates settings"
+  },
+  {
+   "interactions": [
+    "settings.update-commands"
+   ],
+   "recipe": "settings_updates.update_commands",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:03:26Z",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@0f118b4b86cdf60412e31460d99358b7fcfaff07",
+   "source": {
+    "files": "4336284e68b4fdd93ab900b00eaf676d6dcbc200e454d1506a9ac4fa511bdc59",
+    "commit": "472c00625e90de34c93e88bc184764d9b7c1ca5d",
+    "changed": false
+   },
+   "sentence": "Terminal command + Copy, other channel commands + Copy, How switching channels works"
+  },
+  {
+   "interactions": [
+    "settings.update-privacy"
+   ],
+   "recipe": "settings_updates.update_privacy",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1225.11794-nightly",
+   "commit": "8dd91cc1a5889030fa2eb70e3f60c8d0f8a58033",
+   "at": "2026-12-26T06:02:39Z",
+   "code": "tools/lab/surface_driver/recipes/settings_updates.py@0f118b4b86cdf60412e31460d99358b7fcfaff07",
+   "source": {
+    "files": "4336284e68b4fdd93ab900b00eaf676d6dcbc200e454d1506a9ac4fa511bdc59",
+    "commit": "472c00625e90de34c93e88bc184764d9b7c1ca5d",
+    "changed": false
+   },
+   "sentence": "What the check sends"
+  }
+ ]
+}
