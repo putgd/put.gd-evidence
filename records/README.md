@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-scroll-2804-browser-order](2026-12-28-scroll-2804-browser-order/README.md) | #2804 | Browser scrolling capture keeps the second screen below the first (#2804) |
 | [2026-12-28-scroll-2804-reviewed-repeat](2026-12-28-scroll-2804-reviewed-repeat/README.md) | #2804 | Repeated strip on the first scroll (#2804) |
 | [2026-12-28-scroll-2804-first-repeat](2026-12-28-scroll-2804-first-repeat/README.md) | #2804 | Repeated strip on the first scroll (#2804) |
 | [2026-12-28-gnome-window-buttons-4013](2026-12-28-gnome-window-buttons-4013/README.md) | #4013 | AppImage window buttons on Fedora 44 GNOME Wayland |
