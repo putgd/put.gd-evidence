@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-quick-redact-next-sentence-fixed](2026-12-28-quick-redact-next-sentence-fixed/README.md) | — | Quick redact leaves the next sentence readable after an email address |
 | [2026-12-28-scroll-3944-load-at-rest](2026-12-28-scroll-3944-load-at-rest/README.md) | — | Pressing Done after a picture loads at rest |
 | [2026-12-28-firefox-late-picture-lost-track](2026-12-28-firefox-late-picture-lost-track/README.md) | — | Firefox scrolling capture stops as a picture loads |
 | [2026-12-28-scroll-2708-fractional-lists](2026-12-28-scroll-2708-fractional-lists/README.md) | #2708 | Three list and document apps that lose the page at fractional display scales (#2708) |
