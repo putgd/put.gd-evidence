@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-4102-ubuntu-window-fit](2026-12-28-4102-ubuntu-window-fit/README.md) | — | Window size beside the Ubuntu dock |
 | [2026-12-28-s3-empty-creds-raw-error](2026-12-28-s3-empty-creds-raw-error/README.md) | — | Raw "Invalid setup fields or parameter types" error when saving incomplete S3 credentials |
 | [2026-12-28-quit-upload-hidden-history](2026-12-28-quit-upload-hidden-history/README.md) | — | Interrupted upload hidden in History after quitting put.gd mid-upload |
 | [2026-12-28-history-recording-discard-4099](2026-12-28-history-recording-discard-4099/README.md) | #4099 | History asks before discarding a recording |
