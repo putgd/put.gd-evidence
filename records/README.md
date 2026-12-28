@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-3633-firefox-foreground](2026-12-28-3633-firefox-foreground/README.md) | #3633 | Firefox foreground verification for put.gd #3633 |
 | [2026-12-28-scroll-3725-large-steps-native](2026-12-28-scroll-3725-large-steps-native/README.md) | — | Large-step scrolling beside a changing side panel |
 | [2026-12-28-scroll-3725-large-steps-core](2026-12-28-scroll-3725-large-steps-core/README.md) | — | Large scroll steps beside changing side panels |
 | [2026-12-28-quick-redact-order-2990](2026-12-28-quick-redact-order-2990/README.md) | #2990 | Quick redact keeps explicit order numbers readable (#2990) |
