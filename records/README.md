@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-27-nightly-26.1227.11876](2026-12-27-nightly-26.1227.11876/README.md) | — | Nightly checks for v26.1227.11876-nightly |
 | [2026-12-28-issue-2993-mentions-17c6e3186](2026-12-28-issue-2993-mentions-17c6e3186/README.md) | — | Quick redact keeps dotted mentions readable |
 | [2026-12-28-issue-2993-mentions-f9713d757](2026-12-28-issue-2993-mentions-f9713d757/README.md) | — | Quick redact keeps dotted mentions readable |
 | [2026-12-28-issue-2993-mentions](2026-12-28-issue-2993-mentions/README.md) | — | Quick redact keeps dotted mentions readable |
