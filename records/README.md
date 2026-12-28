@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-map-results-6f1d7bd59d](2026-12-28-map-results-6f1d7bd59d/README.md) | — | Results of automated runs for map.put.gd, 2026-12-28 |
 | [2026-12-28-scroll-3674-manual-video](2026-12-28-scroll-3674-manual-video/README.md) | — | Scrolling by hand past an opening video |
 | [2026-12-28-scroll-3759-chat](2026-12-28-scroll-3759-chat/README.md) | — | One chat snapshot beside a scrolling article |
 | [2026-12-28-scroll-3944-late-pictures](2026-12-28-scroll-3944-late-pictures/README.md) | — | Late pictures and media boxes in scrolling capture |
