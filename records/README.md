@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-recording-review-local-4098](2026-12-28-recording-review-local-4098/README.md) | #4098 | Recording review in Local only mode |
 | [2026-12-28-fix-4100-editor-tool-style](2026-12-28-fix-4100-editor-tool-style/README.md) | #4100 | Fix #4100: Keep each editor tool's style when selecting or editing a mark |
 | [2026-12-28-pr-4097-indicator-stop](2026-12-28-pr-4097-indicator-stop/README.md) | #4097 | Recording stop via GNOME Stop Screen Sharing indicator (#4097) |
 | [2026-12-28-editor-history-bug-hunt](2026-12-28-editor-history-bug-hunt/README.md) | — | Image editor, History and 150% scale bug hunt (26.1228.11926-nightly) |
