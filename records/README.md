@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-budgie-region-hotkey-3922](2026-12-28-budgie-region-hotkey-3922/README.md) | #3922 | The region shortcut while the Budgie tray menu is open |
 | [2026-12-28-quick-redact-3240-clipped-ipv4](2026-12-28-quick-redact-3240-clipped-ipv4/README.md) | — | Leading digit of an IPv4 address in 11 px text |
 | [2026-12-28-scroll-3844-moving-panel-review](2026-12-28-scroll-3844-moving-panel-review/README.md) | — | Warning about a moving panel in a scrolling capture |
 | [2026-12-28-scroll-3844-moving-panel](2026-12-28-scroll-3844-moving-panel/README.md) | — | Warning about a moving panel in a scrolling capture |
