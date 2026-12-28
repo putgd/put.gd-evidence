@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-scroll-3844-moving-panel-review](2026-12-28-scroll-3844-moving-panel-review/README.md) | — | Warning about a moving panel in a scrolling capture |
 | [2026-12-28-scroll-3844-moving-panel](2026-12-28-scroll-3844-moving-panel/README.md) | — | Warning about a moving panel in a scrolling capture |
 | [2026-12-28-proton-drive-keyring-unlock-3976](2026-12-28-proton-drive-keyring-unlock-3976/README.md) | #3976 | Proton Drive opens the keyring unlock prompt on Fedora 45 |
 | [2026-12-28-quick-redact-3841-short-home-login](2026-12-28-quick-redact-3841-short-home-login/README.md) | — | Quick redact and three-letter home logins |
