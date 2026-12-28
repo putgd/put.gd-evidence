@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-gnome-window-buttons-4013](2026-12-28-gnome-window-buttons-4013/README.md) | #4013 | AppImage window buttons on Fedora 44 GNOME Wayland |
 | [2026-12-28-quick-redact-stripe-publishable-3782-secret-boundaries](2026-12-28-quick-redact-stripe-publishable-3782-secret-boundaries/README.md) | — | Quick redact keeps Stripe publishable keys visible |
 | [2026-12-28-quick-redact-stripe-publishable-3782](2026-12-28-quick-redact-stripe-publishable-3782/README.md) | #3782 | Quick redact keeps Stripe publishable keys visible |
 | [2026-12-28-scroll-3121-last-rows](2026-12-28-scroll-3121-last-rows/README.md) | — | Auto-scroll keeps the last rows on striped pages |
