@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-diagnostics-dialog-height-3654](2026-12-28-diagnostics-dialog-height-3654/README.md) | #3654 | Diagnostics package dialog height |
 | [2026-12-28-quick-redact-settings-label-2994-approved](2026-12-28-quick-redact-settings-label-2994-approved/README.md) | #2994 | Quick redact keeps the next settings row readable (#2994) |
 | [2026-12-28-ocr-table-order-3020](2026-12-28-ocr-table-order-3020/README.md) | #3020 | Copy text across rows in a large table |
 | [2026-12-28-quick-redact-settings-label-2994-table-columns](2026-12-28-quick-redact-settings-label-2994-table-columns/README.md) | #2994 | Quick redact keeps the next settings row readable (#2994) |
