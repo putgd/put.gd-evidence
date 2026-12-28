@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-scroll-3659-article-warning](2026-12-28-scroll-3659-article-warning/README.md) | #3659 | Scrolling capture warns when an advert pushes lines down (#3659) |
 | [2026-12-28-scroll-3944-firefox-fade](2026-12-28-scroll-3944-firefox-fade/README.md) | — | Grey strips remain when a picture fades in during scrolling |
 | [2026-12-28-scroll-3985-controlled-retest](2026-12-28-scroll-3985-controlled-retest/README.md) | #3985 | Scrolling capture #3985: controlled retest |
 | [2026-12-28-3633-firefox-foreground](2026-12-28-3633-firefox-foreground/README.md) | #3633 | Firefox foreground verification for put.gd #3633 |
