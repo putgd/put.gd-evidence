@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-scroll-3985-controlled-retest](2026-12-28-scroll-3985-controlled-retest/README.md) | #3985 | Scrolling capture #3985: controlled retest |
 | [2026-12-28-3633-firefox-foreground](2026-12-28-3633-firefox-foreground/README.md) | #3633 | Firefox foreground verification for put.gd #3633 |
 | [2026-12-28-scroll-3725-large-steps-native](2026-12-28-scroll-3725-large-steps-native/README.md) | — | Large-step scrolling beside a changing side panel |
 | [2026-12-28-scroll-3725-large-steps-core](2026-12-28-scroll-3725-large-steps-core/README.md) | — | Large scroll steps beside changing side panels |
