@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-quick-redact-next-sentence](2026-12-28-quick-redact-next-sentence/README.md) | — | Quick redact covers the first word of the next sentence after an email address |
 | [2026-12-28-scroll-3759-chat-snapshot](2026-12-28-scroll-3759-chat-snapshot/README.md) | — | One chat snapshot beside a scrolling article |
 | [2026-12-28-quick-redact-2921-small-type](2026-12-28-quick-redact-2921-small-type/README.md) | — | Quick redact on small type: IPv6 addresses misread by the text engine and an email cut at its tag |
 | [2026-12-28-map-results-6f1d7bd59d](2026-12-28-map-results-6f1d7bd59d/README.md) | — | Results of automated runs for map.put.gd, 2026-12-28 |
