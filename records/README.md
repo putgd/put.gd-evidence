@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-copy-text-letter-digit-4094](2026-12-28-copy-text-letter-digit-4094/README.md) | #4094 | Copy text: a letter-against-digit rule that turned right letters into digits (#4094) |
 | [2026-12-28-scroll-3995-end-by-hand](2026-12-28-scroll-3995-end-by-hand/README.md) | #3995, #4081 | A scrolling capture finished by hand ends where the page is (#3995, pull request #4081) |
 | [2026-12-28-quick-redact-next-sentence-fixed](2026-12-28-quick-redact-next-sentence-fixed/README.md) | — | Quick redact leaves the next sentence readable after an email address |
 | [2026-12-28-scroll-3944-load-at-rest](2026-12-28-scroll-3944-load-at-rest/README.md) | — | Pressing Done after a picture loads at rest |
