@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-quick-redact-settings-label-2994](2026-12-28-quick-redact-settings-label-2994/README.md) | #2994 | Quick redact keeps the next settings row readable (#2994) |
 | [2026-12-28-recording-review-3993](2026-12-28-recording-review-3993/README.md) | #3993 | Review after stopping a 45-minute synthetic recording |
 | [2026-12-28-scroll-2804-browser-order](2026-12-28-scroll-2804-browser-order/README.md) | #2804 | Browser scrolling capture keeps the second screen below the first (#2804) |
 | [2026-12-28-scroll-2804-reviewed-repeat](2026-12-28-scroll-2804-reviewed-repeat/README.md) | #2804 | Repeated strip on the first scroll (#2804) |
