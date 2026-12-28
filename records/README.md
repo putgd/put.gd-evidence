@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-ocr-table-order-3020](2026-12-28-ocr-table-order-3020/README.md) | #3020 | Copy text across rows in a large table |
 | [2026-12-28-quick-redact-settings-label-2994-table-columns](2026-12-28-quick-redact-settings-label-2994-table-columns/README.md) | #2994 | Quick redact keeps the next settings row readable (#2994) |
 | [2026-12-28-quick-redact-settings-label-2994-review-fixes](2026-12-28-quick-redact-settings-label-2994-review-fixes/README.md) | #2994 | Quick redact keeps the next settings row readable (#2994) |
 | [2026-12-28-quick-redact-settings-label-2994](2026-12-28-quick-redact-settings-label-2994/README.md) | #2994 | Quick redact keeps the next settings row readable (#2994) |
