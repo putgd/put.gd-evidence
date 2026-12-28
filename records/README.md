@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-quick-redact-3841-short-home-login](2026-12-28-quick-redact-3841-short-home-login/README.md) | — | Quick redact and three-letter home logins |
 | [2026-12-28-pr4048-hml-backdrop-theme](2026-12-28-pr4048-hml-backdrop-theme/README.md) | #4048 | PR #4048: Hannah Montana Linux backdrop and saturated theme |
 | [2026-12-27-matrix-screenshots-60b34d0fbf](2026-12-27-matrix-screenshots-60b34d0fbf/README.md) | — | Matrix screenshots for v26.1227.11876-nightly |
 | [2026-12-27-map-results-60b34d0fbf](2026-12-27-map-results-60b34d0fbf/README.md) | — | Results of automated runs for map.put.gd, 2026-12-27 |
