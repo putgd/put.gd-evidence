@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-issue-2993-mentions-17c6e3186](2026-12-28-issue-2993-mentions-17c6e3186/README.md) | — | Quick redact keeps dotted mentions readable |
 | [2026-12-28-issue-2993-mentions-f9713d757](2026-12-28-issue-2993-mentions-f9713d757/README.md) | — | Quick redact keeps dotted mentions readable |
 | [2026-12-28-issue-2993-mentions](2026-12-28-issue-2993-mentions/README.md) | — | Quick redact keeps dotted mentions readable |
 | [2026-12-28-diagnostics-dialog-height-3654](2026-12-28-diagnostics-dialog-height-3654/README.md) | #3654 | Diagnostics package dialog height |
