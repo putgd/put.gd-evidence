@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-scroll-3674-manual-video](2026-12-28-scroll-3674-manual-video/README.md) | — | Scrolling by hand past an opening video |
 | [2026-12-28-scroll-3759-chat](2026-12-28-scroll-3759-chat/README.md) | — | One chat snapshot beside a scrolling article |
 | [2026-12-28-scroll-3944-late-pictures](2026-12-28-scroll-3944-late-pictures/README.md) | — | Late pictures and media boxes in scrolling capture |
 | [2026-12-28-scroll-3659-article-warning](2026-12-28-scroll-3659-article-warning/README.md) | #3659 | Scrolling capture warns when an advert pushes lines down (#3659) |
