@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-scroll-2708-fractional-lists](2026-12-28-scroll-2708-fractional-lists/README.md) | #2708 | Three list and document apps that lose the page at fractional display scales (#2708) |
 | [2026-12-28-copy-text-stray-signs-3812](2026-12-28-copy-text-stray-signs-3812/README.md) | #3812 | Copy text: stray signs in a made-up terminal, before and after |
 | [2026-12-28-quick-redact-next-sentence](2026-12-28-quick-redact-next-sentence/README.md) | — | Quick redact covers the first word of the next sentence after an email address |
 | [2026-12-28-scroll-3759-chat-snapshot](2026-12-28-scroll-3759-chat-snapshot/README.md) | — | One chat snapshot beside a scrolling article |
