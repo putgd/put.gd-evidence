@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-s3-empty-creds-raw-error](2026-12-28-s3-empty-creds-raw-error/README.md) | — | Raw "Invalid setup fields or parameter types" error when saving incomplete S3 credentials |
+| [2026-12-28-quit-upload-hidden-history](2026-12-28-quit-upload-hidden-history/README.md) | — | Interrupted upload hidden in History after quitting put.gd mid-upload |
 | [2026-12-28-history-recording-discard-4099](2026-12-28-history-recording-discard-4099/README.md) | #4099 | History asks before discarding a recording |
 | [2026-12-28-recording-review-local-4098](2026-12-28-recording-review-local-4098/README.md) | #4098 | Recording review in Local only mode |
 | [2026-12-28-fix-4100-editor-tool-style](2026-12-28-fix-4100-editor-tool-style/README.md) | #4100 | Fix #4100: Keep each editor tool's style when selecting or editing a mark |
