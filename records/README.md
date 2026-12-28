@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-28-editor-history-bug-hunt](2026-12-28-editor-history-bug-hunt/README.md) | — | Image editor, History and 150% scale bug hunt (26.1228.11926-nightly) |
 | [2026-12-28-screen-recording-bug-hunt](2026-12-28-screen-recording-bug-hunt/README.md) | — | Screen recording bug hunt on Kubuntu 26.04 and Ubuntu 26.04 GNOME |
 | [2026-12-28-scroll-4091-okular-sideways](2026-12-28-scroll-4091-okular-sideways/README.md) | — | Okular at 150%: a PDF drawn a pixel to the side is followed to the end |
 | [2026-12-28-scroll-4090-files-highlight](2026-12-28-scroll-4090-files-highlight/README.md) | — | Files at 167%: a list whose highlighted row changes is followed to the end |
