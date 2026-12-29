@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-29-quit-upload-fixed-history](2026-12-29-quit-upload-fixed-history/README.md) | #4115, #4123 | History after fixing quit-interrupted uploads (#4115 / PR #4123) |
+| [2026-12-29-fix-4101-gallery-caption-separation](2026-12-29-fix-4101-gallery-caption-separation/README.md) | #4101 | Fix #4101: History Gallery status and timestamp separation at 100% and 150% scale |
 | [2026-12-29-mint-cinnamon-own-notification-4118](2026-12-29-mint-cinnamon-own-notification-4118/README.md) | #4118 | Cinnamon screenshots exclude put.gd's save notification |
 | [2026-12-29-s3-empty-credential-fields-4116](2026-12-29-s3-empty-credential-fields-4116/README.md) | #4116 | S3 credential Save names the missing fields |
 | [2026-12-29-history-recording-discard-4099-gnome-final](2026-12-29-history-recording-discard-4099-gnome-final/README.md) | — | History discards recordings only after confirmation on Ubuntu GNOME |
