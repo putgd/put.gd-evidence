@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-29-refreshing-link-shown](2026-12-29-refreshing-link-shown/README.md) | — | History says that an expired link is being refreshed |
 | [2026-12-29-refreshing-link-not-shown](2026-12-29-refreshing-link-not-shown/README.md) | — | History shows nothing while an expired link is being refreshed |
 | [2026-12-29-recording-copy-keeps-old-file](2026-12-29-recording-copy-keeps-old-file/README.md) | — | A failed Save a copy of a recording keeps the file it was replacing |
 | [2026-12-29-slow-expired-link-keeps-waiting](2026-12-29-slow-expired-link-keeps-waiting/README.md) | — | History keeps waiting while an expired link is renewed |
