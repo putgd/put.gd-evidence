@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-29-scroll-video-extra-rows](2026-12-29-scroll-video-extra-rows/README.md) | — | Auto-scroll adds 13 rows to a full-window video in Firefox |
 | [2026-12-29-screen-tools-2512](2026-12-29-screen-tools-2512/README.md) | #2512 | Screen color picker and pixel ruler |
 | [2026-12-29-mint-login-appearance-4119](2026-12-29-mint-login-appearance-4119/README.md) | #4119 | Desktop appearance after a fresh Linux Mint login |
 | [2026-12-29-quit-upload-fixed-history](2026-12-29-quit-upload-fixed-history/README.md) | #4115, #4123 | History after fixing quit-interrupted uploads (#4115 / PR #4123) |
