@@ -9,6 +9,9 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-29-mint-cinnamon-own-notification-banner](2026-12-29-mint-cinnamon-own-notification-banner/README.md) | — | Linux Mint Cinnamon X11 notification banner captured in next screenshot |
+| [2026-12-29-mint-cinnamon-login-dark-theme](2026-12-29-mint-cinnamon-login-dark-theme/README.md) | — | Linux Mint Cinnamon X11 resident opens helpers in Dark mode on Light desktop at login |
+| [2026-12-29-history-recording-discard-4099-focus](2026-12-29-history-recording-discard-4099-focus/README.md) | — | History opens the Review confirmation when Review is covered |
 | [2026-12-28-4102-ubuntu-window-fit](2026-12-28-4102-ubuntu-window-fit/README.md) | — | Window size beside the Ubuntu dock |
 | [2026-12-28-s3-empty-creds-raw-error](2026-12-28-s3-empty-creds-raw-error/README.md) | — | Raw "Invalid setup fields or parameter types" error when saving incomplete S3 credentials |
 | [2026-12-28-quit-upload-hidden-history](2026-12-28-quit-upload-hidden-history/README.md) | — | Interrupted upload hidden in History after quitting put.gd mid-upload |
