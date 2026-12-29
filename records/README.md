@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-29-scroll-video-step-4195](2026-12-29-scroll-video-step-4195/README.md) | #4195 | Auto-scroll beside a playing video keeps lines in order |
 | [2026-12-29-scroll-video-four-lines](2026-12-29-scroll-video-four-lines/README.md) | — | Auto-scroll repeats four numbered lines beside a playing video |
 | [2026-12-29-nightly-26.1229.12248](2026-12-29-nightly-26.1229.12248/README.md) | — | Nightly checks for v26.1229.12248-nightly |
 | [2026-12-29-pin-to-screen-2511-hyprland](2026-12-29-pin-to-screen-2511-hyprland/README.md) | — | Pin to screen on Hyprland |
