@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-29-recording-copy-keeps-old-file](2026-12-29-recording-copy-keeps-old-file/README.md) | — | A failed Save a copy of a recording keeps the file it was replacing |
 | [2026-12-29-slow-expired-link-keeps-waiting](2026-12-29-slow-expired-link-keeps-waiting/README.md) | — | History keeps waiting while an expired link is renewed |
 | [2026-12-29-recording-copy-loses-old-file](2026-12-29-recording-copy-loses-old-file/README.md) | — | A failed Save a copy of a recording deletes the file it was replacing |
 | [2026-12-29-slow-expired-link-false-timeout](2026-12-29-slow-expired-link-false-timeout/README.md) | — | History shows "put.gd didn't respond in time." while an expired link is still being renewed |
