@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-29-scroll-3674-auto-video](2026-12-29-scroll-3674-auto-video/README.md) | — | Auto-scroll past a video that fills the first screen |
 | [2026-12-29-4092-late-picture-recovery](2026-12-29-4092-late-picture-recovery/README.md) | #4092, #4105 | Scrolling capture recovery after a mid-scroll picture load (#4092, PR #4105) |
 | [2026-12-29-fix-4100-editor-tool-style-v2](2026-12-29-fix-4100-editor-tool-style-v2/README.md) | #4100 | Fix #4100: Before/After with draw-pick-draw and default-settings carry-over |
 | [2026-12-29-mint-cinnamon-own-notification-banner](2026-12-29-mint-cinnamon-own-notification-banner/README.md) | — | Linux Mint Cinnamon X11 notification banner captured in next screenshot |
