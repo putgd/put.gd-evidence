@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-29-slow-expired-link-false-timeout](2026-12-29-slow-expired-link-false-timeout/README.md) | — | History shows "put.gd didn't respond in time." while an expired link is still being renewed |
 | [2026-12-29-scroll-video-small-step-4195](2026-12-29-scroll-video-small-step-4195/README.md) | #4195 | Auto-scroll waits when a small movement looks like four more lines |
 | [2026-12-29-scroll-video-step-4195](2026-12-29-scroll-video-step-4195/README.md) | #4195 | Auto-scroll beside a playing video keeps lines in order |
 | [2026-12-29-scroll-video-four-lines](2026-12-29-scroll-video-four-lines/README.md) | — | Auto-scroll repeats four numbered lines beside a playing video |
