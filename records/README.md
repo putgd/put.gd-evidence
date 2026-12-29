@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-29-nightly-26.1229.12248](2026-12-29-nightly-26.1229.12248/README.md) | — | Nightly checks for v26.1229.12248-nightly |
 | [2026-12-29-pin-to-screen-2511-hyprland](2026-12-29-pin-to-screen-2511-hyprland/README.md) | — | Pin to screen on Hyprland |
 | [2026-12-29-scroll-3674-held-rebased](2026-12-29-scroll-3674-held-rebased/README.md) | — | Auto-scroll past a partly held video after the nightly rebase |
 | [2026-12-29-scroll-3674-held-video](2026-12-29-scroll-3674-held-video/README.md) | — | Auto-scroll past a video whose picture partly holds still |
