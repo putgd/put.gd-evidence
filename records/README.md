@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-nightly-26.1230.12459](2026-12-30-nightly-26.1230.12459/README.md) | — | Nightly checks for v26.1230.12459-nightly |
 | [2026-12-30-10wh-ui-split-visual-parity](2026-12-30-10wh-ui-split-visual-parity/README.md) | — | Visual parity and live Plasma proofs for 10WH UI split (PR a & PR b) |
 | [2026-12-30-gnome-extension-off-noticed](2026-12-30-gnome-extension-off-noticed/README.md) | — | put.gd notices every time that its GNOME extension was turned off |
 | [2026-12-30-nightly-report-page](2026-12-30-nightly-report-page/README.md) | — | The nightly test report page |
