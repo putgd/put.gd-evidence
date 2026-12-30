@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-cinnamon-tray-menu-4305](2026-12-30-cinnamon-tray-menu-4305/README.md) | #4305 | The tray menu on Cinnamon shows a new row the first time it opens |
 | [2026-12-30-encrypted-recording-after](2026-12-30-encrypted-recording-after/README.md) | #4297 | An encrypted recording over 64 MB, with the fix (#4297) |
 | [2026-12-30-test-upload-crash](2026-12-30-test-upload-crash/README.md) | — | Test upload and link crashes the put.gd window on Mint |
 | [2026-12-30-refused-login-4304](2026-12-30-refused-login-4304/README.md) | #4304 | A refused Nextcloud, WebDAV or SFTP login no longer leaves the destination Connected |
