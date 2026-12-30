@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-webdav-login-after-storage-switch](2026-12-30-webdav-login-after-storage-switch/README.md) | — | Saved login after switching to Session only and back |
 | [2026-12-30-export-color-tags](2026-12-30-export-color-tags/README.md) | #4291 | Colors of saved recordings in Firefox and Chrome, before and after #4291 |
 | [2026-12-30-nightly-26.1230.12459](2026-12-30-nightly-26.1230.12459/README.md) | — | Nightly checks for v26.1230.12459-nightly |
 | [2026-12-30-10wh-ui-split-visual-parity](2026-12-30-10wh-ui-split-visual-parity/README.md) | — | Visual parity and live Plasma proofs for 10WH UI split (PR a & PR b) |
