@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-save-click-kept-after-edit](2026-12-30-save-click-kept-after-edit/README.md) | — | One click on Save is enough right after an edit |
 | [2026-12-30-plasma-x11-torn-frames](2026-12-30-plasma-x11-torn-frames/README.md) | — | Scrolling capture damages text on Plasma X11 with compositing on |
 | [2026-12-30-save-click-lost-after-edit](2026-12-30-save-click-lost-after-edit/README.md) | — | SFTP: a click on Save right after a changed folder does nothing |
 | [2026-12-30-matrix-screenshots-0fa46df747](2026-12-30-matrix-screenshots-0fa46df747/README.md) | — | Matrix screenshots for v26.1230.12563-nightly |
