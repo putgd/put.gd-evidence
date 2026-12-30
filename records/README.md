@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-save-click-lost-after-edit](2026-12-30-save-click-lost-after-edit/README.md) | — | SFTP: a click on Save right after a changed folder does nothing |
 | [2026-12-30-matrix-screenshots-0fa46df747](2026-12-30-matrix-screenshots-0fa46df747/README.md) | — | Matrix screenshots for v26.1230.12563-nightly |
 | [2026-12-30-map-results-0fa46df747](2026-12-30-map-results-0fa46df747/README.md) | — | Results of automated runs for map.put.gd, 2026-12-30 |
 | [2026-12-30-hyprland-window-picker-light-4331](2026-12-30-hyprland-window-picker-light-4331/README.md) | #4331 | Hyprland: choosing the window for Capture window in the tray, light theme |
