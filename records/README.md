@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-encrypted-recording-before](2026-12-30-encrypted-recording-before/README.md) | #4297 | An encrypted recording over 64 MB, before the fix (#4297) |
 | [2026-12-30-4302-copy-links-refresh](2026-12-30-4302-copy-links-refresh/README.md) | — | Row menu in History after Copy links renewed an expired link |
 | [2026-12-30-r2-keeps-passed-test-4301](2026-12-30-r2-keeps-passed-test-4301/README.md) | #4301 | A Cloudflare R2 destination keeps its passed test when link validity changes |
 | [2026-12-30-keychain-name-after-restart](2026-12-30-keychain-name-after-restart/README.md) | — | Saved login not found after a restart between two storage switches |
