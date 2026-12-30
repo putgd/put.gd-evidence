@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-editor-insert-2513](2026-12-30-editor-insert-2513/README.md) | #2513 | Insert a second image in the editor |
 | [2026-12-29-map-results-ed1dae711e](2026-12-29-map-results-ed1dae711e/README.md) | — | Results of automated runs for map.put.gd, 2026-12-29 |
 | [2026-12-29-refreshing-link-shown-final](2026-12-29-refreshing-link-shown-final/README.md) | — | History says that an expired link is being refreshed |
 | [2026-12-29-refreshing-link-shown](2026-12-29-refreshing-link-shown/README.md) | — | History says that an expired link is being refreshed |
