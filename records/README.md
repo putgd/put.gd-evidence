@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-4326-test-upload-tooltip](2026-12-30-4326-test-upload-tooltip/README.md) | — | Test upload and link no longer crashes the put.gd window |
 | [2026-12-30-omarchy-tray-capture-window](2026-12-30-omarchy-tray-capture-window/README.md) | — | On Omarchy, Capture window from the tray menu takes the window under the menu |
 | [2026-12-30-copy-text-capitals-space](2026-12-30-copy-text-capitals-space/README.md) | — | Copy text loses the space between two words in capitals |
 | [2026-12-30-cinnamon-tray-menu-4305](2026-12-30-cinnamon-tray-menu-4305/README.md) | #4305 | The tray menu on Cinnamon shows a new row the first time it opens |
