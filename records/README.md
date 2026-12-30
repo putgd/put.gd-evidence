@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-pr4354-editor-canvas-caches](2026-12-30-pr4354-editor-canvas-caches/README.md) | #4354 | PR #4354: Image editor canvas caches before/after visual verification |
 | [2026-12-30-scroll-side-menu](2026-12-30-scroll-side-menu/README.md) | — | A side menu saved twice after scrolling back to the top |
 | [2026-12-30-hyprland-window-picker-check](2026-12-30-hyprland-window-picker-check/README.md) | — | The check for "Capture window" picks a window on Hyprland |
 | [2026-12-30-pr4351-gnome-color-picker](2026-12-30-pr4351-gnome-color-picker/README.md) | #4351 | PR #4351: GNOME Color Picker on-demand 64x64 tile |
