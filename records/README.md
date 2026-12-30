@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-editor-effects-2513](2026-12-30-editor-effects-2513/README.md) | #2513 | Apply effects to a pasted picture |
 | [2026-12-30-gnome-extension-off-missed](2026-12-30-gnome-extension-off-missed/README.md) | — | put.gd sometimes misses that its GNOME extension was turned off |
 | [2026-12-30-4226-startup-ownership](2026-12-30-4226-startup-ownership/README.md) | — | A second put.gd session and a damaged data lock |
 | [2026-12-30-4204-recording-log-settings](2026-12-30-4204-recording-log-settings/README.md) | — | Recording names, animation limits and log retention in Settings |
