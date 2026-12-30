@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-drive-signout-4204](2026-12-30-drive-signout-4204/README.md) | #4204 | Google Drive sign-out during an upload |
 | [2026-12-30-editor-effects-2513](2026-12-30-editor-effects-2513/README.md) | #2513 | Apply effects to a pasted picture |
 | [2026-12-30-gnome-extension-off-missed](2026-12-30-gnome-extension-off-missed/README.md) | — | put.gd sometimes misses that its GNOME extension was turned off |
 | [2026-12-30-4226-startup-ownership](2026-12-30-4226-startup-ownership/README.md) | — | A second put.gd session and a damaged data lock |
