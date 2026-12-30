@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-keychain-name-after-restart](2026-12-30-keychain-name-after-restart/README.md) | — | Saved login not found after a restart between two storage switches |
 | [2026-12-30-add-credentials-focus](2026-12-30-add-credentials-focus/README.md) | — | "Add credentials…" goes to each destination's own field |
 | [2026-12-30-webdav-login-after-storage-switch](2026-12-30-webdav-login-after-storage-switch/README.md) | — | Saved login after switching to Session only and back |
 | [2026-12-30-export-color-tags](2026-12-30-export-color-tags/README.md) | #4291 | Colors of saved recordings in Firefox and Chrome, before and after #4291 |
