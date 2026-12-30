@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-sftp-password-lost](2026-12-30-sftp-password-lost/README.md) | — | An SFTP password typed right after the user name is lost |
 | [2026-12-30-omarchy-tray-encrypted-entry-4335](2026-12-30-omarchy-tray-encrypted-entry-4335/README.md) | #4335 | Omarchy: the encrypted capture reaches the tray menu once a destination's check passes (#4335) |
 | [2026-12-30-omarchy-tray-old-entries](2026-12-30-omarchy-tray-old-entries/README.md) | — | Omarchy: the tray menu after a destination's check passed |
 | [2026-12-30-4326-test-upload-tooltip](2026-12-30-4326-test-upload-tooltip/README.md) | — | Test upload and link no longer crashes the put.gd window |
