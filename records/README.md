@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-hyprland-window-picker-4331](2026-12-30-hyprland-window-picker-4331/README.md) | #4331 | Hyprland: choosing the window for Capture window in the tray |
 | [2026-12-30-test-again-covers-button](2026-12-30-test-again-covers-button/README.md) | — | The "Test again" messages cover Test upload (put.gd-desktop) |
 | [2026-12-30-sftp-save-waits](2026-12-30-sftp-save-waits/README.md) | #4337, #4338 | SFTP: Save clicked while put.gd looks up the connection (put.gd-desktop #4337, #4338) |
 | [2026-12-30-sftp-password-kept](2026-12-30-sftp-password-kept/README.md) | #4337, #4338 | SFTP password typed right after the user name (put.gd-desktop #4337, #4338) |
