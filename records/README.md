@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-4264-package-restart](2026-12-30-4264-package-restart/README.md) | — | Restarting put.gd after a system package update |
 | [2026-12-30-putgd-deb-upgrade-window](2026-12-30-putgd-deb-upgrade-window/README.md) | — | Opening put.gd after a DEB update |
 | [2026-12-30-editor-magnifier-2513](2026-12-30-editor-magnifier-2513/README.md) | #2513 | Enlarge a number in a screenshot |
 | [2026-12-30-editor-bubble-2513](2026-12-30-editor-bubble-2513/README.md) | #2513 | Point a speech bubble at a detail |
