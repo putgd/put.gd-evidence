@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-hyprland-window-picker-light-4331](2026-12-30-hyprland-window-picker-light-4331/README.md) | #4331 | Hyprland: choosing the window for Capture window in the tray, light theme |
 | [2026-12-30-test-again-beside-button](2026-12-30-test-again-beside-button/README.md) | — | "Test again" beside the Test upload button |
 | [2026-12-30-hyprland-window-picker-4331](2026-12-30-hyprland-window-picker-4331/README.md) | #4331 | Hyprland: choosing the window for Capture window in the tray |
 | [2026-12-30-test-again-covers-button](2026-12-30-test-again-covers-button/README.md) | — | The "Test again" messages cover Test upload (put.gd-desktop) |
