@@ -9,6 +9,9 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-30-refused-login-4304](2026-12-30-refused-login-4304/README.md) | #4304 | A refused Nextcloud, WebDAV or SFTP login no longer leaves the destination Connected |
+| [2026-12-30-error-log-thumbnails-4307](2026-12-30-error-log-thumbnails-4307/README.md) | #4307 | Error log thumbnails past the first 64 |
+| [2026-12-30-editor-window-buttons-4306](2026-12-30-editor-window-buttons-4306/README.md) | #4306 | The image editor follows the desktop's window button layout |
 | [2026-12-30-keychain-name-after-restart-fixed](2026-12-30-keychain-name-after-restart-fixed/README.md) | — | Switching back to System keychain after a restart, with the fix |
 | [2026-12-30-encrypted-recording-before](2026-12-30-encrypted-recording-before/README.md) | #4297 | An encrypted recording over 64 MB, before the fix (#4297) |
 | [2026-12-30-4302-copy-links-refresh](2026-12-30-4302-copy-links-refresh/README.md) | — | Row menu in History after Copy links renewed an expired link |
