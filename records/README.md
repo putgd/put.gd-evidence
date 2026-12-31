@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-auto-scroll-margin](2026-12-31-auto-scroll-margin/README.md) | — | Auto-scroll on a page whose boxes scroll by themselves |
 | [2026-12-31-upload-after-external-copy](2026-12-31-upload-after-external-copy/README.md) | — | Upload from image editor or recording review does not copy link after copying in another app |
 | [2026-12-31-gnome-recording-frame-unlock](2026-12-31-gnome-recording-frame-unlock/README.md) | — | GNOME Wayland recording loses dimming and region border after screen lock or extension reload |
 | [2026-12-31-small-recording-stretched-amd](2026-12-31-small-recording-stretched-amd/README.md) | — | A small recording that is saved stretched on an AMD graphics card |
