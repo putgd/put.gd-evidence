@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-hand-try-12831-kde-150-percent-sizes](2026-12-31-hand-try-12831-kde-150-percent-sizes/README.md) | — | Sizes at 150% scale on KDE Wayland, nightly 26.1231.12831 |
 | [2026-12-31-map-results-f99596f0b9](2026-12-31-map-results-f99596f0b9/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-auto-scroll-last-rows-missing](2026-12-31-auto-scroll-last-rows-missing/README.md) | — | Auto-scroll ends before the page's last rows on Budgie X11 |
 | [2026-12-31-hand-try-12831-review-window-two-monitors](2026-12-31-hand-try-12831-review-window-two-monitors/README.md) | — | Review window across two monitors on KDE X11, nightly 26.1231.12831 |
