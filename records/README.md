@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-box-rows-page-never-moved-final](2026-12-31-box-rows-page-never-moved-final/README.md) | — | Auto-scroll leaves out a box's hidden rows when the page never moved, final version of the fix |
 | [2026-12-31-update-without-restart](2026-12-31-update-without-restart/README.md) | — | Screenshots and recordings fail after a package update until put.gd restarts |
 | [2026-12-31-hyprland-window-garbled](2026-12-31-hyprland-window-garbled/README.md) | — | Hyprland on Intel: a window recorded at 150 % is garbled |
 | [2026-12-31-quit-deletes-waiting-recording](2026-12-31-quit-deletes-waiting-recording/README.md) | — | Quitting or logging out deletes a finished recording that waits in the review |
