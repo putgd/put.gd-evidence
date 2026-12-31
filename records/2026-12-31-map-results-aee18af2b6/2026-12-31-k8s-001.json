@@ -1,0 +1,166 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "cli.history"
+   ],
+   "recipe": "agents.cli_history",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12790-nightly",
+   "commit": "9a4f222d462622e8b9663e481cfd22f1fed8c229",
+   "at": "2026-12-31T09:43:11Z",
+   "code": "tools/lab/surface_driver/recipes/agents.py@c957f1e7040b138ac5998466b7a57a58a3603c33",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "putgd-cli history.*, operation.*, delete.*, share.inspect"
+  },
+  {
+   "interactions": [
+    "cli.ui"
+   ],
+   "recipe": "agents.cli_ui",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12790-nightly",
+   "commit": "9a4f222d462622e8b9663e481cfd22f1fed8c229",
+   "at": "2026-12-31T09:45:32Z",
+   "code": "tools/lab/surface_driver/recipes/agents.py@c957f1e7040b138ac5998466b7a57a58a3603c33",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "putgd-cli ui.show | ui.quit | ui.history | ui.diagnostics | ui.fileDialog | ui.viewState | ui.page"
+  },
+  {
+   "interactions": [
+    "mcp.diagnostics"
+   ],
+   "recipe": "agents.mcp_diagnostics",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12790-nightly",
+   "commit": "9a4f222d462622e8b9663e481cfd22f1fed8c229",
+   "at": "2026-12-31T09:46:48Z",
+   "code": "tools/lab/surface_driver/recipes/agents.py@c957f1e7040b138ac5998466b7a57a58a3603c33",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "create_diagnostics_bundle, get_diagnostics_upload_target, show_diagnostics_package, settings_diagnostics, clear_logs"
+  },
+  {
+   "interactions": [
+    "mcp.operations"
+   ],
+   "recipe": "agents.mcp_operations",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12790-nightly",
+   "commit": "9a4f222d462622e8b9663e481cfd22f1fed8c229",
+   "at": "2026-12-31T09:44:48Z",
+   "code": "tools/lab/surface_driver/recipes/agents.py@c957f1e7040b138ac5998466b7a57a58a3603c33",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "get_operation, retry_operation, copy_result, cancel_operation"
+  },
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12790-nightly",
+   "commit": "9a4f222d462622e8b9663e481cfd22f1fed8c229",
+   "at": "2026-12-31T09:51:33Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "To: the destination (a destination that can't show an album says why)"
+  },
+  {
+   "interactions": [
+    "page.drop"
+   ],
+   "recipe": "albums.dropped",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12790-nightly",
+   "commit": "9a4f222d462622e8b9663e481cfd22f1fed8c229",
+   "at": "2026-12-31T09:50:17Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Drop image files from a file manager on the album window to add them, as Add images… does (council 2026-12-02)"
+  },
+  {
+   "interactions": [
+    "page.encrypt"
+   ],
+   "recipe": "albums.encrypted",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12790-nightly",
+   "commit": "9a4f222d462622e8b9663e481cfd22f1fed8c229",
+   "at": "2026-12-31T09:48:03Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Encrypt (follows the destination's Encrypted links setting until changed)"
+  },
+  {
+   "interactions": [
+    "page.add-images"
+   ],
+   "recipe": "albums.from_this_computer",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12790-nightly",
+   "commit": "9a4f222d462622e8b9663e481cfd22f1fed8c229",
+   "at": "2026-12-31T09:49:21Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@de24b7c473d779a1b73bc9cba0fc17a7ca215a2b",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Add images… (the empty state's, then a quiet control in the header once the album has items): the multi-select image picker, the chosen images go in as put.gd's own copies (council 2026-12-02)"
+  }
+ ]
+}
