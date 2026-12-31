@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-1f86b3013d](2026-12-31-map-results-1f86b3013d/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-scroll-x11-footer-words](2026-12-31-scroll-x11-footer-words/README.md) | — | Scrolling captures: words missing from the page's last lines on Plasma X11 |
 | [2026-12-31-pr4404-recording-ui](2026-12-31-pr4404-recording-ui/README.md) | #4380, #4381, #4382, #4404 | PR #4404: Recording click rings, microphone-lost tooltip, and blur slider after Undo (#4381, #4382, #4380) |
 | [2026-12-31-scroll-title-header-line-fix](2026-12-31-scroll-title-header-line-fix/README.md) | — | Scrolling captures: page title and header line, before and after |
