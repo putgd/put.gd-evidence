@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-album-note-punctuation-after](2026-12-31-album-note-punctuation-after/README.md) | — | The Album window's note about a left-out item, after the change |
 | [2026-12-31-login-saved-beside-unfinished](2026-12-31-login-saved-beside-unfinished/README.md) | — | A login is saved beside an unfinished destination, after the change |
 | [2026-12-31-login-field-hints-after](2026-12-31-login-field-hints-after/README.md) | — | Login field hints on WebDAV and Nextcloud, after the change |
 | [2026-12-31-album-note-punctuation](2026-12-31-album-note-punctuation/README.md) | — | The album window's note ends in doubled punctuation |
