@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-region-from-gnome-top-bar-4468](2026-12-31-region-from-gnome-top-bar-4468/README.md) | #4468 | A region that starts on GNOME's top bar (put.gd-desktop #4468) |
 | [2026-12-31-auto-scroll-table-rows-kept](2026-12-31-auto-scroll-table-rows-kept/README.md) | — | Auto-scroll keeps every row of an ordinary table |
 | [2026-12-31-system-settings-file-associations-scroll](2026-12-31-system-settings-file-associations-scroll/README.md) | — | Scrolling capture of File Associations in System Settings: the first capture loses its place |
 | [2026-12-31-hand-try-12831-small-problems](2026-12-31-hand-try-12831-small-problems/README.md) | — | Small problems found while using nightly 26.1231.12831 by hand |
