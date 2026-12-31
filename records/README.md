@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-4591-encoder-refuses](2026-12-31-4591-encoder-refuses/README.md) | #4589, #4591 | A recording whose encoder refuses a picture (#4589, #4591) |
 | [2026-12-31-kde-blank-display-ends-recording](2026-12-31-kde-blank-display-ends-recording/README.md) | — | A display that goes blank ends a recording on KDE, and nothing says why |
 | [2026-12-31-4597-gnome-frame-restore](2026-12-31-4597-gnome-frame-restore/README.md) | #4597, #4601 | Before and after screenshots for #4597 (PR #4601) |
 | [2026-12-31-4598-upload-clipboard-before-after](2026-12-31-4598-upload-clipboard-before-after/README.md) | #4598 | Before and after: Upload from image editor after copying text in another app (#4598) |
