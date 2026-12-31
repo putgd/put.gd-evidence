@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-gnome-window-whole-at-150-amd](2026-12-31-gnome-window-whole-at-150-amd/README.md) | — | A window recorded on GNOME at 150 % is whole |
 | [2026-12-31-updates-cut-off-half-width](2026-12-31-updates-cut-off-half-width/README.md) | — | Settings cuts off controls in Updates at half width |
 | [2026-12-31-hyprland-window-right-on-intel](2026-12-31-hyprland-window-right-on-intel/README.md) | — | Hyprland window recorded right on an Intel graphics chip |
 | [2026-12-31-restart-after-package-update](2026-12-31-restart-after-package-update/README.md) | — | A package update asks to restart put.gd |
