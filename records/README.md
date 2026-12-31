@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-fd7ecf66a4](2026-12-31-map-results-fd7ecf66a4/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-pr-4567-wayland-pins-stay](2026-12-31-pr-4567-wayland-pins-stay/README.md) | #4554, #4567 | PR #4567 (#4554): Wayland pins survive display switch-off, plug-in, and rescale |
 | [2026-12-31-box-rows-page-never-moved-final](2026-12-31-box-rows-page-never-moved-final/README.md) | — | Auto-scroll leaves out a box's hidden rows when the page never moved, final version of the fix |
 | [2026-12-31-update-without-restart](2026-12-31-update-without-restart/README.md) | — | Screenshots and recordings fail after a package update until put.gd restarts |
