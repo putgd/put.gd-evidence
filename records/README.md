@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-95fb0e4c95](2026-12-31-map-results-95fb0e4c95/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-plasma-x11-ctrl-s-after-save-fixed](2026-12-31-plasma-x11-ctrl-s-after-save-fixed/README.md) | #4437, #4440 | Plasma X11: Ctrl+S works right after the file window closes (#4437, #4440) |
 | [2026-12-31-ubuntu-x11-green-icon-after-cancel](2026-12-31-ubuntu-x11-green-icon-after-cancel/README.md) | — | The tray icon stays green after an upload is cancelled on Ubuntu X11 |
 | [2026-12-31-budgie-x11-hotkey-open-tray-menu](2026-12-31-budgie-x11-hotkey-open-tray-menu/README.md) | — | The region hotkey over put.gd's open tray menu on Budgie X11 loses the first drag |
