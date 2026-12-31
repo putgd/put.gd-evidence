@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-947b755d60](2026-12-31-map-results-947b755d60/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-ubuntu-x11-icon-after-cancel-fixed](2026-12-31-ubuntu-x11-icon-after-cancel-fixed/README.md) | #4445 | The tray icon after a cancelled upload on Ubuntu X11, before and after the fix for #4445 |
 | [2026-12-31-kubuntu-x11-tray-menu-icons](2026-12-31-kubuntu-x11-tray-menu-icons/README.md) | — | Tray menu icons can hardly be seen on Kubuntu X11 |
 | [2026-12-31-diagnostics-saved-despite-broken-folder](2026-12-31-diagnostics-saved-despite-broken-folder/README.md) | #4449, #4451 | Diagnostics saved although the folder for saved files is broken (#4449, #4451) |
