@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-stored-login-row-keeps-its-place](2026-12-31-stored-login-row-keeps-its-place/README.md) | — | The Stored login row keeps its place while put.gd checks the keychain |
 | [2026-12-31-save-to-keychain-moves-under-click](2026-12-31-save-to-keychain-moves-under-click/README.md) | — | A click on Save to keychain right after an edit can be lost |
 | [2026-12-30-pr4354-editor-canvas-caches](2026-12-30-pr4354-editor-canvas-caches/README.md) | #4354 | PR #4354: Image editor canvas caches before/after visual verification |
 | [2026-12-30-scroll-side-menu](2026-12-30-scroll-side-menu/README.md) | — | A side menu saved twice after scrolling back to the top |
