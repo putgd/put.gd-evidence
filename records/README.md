@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-restart-after-package-update](2026-12-31-restart-after-package-update/README.md) | — | A package update asks to restart put.gd |
 | [2026-12-31-small-recording-export-amd](2026-12-31-small-recording-export-amd/README.md) | — | A 120 px high recording that can't be saved as MP4 on an AMD graphics card |
 | [2026-12-31-map-results-61829b0112](2026-12-31-map-results-61829b0112/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-region-outline-fixed-kde-x11](2026-12-31-region-outline-fixed-kde-x11/README.md) | — | A region picture without the selection outline on Plasma X11 |
