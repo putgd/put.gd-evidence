@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-mint-omarchy-notices](2026-12-31-mint-omarchy-notices/README.md) | — | Two notification bugs seen on Linux Mint and Omarchy |
 | [2026-12-31-4506-4508-4509-lists-and-review-text](2026-12-31-4506-4508-4509-lists-and-review-text/README.md) | — | Format list, destination box and drop-down lists after the fix |
 | [2026-12-31-pr-4538-editor-physical-zoom](2026-12-31-pr-4538-editor-physical-zoom/README.md) | #4522, #4538 | Issue #4522 / PR #4538 — Image editor 100% and Fit zoom in physical pixels |
 | [2026-12-31-4512-review-window-second-monitor](2026-12-31-4512-review-window-second-monitor/README.md) | — | The review window of a recording stays on the smaller second monitor |
