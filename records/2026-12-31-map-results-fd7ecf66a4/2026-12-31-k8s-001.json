@@ -1,0 +1,798 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "editor.line-width"
+   ],
+   "recipe": "editor.style_controls",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:25:42Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Line width Thin / Medium / Thick, blur strength, font and size"
+  },
+  {
+   "interactions": [
+    "editor.tool-style"
+   ],
+   "recipe": "editor.style_tool",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:25:59Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Style tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-ellipse"
+   ],
+   "recipe": "editor.tool_ellipse",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:23:41Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Ellipse tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-rectangle"
+   ],
+   "recipe": "editor.tool_rectangle",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:23:16Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Rectangle tool"
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:24:00Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Undo"
+  },
+  {
+   "interactions": [
+    "editor.upload"
+   ],
+   "recipe": "editor.upload",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:25:12Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Upload (sends only the sanitised result)"
+  },
+  {
+   "interactions": [
+    "editor.window-close"
+   ],
+   "recipe": "editor.window_chrome",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:26:23Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "editor.zoom"
+   ],
+   "recipe": "editor.zoom_pan",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:24:25Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "editor.key-resize"
+   ],
+   "recipe": "editor.resize_by_keys",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:20:26Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Resize from the right/bottom, move an arrow head, text size ±1 (Ctrl ±10)"
+  },
+  {
+   "interactions": [
+    "editor.step-number"
+   ],
+   "recipe": "editor.step_numbers",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:19:45Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Next number (or the selected step's number)"
+  },
+  {
+   "interactions": [
+    "editor.line-width"
+   ],
+   "recipe": "editor.style_controls",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:21:11Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Line width Thin / Medium / Thick, blur strength, font and size"
+  },
+  {
+   "interactions": [
+    "editor.style"
+   ],
+   "recipe": "editor.style_image",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:21:31Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Style tool (S): Style this image, Look and Padding (#1893)"
+  },
+  {
+   "interactions": [
+    "editor.tool-text",
+    "editor.text-typing"
+   ],
+   "recipe": "editor.text_entry",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:20:01Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Text tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-ellipse"
+   ],
+   "recipe": "editor.tool_ellipse",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:19:28Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Ellipse tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-rectangle"
+   ],
+   "recipe": "editor.tool_rectangle",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:19:07Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Rectangle tool"
+  },
+  {
+   "interactions": [
+    "editor.step-number"
+   ],
+   "recipe": "editor.step_numbers",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:24:42Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Next number (or the selected step's number)"
+  },
+  {
+   "interactions": [
+    "editor.tool-step"
+   ],
+   "recipe": "editor.step_tool",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:24:19Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Step number tool"
+  },
+  {
+   "interactions": [
+    "editor.style"
+   ],
+   "recipe": "editor.style_image",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:25:58Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Style tool (S): Style this image, Look and Padding (#1893)"
+  },
+  {
+   "interactions": [
+    "editor.tool-arrow"
+   ],
+   "recipe": "editor.tool_arrow",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:22:46Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Arrow tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-highlight"
+   ],
+   "recipe": "editor.tool_highlight",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:24:03Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Highlight tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-pen"
+   ],
+   "recipe": "editor.tool_pen",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:23:37Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Pen tool (freehand)"
+  },
+  {
+   "interactions": [
+    "editor.undo"
+   ],
+   "recipe": "editor.undo",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:24:57Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Undo"
+  },
+  {
+   "interactions": [
+    "editor.upload"
+   ],
+   "recipe": "editor.upload",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:25:34Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Upload (sends only the sanitised result)"
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:05:37Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Crop tool"
+  },
+  {
+   "interactions": [
+    "editor.custom-colour"
+   ],
+   "recipe": "editor.custom_colour",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:06:54Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Custom color (QColorDialog)"
+  },
+  {
+   "interactions": [
+    "editor.destination"
+   ],
+   "recipe": "editor.destination",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:06:08Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Destination and sharing mode (revealable)"
+  },
+  {
+   "interactions": [
+    "editor.key-edit-text"
+   ],
+   "recipe": "editor.edit_text_key",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:04:02Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Edit the selected text label, plain Enter never uploads"
+  },
+  {
+   "interactions": [
+    "editor.key-pan-alt"
+   ],
+   "recipe": "editor.key_pan",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:06:29Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Pan 32 px / 128 px"
+  },
+  {
+   "interactions": [
+    "editor.marks-stay-on-image"
+   ],
+   "recipe": "editor.marks_on_image",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:05:03Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Pointer edits stay on the image, outside edges keep their margin"
+  },
+  {
+   "interactions": [
+    "editor.opens-fit"
+   ],
+   "recipe": "editor.opens_fit",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:03:06Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "editor.blur-style"
+   ],
+   "recipe": "editor.pixelate",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:03:31Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Blur style: Blur / Pixelate (both visual effects only)"
+  },
+  {
+   "interactions": [
+    "editor.place-mark"
+   ],
+   "recipe": "editor.place_mark",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:20:20Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Place the tool's mark in the middle (or start a text label)"
+  },
+  {
+   "interactions": [
+    "editor.preparation-failed"
+   ],
+   "recipe": "editor.preparation_failure",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:21:44Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Preparation failure banner: Keep editing / Save a copy…"
+  },
+  {
+   "interactions": [
+    "editor.tool-redact"
+   ],
+   "recipe": "editor.redact",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:19:37Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Redact tool (removes the covered pixels)"
+  },
+  {
+   "interactions": [
+    "editor.remove-mark"
+   ],
+   "recipe": "editor.remove_mark",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:20:37Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Remove the selected mark"
+  },
+  {
+   "interactions": [
+    "editor.key-resize"
+   ],
+   "recipe": "editor.resize_by_keys",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:21:11Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Resize from the right/bottom, move an arrow head, text size ±1 (Ctrl ±10)"
+  },
+  {
+   "interactions": [
+    "editor.tool-select"
+   ],
+   "recipe": "editor.select_tool",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:20:02Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Select tool"
+  },
+  {
+   "interactions": [
+    "editor.line-width"
+   ],
+   "recipe": "editor.style_controls",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:22:22Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "editor.tool-style"
+   ],
+   "recipe": "editor.style_tool",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12966-nightly",
+   "commit": "5c1d62b1a04fc7926835a1ed622b09ee34034403",
+   "at": "2026-12-31T19:22:40Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "f3a8a79e5eb22538453c363b3161707b9ca466cd61a0b7e38afe0841f7cf5dcc",
+    "commit": "544ca1a12e79af778a7c9b1dd336f862b925326d",
+    "changed": false
+   },
+   "sentence": "Style tool"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "editor.zoom_pan",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "build": "v26.1231.12966-nightly",
+   "at": "2026-12-31T19:20:50Z"
+  }
+ ]
+}
