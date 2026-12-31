@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-4516-destination-form](2026-12-31-4516-destination-form/README.md) | #4498, #4500, #4504, #4507 | Four wrong statements in the destination form (#4498, #4500, #4504, #4507) |
+| [2026-12-31-4515-shortener-test](2026-12-31-4515-shortener-test/README.md) | #4499, #4501 | Testing a link shortener (#4499, #4501) |
 | [2026-12-31-4514-share-album-after-typing](2026-12-31-4514-share-album-after-typing/README.md) | #4502 | Share album right after typing a title (#4502) |
 | [2026-12-31-hand-try-12831-budgie-notice-click](2026-12-31-hand-try-12831-budgie-notice-click/README.md) | — | A click on "Saved locally" opens Settings on Budgie, nightly 26.1231.12831 |
 | [2026-12-31-hand-try-12831-budgie-window-black-margins](2026-12-31-hand-try-12831-budgie-window-black-margins/README.md) | — | Window captures with black margins on Budgie, nightly 26.1231.12831 |
