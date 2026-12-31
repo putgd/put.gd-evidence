@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-pin-drag-lines](2026-12-31-pin-drag-lines/README.md) | #4521 | Dragging a pin on KDE at 150 and 175 % (put.gd-desktop #4521) |
 | [2026-12-31-pr-4534-region-size-scale](2026-12-31-pr-4534-region-size-scale/README.md) | #4519, #4534 | Issue #4519 / PR #4534 — Region size label on scaled displays |
 | [2026-12-31-map-results-73762c1cbd](2026-12-31-map-results-73762c1cbd/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-notice-click-history](2026-12-31-notice-click-history/README.md) | #4533 | A click on a capture's notification, before and after #4533 |
