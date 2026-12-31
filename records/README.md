@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-plasma-x11-hotkey-open-tray-menu-fixed](2026-12-31-plasma-x11-hotkey-open-tray-menu-fixed/README.md) | #4443, #4446 | Plasma X11: put.gd asks to close an open tray menu (#4443, #4446) |
 | [2026-12-31-diagnostics-not-saved-broken-folder](2026-12-31-diagnostics-not-saved-broken-folder/README.md) | — | Save diagnostics fails when the folder for saved files is broken |
 | [2026-12-31-budgie-x11-hotkey-open-tray-menu-fixed](2026-12-31-budgie-x11-hotkey-open-tray-menu-fixed/README.md) | #4443, #4446 | Budgie X11: put.gd asks to close an open tray menu (#4443, #4446) |
 | [2026-12-31-x11-notice-diagnostics-button-fixed](2026-12-31-x11-notice-diagnostics-button-fixed/README.md) | #4438, #4441 | X11: the notice for a failed local save has its buttons (#4438, #4441) |
