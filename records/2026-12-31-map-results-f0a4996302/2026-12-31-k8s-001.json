@@ -1,0 +1,167 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "destinations.sftp"
+   ],
+   "recipe": "destination_cards.sftp",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1230.12589-nightly",
+   "commit": "55982b50cf1a02df735f6d6fe4501893e0ad219c",
+   "at": "2026-12-31T01:45:54Z",
+   "code": "tools/lab/surface_driver/recipes/destination_cards.py@079078fba20b1d7c529568d9fef5204e25729d1b",
+   "source": {
+    "files": "23b8574dc90d493e40550638161c043374376911fdb6b80b8a798bba67be61bb",
+    "commit": "ed5c7fed585c9050572999c80ad6d8350ac93656",
+    "changed": false
+   },
+   "sentence": "SFTP: Server, User, Folder on server, SSH key, Password, Trust key, Create folder"
+  },
+  {
+   "interactions": [
+    "destinations.advanced-connection"
+   ],
+   "recipe": "destinations_effects.advanced_connection",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1230.12589-nightly",
+   "commit": "55982b50cf1a02df735f6d6fe4501893e0ad219c",
+   "at": "2026-12-31T01:40:56Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "23b8574dc90d493e40550638161c043374376911fdb6b80b8a798bba67be61bb",
+    "commit": "ed5c7fed585c9050572999c80ad6d8350ac93656",
+    "changed": false
+   },
+   "sentence": "Advanced connection settings: endpoint, storage class, timeouts, minimum speed, addressing, Reset"
+  },
+  {
+   "interactions": [
+    "editor.save-copy"
+   ],
+   "recipe": "editor.save_copy",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1230.12589-nightly",
+   "commit": "55982b50cf1a02df735f6d6fe4501893e0ad219c",
+   "at": "2026-12-31T01:35:57Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "23b8574dc90d493e40550638161c043374376911fdb6b80b8a798bba67be61bb",
+    "commit": "ed5c7fed585c9050572999c80ad6d8350ac93656",
+    "changed": false
+   },
+   "sentence": "Save a copy…"
+  },
+  {
+   "interactions": [
+    "history.preview",
+    "history.expand-preview"
+   ],
+   "recipe": "history.preview",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1230.12589-nightly",
+   "commit": "55982b50cf1a02df735f6d6fe4501893e0ad219c",
+   "at": "2026-12-31T01:33:33Z",
+   "code": "tools/lab/surface_driver/recipes/history.py@ba6cc18dabf9d56da930a4ede10d21b7e18e32e2",
+   "source": {
+    "files": "23b8574dc90d493e40550638161c043374376911fdb6b80b8a798bba67be61bb",
+    "commit": "ed5c7fed585c9050572999c80ad6d8350ac93656",
+    "changed": false
+   },
+   "sentence": "Preview (Space/Enter or click expands, Retry preview on failure)"
+  },
+  {
+   "interactions": [
+    "tray.menu-failed-uploads"
+   ],
+   "recipe": "tray.failed_uploads_row",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1230.12589-nightly",
+   "commit": "55982b50cf1a02df735f6d6fe4501893e0ad219c",
+   "at": "2026-12-31T01:37:15Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@84fa4415e845f73eaa085f110186c4713ab5a736",
+   "source": {
+    "files": "23b8574dc90d493e40550638161c043374376911fdb6b80b8a798bba67be61bb",
+    "commit": "ed5c7fed585c9050572999c80ad6d8350ac93656",
+    "changed": false
+   },
+   "sentence": "Failed uploads (N) row while uploads failed, it opens them in History, and then it is gone"
+  },
+  {
+   "interactions": [
+    "tray.tooltip"
+   ],
+   "recipe": "tray_rows.tooltip",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1230.12589-nightly",
+   "commit": "55982b50cf1a02df735f6d6fe4501893e0ad219c",
+   "at": "2026-12-31T01:47:13Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@5775aa9e4d73adbb1d8e880887fe61dbbde3164a",
+   "source": {
+    "files": "23b8574dc90d493e40550638161c043374376911fdb6b80b8a798bba67be61bb",
+    "commit": "ed5c7fed585c9050572999c80ad6d8350ac93656",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "editor.mouse-pan"
+   ],
+   "recipe": "editor.mouse_pan",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1230.12589-nightly",
+   "commit": "55982b50cf1a02df735f6d6fe4501893e0ad219c",
+   "at": "2026-12-31T01:28:09Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "23b8574dc90d493e40550638161c043374376911fdb6b80b8a798bba67be61bb",
+    "commit": "ed5c7fed585c9050572999c80ad6d8350ac93656",
+    "changed": false
+   },
+   "sentence": "Middle-drag pans, wheel pans, Shift+wheel pans horizontally"
+  },
+  {
+   "interactions": [
+    "editor.tool-line"
+   ],
+   "recipe": "editor.tool_line",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1230.12589-nightly",
+   "commit": "55982b50cf1a02df735f6d6fe4501893e0ad219c",
+   "at": "2026-12-31T01:29:50Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "23b8574dc90d493e40550638161c043374376911fdb6b80b8a798bba67be61bb",
+    "commit": "ed5c7fed585c9050572999c80ad6d8350ac93656",
+    "changed": false
+   },
+   "sentence": "Line tool (Shift snaps to 45°)"
+  }
+ ]
+}
