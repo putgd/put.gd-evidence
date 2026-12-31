@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-2708-dolphin-fractional](2026-12-31-2708-dolphin-fractional/README.md) | #2708 | Scrolling capture of Dolphin's file list at 125% and 150% (#2708) |
 | [2026-12-31-map-results-aee18af2b6](2026-12-31-map-results-aee18af2b6/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-4463-page-stays-gnome](2026-12-31-4463-page-stays-gnome/README.md) | — | Destinations: the page stays put while Save or Test runs (GNOME) |
 | [2026-12-31-map-results-ada8fcf932](2026-12-31-map-results-ada8fcf932/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
