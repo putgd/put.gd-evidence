@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-c82e7aa8a8](2026-12-31-map-results-c82e7aa8a8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-map-results-c45530fe70](2026-12-31-map-results-c45530fe70/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-auto-scroll-late-top](2026-12-31-auto-scroll-late-top/README.md) | — | Auto-scroll from the top pauses or loses rows on Budgie X11 |
 | [2026-12-31-4463-page-stays-kubuntu](2026-12-31-4463-page-stays-kubuntu/README.md) | #4463 | Settings page stays while Save or Test runs, on Kubuntu (put.gd-desktop #4463) |
