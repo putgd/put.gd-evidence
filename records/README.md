@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-nightly-26.1231.12823](2026-12-31-nightly-26.1231.12823/README.md) | — | Nightly checks for v26.1231.12823-nightly |
 | [2026-12-31-map-results-c82e7aa8a8](2026-12-31-map-results-c82e7aa8a8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-map-results-c45530fe70](2026-12-31-map-results-c45530fe70/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-auto-scroll-late-top](2026-12-31-auto-scroll-late-top/README.md) | — | Auto-scroll from the top pauses or loses rows on Budgie X11 |
