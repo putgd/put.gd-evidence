@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-omarchy-notification-click-opens-website](2026-12-31-omarchy-notification-click-opens-website/README.md) | — | What a click on a notification opens on Omarchy |
 | [2026-12-31-map-results-947b755d60](2026-12-31-map-results-947b755d60/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-ubuntu-x11-icon-after-cancel-fixed](2026-12-31-ubuntu-x11-icon-after-cancel-fixed/README.md) | #4445 | The tray icon after a cancelled upload on Ubuntu X11, before and after the fix for #4445 |
 | [2026-12-31-kubuntu-x11-tray-menu-icons](2026-12-31-kubuntu-x11-tray-menu-icons/README.md) | — | Tray menu icons can hardly be seen on Kubuntu X11 |
