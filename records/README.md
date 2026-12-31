@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-x11-notice-identity](2026-12-31-x11-notice-identity/README.md) | #4518 | put.gd's notifications on X11 desktops (put.gd-desktop #4518) |
 | [2026-12-31-map-results-14dd10eb01](2026-12-31-map-results-14dd10eb01/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-auto-scroll-late-top-after](2026-12-31-auto-scroll-late-top-after/README.md) | — | Auto-scroll from the top keeps every row on Budgie X11 |
 | [2026-12-31-new-r2-destination-red](2026-12-31-new-r2-destination-red/README.md) | — | A new Cloudflare R2 destination opens with red errors |
