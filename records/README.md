@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-typed-login-stays-after-cancel](2026-12-31-typed-login-stays-after-cancel/README.md) | — | A typed login stays after the keyring's question is cancelled |
 | [2026-12-31-first-cancel-ends-the-keyring-question](2026-12-31-first-cancel-ends-the-keyring-question/README.md) | — | Cancel ends the question for a new keyring |
 | [2026-12-31-scroll-split-menu](2026-12-31-scroll-split-menu/README.md) | — | Scrolling capture on Plasma X11 splits the side menu |
 | [2026-12-31-scroll-side-menu-fix](2026-12-31-scroll-side-menu-fix/README.md) | #4365 | The side menu after scrolling back to the top (#4365) |
