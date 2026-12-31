@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-diagnostics-saved-despite-broken-folder](2026-12-31-diagnostics-saved-despite-broken-folder/README.md) | #4449, #4451 | Diagnostics saved although the folder for saved files is broken (#4449, #4451) |
 | [2026-12-31-album-waits-for-saved-logins](2026-12-31-album-waits-for-saved-logins/README.md) | #4439, #4450 | An album shared while put.gd still reads its saved logins (#4439, #4450) |
 | [2026-12-31-uploads-wait-for-saved-logins](2026-12-31-uploads-wait-for-saved-logins/README.md) | #4439, #4442 | Uploads chosen while put.gd still reads its saved logins (#4439, #4442) |
 | [2026-12-31-plasma-x11-hotkey-open-tray-menu-fixed](2026-12-31-plasma-x11-hotkey-open-tray-menu-fixed/README.md) | #4443, #4446 | Plasma X11: put.gd asks to close an open tray menu (#4443, #4446) |
