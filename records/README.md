@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-4463-page-stays-kubuntu](2026-12-31-4463-page-stays-kubuntu/README.md) | #4463 | Settings page stays while Save or Test runs, on Kubuntu (put.gd-desktop #4463) |
 | [2026-12-31-credentials-row-hidden-nextcloud-gcs](2026-12-31-credentials-row-hidden-nextcloud-gcs/README.md) | — | Nextcloud and Google Cloud Storage: a Credentials row hidden under Credential storage |
 | [2026-12-31-map-results-a637276c5f](2026-12-31-map-results-a637276c5f/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-map-results-10b82a147b](2026-12-31-map-results-10b82a147b/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
