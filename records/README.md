@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-updates-half-width-after](2026-12-31-updates-half-width-after/README.md) | #4578 | Update buttons in a half-width Settings window, after the fix for #4578 |
 | [2026-12-31-hyprland-window-right-on-the-chip](2026-12-31-hyprland-window-right-on-the-chip/README.md) | — | A window recorded on Hyprland with an Intel chip is right |
 | [2026-12-31-4564-gnome-recording-clear](2026-12-31-4564-gnome-recording-clear/README.md) | #4564 | GNOME Wayland screenshots during recording (#4564) |
 | [2026-12-31-gnome-window-whole-at-150-amd](2026-12-31-gnome-window-whole-at-150-amd/README.md) | — | A window recorded on GNOME at 150 % is whole |
