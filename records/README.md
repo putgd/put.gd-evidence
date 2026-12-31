@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-f99596f0b9](2026-12-31-map-results-f99596f0b9/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
+| [2026-12-31-auto-scroll-last-rows-missing](2026-12-31-auto-scroll-last-rows-missing/README.md) | — | Auto-scroll ends before the page's last rows on Budgie X11 |
 | [2026-12-31-hand-try-12831-review-window-two-monitors](2026-12-31-hand-try-12831-review-window-two-monitors/README.md) | — | Review window across two monitors on KDE X11, nightly 26.1231.12831 |
 | [2026-12-31-hand-try-12831-kde-x11-notices](2026-12-31-hand-try-12831-kde-x11-notices/README.md) | — | Notifications on KDE X11, nightly 26.1231.12831, tried by hand |
 | [2026-12-31-hand-try-12831-more-small-problems](2026-12-31-hand-try-12831-more-small-problems/README.md) | — | More small problems found while using nightly 26.1231.12831 by hand |
