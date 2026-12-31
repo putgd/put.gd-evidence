@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-ubuntu-x11-green-icon-after-cancel](2026-12-31-ubuntu-x11-green-icon-after-cancel/README.md) | — | The tray icon stays green after an upload is cancelled on Ubuntu X11 |
 | [2026-12-31-budgie-x11-hotkey-open-tray-menu](2026-12-31-budgie-x11-hotkey-open-tray-menu/README.md) | — | The region hotkey over put.gd's open tray menu on Budgie X11 loses the first drag |
 | [2026-12-31-scroll-chat-first-step-fixed](2026-12-31-scroll-chat-first-step-fixed/README.md) | — | First step beside a changing chat: before and after |
 | [2026-12-31-x11-notice-no-diagnostics-button](2026-12-31-x11-notice-no-diagnostics-button/README.md) | — | "Local save failed" has no Save diagnostics button on Ubuntu's X11 session |
