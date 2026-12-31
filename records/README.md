@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-4514-share-album-after-typing](2026-12-31-4514-share-album-after-typing/README.md) | #4502 | Share album right after typing a title (#4502) |
 | [2026-12-31-hand-try-12831-budgie-notice-click](2026-12-31-hand-try-12831-budgie-notice-click/README.md) | — | A click on "Saved locally" opens Settings on Budgie, nightly 26.1231.12831 |
 | [2026-12-31-hand-try-12831-budgie-window-black-margins](2026-12-31-hand-try-12831-budgie-window-black-margins/README.md) | — | Window captures with black margins on Budgie, nightly 26.1231.12831 |
 | [2026-12-31-auto-scroll-adds-box-rows](2026-12-31-auto-scroll-adds-box-rows/README.md) | — | Auto-scroll adds a scrolling box's rows to the end of the page |
