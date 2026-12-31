@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-hand-try-12831-budgie-window-black-margins](2026-12-31-hand-try-12831-budgie-window-black-margins/README.md) | — | Window captures with black margins on Budgie, nightly 26.1231.12831 |
 | [2026-12-31-auto-scroll-adds-box-rows](2026-12-31-auto-scroll-adds-box-rows/README.md) | — | Auto-scroll adds a scrolling box's rows to the end of the page |
 | [2026-12-31-hand-try-12831-custom-endpoint](2026-12-31-hand-try-12831-custom-endpoint/README.md) | — | "Use a custom endpoint" unticked after reopening, nightly 26.1231.12831 |
 | [2026-12-31-hand-try-12831-editor-zoom-history-times](2026-12-31-hand-try-12831-editor-zoom-history-times/README.md) | — | Editor zoom at 150% and old times in History, nightly 26.1231.12831 |
