@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-tray-menu-icons-x11-before-after](2026-12-31-tray-menu-icons-x11-before-after/README.md) | — | Tray menu icons on X11, before and after |
 | [2026-12-31-blur-panel-after-undo](2026-12-31-blur-panel-after-undo/README.md) | — | The blur panel keeps the old style after undo |
 | [2026-12-31-omarchy-notification-click-fixed](2026-12-31-omarchy-notification-click-fixed/README.md) | #4457 | What a click on a notification opens on Omarchy, with the fix for #4457 |
 | [2026-12-31-destination-page-jumps](2026-12-31-destination-page-jumps/README.md) | — | The destination page jumps up after saving a key |
