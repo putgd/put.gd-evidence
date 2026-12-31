@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-37f1621523](2026-12-31-map-results-37f1621523/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-map-results-6caa24d6b1](2026-12-31-map-results-6caa24d6b1/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-scroll-chat-first-move-gnome](2026-12-31-scroll-chat-first-move-gnome/README.md) | — | A scrolling capture repeats the first line beside a live chat on GNOME Wayland |
 | [2026-12-31-scroll-page-under-bar](2026-12-31-scroll-page-under-bar/README.md) | #4421 | The page's last lines under put.gd's own bar (#4421) |
