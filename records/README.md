@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-copy-then-upload-fixed](2026-12-31-copy-then-upload-fixed/README.md) | — | The link follows a copy made in the same window |
 | [2026-12-31-credentials-rows-fixed](2026-12-31-credentials-rows-fixed/README.md) | — | Credentials rows no longer cover each other on Linux Mint 22 |
 | [2026-12-31-2708-dolphin-fractional-final](2026-12-31-2708-dolphin-fractional-final/README.md) | #2708 | Scrolling capture of Dolphin's file list at 125%, 150% and 175%, final version (#2708) |
 | [2026-12-31-nightly-26.1231.12823](2026-12-31-nightly-26.1231.12823/README.md) | — | Nightly checks for v26.1231.12823-nightly |
