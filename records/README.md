@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-new-r2-destination-red](2026-12-31-new-r2-destination-red/README.md) | — | A new Cloudflare R2 destination opens with red errors |
+| [2026-12-31-map-results-6778251a35](2026-12-31-map-results-6778251a35/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-4516-destination-form](2026-12-31-4516-destination-form/README.md) | #4498, #4500, #4504, #4507 | Four wrong statements in the destination form (#4498, #4500, #4504, #4507) |
 | [2026-12-31-4515-shortener-test](2026-12-31-4515-shortener-test/README.md) | #4499, #4501 | Testing a link shortener (#4499, #4501) |
 | [2026-12-31-4514-share-album-after-typing](2026-12-31-4514-share-album-after-typing/README.md) | #4502 | Share album right after typing a title (#4502) |
