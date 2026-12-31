@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-file-windows-budgie](2026-12-31-file-windows-budgie/README.md) | — | File windows that the automated checks don't find or can't use on Budgie, 2026-12-31 |
 | [2026-12-31-gnome-scaled-recording](2026-12-31-gnome-scaled-recording/README.md) | — | Recordings on a GNOME display at 150 %: saved again, and a window that is cut off |
 | [2026-12-31-4497-screenshot-during-recording-final](2026-12-31-4497-screenshot-during-recording-final/README.md) | — | A screenshot during a recording no longer shows put.gd's frame, dimming and bar |
 | [2026-12-31-mint-selection-new-window](2026-12-31-mint-selection-new-window/README.md) | — | A window that opens during a region selection ends it |
