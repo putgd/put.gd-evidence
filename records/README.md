@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-mint-selection-new-window](2026-12-31-mint-selection-new-window/README.md) | — | A window that opens during a region selection ends it |
 | [2026-12-31-pin-scaled-display-issue](2026-12-31-pin-scaled-display-issue/README.md) | — | Pin from editor opens enlarged and blurry on scaled displays |
 | [2026-12-31-4497-screenshot-during-recording](2026-12-31-4497-screenshot-during-recording/README.md) | — | A screenshot during a recording no longer shows put.gd's frame, dimming and bar |
 | [2026-12-31-map-results-8b1e3ecfc0](2026-12-31-map-results-8b1e3ecfc0/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
