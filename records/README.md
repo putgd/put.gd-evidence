@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-f914177ef8](2026-12-31-map-results-f914177ef8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-map-results-f0a4996302](2026-12-31-map-results-f0a4996302/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-scroll-header-line-gaps](2026-12-31-scroll-header-line-gaps/README.md) | — | Scrolling capture on Wayland leaves gaps in the line under the page header |
 | [2026-12-31-typed-login-stays-after-cancel](2026-12-31-typed-login-stays-after-cancel/README.md) | — | A typed login stays after the keyring's question is cancelled |
