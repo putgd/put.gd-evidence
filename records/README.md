@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-4505-4523-history-search-and-times](2026-12-31-4505-4523-history-search-and-times/README.md) | — | History after the fixes: search starts at the newest match, times go on |
 | [2026-12-31-history-no-delete](2026-12-31-history-no-delete/README.md) | — | History's menus have no way to delete a capture that was only saved |
 | [2026-12-31-mint-omarchy-notices](2026-12-31-mint-omarchy-notices/README.md) | — | Two notification bugs seen on Linux Mint and Omarchy |
 | [2026-12-31-4506-4508-4509-lists-and-review-text](2026-12-31-4506-4508-4509-lists-and-review-text/README.md) | — | Format list, destination box and drop-down lists after the fix |
