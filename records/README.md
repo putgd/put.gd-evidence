@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-mint-selection-stays](2026-12-31-mint-selection-stays/README.md) | — | After: the region selection stays when another window opens |
 | [2026-12-31-pr-4561-pin-scaled-fix](2026-12-31-pr-4561-pin-scaled-fix/README.md) | #4557, #4561 | PR #4561 (#4557): Pin from editor at 1:1 screen pixels across 100%, 150%, and 200% |
 | [2026-12-31-file-windows-budgie](2026-12-31-file-windows-budgie/README.md) | — | File windows that the automated checks don't find or can't use on Budgie, 2026-12-31 |
 | [2026-12-31-gnome-scaled-recording](2026-12-31-gnome-scaled-recording/README.md) | — | Recordings on a GNOME display at 150 %: saved again, and a window that is cut off |
