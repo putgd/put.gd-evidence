@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-updates-cut-off-half-width](2026-12-31-updates-cut-off-half-width/README.md) | — | Settings cuts off controls in Updates at half width |
 | [2026-12-31-hyprland-window-right-on-intel](2026-12-31-hyprland-window-right-on-intel/README.md) | — | Hyprland window recorded right on an Intel graphics chip |
 | [2026-12-31-restart-after-package-update](2026-12-31-restart-after-package-update/README.md) | — | A package update asks to restart put.gd |
 | [2026-12-31-small-recording-export-amd](2026-12-31-small-recording-export-amd/README.md) | — | A 120 px high recording that can't be saved as MP4 on an AMD graphics card |
