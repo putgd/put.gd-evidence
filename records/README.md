@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-4475-tab-order](2026-12-31-4475-tab-order/README.md) | #4475 | Tab order in Settings and Destinations, on Kubuntu and Mint (put.gd-desktop #4475) |
 | [2026-12-31-hand-try-12831-kde-150-percent-sizes](2026-12-31-hand-try-12831-kde-150-percent-sizes/README.md) | — | Sizes at 150% scale on KDE Wayland, nightly 26.1231.12831 |
 | [2026-12-31-map-results-f99596f0b9](2026-12-31-map-results-f99596f0b9/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-auto-scroll-last-rows-missing](2026-12-31-auto-scroll-last-rows-missing/README.md) | — | Auto-scroll ends before the page's last rows on Budgie X11 |
