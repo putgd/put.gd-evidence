@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-auto-scroll-table-row-lost](2026-12-31-auto-scroll-table-row-lost/README.md) | — | Auto-scroll leaves out a row of an ordinary table |
 | [2026-12-31-copy-image-then-upload](2026-12-31-copy-image-then-upload/README.md) | — | Upload doesn't copy the link after "Copy image" in the editor |
 | [2026-12-31-tray-menu-icons-x11-before-after](2026-12-31-tray-menu-icons-x11-before-after/README.md) | — | Tray menu icons on X11, before and after |
 | [2026-12-31-blur-panel-after-undo](2026-12-31-blur-panel-after-undo/README.md) | — | The blur panel keeps the old style after undo |
