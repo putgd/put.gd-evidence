@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-box-rows-page-never-moved-fixed](2026-12-31-box-rows-page-never-moved-fixed/README.md) | — | Auto-scroll leaves out a box's hidden rows when the page never moved, after the fix |
 | [2026-12-31-map-results-6caa34745b](2026-12-31-map-results-6caa34745b/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-region-outline-kde-x11](2026-12-31-region-outline-kde-x11/README.md) | — | The selection outline in a region picture on Plasma X11 |
 | [2026-12-31-gnome-wayland-screenshot-during-recording](2026-12-31-gnome-wayland-screenshot-during-recording/README.md) | — | Screenshot during a recording on GNOME Wayland |
