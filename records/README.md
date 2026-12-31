@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-destinations-password-row-hidden](2026-12-31-destinations-password-row-hidden/README.md) | — | The Password field is hidden on the WebDAV destination page |
 | [2026-12-31-4466-panel-after-undo-kubuntu](2026-12-31-4466-panel-after-undo-kubuntu/README.md) | — | Image editor: the panel after undo |
 | [2026-12-31-gnome-x11-region-from-top-bar](2026-12-31-gnome-x11-region-from-top-bar/README.md) | — | A region drag from GNOME's top bar selects nothing on X11 |
 | [2026-12-31-2708-dolphin-fractional](2026-12-31-2708-dolphin-fractional/README.md) | #2708 | Scrolling capture of Dolphin's file list at 125% and 150% (#2708) |
