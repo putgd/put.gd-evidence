@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-4463-page-stays-gnome](2026-12-31-4463-page-stays-gnome/README.md) | — | Destinations: the page stays put while Save or Test runs (GNOME) |
 | [2026-12-31-map-results-ada8fcf932](2026-12-31-map-results-ada8fcf932/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-auto-scroll-table-row-lost](2026-12-31-auto-scroll-table-row-lost/README.md) | — | Auto-scroll leaves out a row of an ordinary table |
 | [2026-12-31-copy-image-then-upload](2026-12-31-copy-image-then-upload/README.md) | — | Upload doesn't copy the link after "Copy image" in the editor |
