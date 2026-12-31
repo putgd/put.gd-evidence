@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-cad8cfbed2](2026-12-31-map-results-cad8cfbed2/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
+| [2026-12-31-box-rows-page-never-moved](2026-12-31-box-rows-page-never-moved/README.md) | — | Auto-scroll adds a box's hidden rows although the page never moved |
 | [2026-12-31-omarchy-notice-logo-after](2026-12-31-omarchy-notice-logo-after/README.md) | — | After: the logo in Omarchy notifications |
 | [2026-12-31-4512-review-window-second-monitor-after-review](2026-12-31-4512-review-window-second-monitor-after-review/README.md) | — | The review window of a recording stays on the smaller second monitor |
 | [2026-12-31-mint-copy-then-keep-after](2026-12-31-mint-copy-then-keep-after/README.md) | — | After: Keep in archive copies the finished picture |
