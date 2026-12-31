@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-box-rows-after-page-end](2026-12-31-box-rows-after-page-end/README.md) | — | Auto-scroll added a code box's hidden rows after the page's end |
 | [2026-12-31-pr-4536-review-fit-scale](2026-12-31-pr-4536-review-fit-scale/README.md) | #4520, #4536 | Issue #4520 / PR #4536 — Recording review Fit percentage on scaled displays |
 | [2026-12-31-map-results-faef1e7200](2026-12-31-map-results-faef1e7200/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-pin-drag-lines](2026-12-31-pin-drag-lines/README.md) | #4521 | Dragging a pin on KDE at 150 and 175 % (put.gd-desktop #4521) |
