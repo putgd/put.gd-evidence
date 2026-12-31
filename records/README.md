@@ -9,6 +9,9 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-pr4406-destinations-ui](2026-12-31-pr4406-destinations-ui/README.md) | #4391, #4392, #4393, #4406 | PR #4406: Diagnostics upload target, SFTP warning, and Add credentials focus (#4391, #4393, #4392) |
+| [2026-12-31-pr4399-hotkeys-checking](2026-12-31-pr4399-hotkeys-checking/README.md) | #4384, #4399 | PR #4399: Hotkeys page shows one checking message (#4384) |
+| [2026-12-31-pr4398-editor-wheel-pan](2026-12-31-pr4398-editor-wheel-pan/README.md) | #4388, #4398 | PR #4398: Inline text box follows mouse-wheel pan (#4388) |
 | [2026-12-31-map-results-f914177ef8](2026-12-31-map-results-f914177ef8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-map-results-f0a4996302](2026-12-31-map-results-f0a4996302/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-scroll-header-line-gaps](2026-12-31-scroll-header-line-gaps/README.md) | — | Scrolling capture on Wayland leaves gaps in the line under the page header |
