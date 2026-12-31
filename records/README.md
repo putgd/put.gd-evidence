@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-system-settings-file-associations-scroll](2026-12-31-system-settings-file-associations-scroll/README.md) | — | Scrolling capture of File Associations in System Settings: the first capture loses its place |
 | [2026-12-31-hand-try-12831-small-problems](2026-12-31-hand-try-12831-small-problems/README.md) | — | Small problems found while using nightly 26.1231.12831 by hand |
 | [2026-12-31-album-note-punctuation-after](2026-12-31-album-note-punctuation-after/README.md) | — | The Album window's note about a left-out item, after the change |
 | [2026-12-31-login-saved-beside-unfinished](2026-12-31-login-saved-beside-unfinished/README.md) | — | A login is saved beside an unfinished destination, after the change |
