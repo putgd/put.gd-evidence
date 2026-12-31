@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-scroll-chat-first-step-fixed](2026-12-31-scroll-chat-first-step-fixed/README.md) | — | First step beside a changing chat: before and after |
 | [2026-12-31-x11-notice-no-diagnostics-button](2026-12-31-x11-notice-no-diagnostics-button/README.md) | — | "Local save failed" has no Save diagnostics button on Ubuntu's X11 session |
 | [2026-12-31-plasma-x11-ctrl-s-after-save](2026-12-31-plasma-x11-ctrl-s-after-save/README.md) | — | Ctrl+S does nothing after saving a copy on Plasma X11 |
 | [2026-12-31-map-results-37f1621523](2026-12-31-map-results-37f1621523/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
