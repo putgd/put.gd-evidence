@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-pr4404-recording-ui](2026-12-31-pr4404-recording-ui/README.md) | #4380, #4381, #4382, #4404 | PR #4404: Recording click rings, microphone-lost tooltip, and blur slider after Undo (#4381, #4382, #4380) |
 | [2026-12-31-scroll-title-header-line-fix](2026-12-31-scroll-title-header-line-fix/README.md) | — | Scrolling captures: page title and header line, before and after |
 | [2026-12-31-scroll-bar-over-page-edge](2026-12-31-scroll-bar-over-page-edge/README.md) | — | Scrolling captures: scroll bar saved over the page's right edge |
 | [2026-12-31-pr4406-destinations-ui](2026-12-31-pr4406-destinations-ui/README.md) | #4391, #4392, #4393, #4406 | PR #4406: Diagnostics upload target, SFTP warning, and Add credentials focus (#4391, #4393, #4392) |
