@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-notice-click-history](2026-12-31-notice-click-history/README.md) | #4533 | A click on a capture's notification, before and after #4533 |
 | [2026-12-31-4531-new-r2-destination](2026-12-31-4531-new-r2-destination/README.md) | #4524, #4530 | A new Cloudflare R2 destination without red errors (#4530), and the custom endpoint box (#4524) |
 | [2026-12-31-x11-notice-identity](2026-12-31-x11-notice-identity/README.md) | #4518 | put.gd's notifications on X11 desktops (put.gd-desktop #4518) |
 | [2026-12-31-map-results-14dd10eb01](2026-12-31-map-results-14dd10eb01/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
