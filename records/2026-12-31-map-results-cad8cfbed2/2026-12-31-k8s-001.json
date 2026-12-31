@@ -1,0 +1,917 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "page.destination"
+   ],
+   "recipe": "albums.destination",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:45:56Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "To: the destination (a destination that can't show an album says why)"
+  },
+  {
+   "interactions": [
+    "page.drop"
+   ],
+   "recipe": "albums.dropped",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:14:06Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Drop image files from a file manager on the album window to add them, as Add images… does (council 2026-12-02)"
+  },
+  {
+   "interactions": [
+    "sensitive.edit",
+    "sensitive.false-alarm",
+    "editor.false-alarm"
+   ],
+   "recipe": "albums.edit_and_false_alarm",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:45:09Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "Open in editor"
+  },
+  {
+   "interactions": [
+    "page.encrypt"
+   ],
+   "recipe": "albums.encrypted",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:45:31Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "Encrypt (follows the destination's Encrypted links setting until changed)"
+  },
+  {
+   "interactions": [
+    "history.inspector-share-page",
+    "history.page-unavailable"
+   ],
+   "recipe": "albums.from_the_details_menu",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:46:26Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "More file actions → Make an album / Add to unfinished album (once the item's details arrive, an album has none)"
+  },
+  {
+   "interactions": [
+    "page.add-images"
+   ],
+   "recipe": "albums.from_this_computer",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:13:35Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Add images… (the empty state's, then a quiet control in the header once the album has items): the multi-select image picker, the chosen images go in as put.gd's own copies (council 2026-12-02)"
+  },
+  {
+   "interactions": [
+    "page.notes"
+   ],
+   "recipe": "albums.noted",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:14:42Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Notes that don't stop Share: what was just added (Replace the earlier N when items were already in the album) and what was left out, Adding N images… while images from this computer are copied, a destination without deletion"
+  },
+  {
+   "interactions": [
+    "sensitive.page-item"
+   ],
+   "recipe": "albums.private_item",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:15:18Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "A page's item: Redact and continue / Continue without redacting / Cancel (shares nothing, the draft stays) (#2179)"
+  },
+  {
+   "interactions": [
+    "region.to-sensitive-prompt",
+    "sensitive.redact"
+   ],
+   "recipe": "albums.redact_and_upload",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:12:15Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Release → sensitive text found → prompt before uploading"
+  },
+  {
+   "interactions": [
+    "page.share"
+   ],
+   "recipe": "albums.shared_each_way",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:24:04Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Share album (Ctrl+Return, or Ctrl+Enter on the keypad): builds and uploads the album, its link is copied"
+  },
+  {
+   "interactions": [
+    "editor.tool-style",
+    "editor.style"
+   ],
+   "recipe": "albums.style_in_the_editor",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:15:53Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Style tool"
+  },
+  {
+   "interactions": [
+    "sensitive.upload",
+    "sensitive.cancel"
+   ],
+   "recipe": "albums.upload_or_cancel",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:12:58Z",
+   "code": "tools/lab/surface_driver/recipes/albums.py@99144e9828649c12adab91bff8b9c56f14aac465",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Upload anyway"
+  },
+  {
+   "interactions": [
+    "destinations.make-default",
+    "confirm.make-default-untested"
+   ],
+   "recipe": "destinations_effects.make_default",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:46:49Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "Make default… (confirm when untested)"
+  },
+  {
+   "interactions": [
+    "dialog.editor-save-copy"
+   ],
+   "recipe": "dialogs.editor_save_copy_fallback",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:47:15Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@1c24feea64bf02e5bfb59109a62893bbd277547f",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "Save a copy (editor, PNG)"
+  },
+  {
+   "interactions": [
+    "dialog.review-save-copy"
+   ],
+   "recipe": "dialogs.review_save_copy_fallback",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:48:11Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@1c24feea64bf02e5bfb59109a62893bbd277547f",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "Save a copy (review, recording.ext)"
+  },
+  {
+   "interactions": [
+    "editor.affected-text"
+   ],
+   "recipe": "editor.affected_text",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:44:43Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "Select affected text (crop / redact overlapping a label)"
+  },
+  {
+   "interactions": [
+    "editor.double-click-text"
+   ],
+   "recipe": "editor.double_click",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:44:24Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "Double-click a text label edits it"
+  },
+  {
+   "interactions": [
+    "editor.key-next-mark"
+   ],
+   "recipe": "editor.next_mark",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:44:08Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "Next / previous mark (wraps)"
+  },
+  {
+   "interactions": [
+    "editor.place-mark"
+   ],
+   "recipe": "editor.place_mark",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:43:47Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "Place the tool's mark in the middle (or start a text label)"
+  },
+  {
+   "interactions": [
+    "editor.redo"
+   ],
+   "recipe": "editor.redo",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12934-nightly",
+   "commit": "c8817bf6d0b5c878ee73d20faa03e5b6e49bc4fc",
+   "at": "2026-12-31T17:43:28Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "390787b45fdd1a0fac0fc9f5f1f749e8fbb8db8ade4a7d0a8cacb1ef4f88b7ed",
+    "commit": "ad636a869ff369b892ba46a115e61a26f419662e",
+    "changed": false
+   },
+   "sentence": "Redo"
+  },
+  {
+   "interactions": [
+    "errors.open-destination"
+   ],
+   "recipe": "everyday.open_destination",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:25:28Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Open destination settings (a selected entry's next step)"
+  },
+  {
+   "key": "scroll.back-and-down",
+   "interactions": [],
+   "recipe": "scroll.back_and_forth",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:26:35Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@dc4ba5c6c1b4d7da85bd69f679d3f23687dfa76c",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Scroll down, back up past the start, and down again"
+  },
+  {
+   "interactions": [
+    "bar.record"
+   ],
+   "recipe": "selectors.bar_record",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:21:47Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@2b4635736863eb4e83dee2cbbbf38be3e54aebe9",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Start recording"
+  },
+  {
+   "interactions": [
+    "recsel.bounds"
+   ],
+   "recipe": "selectors.recording_bounds",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:20:54Z",
+   "code": "tools/lab/surface_driver/recipes/selectors.py@2b4635736863eb4e83dee2cbbbf38be3e54aebe9",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Bounds ring and dim strips while recording"
+  },
+  {
+   "interactions": [
+    "about.copy-build-details"
+   ],
+   "recipe": "settings.about_copy_details",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:19:38Z",
+   "code": "tools/lab/surface_driver/recipes/settings.py@a16bf3b9e439b61fb99c38b26c0adffd956e9523",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Copy build details"
+  },
+  {
+   "interactions": [
+    "advanced.create-package"
+   ],
+   "recipe": "settings_effects.package_create",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:20:21Z",
+   "code": "tools/lab/surface_driver/recipes/settings_effects.py@455643d230214e08e558ee37410eff73a8cdd199",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Create… diagnostics package"
+  },
+  {
+   "interactions": [
+    "capture.sensitive-apply-all"
+   ],
+   "recipe": "settings_pages.sensitive_apply_all",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:24:54Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Apply to all kinds: Off, Warn or Redact automatically"
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:16:30Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Copy text ▾: Copy image from region (clipboard only)"
+  },
+  {
+   "key": "text.three-ways",
+   "interactions": [
+    "shortcut.copy-text",
+    "tray.menu-copy-text",
+    "shell.command-copy-text"
+   ],
+   "recipe": "text.three_ways",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:23:14Z",
+   "code": "tools/lab/surface_driver/recipes/text.py@4c25e4f1bf7ea2b36b125865ae3b33f8d1567306",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Copy text from the hotkey, the tray and the window"
+  },
+  {
+   "interactions": [
+    "tray.icon-complete"
+   ],
+   "recipe": "tray.icon_complete",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:11:08Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@457716f0c93ba0e77dc7220a7110af5a96795bb4",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Upload complete: solid green for ~600 ms, then idle"
+  },
+  {
+   "interactions": [
+    "shortcut.over-open-menu"
+   ],
+   "recipe": "tray.other_client_menu",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:22:12Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@457716f0c93ba0e77dc7220a7110af5a96795bb4",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Fires while another client holds the keyboard (X11 raw XI2, GNOME POPUP mode)"
+  },
+  {
+   "key": "lifecycle.quit",
+   "interactions": [
+    "tray.menu-quit"
+   ],
+   "recipe": "tray.quit_resident",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:11:41Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@457716f0c93ba0e77dc7220a7110af5a96795bb4",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Quit from the tray leaves nothing running"
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-monitor"
+   ],
+   "recipe": "tray_rows.capture_monitor",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12896-nightly",
+   "commit": "5f47ff2646778efc70644fe66ef127d0caf5a22f",
+   "at": "2026-12-31T17:17:06Z",
+   "code": "tools/lab/surface_driver/recipes/tray_rows.py@5775aa9e4d73adbb1d8e880887fe61dbbde3164a",
+   "source": {
+    "files": "7896b358db24ccb888b7751eb0515399af666ab21633a6cddcb58520e73a22e6",
+    "commit": "7e4e0ff526e6ac8061a328ddfd6aacfec320b728",
+    "changed": false
+   },
+   "sentence": "Other captures ▸ Capture monitor"
+  },
+  {
+   "interactions": [
+    "destinations.remove"
+   ],
+   "recipe": "destinations.remove",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:38:04Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "Remove destination… (confirm)"
+  },
+  {
+   "interactions": [
+    "destinations.rename"
+   ],
+   "recipe": "destinations.rename",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:31:56Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "Destination name (editable title)"
+  },
+  {
+   "interactions": [
+    "destinations.key-move"
+   ],
+   "recipe": "destinations.select_and_key_reorder",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:36:05Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "Move the selected destination"
+  },
+  {
+   "interactions": [
+    "destinations.s3-service"
+   ],
+   "recipe": "destinations.service",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:34:02Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "S3 service: Amazon S3 / Cloudflare R2 / Other S3-compatible"
+  },
+  {
+   "interactions": [
+    "destinations.show-secret"
+   ],
+   "recipe": "destinations.show_secret",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:39:50Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "Show / Hide the saved secret"
+  },
+  {
+   "interactions": [
+    "destinations.test"
+   ],
+   "recipe": "destinations.test_connection",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:42:30Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "Test upload and link (S3, Backblaze B2, Cloudflare R2, Google Cloud Storage, Nextcloud, WebDAV, Imgur, custom uploader, SFTP, Google Drive and Dropbox when they make a link) / Test upload (those three without a link) / Test connection (Catbox, Litterbox, Uguu) / Check account and folder (Proton Driv"
+  },
+  {
+   "interactions": [
+    "destinations.unlock-credentials"
+   ],
+   "recipe": "destinations.unlock_credentials",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:41:06Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "destinations.s3-acl"
+   ],
+   "recipe": "destinations_effects.acl",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:49:36Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "Upload access request: Use bucket policy / Request public read"
+  },
+  {
+   "interactions": [
+    "dialog.history-save-as"
+   ],
+   "recipe": "dialogs.history_save_as_portal",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:51:44Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@1c24feea64bf02e5bfb59109a62893bbd277547f",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "Save original file as"
+  },
+  {
+   "interactions": [
+    "editor.blur-warning"
+   ],
+   "recipe": "editor.blur_warning",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:43:41Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "Blur reversibility warning with Switch to Redact"
+  },
+  {
+   "interactions": [
+    "cli.editor"
+   ],
+   "recipe": "editor.cli_editor",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:47:27Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "putgd-cli editor.* (open, inspect, apply, preview, saveCopy, copy, fileDialog, submit, cancel, raise, view)"
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T16:45:54Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@cc59b2f73e68576931f63a49bf2780baa48c4bc5",
+   "source": {
+    "files": "d9ef9f1934cb3b9ca7e0c74445e565dc887277fc066ca722efd014924ae0e7c1",
+    "commit": "a9c9922fbabf5f08b2b3c801c878a83bb574b3e6",
+    "changed": false
+   },
+   "sentence": "Crop tool"
+  }
+ ]
+}
