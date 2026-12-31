@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-0174898264](2026-12-31-map-results-0174898264/README.md) | #174898264 | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-scroll-menu-over-footer](2026-12-31-scroll-menu-over-footer/README.md) | #4421 | Footer words missing where the side menu stood (split from #4421) |
 | [2026-12-31-map-results-1f86b3013d](2026-12-31-map-results-1f86b3013d/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-scroll-x11-footer-words](2026-12-31-scroll-x11-footer-words/README.md) | — | Scrolling captures: words missing from the page's last lines on Plasma X11 |
