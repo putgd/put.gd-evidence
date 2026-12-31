@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-95f0697997](2026-12-31-map-results-95f0697997/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-history-preview-hidpi](2026-12-31-history-preview-hidpi/README.md) | — | History Preview HiDPI Sharpness (100%, 150%, and 200% Scale) |
 | [2026-12-31-updates-half-width-after](2026-12-31-updates-half-width-after/README.md) | #4578 | Update buttons in a half-width Settings window, after the fix for #4578 |
 | [2026-12-31-hyprland-window-right-on-the-chip](2026-12-31-hyprland-window-right-on-the-chip/README.md) | — | A window recorded on Hyprland with an Intel chip is right |
