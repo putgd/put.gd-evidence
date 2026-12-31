@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-region-outline-fixed-kde-x11](2026-12-31-region-outline-fixed-kde-x11/README.md) | — | A region picture without the selection outline on Plasma X11 |
 | [2026-12-31-gnome-window-whole-at-150](2026-12-31-gnome-window-whole-at-150/README.md) | #150 | A window recorded on GNOME at 150 % is whole |
 | [2026-12-31-map-results-fd7ecf66a4](2026-12-31-map-results-fd7ecf66a4/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-pr-4567-wayland-pins-stay](2026-12-31-pr-4567-wayland-pins-stay/README.md) | #4554, #4567 | PR #4567 (#4554): Wayland pins survive display switch-off, plug-in, and rescale |
