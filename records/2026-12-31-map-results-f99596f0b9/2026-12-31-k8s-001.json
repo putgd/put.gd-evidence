@@ -1,0 +1,1611 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "destinations.make-default",
+    "confirm.make-default-untested"
+   ],
+   "recipe": "destinations_effects.make_default",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:35:08Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Make default… (confirm when untested)"
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:34:00Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Bucket"
+  },
+  {
+   "interactions": [
+    "destinations.credential-fields",
+    "destinations.store-credentials"
+   ],
+   "recipe": "destinations_effects.typed_keys",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:38:18Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Access key ID, Secret access key (S3 and Cloudflare R2), Session token (S3), Application key ID, Application key (Backblaze B2), Login name, App password (Nextcloud), User, Password (WebDAV), Show/Hide for each secret"
+  },
+  {
+   "interactions": [
+    "dialog.cancel"
+   ],
+   "recipe": "dialogs.cancel_fallback",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:46:20Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Cancel returns to the window unchanged"
+  },
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_fallback",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:44:49Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Save diagnostics packages to"
+  },
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_portal",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:43:18Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Save diagnostics packages to"
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_fallback",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:42:19Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Edit an image file (open, PNG/JPEG)"
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_portal",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:39:56Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Edit an image file (open, PNG/JPEG)"
+  },
+  {
+   "interactions": [
+    "destinations.unlock-credentials"
+   ],
+   "recipe": "destinations.unlock_credentials",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:28:50Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "destinations.s3-public-url"
+   ],
+   "recipe": "destinations_effects.link_domain",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:30:36Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Link domain and link example"
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:30:03Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Bucket"
+  },
+  {
+   "interactions": [
+    "dialog.cancel"
+   ],
+   "recipe": "dialogs.cancel_fallback",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:31:58Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "dialog.cancel"
+   ],
+   "recipe": "dialogs.cancel_portal",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:31:39Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_fallback",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:31:07Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_portal",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:30:52Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "dialog.editor-save-copy"
+   ],
+   "recipe": "dialogs.editor_save_copy_fallback",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:31:25Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:58:58Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Bucket"
+  },
+  {
+   "interactions": [
+    "cli.editor"
+   ],
+   "recipe": "editor.cli_editor",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:51:44Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "putgd-cli editor.* (open, inspect, apply, preview, saveCopy, copy, fileDialog, submit, cancel, raise, view)"
+  },
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:50:25Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Crop tool"
+  },
+  {
+   "interactions": [
+    "editor.key-deselect"
+   ],
+   "recipe": "editor.deselect",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:42:26Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Deselect, cancel the crop"
+  },
+  {
+   "interactions": [
+    "editor.double-click-text"
+   ],
+   "recipe": "editor.double_click",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:52:48Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Double-click a text label edits it"
+  },
+  {
+   "interactions": [
+    "editor.marks-stay-on-image"
+   ],
+   "recipe": "editor.marks_on_image",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:46:48Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Pointer edits stay on the image, outside edges keep their margin"
+  },
+  {
+   "interactions": [
+    "mcp.editor",
+    "mcp.editor-output"
+   ],
+   "recipe": "editor.mcp_editor",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:55:52Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "open_editor, get_editor, edit_image, preview_editor, drive_editor, raise_editor"
+  },
+  {
+   "interactions": [
+    "editor.mouse-move-mark"
+   ],
+   "recipe": "editor.move_by_mouse",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:39:22Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Drag an existing mark moves it, a text corner drag scales the font"
+  },
+  {
+   "interactions": [
+    "destinations.encrypted-links"
+   ],
+   "recipe": "destination_cards.encrypted_links",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T13:51:37Z",
+   "code": "tools/lab/surface_driver/recipes/destination_cards.py@86a1f92388035569af9ba1424b420291b4148db2",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Encrypted links: Off / On"
+  },
+  {
+   "interactions": [
+    "destinations.nextcloud"
+   ],
+   "recipe": "destination_cards.nextcloud",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T13:49:56Z",
+   "code": "tools/lab/surface_driver/recipes/destination_cards.py@86a1f92388035569af9ba1424b420291b4148db2",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Nextcloud: Server, Sign in…, Sign out, Folder"
+  },
+  {
+   "interactions": [
+    "destinations.r2-fields"
+   ],
+   "recipe": "destination_cards.r2_fields",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T13:50:50Z",
+   "code": "tools/lab/surface_driver/recipes/destination_cards.py@86a1f92388035569af9ba1424b420291b4148db2",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Cloudflare R2: Account ID, Jurisdiction, Bucket"
+  },
+  {
+   "interactions": [
+    "destinations.webdav"
+   ],
+   "recipe": "destination_cards.webdav",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T13:48:50Z",
+   "code": "tools/lab/surface_driver/recipes/destination_cards.py@86a1f92388035569af9ba1424b420291b4148db2",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "WebDAV: Folder address, Link address, Create folder"
+  },
+  {
+   "interactions": [
+    "destinations.add",
+    "confirm.add-destination-name"
+   ],
+   "recipe": "destinations.add",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T13:45:47Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Add destination: Object storage (Amazon S3 / S3-compatible, Backblaze B2, Cloudflare R2, Google Cloud Storage), Cloud drives (Dropbox, Google Drive, Nextcloud, Proton Drive), File servers (SFTP, Uguu, WebDAV), Public file hosts (Catbox, Litterbox (temporary)), Image hosts (Imgur), Custom uploader (H"
+  },
+  {
+   "interactions": [
+    "destinations.add-credentials"
+   ],
+   "recipe": "destinations.add_credentials",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T13:43:56Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "cli.credentials-refused"
+   ],
+   "recipe": "destinations.cli_credentials_refused",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T13:46:13Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "destinations.conflict"
+   ],
+   "recipe": "destinations.conflict",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T13:47:25Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Conflict banner: Reload from file…, Retry saving"
+  },
+  {
+   "interactions": [
+    "destinations.b2-links"
+   ],
+   "recipe": "destinations_effects.expiring_links",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:32:27Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "S3, Backblaze B2, Cloudflare R2 and Google Cloud Storage: Who can open files, Links last"
+  },
+  {
+   "interactions": [
+    "destinations.make-default",
+    "confirm.make-default-untested"
+   ],
+   "recipe": "destinations_effects.make_default",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:33:16Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Make default… (confirm when untested)"
+  },
+  {
+   "interactions": [
+    "destinations.credential-fields",
+    "destinations.store-credentials"
+   ],
+   "recipe": "destinations_effects.typed_keys",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:35:51Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Access key ID, Secret access key (S3 and Cloudflare R2), Session token (S3), Application key ID, Application key (Backblaze B2), Login name, App password (Nextcloud), User, Password (WebDAV), Show/Hide for each secret"
+  },
+  {
+   "interactions": [
+    "dialog.cancel"
+   ],
+   "recipe": "dialogs.cancel_portal",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:41:13Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Cancel returns to the window unchanged"
+  },
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_fallback",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:38:19Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Save diagnostics packages to"
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_portal",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:37:25Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Edit an image file (open, PNG/JPEG)"
+  },
+  {
+   "interactions": [
+    "dialog.editor-save-copy"
+   ],
+   "recipe": "dialogs.editor_save_copy_fallback",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:39:15Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Save a copy (editor, PNG)"
+  },
+  {
+   "interactions": [
+    "dialog.fallback"
+   ],
+   "recipe": "dialogs.fallback_fallback",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:40:15Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Themed Qt fallback (PUTGD_FILE_DIALOG=fallback, no bus, portal failure)"
+  },
+  {
+   "interactions": [
+    "destinations.s3-service"
+   ],
+   "recipe": "destinations.service",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:28:24Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "S3 service: Amazon S3 / Cloudflare R2 / Other S3-compatible"
+  },
+  {
+   "interactions": [
+    "destinations.show-secret"
+   ],
+   "recipe": "destinations.show_secret",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:29:49Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Show / Hide the saved secret"
+  },
+  {
+   "interactions": [
+    "destinations.s3-acl"
+   ],
+   "recipe": "destinations_effects.acl",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:34:22Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Upload access request: Use bucket policy / Request public read"
+  },
+  {
+   "interactions": [
+    "destinations.b2-links"
+   ],
+   "recipe": "destinations_effects.expiring_links",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:36:34Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "S3, Backblaze B2, Cloudflare R2 and Google Cloud Storage: Who can open files, Links last"
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:32:14Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Bucket"
+  },
+  {
+   "interactions": [
+    "dialog.cancel"
+   ],
+   "recipe": "dialogs.cancel_fallback",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:39:03Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Cancel returns to the window unchanged"
+  },
+  {
+   "interactions": [
+    "dialog.cancel"
+   ],
+   "recipe": "dialogs.cancel_portal",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:38:08Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_fallback",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:37:47Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Save diagnostics packages to"
+  },
+  {
+   "interactions": [
+    "destinations.add-credentials"
+   ],
+   "recipe": "destinations.add_credentials",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:06:51Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "destinations.autosave"
+   ],
+   "recipe": "destinations.autosave_validation",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:07:31Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Edits autosave after 400 ms, invalid fields stay local"
+  },
+  {
+   "interactions": [
+    "cli.credentials-refused"
+   ],
+   "recipe": "destinations.cli_credentials_refused",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:12:26Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "destinations.conflict"
+   ],
+   "recipe": "destinations.conflict",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:13:22Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Conflict banner: Reload from file…, Retry saving"
+  },
+  {
+   "interactions": [
+    "destinations.credential-mode"
+   ],
+   "recipe": "destinations.credential_mode",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:11:55Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "destinations.list",
+    "destinations.drag-reorder"
+   ],
+   "recipe": "destinations.drag_reorder",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:08:06Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Destination rail (select, drag to reorder)"
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:10:38Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "destinations.remove"
+   ],
+   "recipe": "destinations.remove",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:08:39Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Remove destination… (confirm)"
+  },
+  {
+   "interactions": [
+    "destinations.key-move"
+   ],
+   "recipe": "destinations.select_and_key_reorder",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:28:49Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Move the selected destination"
+  },
+  {
+   "interactions": [
+    "destinations.s3-service"
+   ],
+   "recipe": "destinations.service",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:27:20Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "destinations.test"
+   ],
+   "recipe": "destinations.test_connection",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:30:25Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "destinations.unlock-credentials"
+   ],
+   "recipe": "destinations.unlock_credentials",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:29:42Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "destinations.s3-acl"
+   ],
+   "recipe": "destinations_effects.acl",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:32:13Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "destinations.b2-links"
+   ],
+   "recipe": "destinations_effects.expiring_links",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:34:54Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "destinations.make-default",
+    "confirm.make-default-untested"
+   ],
+   "recipe": "destinations_effects.make_default",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:36:18Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Make default… (confirm when untested)"
+  },
+  {
+   "interactions": [
+    "destinations.list",
+    "destinations.drag-reorder"
+   ],
+   "recipe": "destinations.drag_reorder",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:22:23Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Destination rail (select, drag to reorder)"
+  },
+  {
+   "interactions": [
+    "destinations.empty"
+   ],
+   "recipe": "destinations.none_left",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:23:24Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Without a destination: Where should captures go?, with Add destination and Local copy settings"
+  },
+  {
+   "interactions": [
+    "destinations.show-secret"
+   ],
+   "recipe": "destinations.show_secret",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:24:09Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@8dbd86c40560f67520236a50d7bc3557b824dc5f",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Show / Hide the saved secret"
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:25:23Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Bucket"
+  },
+  {
+   "interactions": [
+    "destinations.credential-fields",
+    "destinations.store-credentials"
+   ],
+   "recipe": "destinations_effects.typed_keys",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:27:54Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Access key ID, Secret access key (S3 and Cloudflare R2), Session token (S3), Application key ID, Application key (Backblaze B2), Login name, App password (Nextcloud), User, Password (WebDAV), Show/Hide for each secret"
+  },
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_fallback",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:30:57Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Save diagnostics packages to"
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_fallback",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:30:18Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Edit an image file (open, PNG/JPEG)"
+  },
+  {
+   "interactions": [
+    "dialog.edit-image"
+   ],
+   "recipe": "dialogs.edit_image_portal",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:29:11Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Edit an image file (open, PNG/JPEG)"
+  },
+  {
+   "interactions": [
+    "destinations.s3-bucket",
+    "destinations.s3-region",
+    "destinations.s3-prefix"
+   ],
+   "recipe": "destinations_effects.s3_fields",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:43:12Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Bucket"
+  },
+  {
+   "interactions": [
+    "dialog.cancel"
+   ],
+   "recipe": "dialogs.cancel_fallback",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:46:36Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Cancel returns to the window unchanged"
+  },
+  {
+   "interactions": [
+    "dialog.cancel"
+   ],
+   "recipe": "dialogs.cancel_portal",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:45:58Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "dialog.diagnostics-folder"
+   ],
+   "recipe": "dialogs.diagnostics_folder_fallback",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:43:45Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Save diagnostics packages to"
+  },
+  {
+   "interactions": [
+    "mcp.file-dialogs"
+   ],
+   "recipe": "dialogs.mcp_file_dialogs_fallback",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:47:25Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "drive_file_dialog (open, inspect, cancel)"
+  },
+  {
+   "interactions": [
+    "dialog.review-save-copy"
+   ],
+   "recipe": "dialogs.review_save_copy_fallback",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:45:11Z",
+   "code": "tools/lab/surface_driver/recipes/dialogs.py@42b4546c8c8dac090e31f2f7ffc3f127efbdeae9",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Save a copy (review, recording.ext)"
+  },
+  {
+   "interactions": [
+    "editor.marks-stay-on-image"
+   ],
+   "recipe": "editor.marks_on_image",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.12831-nightly",
+   "commit": "03f16d6f5ae02aa5bca703669a64e6ed20f709cd",
+   "at": "2026-12-31T14:42:40Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e82acd12e71b495cd0a0935846d5068f98e3ae0",
+   "source": {
+    "files": "f60a4ea9aa6bbac49e6ba748b0f1b26fb49c3fb365d8a803ce5a0cd103b7f151",
+    "commit": "fce6e89911ad7ba4f5edc2a0ade89444bc5d228d",
+    "changed": false
+   },
+   "sentence": "Pointer edits stay on the image, outside edges keep their margin"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "destinations_effects.link_domain",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v26.1231.12831-nightly",
+   "at": "2026-12-31T14:31:22Z"
+  },
+  {
+   "recipe": "dialogs.fallback_fallback",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v26.1231.12831-nightly",
+   "at": "2026-12-31T14:45:26Z"
+  }
+ ]
+}
