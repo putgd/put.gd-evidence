@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-map-results-8b1e3ecfc0](2026-12-31-map-results-8b1e3ecfc0/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-map-results-cad8cfbed2](2026-12-31-map-results-cad8cfbed2/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-box-rows-page-never-moved](2026-12-31-box-rows-page-never-moved/README.md) | — | Auto-scroll adds a box's hidden rows although the page never moved |
 | [2026-12-31-omarchy-notice-logo-after](2026-12-31-omarchy-notice-logo-after/README.md) | — | After: the logo in Omarchy notifications |
