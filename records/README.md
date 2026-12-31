@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-album-note-punctuation](2026-12-31-album-note-punctuation/README.md) | — | The album window's note ends in doubled punctuation |
 | [2026-12-31-login-not-saved-unfinished-destination](2026-12-31-login-not-saved-unfinished-destination/README.md) | — | A login can't be saved while another destination is unfinished |
 | [2026-12-31-login-field-hints](2026-12-31-login-field-hints/README.md) | — | Login fields of WebDAV and Nextcloud ask for a key ID and a secret |
 | [2026-12-31-kde-open-dialog-scroll](2026-12-31-kde-open-dialog-scroll/README.md) | — | Scrolling capture of KDE's Open dialog at 125%, 150% and 175%: holes in rows, and an early stop |
