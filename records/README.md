@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2026-12-31-omarchy-notification-click-fixed](2026-12-31-omarchy-notification-click-fixed/README.md) | #4457 | What a click on a notification opens on Omarchy, with the fix for #4457 |
 | [2026-12-31-destination-page-jumps](2026-12-31-destination-page-jumps/README.md) | — | The destination page jumps up after saving a key |
 | [2026-12-31-map-results-8935385ad8](2026-12-31-map-results-8935385ad8/README.md) | — | Results of automated runs for map.put.gd, 2026-12-31 |
 | [2026-12-31-omarchy-notification-click-opens-website](2026-12-31-omarchy-notification-click-opens-website/README.md) | — | What a click on a notification opens on Omarchy |
