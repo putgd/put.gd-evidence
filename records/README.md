@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-map-results-63b733dcfc](2027-01-01-map-results-63b733dcfc/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-omarchy-150-grey-block-fixed](2027-01-01-omarchy-150-grey-block-fixed/README.md) | — | Omarchy at 150 %: no grey block beside the text any more |
 | [2027-01-01-pr4673-after](2027-01-01-pr4673-after/README.md) | #4673 | Unsaved destination blocking captures — after screenshots (#4673) |
 | [2027-01-01-omarchy-150-grey-block](2027-01-01-omarchy-150-grey-block/README.md) | — | Omarchy at 150 %: a grey block beside the text in a scrolling capture |
