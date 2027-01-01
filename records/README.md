@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-omarchy-tesseract-redact-left-13313](2027-01-01-omarchy-tesseract-redact-left-13313/README.md) | #2825, #13313 | Quick redact with Tesseract leaves a token and two card numbers readable on Omarchy (#2825) |
 | [2027-01-01-aurora-text-view-lost-page-13313](2027-01-01-aurora-text-view-lost-page-13313/README.md) | #3121, #13313 | Auto-scroll loses a long Qt text view on Aurora (#3121) |
 | [2027-01-01-x11-notification-click](2027-01-01-x11-notification-click/README.md) | — | On X11 a click on the upload notification opens History instead of the link |
 | [2027-01-01-map-results-37f219491a](2027-01-01-map-results-37f219491a/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
