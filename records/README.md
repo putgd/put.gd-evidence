@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-folio-auto-scroll-attempts](2027-01-01-folio-auto-scroll-attempts/README.md) | — | Auto-scroll in Omarchy's Folio: what three attempts at a fix gave |
 | [2027-01-01-matrix-screenshots-76c94b47bd](2027-01-01-matrix-screenshots-76c94b47bd/README.md) | — | Matrix screenshots for v27.101.13211-nightly |
 | [2027-01-01-map-results-76c94b47bd](2027-01-01-map-results-76c94b47bd/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-map-results-b8ab36a28f](2027-01-01-map-results-b8ab36a28f/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
