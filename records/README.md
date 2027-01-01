@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-4568-unsaved-recording-kept](2027-01-01-4568-unsaved-recording-kept/README.md) | #4568 | A recording nobody saved is kept (#4568) |
 | [2027-01-01-sftp-key-waits-behind-big-upload](2027-01-01-sftp-key-waits-behind-big-upload/README.md) | — | Screenshots wait behind a big SFTP upload |
 | [2027-01-01-4604-display-gone-says-why](2027-01-01-4604-display-gone-says-why/README.md) | — | A recording that ends with its display says why |
 | [2027-01-01-delete-local-capture](2027-01-01-delete-local-capture/README.md) | — | Delete… in History for a capture that is only on this computer |
