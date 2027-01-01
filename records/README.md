@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-map-results-37f219491a](2027-01-01-map-results-37f219491a/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-pr4681-unsaved-draft-installed-deb](2027-01-01-pr4681-unsaved-draft-installed-deb/README.md) | #4673, #4681 | PR #4681 (#4673) — Installed Ubuntu 26.04 `.deb` Proof on Kubuntu 26.04 Plasma Wayland Container |
 | [2027-01-01-region-outline-plasma](2027-01-01-region-outline-plasma/README.md) | — | Region capture on KDE Plasma Wayland keeps put.gd's own outline |
 | [2027-01-01-map-results-63b733dcfc](2027-01-01-map-results-63b733dcfc/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
