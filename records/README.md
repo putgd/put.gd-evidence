@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-map-results-8a61325c58](2027-01-01-map-results-8a61325c58/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-omarchy-folio-autoscroll](2027-01-01-omarchy-folio-autoscroll/README.md) | — | Omarchy Folio file-list auto-scroll loses track on step 1 |
 | [2027-01-01-r7-export-colorspace-bars](2027-01-01-r7-export-colorspace-bars/README.md) | — | ClipExporter BT.709 to BT.601 neutral bar comparison |
 | [2027-01-01-map-results-d5a216f52d](2027-01-01-map-results-d5a216f52d/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
