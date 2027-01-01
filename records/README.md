@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-map-results-d5a216f52d](2027-01-01-map-results-d5a216f52d/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-4640-plasma-logout-question-closes](2027-01-01-4640-plasma-logout-question-closes/README.md) | — | The review closes at a Plasma logout while its discard question is open |
 | [2027-01-01-plasma-logout-with-question-open](2027-01-01-plasma-logout-with-question-open/README.md) | — | A logout waits two minutes when the review's discard question is open |
 | [2027-01-01-map-results-31f5f887e1](2027-01-01-map-results-31f5f887e1/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
