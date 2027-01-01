@@ -1,0 +1,468 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "editor.tool-crop",
+    "editor.apply-crop"
+   ],
+   "recipe": "editor.crop",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:46:21Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Crop tool"
+  },
+  {
+   "interactions": [
+    "editor.key-deselect"
+   ],
+   "recipe": "editor.deselect",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:45:53Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Deselect, cancel the crop"
+  },
+  {
+   "interactions": [
+    "editor.key-edit-text"
+   ],
+   "recipe": "editor.edit_text_key",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:45:11Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Edit the selected text label, plain Enter never uploads"
+  },
+  {
+   "interactions": [
+    "mcp.editor",
+    "mcp.editor-output"
+   ],
+   "recipe": "editor.mcp_editor",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:48:08Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "open_editor, get_editor, edit_image, preview_editor, drive_editor, raise_editor"
+  },
+  {
+   "interactions": [
+    "editor.mouse-move-mark"
+   ],
+   "recipe": "editor.move_by_mouse",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:45:34Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drag an existing mark moves it, a text corner drag scales the font"
+  },
+  {
+   "interactions": [
+    "editor.opens-fit"
+   ],
+   "recipe": "editor.opens_fit",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:44:33Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Opens at Fit zoom, the properties panel narrows the canvas"
+  },
+  {
+   "interactions": [
+    "editor.preparation-failed"
+   ],
+   "recipe": "editor.preparation_failure",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:46:50Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Preparation failure banner: Keep editing / Save a copy…"
+  },
+  {
+   "interactions": [
+    "editor.tool-redact"
+   ],
+   "recipe": "editor.redact",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:44:52Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Redact tool (removes the covered pixels)"
+  },
+  {
+   "interactions": [
+    "editor.tool-text",
+    "editor.text-typing"
+   ],
+   "recipe": "editor.text_entry",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:46:54Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Text tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-arrow"
+   ],
+   "recipe": "editor.tool_arrow",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:44:41Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Arrow tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-ellipse"
+   ],
+   "recipe": "editor.tool_ellipse",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:45:27Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Ellipse tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-highlight"
+   ],
+   "recipe": "editor.tool_highlight",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:46:31Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Highlight tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-pen"
+   ],
+   "recipe": "editor.tool_pen",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:46:04Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pen tool (freehand)"
+  },
+  {
+   "interactions": [
+    "editor.tool-rectangle"
+   ],
+   "recipe": "editor.tool_rectangle",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:45:04Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Rectangle tool"
+  },
+  {
+   "interactions": [
+    "editor.upload"
+   ],
+   "recipe": "editor.upload",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:47:27Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload (sends only the sanitised result)"
+  },
+  {
+   "interactions": [
+    "destinations.show-secret"
+   ],
+   "recipe": "destinations.show_secret",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:44:46Z",
+   "code": "tools/lab/surface_driver/recipes/destinations.py@dc0c0a809eab0bf0fb3992f4ce9c7e34cfc57d84",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Show / Hide the saved secret"
+  },
+  {
+   "interactions": [
+    "destinations.s3-acl"
+   ],
+   "recipe": "destinations_effects.acl",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:48:12Z",
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload access request: Use bucket policy / Request public read"
+  },
+  {
+   "interactions": [
+    "destinations.b2-links"
+   ],
+   "recipe": "destinations_effects.expiring_links",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:49:12Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/destinations_effects.py@ab5fdf29035a2673d5a9e986980d39d2281327cd",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "editor.colours"
+   ],
+   "recipe": "editor.palette",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:46:13Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Seven colour swatches and recent colours"
+  },
+  {
+   "interactions": [
+    "editor.tool-redact"
+   ],
+   "recipe": "editor.redact",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:45:09Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Redact tool (removes the covered pixels)"
+  },
+  {
+   "interactions": [
+    "editor.key-resize"
+   ],
+   "recipe": "editor.resize_by_keys",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:45:42Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Resize from the right/bottom, move an arrow head, text size ±1 (Ctrl ±10)"
+  },
+  {
+   "interactions": [
+    "editor.save-feedback"
+   ],
+   "recipe": "editor.save_feedback",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13023-nightly",
+   "commit": "fce653e2a8941c45c1401fa5a52f29a25d512423",
+   "at": "2026-12-31T23:46:48Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Save feedback banner: Details, Show in folder, Copy path, Choose another location…, dismiss"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "dialogs.review_save_copy_fallback",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "build": "v26.1231.13023-nightly",
+   "at": "2026-12-31T23:49:00Z"
+  },
+  {
+   "recipe": "destinations_effects.link_domain",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v26.1231.13023-nightly",
+   "at": "2026-12-31T23:47:25Z"
+  }
+ ]
+}
