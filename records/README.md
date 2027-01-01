@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-pr-4627-sxcu-locked-status](2027-01-01-pr-4627-sxcu-locked-status/README.md) | #4620, #4627 | PR #4627 (#4620): Imported .sxcu custom uploader locked state after stable upgrade |
 | [2027-01-01-sftp-links-beside-big-upload](2027-01-01-sftp-links-beside-big-upload/README.md) | #4619 | Screenshots get their link during a big SFTP upload (#4619) |
 | [2027-01-01-pr-4626-editor-toolbar](2027-01-01-pr-4626-editor-toolbar/README.md) | #4621, #4626 | PR #4626 (#4621): Image Editor default single-row toolbar |
 | [2027-01-01-map-results-42574ebf33](2027-01-01-map-results-42574ebf33/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
