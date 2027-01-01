@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-first-uploader-not-locked-default-settings](2027-01-01-first-uploader-not-locked-default-settings/README.md) | — | The first custom uploader on a new install is no longer called locked, with default settings |
 | [2027-01-01-first-uploader-not-locked](2027-01-01-first-uploader-not-locked/README.md) | — | The first custom uploader on a new install is no longer called locked |
 | [2027-01-01-nightly-27.101.13239](2027-01-01-nightly-27.101.13239/README.md) | — | Nightly checks for v27.101.13239-nightly |
 | [2027-01-01-map-results-fcb970bcfb](2027-01-01-map-results-fcb970bcfb/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
