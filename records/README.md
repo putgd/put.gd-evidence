@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-last-corner-after-done-fixed](2027-01-01-last-corner-after-done-fixed/README.md) | — | Omarchy: the last corner stays after a click on Done |
 | [2027-01-01-cinnamon-frozen-capture](2027-01-01-cinnamon-frozen-capture/README.md) | — | Linux Mint Cinnamon X11 frozen capture — Color picker at 1080p and 4K |
 | [2027-01-01-konsole-200-first-digit-fixed](2027-01-01-konsole-200-first-digit-fixed/README.md) | — | Konsole at 200 %: the first digit is whole again |
 | [2027-01-01-last-corner-after-done](2027-01-01-last-corner-after-done/README.md) | — | The last lines under put.gd's bar on Omarchy |
