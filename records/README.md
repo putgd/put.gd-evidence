@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-fedora-tesseract-saved-pattern-13313](2027-01-01-fedora-tesseract-saved-pattern-13313/README.md) | #2825, #13313 | Quick redact with Tesseract misses a saved pattern on Fedora (#2825) |
 | [2027-01-01-debian-copy-image-outline-13313](2027-01-01-debian-copy-image-outline-13313/README.md) | #4697, #13313 | The selection outline is in a copied picture on Debian 13 (#4697) |
 | [2027-01-01-omarchy-tesseract-redact-left-13313](2027-01-01-omarchy-tesseract-redact-left-13313/README.md) | #2825, #13313 | Quick redact with Tesseract leaves a token and two card numbers readable on Omarchy (#2825) |
 | [2027-01-01-aurora-text-view-lost-page-13313](2027-01-01-aurora-text-view-lost-page-13313/README.md) | #3121, #13313 | Auto-scroll loses a long Qt text view on Aurora (#3121) |
