@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-map-results-42574ebf33](2027-01-01-map-results-42574ebf33/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
+| [2027-01-01-4612-display-gone-on-nightly](2027-01-01-4612-display-gone-on-nightly/README.md) | #4604 | put.gd says why a recording ended when the display went away (#4604) |
 | [2027-01-01-stable-to-nightly-26-1231-13071](2027-01-01-stable-to-nightly-26-1231-13071/README.md) | #13071 | Stable-to-nightly upgrade verification screenshots (`v26.1221.9027` -> `v26.1231.13071-nightly`) |
 | [2027-01-01-4568-unsaved-recording-kept](2027-01-01-4568-unsaved-recording-kept/README.md) | #4568 | A recording nobody saved is kept (#4568) |
 | [2027-01-01-sftp-key-waits-behind-big-upload](2027-01-01-sftp-key-waits-behind-big-upload/README.md) | — | Screenshots wait behind a big SFTP upload |
