@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-auto-scroll-early-stops](2027-01-01-auto-scroll-early-stops/README.md) | — | Auto-scroll gives up in the middle of a long file list in Dolphin |
 | [2027-01-01-4609-plasma-logout-closes-review](2027-01-01-4609-plasma-logout-closes-review/README.md) | #4609 | A logout on KDE Plasma no longer waits for the recording review (#4609) |
 | [2027-01-01-pr-4632-hotkeys-columns](2027-01-01-pr-4632-hotkeys-columns/README.md) | #4622, #4632 | PR #4632 (#4622): Settings -> Hotkeys balanced two-column layout |
 | [2027-01-01-map-results-11ccd5735b](2027-01-01-map-results-11ccd5735b/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
