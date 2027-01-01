@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-map-results-e256704edc](2027-01-01-map-results-e256704edc/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-v27.101.13331-acceptance](2027-01-01-v27.101.13331-acceptance/README.md) | — | v27.101.13331 stable acceptance |
 | [2027-01-01-torn-recording-aurora](2027-01-01-torn-recording-aurora/README.md) | — | A torn picture in a screen recording (put.gd 27.101.13331, Aurora 45, Plasma Wayland) |
 | [2027-01-01-fedora-tesseract-saved-pattern-13313](2027-01-01-fedora-tesseract-saved-pattern-13313/README.md) | #2825, #13313 | Quick redact with Tesseract misses a saved pattern on Fedora (#2825) |
