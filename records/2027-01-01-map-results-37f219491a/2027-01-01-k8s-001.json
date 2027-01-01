@@ -1,0 +1,649 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "history.shortened-remove"
+   ],
+   "recipe": "shortener_flows.history_remove",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:26:32Z",
+   "code": "tools/lab/surface_driver/recipes/shortener_flows.py@fffac400df582b204cc89e318f8170abcb839b15",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Shortened link removal in History: Delete from the shortener removes it on the service, Remove from History only forgets the row and keeps the short link live"
+  },
+  {
+   "interactions": [
+    "history.shortened-details"
+   ],
+   "recipe": "shortener_flows.history_shortened",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:25:31Z",
+   "code": "tools/lab/surface_driver/recipes/shortener_flows.py@fffac400df582b204cc89e318f8170abcb839b15",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Shortened link in History: Shortened links category, details showing short link, shortener name and original link, and Copy link"
+  },
+  {
+   "interactions": [
+    "page.share"
+   ],
+   "recipe": "starting.share_album",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:28:54Z",
+   "code": "tools/lab/surface_driver/recipes/starting.py@5022af200c864d0acb3f6358e7415c7c982673c3",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Share album (Ctrl+Return, or Ctrl+Enter on the keypad): builds and uploads the album, its link is copied"
+  },
+  {
+   "interactions": [
+    "shell.upload-menu-files"
+   ],
+   "recipe": "starting.upload_files",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:28:01Z",
+   "code": "tools/lab/surface_driver/recipes/starting.py@5022af200c864d0acb3f6358e7415c7c982673c3",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "shortcut.copy-image",
+    "tray.menu-copy-image",
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "text.copy_image",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:24:14Z",
+   "code": "tools/lab/surface_driver/recipes/text.py@fc01ea531289d3c046607cf00190c51e86eb3e9e",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Copy image from region (unbound by default)"
+  },
+  {
+   "interactions": [
+    "notification.link-copy-result"
+   ],
+   "recipe": "tray.banner_link_copied",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:21:40Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@22ef00dd014f4e6eecf0ba749c97ad32e5e4c7fd",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Link copied to clipboard. / Album link copied to clipboard. / Encrypted album link copied to clipboard. / Couldn't copy the link. / Link not copied because your clipboard changed. Copy it from History."
+  },
+  {
+   "interactions": [
+    "tray.menu-cancel-upload"
+   ],
+   "recipe": "tray.cancel_uploads",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:23:00Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@22ef00dd014f4e6eecf0ba749c97ad32e5e4c7fd",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Cancel upload / Cancel all uploads… (opens History's dialog for more than one)"
+  },
+  {
+   "key": "capture.all-then-edit",
+   "interactions": [],
+   "recipe": "tray.capture_then_edit",
+   "desktop": "fedora-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:20:56Z",
+   "code": "tools/lab/surface_driver/recipes/tray.py@22ef00dd014f4e6eecf0ba749c97ad32e5e4c7fd",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Region, window and desktop capture, then edit, upload and save a copy"
+  },
+  {
+   "interactions": [
+    "settings.footer"
+   ],
+   "recipe": "settings_pages.retry_saving",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:23:50Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Status footer, conflict banner Reload from file…, Retry saving"
+  },
+  {
+   "interactions": [
+    "capture.sensitive-apply-all"
+   ],
+   "recipe": "settings_pages.sensitive_apply_all",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:23:25Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Apply to all kinds: Off, Warn or Redact automatically"
+  },
+  {
+   "interactions": [
+    "capture.sensitive-check"
+   ],
+   "recipe": "settings_pages.sensitive_check",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:22:50Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Check captures for sensitive text before uploading"
+  },
+  {
+   "interactions": [
+    "shell.command-capture-monitor"
+   ],
+   "recipe": "shell_menus.capture_monitor",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:24:22Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Capture monitor"
+  },
+  {
+   "interactions": [
+    "shell.region-menu-copy-image"
+   ],
+   "recipe": "shell_menus.copy_region_image",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:24:51Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Copy text ▾: Copy image from region (clipboard only)"
+  },
+  {
+   "interactions": [
+    "shell.command-copy-text"
+   ],
+   "recipe": "shell_menus.copy_region_text",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:25:06Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Copy text (Copy text from region)"
+  },
+  {
+   "interactions": [
+    "capture.delay"
+   ],
+   "recipe": "shell_menus.delay_in_settings",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:26:06Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Capture delay: Wait before capturing (None, 3, 5, 10 seconds)"
+  },
+  {
+   "interactions": [
+    "shell.edit-source-menu"
+   ],
+   "recipe": "shell_menus.edit_sources",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:25:31Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Capture region & edit ▾ / right-click / Alt+Down: Edit clipboard image, Edit an image file…"
+  },
+  {
+   "interactions": [
+    "shortcuts-page.focus-loss"
+   ],
+   "recipe": "settings_pages.recording_left",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T17:48:46Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Focus loss, hide or deactivation cancels recording"
+  },
+  {
+   "interactions": [
+    "settings.footer"
+   ],
+   "recipe": "settings_pages.retry_saving",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T17:47:18Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Status footer, conflict banner Reload from file…, Retry saving"
+  },
+  {
+   "interactions": [
+    "save-share.help-toggles"
+   ],
+   "recipe": "settings_pages.save_share_help",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T17:48:18Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "ⓘ per-setting help, including Custom file-name pattern (its click never toggles the row)"
+  },
+  {
+   "interactions": [
+    "capture.sensitive-apply-all"
+   ],
+   "recipe": "settings_pages.sensitive_apply_all",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T17:46:50Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Apply to all kinds: Off, Warn or Redact automatically"
+  },
+  {
+   "interactions": [
+    "capture.sensitive-check"
+   ],
+   "recipe": "settings_pages.sensitive_check",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T17:46:07Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Check captures for sensitive text before uploading"
+  },
+  {
+   "interactions": [
+    "shortcut.album",
+    "shortcut.album-images"
+   ],
+   "recipe": "shell_extras.album_hotkeys",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T17:51:02Z",
+   "code": "tools/lab/surface_driver/recipes/shell_extras.py@03f6d6f475dc12bac1ec33b214cc9228cae7edee",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Make an album (unbound by default)"
+  },
+  {
+   "interactions": [
+    "history.qr-actions"
+   ],
+   "recipe": "shell_extras.qr_code_actions",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T17:51:50Z",
+   "code": "tools/lab/surface_driver/recipes/shell_extras.py@03f6d6f475dc12bac1ec33b214cc9228cae7edee",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "QR code window: Copy image puts a scannable PNG on the clipboard, Save… writes a scannable PNG to disk, Close closes it"
+  },
+  {
+   "interactions": [
+    "shell.capture-delay"
+   ],
+   "recipe": "shell_menus.capture_delay",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T17:50:20Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Capture delay in the main capture menu, with None / 3 / 5 / 10 seconds"
+  },
+  {
+   "interactions": [
+    "capture.sensitive-kinds"
+   ],
+   "recipe": "settings_pages.sensitive_kinds",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:23:48Z",
+   "code": "tools/lab/surface_driver/recipes/settings_pages.py@f8c4c485395cb3a79f193a1a29f911397341f4b5",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Each kind: Off, Warn or Redact automatically (#1820)"
+  },
+  {
+   "interactions": [
+    "shell.capture-delay"
+   ],
+   "recipe": "shell_menus.capture_delay",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:27:06Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Capture delay in the main capture menu, with None / 3 / 5 / 10 seconds"
+  },
+  {
+   "interactions": [
+    "shell.command-capture-monitor"
+   ],
+   "recipe": "shell_menus.capture_monitor",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:25:10Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Capture monitor"
+  },
+  {
+   "interactions": [
+    "capture.main-action"
+   ],
+   "recipe": "shell_menus.main_action",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:28:21Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Main capture button: Default action"
+  },
+  {
+   "interactions": [
+    "shell.action-recovery-banner"
+   ],
+   "recipe": "shell_menus.recovery_banner",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:27:41Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Action recovery banner: Change output / Keep local copies / Review destination, dismiss"
+  },
+  {
+   "interactions": [
+    "shell.region-menu"
+   ],
+   "recipe": "shell_menus.repeat_last_region",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:24:34Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Capture region ▾ / right-click / Alt+Down: Repeat last region"
+  },
+  {
+   "interactions": [
+    "shell.command-capture-scroll",
+    "shell.edit-menu-scroll"
+   ],
+   "recipe": "shell_menus.scroll_entries",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:25:51Z",
+   "code": "tools/lab/surface_driver/recipes/shell_menus.py@2b2867413e51cffe39e385ed5681c9ede7ec0622",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Capture scrolling region"
+  },
+  {
+   "interactions": [
+    "page.share"
+   ],
+   "recipe": "starting.share_album",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13266-nightly",
+   "commit": "c0ff91e9d4794549ad4b5a336261ca7aae73a614",
+   "at": "2027-01-01T18:29:02Z",
+   "code": "tools/lab/surface_driver/recipes/starting.py@5022af200c864d0acb3f6358e7415c7c982673c3",
+   "source": {
+    "files": "e282a983a4d47b1fb418248d41563758dc263b06273a4c451610c179d0d9647b",
+    "commit": "d758efe5b82a8b27ddde16bb9dddd1ec8692517b",
+    "changed": false
+   },
+   "sentence": "Share album (Ctrl+Return, or Ctrl+Enter on the keypad): builds and uploads the album, its link is copied"
+  }
+ ]
+}
