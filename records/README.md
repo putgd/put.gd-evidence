@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-plasma-logout-with-question-open](2027-01-01-plasma-logout-with-question-open/README.md) | — | A logout waits two minutes when the review's discard question is open |
 | [2027-01-01-map-results-31f5f887e1](2027-01-01-map-results-31f5f887e1/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-auto-scroll-early-stops](2027-01-01-auto-scroll-early-stops/README.md) | — | Auto-scroll gives up in the middle of a long file list in Dolphin |
 | [2027-01-01-4609-plasma-logout-closes-review](2027-01-01-4609-plasma-logout-closes-review/README.md) | #4609 | A logout on KDE Plasma no longer waits for the recording review (#4609) |
