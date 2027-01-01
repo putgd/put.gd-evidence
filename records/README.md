@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-last-corner-after-done](2027-01-01-last-corner-after-done/README.md) | — | The last lines under put.gd's bar on Omarchy |
 | [2027-01-01-last-lines-under-the-bar](2027-01-01-last-lines-under-the-bar/README.md) | — | The last lines under put.gd's bar are missing when the area fills the screen |
 | [2027-01-01-map-results-ca753c50de](2027-01-01-map-results-ca753c50de/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-konsole-200-first-digit](2027-01-01-konsole-200-first-digit/README.md) | — | Konsole at 200 %: half of the first digit is missing |
