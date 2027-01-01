@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-map-results-11ccd5735b](2027-01-01-map-results-11ccd5735b/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-auto-scroll-silent-rows](2027-01-01-auto-scroll-silent-rows/README.md) | — | Auto-scroll leaves out rows of a long file list in Dolphin |
 | [2027-01-01-pr-4627-sxcu-locked-status](2027-01-01-pr-4627-sxcu-locked-status/README.md) | #4620, #4627 | PR #4627 (#4620): Imported .sxcu custom uploader locked state after stable upgrade |
 | [2027-01-01-sftp-links-beside-big-upload](2027-01-01-sftp-links-beside-big-upload/README.md) | #4619 | Screenshots get their link during a big SFTP upload (#4619) |
