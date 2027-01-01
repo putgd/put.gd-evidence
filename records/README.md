@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-4604-display-gone-says-why](2027-01-01-4604-display-gone-says-why/README.md) | — | A recording that ends with its display says why |
 | [2027-01-01-delete-local-capture](2027-01-01-delete-local-capture/README.md) | — | Delete… in History for a capture that is only on this computer |
 | [2027-01-01-plasma-logout-waits-for-review](2027-01-01-plasma-logout-waits-for-review/README.md) | — | The review's discard question holds up a Plasma logout |
 
