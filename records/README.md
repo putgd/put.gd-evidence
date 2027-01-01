@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-appimage-update-network-error-name](2027-01-01-appimage-update-network-error-name/README.md) | — | AppImage update shows raw Qt NetworkError name when download fails |
 | [2027-01-01-scroll-capture-ten-programs](2027-01-01-scroll-capture-ten-programs/README.md) | — | Scrolling capture in ten desktop programs, 2027-01-01 |
 | [2027-01-01-appimage-update-editor-busy](2027-01-01-appimage-update-editor-busy/README.md) | — | AppImage update shows "An upload is running" when only the image editor is open |
 | [2027-01-01-folio-auto-scroll-attempts](2027-01-01-folio-auto-scroll-attempts/README.md) | — | Auto-scroll in Omarchy's Folio: what three attempts at a fix gave |
