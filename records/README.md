@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-scroll-konsole-125-first-digits](2027-01-01-scroll-konsole-125-first-digits/README.md) | — | Konsole at 125 %: the first digits of a line after each wheel step |
 | [2027-01-01-pr4649-update-network-error-before-after](2027-01-01-pr4649-update-network-error-before-after/README.md) | #4647, #4649 | PR #4649 (#4647): Before and after screenshots for AppImage update network error wording |
 | [2027-01-01-pr4648-update-busy-after](2027-01-01-pr4648-update-busy-after/README.md) | #4646, #4648 | PR #4648 (#4646): After screenshots for AppImage update busy reasons |
 | [2027-01-01-scroll-capture-programs-125-150](2027-01-01-scroll-capture-programs-125-150/README.md) | #150 | Scrolling captures in ten programs at 125% and 150%, and of GitHub's front page |
