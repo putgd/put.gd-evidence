@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-scroll-capture-programs-125-150](2027-01-01-scroll-capture-programs-125-150/README.md) | #150 | Scrolling captures in ten programs at 125% and 150%, and of GitHub's front page |
 | [2027-01-01-map-results-4d6e524756](2027-01-01-map-results-4d6e524756/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-appimage-update-network-error-name](2027-01-01-appimage-update-network-error-name/README.md) | — | AppImage update shows raw Qt NetworkError name when download fails |
 | [2027-01-01-scroll-capture-ten-programs](2027-01-01-scroll-capture-ten-programs/README.md) | — | Scrolling capture in ten desktop programs, 2027-01-01 |
