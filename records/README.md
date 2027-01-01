@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-map-results-ca753c50de](2027-01-01-map-results-ca753c50de/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-konsole-200-first-digit](2027-01-01-konsole-200-first-digit/README.md) | — | Konsole at 200 %: half of the first digit is missing |
 | [2027-01-01-gnome-terminal-125-first-screen](2027-01-01-gnome-terminal-125-first-screen/README.md) | — | GNOME Terminal at 125 %: scrolling capture stays at the first screen |
 | [2027-01-01-first-uploader-by-hand](2027-01-01-first-uploader-by-hand/README.md) | — | A custom uploader added by hand on a new install was never called locked |
