@@ -1,7 +1,7 @@
 {
  "tag": "v27.101.13331",
  "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384",
- "status": "pending",
+ "status": "passed",
  "assetSha256": {
   "proton-source-catalog.json": "17dd044ade50fc0da21dc685db0cd585f536460108d166d9611a2d7e6167b94a",
   "putgd-27.101.13331-appimage.cdx.json": "477e006fe302f97c01be699cab8295590ce1c36bed0c1896f3f4c611666167b0",
@@ -84,6 +84,227 @@
   ]
  },
  "harnessLabCommit": "55da1981b97a90afbc314a9c6b89e8d0ba0dd169",
+ "published": "2027-01-01T23:19:08Z",
+ "exceptions": {
+  "note": "The receipt's status is \"passed\" only because the owner decided to publish with these 15 rows. Each row keeps its own status.",
+  "tag": "v27.101.13331",
+  "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384",
+  "decidedBy": "the owner",
+  "decidedAt": "2027-01-01T23:18Z",
+  "words": "yes, mark it passed with those 15 known problems and publish v27.101.13331",
+  "exceptions": [
+   {
+    "id": "N-F-debian-debian13",
+    "requirement": "F. Notification opens the link in the browser",
+    "desktop": "Debian 13 Plasma Wayland",
+    "package": "debian13",
+    "status": "failed",
+    "checks": [
+     "links.notification_open"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/3692"
+    ],
+    "what": "Known, and the same on the current stable 26.1221.9027: after Show desktop, a click on the upload notification loads the page, but the browser stays hidden. Plasma 6.3 takes the permission to come forward away when it closes the notification. A fix passed in a trial and comes after this stable."
+   },
+   {
+    "id": "P-F-debian-appimage",
+    "requirement": "F. Notification opens the link in the browser",
+    "desktop": "Debian 13 Plasma Wayland",
+    "package": "appimage",
+    "status": "failed",
+    "checks": [
+     "links.notification_open"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/3692"
+    ],
+    "what": "Known, and the same on the current stable 26.1221.9027: after Show desktop, a click on the upload notification loads the page, but the browser stays hidden. Plasma 6.3 takes the permission to come forward away when it closes the notification. A fix passed in a trial and comes after this stable."
+   },
+   {
+    "id": "S-ways-mint-ubuntu24.04",
+    "requirement": "Full screen, finish by hotkey, hotkey and drag, agent",
+    "desktop": "Mint 22.3 Cinnamon X11",
+    "package": "ubuntu24.04",
+    "status": "failed",
+    "checks": [
+     "scroll.full_screen"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/2821"
+    ],
+    "what": "On a drawn test page a 16-pixel column keeps one colour over about twelve rows. Not seen on 213 real pages. The same on the current stable (tried on Fedora 44)."
+   },
+   {
+    "id": "S-ways-gnome44-fedora44",
+    "requirement": "Full screen, finish by hotkey, hotkey and drag, agent",
+    "desktop": "Fedora 44 GNOME Wayland",
+    "package": "fedora44",
+    "status": "failed",
+    "checks": [
+     "scroll.full_screen"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/2821"
+    ],
+    "what": "On a drawn test page a 16-pixel column keeps one colour over about twelve rows. Not seen on 213 real pages. The same on the current stable (tried on Fedora 44)."
+   },
+   {
+    "id": "S-sticky-debian-debian13",
+    "requirement": "Sticky header and footer once",
+    "desktop": "Debian 13 Plasma Wayland",
+    "package": "debian13",
+    "status": "not run or not finished",
+    "checks": [
+     "scroll.sticky"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/2831"
+    ],
+    "what": "Debian's KWin 6.3.6 paints the mouse pointer into the picture when it draws the pointer in software, as in our container."
+   },
+   {
+    "id": "S-text-debian-debian13",
+    "requirement": "Qt and GTK 4 text views, 1,500 lines",
+    "desktop": "Debian 13 Plasma Wayland",
+    "package": "debian13",
+    "status": "failed",
+    "checks": [
+     "scroll.text_views"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/2831"
+    ],
+    "what": "Debian's KWin 6.3.6 paints the mouse pointer into the picture when it draws the pointer in software, as in our container."
+   },
+   {
+    "id": "S-ways-debian-debian13",
+    "requirement": "Full screen, finish by hotkey, hotkey and drag, agent",
+    "desktop": "Debian 13 Plasma Wayland",
+    "package": "debian13",
+    "status": "not run or not finished",
+    "checks": [
+     "scroll.full_screen"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/2831"
+    ],
+    "what": "Debian's KWin 6.3.6 paints the mouse pointer into the picture when it draws the pointer in software, as in our container."
+   },
+   {
+    "id": "S-text-aurora-appimage",
+    "requirement": "Qt and GTK 4 text views, 1,500 lines",
+    "desktop": "Aurora 45 Plasma Wayland",
+    "package": "appimage",
+    "status": "failed",
+    "checks": [
+     "scroll.text_views"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/3121"
+    ],
+    "what": "Auto-scroll stops in a long Qt text view after 4,200 of 31,500 pixels and says Lost the page. The same on the current stable."
+   },
+   {
+    "id": "S-ways-budgie-appimage",
+    "requirement": "Full screen, finish by hotkey, hotkey and drag, agent",
+    "desktop": "Fedora 45 Budgie Wayland",
+    "package": "appimage",
+    "status": "failed",
+    "checks": [
+     "scroll.full_screen"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/2821"
+    ],
+    "what": "On a drawn test page a 16-pixel column keeps one colour over about twelve rows. Not seen on 213 real pages. The same on the current stable (tried on Fedora 44)."
+   },
+   {
+    "id": "S-ways-omarchy-archlinux",
+    "requirement": "Full screen, finish by hotkey, hotkey and drag, agent",
+    "desktop": "Omarchy 4.6 Hyprland Wayland",
+    "package": "archlinux",
+    "status": "failed",
+    "checks": [
+     "scroll.full_screen"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/2821"
+    ],
+    "what": "On a drawn test page a 16-pixel column keeps one colour over about twelve rows. Not seen on 213 real pages. The same on the current stable (tried on Fedora 44)."
+   },
+   {
+    "id": "T-redact-gnome44-fedora44",
+    "requirement": "Quick redact",
+    "desktop": "Fedora 44 GNOME Wayland",
+    "package": "fedora44",
+    "status": "failed",
+    "checks": [
+     "text.redact_own"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/2825"
+    ],
+    "what": "With Tesseract, which isn't the default, a saved name and a saved pattern stay readable in the saved picture. In the pattern, 17 is read as i7. The same checks fail on the current stable 26.1221.9027."
+   },
+   {
+    "id": "T-redact-budgie-fedora45",
+    "requirement": "Quick redact",
+    "desktop": "Fedora 45 Budgie Wayland",
+    "package": "fedora45",
+    "status": "failed",
+    "checks": [
+     "text.redact_own"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/2825"
+    ],
+    "what": "With Tesseract, which isn't the default, a saved name and a saved pattern stay readable in the saved picture. In the pattern, 17 is read as i7. The same checks fail on the current stable 26.1221.9027."
+   },
+   {
+    "id": "T-read-omarchy-archlinux",
+    "requirement": "Accuracy, hidden text, codes, odd pictures, languages",
+    "desktop": "Omarchy 4.6 Hyprland Wayland",
+    "package": "archlinux",
+    "status": "failed",
+    "checks": [
+     "text.unusual_pictures"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/4708"
+    ],
+    "what": "With Tesseract, which isn't the default, a 24-megapixel page comes back with gaps and without a warning. The current stable has gaps in the same places but stops early and says the text was cut short. On the final nightly, 2 of 3 counted runs failed."
+   },
+   {
+    "id": "T-redact-omarchy-archlinux",
+    "requirement": "Quick redact",
+    "desktop": "Omarchy 4.6 Hyprland Wayland",
+    "package": "archlinux",
+    "status": "failed",
+    "checks": [
+     "text.redact_known"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/2825"
+    ],
+    "what": "With Tesseract, which isn't the default, 4 of 439 private items stay readable. The current stable leaves more."
+   },
+   {
+    "id": "G-long-aurora",
+    "requirement": "Two minutes of the whole monitor under load",
+    "desktop": "Aurora 45 Plasma Wayland",
+    "package": "appimage",
+    "status": "failed",
+    "checks": [
+     "recording_long.whole_monitor"
+    ],
+    "issue": [
+     "https://github.com/putgd/put.gd-desktop/issues/4710"
+    ],
+    "what": "Single torn pictures in a two-minute recording on a busy computer: 1 of 3,734 and, in the repeat, 4 of 3,663. The recordings are complete otherwise. Alone on a machine the draft had none in 3 runs, and 26.1221.9027 none in 3. Whether it is new is open."
+   }
+  ]
+ },
  "machines": "A to D are four lab machines",
  "rows": [
   {
@@ -10403,7 +10624,7 @@
    },
    "list": "only possible after publishing",
    "status": "not run or not finished",
-   "reason": "not run through the repository; the L-upgrade rows check settings and history with the same files"
+   "reason": "needs the published feeds, so only after publishing"
   },
   {
    "id": "U-U6",

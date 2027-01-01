@@ -1,6 +1,6 @@
 # v27.101.13331 stable acceptance
 
-These are the results of checking the draft of put.gd 27.101.13331 on 2027-01-01, before it was published. The receipt's status is "pending", not "passed", because 15 of the rows required before publishing aren't green.
+put.gd 27.101.13331 was published on GitHub on 2027-01-01 at 23:19:08 UTC. These are the results of checking exactly those files while they were still a draft. 15 of the rows required before publishing aren't green. The owner knew them and decided to publish, see [Release exception](#release-exception).
 
 [results.json](results.json) has every row with its status, every attempt of every desktop check, and the SHA-256 of all 18 files.
 
@@ -10,6 +10,34 @@ These are the results of checking the draft of put.gd 27.101.13331 on 2027-01-01
 - Lab: [`55da1981b9`](https://github.com/putgd/lab/commit/55da1981b97a90afbc314a9c6b89e8d0ba0dd169)
 
 Everything ran in containers with real desktops and the draft's own packages. No virtual machine or physical desktop was used, and none counts as tested.
+
+## Release exception
+
+The runbook allows a receipt to say "passed" only when every row required before publishing passed. That wasn't so here. The receipt said "pending" until the owner decided at 23:18 UTC:
+
+> yes, mark it passed with those 15 known problems and publish v27.101.13331
+
+The receipt's "passed" records that decision and nothing more. Every row keeps its own status, here and in `results.json`. These are the 15 rows:
+
+| Row | Desktop and package | Status | Issue |
+| --- | --- | --- | --- |
+| `N-F-debian-debian13` | Debian 13 Plasma Wayland, debian13 | failed | [#3692](https://github.com/putgd/put.gd-desktop/issues/3692) |
+| `P-F-debian-appimage` | Debian 13 Plasma Wayland, appimage | failed | [#3692](https://github.com/putgd/put.gd-desktop/issues/3692) |
+| `S-ways-mint-ubuntu24.04` | Mint 22.3 Cinnamon X11, ubuntu24.04 | failed | [#2821](https://github.com/putgd/put.gd-desktop/issues/2821) |
+| `S-ways-gnome44-fedora44` | Fedora 44 GNOME Wayland, fedora44 | failed | [#2821](https://github.com/putgd/put.gd-desktop/issues/2821) |
+| `S-sticky-debian-debian13` | Debian 13 Plasma Wayland, debian13 | not run or not finished | [#2831](https://github.com/putgd/put.gd-desktop/issues/2831) |
+| `S-text-debian-debian13` | Debian 13 Plasma Wayland, debian13 | failed | [#2831](https://github.com/putgd/put.gd-desktop/issues/2831) |
+| `S-ways-debian-debian13` | Debian 13 Plasma Wayland, debian13 | not run or not finished | [#2831](https://github.com/putgd/put.gd-desktop/issues/2831) |
+| `S-text-aurora-appimage` | Aurora 45 Plasma Wayland, appimage | failed | [#3121](https://github.com/putgd/put.gd-desktop/issues/3121) |
+| `S-ways-budgie-appimage` | Fedora 45 Budgie Wayland, appimage | failed | [#2821](https://github.com/putgd/put.gd-desktop/issues/2821) |
+| `S-ways-omarchy-archlinux` | Omarchy 4.6 Hyprland Wayland, archlinux | failed | [#2821](https://github.com/putgd/put.gd-desktop/issues/2821) |
+| `T-redact-gnome44-fedora44` | Fedora 44 GNOME Wayland, fedora44 | failed | [#2825](https://github.com/putgd/put.gd-desktop/issues/2825) |
+| `T-redact-budgie-fedora45` | Fedora 45 Budgie Wayland, fedora45 | failed | [#2825](https://github.com/putgd/put.gd-desktop/issues/2825) |
+| `T-read-omarchy-archlinux` | Omarchy 4.6 Hyprland Wayland, archlinux | failed | [#4708](https://github.com/putgd/put.gd-desktop/issues/4708) |
+| `T-redact-omarchy-archlinux` | Omarchy 4.6 Hyprland Wayland, archlinux | failed | [#2825](https://github.com/putgd/put.gd-desktop/issues/2825) |
+| `G-long-aurora` | Aurora 45 Plasma Wayland, appimage | failed | [#4710](https://github.com/putgd/put.gd-desktop/issues/4710) |
+
+What each one means is under [Not green at the last run](#not-green-at-the-last-run).
 
 ## Counts
 
@@ -66,7 +94,7 @@ All seven packages passed a fresh install, an update from 26.1221.9027 and a rem
 
 ## Not run
 
-- **17 rows are only possible after publishing:** updating through the package repositories and inside the AppImage, switching channels, update messages, installing from pkg.put.gd, and the two NixOS packages. They run on release day.
+- **17 rows are only possible after publishing:** updating through the package repositories and inside the AppImage, switching channels, update messages, installing from pkg.put.gd, and the two NixOS packages. They hadn't run when this was written.
 - **26 rows have no working way to check them in containers.** Each one says why in `results.json`, and what covers it instead. None counts as passed.
 - Real upload services weren't tried on the draft. They were tried on the final nightly, 27.101.13313-nightly. Backblaze B2 passed on its second try, and the other seven passed on the first.
 
