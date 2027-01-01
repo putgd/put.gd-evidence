@@ -1,0 +1,2743 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "outcomes.window_recording",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:29:36Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "region.pick-color-controls"
+   ],
+   "recipe": "pick_ruler.pick_color_controls",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:31:40Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pick screen color overlay: arrow keys nudge 1 px, Enter copies, Esc / right-click cancels without changing the clipboard"
+  },
+  {
+   "interactions": [
+    "shortcut.pick-color"
+   ],
+   "recipe": "pick_ruler.pick_color_hotkey",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:30:27Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pick screen color (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-pick-color",
+    "shell.copy-menu-pick-color"
+   ],
+   "recipe": "pick_ruler.pick_color_tray_and_window",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:31:02Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy from region ▸ Pick screen color"
+  },
+  {
+   "interactions": [
+    "region.ruler-controls"
+   ],
+   "recipe": "pick_ruler.ruler_controls",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:33:57Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pixel ruler overlay: drag holds the measurement readout on screen, Enter or Ctrl+C copies W × H px, a second drag re-measures, Esc / right-click closes without changing the clipboard"
+  },
+  {
+   "interactions": [
+    "shortcut.ruler"
+   ],
+   "recipe": "pick_ruler.ruler_hotkey",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:32:11Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pixel ruler (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-ruler",
+    "shell.copy-menu-ruler"
+   ],
+   "recipe": "pick_ruler.ruler_tray_and_window",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:32:56Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy from region ▸ Pixel ruler"
+  },
+  {
+   "interactions": [
+    "shell.copy-menu-close-pins",
+    "tray.menu-close-pins"
+   ],
+   "recipe": "pins.close_all",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:34:43Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text ▾: Close all pins"
+  },
+  {
+   "interactions": [
+    "pin.close"
+   ],
+   "recipe": "pins.close_one",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:41:46Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Close pin hover button, middle-click or Esc closes this pin"
+  },
+  {
+   "interactions": [
+    "pin.copy"
+   ],
+   "recipe": "pins.copy_image",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:41:20Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy image hover button or Ctrl+C copies the original pinned PNG to the clipboard"
+  },
+  {
+   "interactions": [
+    "pin.drag"
+   ],
+   "recipe": "pins.drag_move",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:39:03Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drag moves the pinned image on screen and keeps it above other windows"
+  },
+  {
+   "interactions": [
+    "pin.drag"
+   ],
+   "recipe": "pins.drag_scaled",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:39:45Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drag moves the pinned image on screen and keeps it above other windows"
+  },
+  {
+   "interactions": [
+    "pin.opacity"
+   ],
+   "recipe": "pins.opacity",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:40:53Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Change opacity hover button cycles 100% → 75% → 50% → 25% → 100% (Ctrl+scroll steps by 5%)"
+  },
+  {
+   "interactions": [
+    "shell.copy-menu-pin",
+    "tray.menu-pin",
+    "shortcut.pin"
+   ],
+   "recipe": "pins.open_three_ways",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:38:37Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text ▾: Pin to screen (select a region to keep above other windows)"
+  },
+  {
+   "interactions": [
+    "pin.zoom"
+   ],
+   "recipe": "pins.wheel_resize",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:40:19Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Mouse wheel zooms the pinned image in or out (10% to 800%)"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:42:44Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Recognition engine: PaddleOCR or Tesseract"
+  },
+  {
+   "interactions": [
+    "shortcut.pick-color"
+   ],
+   "recipe": "pick_ruler.pick_color_hotkey",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:33:51Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pick screen color (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-pick-color",
+    "shell.copy-menu-pick-color"
+   ],
+   "recipe": "pick_ruler.pick_color_tray_and_window",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:34:27Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "region.ruler-controls"
+   ],
+   "recipe": "pick_ruler.ruler_controls",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:36:06Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pixel ruler overlay: drag holds the measurement readout on screen, Enter or Ctrl+C copies W × H px, a second drag re-measures, Esc / right-click closes without changing the clipboard"
+  },
+  {
+   "interactions": [
+    "shortcut.ruler"
+   ],
+   "recipe": "pick_ruler.ruler_hotkey",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:34:46Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pixel ruler (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-ruler",
+    "shell.copy-menu-ruler"
+   ],
+   "recipe": "pick_ruler.ruler_tray_and_window",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:35:20Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "shell.copy-menu-close-pins",
+    "tray.menu-close-pins"
+   ],
+   "recipe": "pins.close_all",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:37:24Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "pin.close"
+   ],
+   "recipe": "pins.close_one",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:36:41Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Close pin hover button, middle-click or Esc closes this pin"
+  },
+  {
+   "interactions": [
+    "pin.copy"
+   ],
+   "recipe": "pins.copy_image",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:36:22Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy image hover button or Ctrl+C copies the original pinned PNG to the clipboard"
+  },
+  {
+   "interactions": [
+    "pin.drag"
+   ],
+   "recipe": "pins.drag_move",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:41:15Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drag moves the pinned image on screen and keeps it above other windows"
+  },
+  {
+   "interactions": [
+    "editor.pin",
+    "history.inspector-pin"
+   ],
+   "recipe": "pins.from_editor_and_history",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:41:00Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pin to screen (keeps the edited picture above other windows)"
+  },
+  {
+   "interactions": [
+    "pin.opacity"
+   ],
+   "recipe": "pins.opacity",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:41:47Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Change opacity hover button cycles 100% → 75% → 50% → 25% → 100% (Ctrl+scroll steps by 5%)"
+  },
+  {
+   "interactions": [
+    "shell.copy-menu-pin",
+    "tray.menu-pin",
+    "shortcut.pin"
+   ],
+   "recipe": "pins.open_three_ways",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:40:37Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "pin.zoom"
+   ],
+   "recipe": "pins.wheel_resize",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:41:32Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Mouse wheel zooms the pinned image in or out (10% to 800%)"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:42:16Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "mcp.recording-review"
+   ],
+   "recipe": "recording.mcp_recording_review",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:43:31Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "drive_recording_review, save_recording_copy, upload_recording"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:44:36Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "region.to-upload",
+    "region.drag"
+   ],
+   "recipe": "outcomes.region_upload",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:29:01Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Release → upload straight away (link on clipboard, notification)"
+  },
+  {
+   "interactions": [
+    "shell.command-upload-clipboard"
+   ],
+   "recipe": "outcomes.upload_clipboard",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:30:18Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload clipboard"
+  },
+  {
+   "interactions": [
+    "pin.drag"
+   ],
+   "recipe": "pins.drag_scaled",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:30:53Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drag moves the pinned image on screen and keeps it above other windows"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:31:48Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Recognition engine: PaddleOCR or Tesseract"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:32:40Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "bar.hidden-overlay"
+   ],
+   "recipe": "recording.controls_shown_again",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:33:24Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Hidden bar stays out of a full-screen clip until raised"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "recording.mcp_recording",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:35:12Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:36:19Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "editor.upload",
+    "editor.mouse-draw",
+    "editor.text-typing"
+   ],
+   "recipe": "outcomes.edit_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:22:38Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload (sends only the sanitised result)"
+  },
+  {
+   "interactions": [
+    "history.delete-remote",
+    "confirm.history-delete"
+   ],
+   "recipe": "outcomes.history_delete",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:23:01Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Delete from destination… (confirm with technical details)"
+  },
+  {
+   "interactions": [
+    "review.upload"
+   ],
+   "recipe": "outcomes.recording_upload",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:22:14Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload (export, then publish), Ctrl+Enter uploads the acknowledged revision, a plain Enter uploads only with Upload focused"
+  },
+  {
+   "interactions": [
+    "shell.command-upload-clipboard"
+   ],
+   "recipe": "outcomes.upload_clipboard",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:21:36Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload clipboard"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:23:48Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Recognition engine: PaddleOCR or Tesseract"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:24:34Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "bar.hidden-overlay"
+   ],
+   "recipe": "recording.controls_shown_again",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:25:06Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Hidden bar stays out of a full-screen clip until raised"
+  },
+  {
+   "interactions": [
+    "mcp.recording-review"
+   ],
+   "recipe": "recording.mcp_recording_review",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:26:06Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "drive_recording_review, save_recording_copy, upload_recording"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "outcomes.window_recording",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:34:05Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "region.pick-color-controls"
+   ],
+   "recipe": "pick_ruler.pick_color_controls",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:40:04Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pick screen color overlay: arrow keys nudge 1 px, Enter copies, Esc / right-click cancels without changing the clipboard"
+  },
+  {
+   "interactions": [
+    "capture.color-picker-format"
+   ],
+   "recipe": "pick_ruler.pick_color_format",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:42:15Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Color picker format: #RRGGBB, rgb(r, g, b) or hsl(h, s%, l%)"
+  },
+  {
+   "interactions": [
+    "shortcut.pick-color"
+   ],
+   "recipe": "pick_ruler.pick_color_hotkey",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:35:29Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pick screen color (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-pick-color",
+    "shell.copy-menu-pick-color"
+   ],
+   "recipe": "pick_ruler.pick_color_tray_and_window",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:37:40Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy from region ▸ Pick screen color"
+  },
+  {
+   "interactions": [
+    "region.ruler-controls"
+   ],
+   "recipe": "pick_ruler.ruler_controls",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:49:35Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pixel ruler overlay: drag holds the measurement readout on screen, Enter or Ctrl+C copies W × H px, a second drag re-measures, Esc / right-click closes without changing the clipboard"
+  },
+  {
+   "interactions": [
+    "shortcut.ruler"
+   ],
+   "recipe": "pick_ruler.ruler_hotkey",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:43:07Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pixel ruler (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-ruler",
+    "shell.copy-menu-ruler"
+   ],
+   "recipe": "pick_ruler.ruler_tray_and_window",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:45:31Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy from region ▸ Pixel ruler"
+  },
+  {
+   "interactions": [
+    "pin.close"
+   ],
+   "recipe": "pins.close_one",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:39:36Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Close pin hover button, middle-click or Esc closes this pin"
+  },
+  {
+   "interactions": [
+    "pin.drag"
+   ],
+   "recipe": "pins.drag_move",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:38:42Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drag moves the pinned image on screen and keeps it above other windows"
+  },
+  {
+   "interactions": [
+    "editor.pin",
+    "history.inspector-pin"
+   ],
+   "recipe": "pins.from_editor_and_history",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:38:29Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pin to screen (keeps the edited picture above other windows)"
+  },
+  {
+   "interactions": [
+    "pin.opacity"
+   ],
+   "recipe": "pins.opacity",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:39:17Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Change opacity hover button cycles 100% → 75% → 50% → 25% → 100% (Ctrl+scroll steps by 5%)"
+  },
+  {
+   "interactions": [
+    "shell.copy-menu-pin",
+    "tray.menu-pin",
+    "shortcut.pin"
+   ],
+   "recipe": "pins.open_three_ways",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:38:11Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text ▾: Pin to screen (select a region to keep above other windows)"
+  },
+  {
+   "interactions": [
+    "pin.zoom"
+   ],
+   "recipe": "pins.wheel_resize",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:38:59Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Mouse wheel zooms the pinned image in or out (10% to 800%)"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:40:54Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "outcomes.window_recording",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:32:24Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "pin.drag"
+   ],
+   "recipe": "pins.drag_scaled",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:32:57Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drag moves the pinned image on screen and keeps it above other windows"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:33:58Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Recognition engine: PaddleOCR or Tesseract"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:34:44Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "bar.hidden-overlay"
+   ],
+   "recipe": "recording.controls_shown_again",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:35:25Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Hidden bar stays out of a full-screen clip until raised"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "recording.mcp_recording",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:36:58Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "mcp.recording-review"
+   ],
+   "recipe": "recording.mcp_recording_review",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:38:02Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "drive_recording_review, save_recording_copy, upload_recording"
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:39:14Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Recording: Frame rate (30 or 60 frames per second)"
+  },
+  {
+   "interactions": [
+    "review.upload"
+   ],
+   "recipe": "outcomes.recording_upload",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:28:43Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload (export, then publish), Ctrl+Enter uploads the acknowledged revision, a plain Enter uploads only with Upload focused"
+  },
+  {
+   "interactions": [
+    "shell.command-upload-clipboard"
+   ],
+   "recipe": "outcomes.upload_clipboard",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:27:46Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload clipboard"
+  },
+  {
+   "interactions": [
+    "shell.command-capture-window",
+    "shell.command-capture-desktop"
+   ],
+   "recipe": "outcomes.window_desktop",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:28:06Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Capture window"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "outcomes.window_recording",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:29:07Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "region.pick-color-controls"
+   ],
+   "recipe": "pick_ruler.pick_color_controls",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:30:34Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pick screen color overlay: arrow keys nudge 1 px, Enter copies, Esc / right-click cancels without changing the clipboard"
+  },
+  {
+   "interactions": [
+    "capture.color-picker-format"
+   ],
+   "recipe": "pick_ruler.pick_color_format",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:31:31Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Color picker format: #RRGGBB, rgb(r, g, b) or hsl(h, s%, l%)"
+  },
+  {
+   "interactions": [
+    "shortcut.pick-color"
+   ],
+   "recipe": "pick_ruler.pick_color_hotkey",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:29:31Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pick screen color (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-pick-color",
+    "shell.copy-menu-pick-color"
+   ],
+   "recipe": "pick_ruler.pick_color_tray_and_window",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:30:04Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy from region ▸ Pick screen color"
+  },
+  {
+   "interactions": [
+    "region.ruler-controls"
+   ],
+   "recipe": "pick_ruler.ruler_controls",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:37:20Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pixel ruler overlay: drag holds the measurement readout on screen, Enter or Ctrl+C copies W × H px, a second drag re-measures, Esc / right-click closes without changing the clipboard"
+  },
+  {
+   "interactions": [
+    "shortcut.ruler"
+   ],
+   "recipe": "pick_ruler.ruler_hotkey",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:35:41Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pixel ruler (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-ruler",
+    "shell.copy-menu-ruler"
+   ],
+   "recipe": "pick_ruler.ruler_tray_and_window",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:36:28Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy from region ▸ Pixel ruler"
+  },
+  {
+   "interactions": [
+    "shell.copy-menu-close-pins",
+    "tray.menu-close-pins"
+   ],
+   "recipe": "pins.close_all",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:40:26Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text ▾: Close all pins"
+  },
+  {
+   "interactions": [
+    "pin.close"
+   ],
+   "recipe": "pins.close_one",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:39:41Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Close pin hover button, middle-click or Esc closes this pin"
+  },
+  {
+   "interactions": [
+    "pin.copy"
+   ],
+   "recipe": "pins.copy_image",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:39:06Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy image hover button or Ctrl+C copies the original pinned PNG to the clipboard"
+  },
+  {
+   "interactions": [
+    "pin.drag"
+   ],
+   "recipe": "pins.drag_scaled",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:38:37Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drag moves the pinned image on screen and keeps it above other windows"
+  },
+  {
+   "interactions": [
+    "editor.pin",
+    "history.inspector-pin"
+   ],
+   "recipe": "pins.from_editor_and_history",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:37:55Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pin to screen (keeps the edited picture above other windows)"
+  },
+  {
+   "interactions": [
+    "pin.opacity"
+   ],
+   "recipe": "pins.opacity",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:41:41Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Change opacity hover button cycles 100% → 75% → 50% → 25% → 100% (Ctrl+scroll steps by 5%)"
+  },
+  {
+   "interactions": [
+    "shell.copy-menu-pin",
+    "tray.menu-pin",
+    "shortcut.pin"
+   ],
+   "recipe": "pins.open_three_ways",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:40:57Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text ▾: Pin to screen (select a region to keep above other windows)"
+  },
+  {
+   "interactions": [
+    "pin.zoom"
+   ],
+   "recipe": "pins.wheel_resize",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:41:20Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Mouse wheel zooms the pinned image in or out (10% to 800%)"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:42:21Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "bar.hidden-overlay"
+   ],
+   "recipe": "recording.controls_shown_again",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:42:52Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Hidden bar stays out of a full-screen clip until raised"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "recording.mcp_recording",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:43:56Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:44:48Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:46:15Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Recording: Frame rate (30 or 60 frames per second)"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "outcomes.window_recording",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:32:19Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:33:23Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Recognition engine: PaddleOCR or Tesseract"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:34:26Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "bar.hidden-overlay"
+   ],
+   "recipe": "recording.controls_shown_again",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:35:24Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Hidden bar stays out of a full-screen clip until raised"
+  },
+  {
+   "interactions": [
+    "mcp.recording-review"
+   ],
+   "recipe": "recording.mcp_recording_review",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:36:52Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "drive_recording_review, save_recording_copy, upload_recording"
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:37:23Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "In-place swap over Record screen during a recording: Show recording (<phase>), which raises the bar or the review window"
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:41:30Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Recording: Frame rate (30 or 60 frames per second)"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:40:01Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "shell.command-upload-clipboard"
+   ],
+   "recipe": "outcomes.upload_clipboard",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:34:14Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload clipboard"
+  },
+  {
+   "interactions": [
+    "shell.command-capture-window",
+    "shell.command-capture-desktop"
+   ],
+   "recipe": "outcomes.window_desktop",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:35:07Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Capture window"
+  },
+  {
+   "interactions": [
+    "region.pick-color-controls"
+   ],
+   "recipe": "pick_ruler.pick_color_controls",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:38:05Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pick screen color overlay: arrow keys nudge 1 px, Enter copies, Esc / right-click cancels without changing the clipboard"
+  },
+  {
+   "interactions": [
+    "capture.color-picker-format"
+   ],
+   "recipe": "pick_ruler.pick_color_format",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:39:46Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Color picker format: #RRGGBB, rgb(r, g, b) or hsl(h, s%, l%)"
+  },
+  {
+   "interactions": [
+    "shortcut.pick-color"
+   ],
+   "recipe": "pick_ruler.pick_color_hotkey",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:35:58Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pick screen color (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-pick-color",
+    "shell.copy-menu-pick-color"
+   ],
+   "recipe": "pick_ruler.pick_color_tray_and_window",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:37:08Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy from region ▸ Pick screen color"
+  },
+  {
+   "interactions": [
+    "region.ruler-controls"
+   ],
+   "recipe": "pick_ruler.ruler_controls",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:41:46Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pixel ruler overlay: drag holds the measurement readout on screen, Enter or Ctrl+C copies W × H px, a second drag re-measures, Esc / right-click closes without changing the clipboard"
+  },
+  {
+   "interactions": [
+    "shortcut.ruler"
+   ],
+   "recipe": "pick_ruler.ruler_hotkey",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:40:31Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pixel ruler (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-ruler",
+    "shell.copy-menu-ruler"
+   ],
+   "recipe": "pick_ruler.ruler_tray_and_window",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:35:45Z",
+   "code": "tools/lab/surface_driver/recipes/pick_ruler.py@835a66c5dd4c56bec550f9dadad625af81010196",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy from region ▸ Pixel ruler"
+  },
+  {
+   "interactions": [
+    "shell.copy-menu-close-pins",
+    "tray.menu-close-pins"
+   ],
+   "recipe": "pins.close_all",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:39:49Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text ▾: Close all pins"
+  },
+  {
+   "interactions": [
+    "pin.close"
+   ],
+   "recipe": "pins.close_one",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:39:10Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Close pin hover button, middle-click or Esc closes this pin"
+  },
+  {
+   "interactions": [
+    "pin.copy"
+   ],
+   "recipe": "pins.copy_image",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:38:37Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy image hover button or Ctrl+C copies the original pinned PNG to the clipboard"
+  },
+  {
+   "interactions": [
+    "pin.drag"
+   ],
+   "recipe": "pins.drag_move",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:37:04Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drag moves the pinned image on screen and keeps it above other windows"
+  },
+  {
+   "interactions": [
+    "pin.drag"
+   ],
+   "recipe": "pins.drag_scaled",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:37:42Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drag moves the pinned image on screen and keeps it above other windows"
+  },
+  {
+   "interactions": [
+    "shell.copy-menu-pin",
+    "tray.menu-pin",
+    "shortcut.pin"
+   ],
+   "recipe": "pins.open_three_ways",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:36:40Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text ▾: Pin to screen (select a region to keep above other windows)"
+  },
+  {
+   "interactions": [
+    "pin.zoom"
+   ],
+   "recipe": "pins.wheel_resize",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:38:11Z",
+   "code": "tools/lab/surface_driver/recipes/pins.py@2551b844f068c25d5b58890a4d9399e4990d7447",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Mouse wheel zooms the pinned image in or out (10% to 800%)"
+  },
+  {
+   "interactions": [
+    "tray.context-menu",
+    "tray.menu-capture-region"
+   ],
+   "recipe": "outcomes.tray_menu",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:30:32Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Right click opens the menu"
+  },
+  {
+   "interactions": [
+    "shell.command-upload-clipboard"
+   ],
+   "recipe": "outcomes.upload_clipboard",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:29:25Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload clipboard"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:31:02Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:31:49Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "bar.hidden-overlay"
+   ],
+   "recipe": "recording.controls_shown_again",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:32:32Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Hidden bar stays out of a full-screen clip until raised"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:33:33Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:34:09Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "history.delete-remote",
+    "confirm.history-delete"
+   ],
+   "recipe": "outcomes.history_delete",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:22:19Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Delete from destination… (confirm with technical details)"
+  },
+  {
+   "interactions": [
+    "shell.command-upload-clipboard"
+   ],
+   "recipe": "outcomes.upload_clipboard",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:21:42Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload clipboard"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:23:41Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:25:10Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/recording.py@8b7ac33da8509578c2cc05278f7220d0598563f6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:26:24Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "pins.close_all",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v27.101.13227-nightly",
+   "at": "2027-01-01T09:40:18Z"
+  },
+  {
+   "recipe": "outcomes.window_recording",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "build": "v27.101.13227-nightly",
+   "at": "2027-01-01T09:29:49Z"
+  },
+  {
+   "recipe": "recognition.engine",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v27.101.13227-nightly",
+   "at": "2027-01-01T09:22:42Z"
+  },
+  {
+   "recipe": "recording.controls_shown_again",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v27.101.13227-nightly",
+   "at": "2027-01-01T09:24:09Z"
+  },
+  {
+   "recipe": "recording.mcp_recording",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v27.101.13227-nightly",
+   "at": "2027-01-01T09:24:44Z"
+  }
+ ]
+}
