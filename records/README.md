@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-proton-helper-47e0c9c7](2027-01-01-proton-helper-47e0c9c7/README.md) | — | Proton helper 47e0c9c7: small desktop and resource check (P6) |
 | [2027-01-01-konsole-whole-screen-letters](2027-01-01-konsole-whole-screen-letters/README.md) | — | Whole-screen scrolling capture on KDE: pieces of letters missing |
 | [2027-01-01-map-results-e76c0ff822](2027-01-01-map-results-e76c0ff822/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-unsaved-draft-blocks-capture-before](2027-01-01-unsaved-draft-blocks-capture-before/README.md) | — | Unfinished destination draft blocks captures and stacks vague dialogs |
