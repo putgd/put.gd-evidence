@@ -5,6 +5,12 @@ inside them, not every later commit. See
 [retention and restoration](https://github.com/putgd/test-harness/blob/trunk/docs/testing/evidence-retention.md)
 for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desktop/blob/nightly/docs/testing/verification.md) for limitations.
 
+## January 2027
+
+| Record | Issue / PR | Summary |
+| --- | --- | --- |
+| [2027-01-01-plasma-logout-waits-for-review](2027-01-01-plasma-logout-waits-for-review/README.md) | — | The review's discard question holds up a Plasma logout |
+
 ## December 2026
 
 | Record | Issue / PR | Summary |
