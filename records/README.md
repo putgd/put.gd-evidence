@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-sftp-links-beside-big-upload](2027-01-01-sftp-links-beside-big-upload/README.md) | #4619 | Screenshots get their link during a big SFTP upload (#4619) |
+| [2027-01-01-pr-4626-editor-toolbar](2027-01-01-pr-4626-editor-toolbar/README.md) | #4621, #4626 | PR #4626 (#4621): Image Editor default single-row toolbar |
 | [2027-01-01-map-results-42574ebf33](2027-01-01-map-results-42574ebf33/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-4612-display-gone-on-nightly](2027-01-01-4612-display-gone-on-nightly/README.md) | #4604 | put.gd says why a recording ended when the display went away (#4604) |
 | [2027-01-01-stable-to-nightly-26-1231-13071](2027-01-01-stable-to-nightly-26-1231-13071/README.md) | #13071 | Stable-to-nightly upgrade verification screenshots (`v26.1221.9027` -> `v26.1231.13071-nightly`) |
