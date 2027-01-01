@@ -1,0 +1,3849 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:57:38Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:58:32Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "mcp.recording-review"
+   ],
+   "recipe": "recording.mcp_recording_review",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:59:52Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "drive_recording_review, save_recording_copy, upload_recording"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:01:01Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:09:01Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recording: Frame rate (30 or 60 frames per second)"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:07:06Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:03:33Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.placement-cancel"
+   ],
+   "recipe": "review.cancel_placement",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:01:46Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover (the placement banner)"
+  },
+  {
+   "interactions": [
+    "review.edit-step"
+   ],
+   "recipe": "review.edit_steps",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:05:17Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Step through edits"
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:09:14Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Edits toggle in the transport bar: opens or closes the Band 2 Edits rail"
+  },
+  {
+   "interactions": [
+    "review.frame-step"
+   ],
+   "recipe": "review.frame_steps",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:06:22Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Previous / next frame"
+  },
+  {
+   "interactions": [
+    "review.key-timeline"
+   ],
+   "recipe": "review.key_timeline",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:07:25Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Step one frame / 1 s, J steps back 1 s and K pauses, Up / Down go to the previous / next edit point, Home / End go to the selected cover's first / last kept frame, else the kept ends"
+  },
+  {
+   "interactions": [
+    "review.play"
+   ],
+   "recipe": "review.playback",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:04:20Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Play / pause the kept footage (silent preview), playback jumps cuts and stops at the trim end"
+  },
+  {
+   "interactions": [
+    "review.preview-error"
+   ],
+   "recipe": "review.preview_error",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:11:15Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Preview error state and Retry preview"
+  },
+  {
+   "interactions": [
+    "review.save-copy"
+   ],
+   "recipe": "review.save_copy",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:10:35Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Save a copy… (export to a file)"
+  },
+  {
+   "interactions": [
+    "review.masks"
+   ],
+   "recipe": "review.select_tool",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:08:13Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Select tool (cancels placing a cover)"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:57:23Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:58:04Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recognition engine: PaddleOCR or Tesseract"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:58:38Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:03:43Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:01:24Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.key-frame-nudge"
+   ],
+   "recipe": "review.cover_nudges",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:00:13Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Move the selected cover 1 px / 10 px, resize from the bottom-right, at 100% pan"
+  },
+  {
+   "interactions": [
+    "review.mask-disarm"
+   ],
+   "recipe": "review.disarm",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:59:13Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover, clear the selection"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "recording.mcp_recording",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:33:16Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "bar.scaled-recording"
+   ],
+   "recipe": "recording.region_scaled",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:33:51Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "On a display at 150 %, the recording of an area has every pixel that was on the screen, and a copy of it can be saved"
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:42:46Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recording: Frame rate (30 or 60 frames per second)"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:40:50Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:38:18Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.placement-cancel"
+   ],
+   "recipe": "review.cancel_placement",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:34:32Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover (the placement banner)"
+  },
+  {
+   "interactions": [
+    "review.key-frame-nudge"
+   ],
+   "recipe": "review.cover_nudges",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:36:45Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Move the selected cover 1 px / 10 px, resize from the bottom-right, at 100% pan"
+  },
+  {
+   "interactions": [
+    "review.mask-in-out"
+   ],
+   "recipe": "review.cover_times",
+   "desktop": "fedora45-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:35:25Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Set the selected cover's start / end at the playhead"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:58:11Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:58:58Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "In-place swap over Record screen during a recording: Show recording (<phase>), which raises the bar or the review window"
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:12:38Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recording: Frame rate (30 or 60 frames per second)"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:09:43Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:05:54Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.placement-cancel"
+   ],
+   "recipe": "review.cancel_placement",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T09:59:55Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover (the placement banner)"
+  },
+  {
+   "interactions": [
+    "review.mask-delete"
+   ],
+   "recipe": "review.cover_delete",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:03:27Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cut the selected time, or remove the selected cover (viewer and timeline)"
+  },
+  {
+   "interactions": [
+    "review.mask-in-out"
+   ],
+   "recipe": "review.cover_times",
+   "desktop": "fedora45-kde-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:01:05Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Set the selected cover's start / end at the playhead"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:22:28Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:23:45Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "In-place swap over Record screen during a recording: Show recording (<phase>), which raises the bar or the review window"
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:32:03Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recording: Frame rate (30 or 60 frames per second)"
+  },
+  {
+   "interactions": [
+    "review.play"
+   ],
+   "recipe": "review.playback",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:24:47Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Play / pause the kept footage (silent preview), playback jumps cuts and stops at the trim end"
+  },
+  {
+   "interactions": [
+    "review.save-copy"
+   ],
+   "recipe": "review.save_copy",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:31:02Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Save a copy… (export to a file)"
+  },
+  {
+   "interactions": [
+    "review.selection-keys"
+   ],
+   "recipe": "review.selection_keys",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:28:19Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Start / end the time selection at the playhead, from any focus but a text field"
+  },
+  {
+   "interactions": [
+    "review.speed"
+   ],
+   "recipe": "review.speeds",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:26:47Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Speed 0.5× / 1× / 2× / 4× in the menu beside Play, L plays, and again plays faster"
+  },
+  {
+   "interactions": [
+    "review.wheel-lanes"
+   ],
+   "recipe": "review.wheel_lanes",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:30:08Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Above Fit the wheel scrolls the timeline, over overflowing cover lanes the wheel and vertical scrollbar scroll N lanes, the draggable divider expands the timeline upward to stack lanes and the footer +n chip opens Edits without evicting visible lanes"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:12:02Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "bar.hidden-overlay"
+   ],
+   "recipe": "recording.controls_shown_again",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:12:50Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Hidden bar stays out of a full-screen clip until raised"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "recording.mcp_recording",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:15:35Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:17:09Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:18:03Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:23:14Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recording: Frame rate (30 or 60 frames per second)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:20:46Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.placement-cancel"
+   ],
+   "recipe": "review.cancel_placement",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:18:56Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "The test’s own recording or picture was no good, so nothing could be judged."
+  },
+  {
+   "interactions": [
+    "review.key-frame-nudge"
+   ],
+   "recipe": "review.cover_nudges",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:41:14Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Move the selected cover 1 px / 10 px, resize from the bottom-right, at 100% pan"
+  },
+  {
+   "interactions": [
+    "review.mask-in-out"
+   ],
+   "recipe": "review.cover_times",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:40:13Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Set the selected cover's start / end at the playhead"
+  },
+  {
+   "interactions": [
+    "review.mask-disarm"
+   ],
+   "recipe": "review.disarm",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:39:37Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover, clear the selection"
+  },
+  {
+   "interactions": [
+    "review.edit-step"
+   ],
+   "recipe": "review.edit_steps",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:38:05Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Step through edits"
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:41:59Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Edits toggle in the transport bar: opens or closes the Band 2 Edits rail"
+  },
+  {
+   "interactions": [
+    "review.frame-step"
+   ],
+   "recipe": "review.frame_steps",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:38:48Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Previous / next frame"
+  },
+  {
+   "interactions": [
+    "review.preview-error"
+   ],
+   "recipe": "review.preview_error",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:44:10Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Preview error state and Retry preview"
+  },
+  {
+   "interactions": [
+    "review.save-copy"
+   ],
+   "recipe": "review.save_copy",
+   "desktop": "kubuntu-kde-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:43:30Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Save a copy… (export to a file)"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:12:05Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:14:18Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recognition engine: PaddleOCR or Tesseract"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:16:24Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "mcp.recording-review"
+   ],
+   "recipe": "recording.mcp_recording_review",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:20:14Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "drive_recording_review, save_recording_copy, upload_recording"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:22:09Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:29:07Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:25:21Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.placement-cancel"
+   ],
+   "recipe": "review.cancel_placement",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:23:26Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover (the placement banner)"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:12:08Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:25:16Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:21:32Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.key-frame-nudge"
+   ],
+   "recipe": "review.cover_nudges",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:16:08Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Move the selected cover 1 px / 10 px, resize from the bottom-right, at 100% pan"
+  },
+  {
+   "interactions": [
+    "review.mask-in-out"
+   ],
+   "recipe": "review.cover_times",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:14:23Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Set the selected cover's start / end at the playhead"
+  },
+  {
+   "interactions": [
+    "review.destination-menu"
+   ],
+   "recipe": "review.destination_menu",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:18:51Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Upload destination and sharing menu"
+  },
+  {
+   "interactions": [
+    "review.mask-disarm"
+   ],
+   "recipe": "review.disarm",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:13:19Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover, clear the selection"
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:17:27Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "The test’s own recording or picture was no good, so nothing could be judged."
+  },
+  {
+   "interactions": [
+    "review.key-timeline"
+   ],
+   "recipe": "review.key_timeline",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:08:43Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Step one frame / 1 s, J steps back 1 s and K pauses, Up / Down go to the previous / next edit point, Home / End go to the selected cover's first / last kept frame, else the kept ends"
+  },
+  {
+   "interactions": [
+    "review.picture-zoom"
+   ],
+   "recipe": "review.picture_zoom",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:10:29Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Zoom video: Fit · n% / 100%"
+  },
+  {
+   "interactions": [
+    "review.play"
+   ],
+   "recipe": "review.playback",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:04:55Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Play / pause the kept footage (silent preview), playback jumps cuts and stops at the trim end"
+  },
+  {
+   "interactions": [
+    "review.save-copy"
+   ],
+   "recipe": "review.save_copy",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:12:02Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Save a copy… (export to a file)"
+  },
+  {
+   "interactions": [
+    "review.skim-toggle"
+   ],
+   "recipe": "review.skim_toggle",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:09:43Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Skim: the viewer shows the exact frame under a resting pointer (on by default, off, hover shows only the hairline and time)"
+  },
+  {
+   "interactions": [
+    "review.speed"
+   ],
+   "recipe": "review.speeds",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:06:12Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Speed 0.5× / 1× / 2× / 4× in the menu beside Play, L plays, and again plays faster"
+  },
+  {
+   "interactions": [
+    "review.notice"
+   ],
+   "recipe": "review.stop_notice",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:13:07Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Notice explaining why recording stopped"
+  },
+  {
+   "interactions": [
+    "review.undo-redo"
+   ],
+   "recipe": "review.undo_redo",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:07:29Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Undo / redo in the resident's history"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:14:49Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:27:17Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:23:49Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.mask-delete"
+   ],
+   "recipe": "review.cover_delete",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:17:49Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cut the selected time, or remove the selected cover (viewer and timeline)"
+  },
+  {
+   "interactions": [
+    "review.key-frame-nudge"
+   ],
+   "recipe": "review.cover_nudges",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:19:05Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "The test’s own recording or picture was no good, so nothing could be judged."
+  },
+  {
+   "interactions": [
+    "review.destination-menu"
+   ],
+   "recipe": "review.destination_menu",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:20:26Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Upload destination and sharing menu"
+  },
+  {
+   "interactions": [
+    "review.mask-disarm"
+   ],
+   "recipe": "review.disarm",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:15:41Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "The test’s own recording or picture was no good, so nothing could be judged."
+  },
+  {
+   "interactions": [
+    "confirm.review-discard",
+    "review.discard"
+   ],
+   "recipe": "review.discard",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:21:39Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Discard recording / Keep reviewing"
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:10:00Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Edits toggle in the transport bar: opens or closes the Band 2 Edits rail"
+  },
+  {
+   "interactions": [
+    "review.frame-step"
+   ],
+   "recipe": "review.frame_steps",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:06:50Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Previous / next frame"
+  },
+  {
+   "interactions": [
+    "review.key-timeline"
+   ],
+   "recipe": "review.key_timeline",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:07:44Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Step one frame / 1 s, J steps back 1 s and K pauses, Up / Down go to the previous / next edit point, Home / End go to the selected cover's first / last kept frame, else the kept ends"
+  },
+  {
+   "interactions": [
+    "review.play"
+   ],
+   "recipe": "review.playback",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:04:13Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Play / pause the kept footage (silent preview), playback jumps cuts and stops at the trim end"
+  },
+  {
+   "interactions": [
+    "review.selection-keys"
+   ],
+   "recipe": "review.selection_keys",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:09:09Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Start / end the time selection at the playhead, from any focus but a text field"
+  },
+  {
+   "interactions": [
+    "review.skim-toggle"
+   ],
+   "recipe": "review.skim_toggle",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:08:25Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Skim: the viewer shows the exact frame under a resting pointer (on by default, off, hover shows only the hairline and time)"
+  },
+  {
+   "interactions": [
+    "review.speed"
+   ],
+   "recipe": "review.speeds",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:05:11Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Speed 0.5× / 1× / 2× / 4× in the menu beside Play, L plays, and again plays faster"
+  },
+  {
+   "interactions": [
+    "review.trim-reset"
+   ],
+   "recipe": "review.trim_reset",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:05:57Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Reset trim (the Trim row of the Edits list)"
+  },
+  {
+   "interactions": [
+    "review.key-timeline"
+   ],
+   "recipe": "review.key_timeline",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:06:26Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Step one frame / 1 s, J steps back 1 s and K pauses, Up / Down go to the previous / next edit point, Home / End go to the selected cover's first / last kept frame, else the kept ends"
+  },
+  {
+   "interactions": [
+    "review.picture-zoom"
+   ],
+   "recipe": "review.picture_zoom",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:10:23Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Zoom video: Fit · n% / 100%"
+  },
+  {
+   "interactions": [
+    "review.save-copy"
+   ],
+   "recipe": "review.save_copy",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:11:56Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Save a copy… (export to a file)"
+  },
+  {
+   "interactions": [
+    "review.masks"
+   ],
+   "recipe": "review.select_tool",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:09:40Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Select tool (cancels placing a cover)"
+  },
+  {
+   "interactions": [
+    "review.selection-keys"
+   ],
+   "recipe": "review.selection_keys",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:08:46Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Start / end the time selection at the playhead, from any focus but a text field"
+  },
+  {
+   "interactions": [
+    "review.snap-key"
+   ],
+   "recipe": "review.snap_toggle",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:07:43Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Snap: snapping on the timeline on / off (on by default, hold Ctrl during a drag to bypass)"
+  },
+  {
+   "interactions": [
+    "review.speed"
+   ],
+   "recipe": "review.speeds",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:05:19Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Speed 0.5× / 1× / 2× / 4× in the menu beside Play, L plays, and again plays faster"
+  },
+  {
+   "interactions": [
+    "review.notice"
+   ],
+   "recipe": "review.stop_notice",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:12:46Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Notice explaining why recording stopped"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:17:44Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:19:04Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recognition engine: PaddleOCR or Tesseract"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:20:14Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "recsel.inherits-region-output"
+   ],
+   "recipe": "recording.region_output",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:21:29Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Record screen uses Capture region's output (or its explicit exception)"
+  },
+  {
+   "interactions": [
+    "tray.menu-recording-status"
+   ],
+   "recipe": "recording.tray_menu_status",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:22:29Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "In-place swap over Record screen during a recording: Show recording (<phase>), which raises the bar or the review window"
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:31:49Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recording: Frame rate (30 or 60 frames per second)"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:30:20Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:25:38Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:30:25Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "history.delete-remote",
+    "confirm.history-delete"
+   ],
+   "recipe": "outcomes.history_delete",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:27:36Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete from destination… (confirm with technical details)"
+  },
+  {
+   "interactions": [
+    "review.upload"
+   ],
+   "recipe": "outcomes.recording_upload",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:26:31Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Upload (export, then publish), Ctrl+Enter uploads the acknowledged revision, a plain Enter uploads only with Upload focused"
+  },
+  {
+   "interactions": [
+    "region.to-upload",
+    "region.drag"
+   ],
+   "recipe": "outcomes.region_upload",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:23:18Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Release → upload straight away (link on clipboard, notification)"
+  },
+  {
+   "interactions": [
+    "tray.context-menu",
+    "tray.menu-capture-region"
+   ],
+   "recipe": "outcomes.tray_menu",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:29:34Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Right click opens the menu"
+  },
+  {
+   "interactions": [
+    "shell.command-upload-clipboard"
+   ],
+   "recipe": "outcomes.upload_clipboard",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:24:15Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Upload clipboard"
+  },
+  {
+   "interactions": [
+    "shell.command-capture-window",
+    "shell.command-capture-desktop"
+   ],
+   "recipe": "outcomes.window_desktop",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:25:19Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Capture window"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "outcomes.window_recording",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:28:19Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "settings.text-engine",
+    "settings.text-model",
+    "settings.text-language"
+   ],
+   "recipe": "recognition.engine",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:30:29Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recognition engine: PaddleOCR or Tesseract"
+  },
+  {
+   "interactions": [
+    "bar.hidden-overlay"
+   ],
+   "recipe": "recording.controls_shown_again",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:31:29Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Hidden bar stays out of a full-screen clip until raised"
+  },
+  {
+   "interactions": [
+    "mcp.recording-review"
+   ],
+   "recipe": "recording.mcp_recording_review",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:33:29Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "drive_recording_review, save_recording_copy, upload_recording"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:43:06Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "review.mask-in-out"
+   ],
+   "recipe": "review.cover_times",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:38:07Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Set the selected cover's start / end at the playhead"
+  },
+  {
+   "interactions": [
+    "review.mask-disarm"
+   ],
+   "recipe": "review.disarm",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:37:08Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover, clear the selection"
+  },
+  {
+   "interactions": [
+    "review.mask-options"
+   ],
+   "recipe": "review.edits_panel",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:39:44Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Edits toggle in the transport bar: opens or closes the Band 2 Edits rail"
+  },
+  {
+   "interactions": [
+    "review.frame-step"
+   ],
+   "recipe": "review.frame_steps",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:08:02Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Previous / next frame"
+  },
+  {
+   "interactions": [
+    "review.play"
+   ],
+   "recipe": "review.playback",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:04:16Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Play / pause the kept footage (silent preview), playback jumps cuts and stops at the trim end"
+  },
+  {
+   "interactions": [
+    "review.save-copy"
+   ],
+   "recipe": "review.save_copy",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:10:38Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Save a copy… (export to a file)"
+  },
+  {
+   "interactions": [
+    "review.masks"
+   ],
+   "recipe": "review.select_tool",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:08:55Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Select tool (cancels placing a cover)"
+  },
+  {
+   "interactions": [
+    "review.timeline"
+   ],
+   "recipe": "review.timeline",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:06:45Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Filmstrip timeline: click seeks, drag selects time, brackets trim, click a cut or cover bar to select it, drag a selected edge, paused hover skims"
+  },
+  {
+   "interactions": [
+    "review.undo-redo"
+   ],
+   "recipe": "review.undo_redo",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:05:35Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Undo / redo in the resident's history"
+  },
+  {
+   "interactions": [
+    "review.upload-instead",
+    "review.destination-switch"
+   ],
+   "recipe": "review.upload_instead",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:11:36Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Upload to <destination> instead: chooses a saved destination that takes the clip and uploads there"
+  },
+  {
+   "key": "scroll.agent",
+   "interactions": [
+    "mcp.scroll"
+   ],
+   "recipe": "scroll.from_an_agent",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:12:58Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@dc4ba5c6c1b4d7da85bd69f679d3f23687dfa76c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "A capture run entirely by an agent through MCP"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:31:06Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:40:57Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:39:36Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:36:36Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.placement-cancel"
+   ],
+   "recipe": "review.cancel_placement",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:31:58Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover (the placement banner)"
+  },
+  {
+   "interactions": [
+    "review.mask-delete"
+   ],
+   "recipe": "review.cover_delete",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:33:16Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cut the selected time, or remove the selected cover (viewer and timeline)"
+  },
+  {
+   "interactions": [
+    "review.key-frame-nudge"
+   ],
+   "recipe": "review.cover_nudges",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:34:34Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Move the selected cover 1 px / 10 px, resize from the bottom-right, at 100% pan"
+  },
+  {
+   "interactions": [
+    "review.destination-menu"
+   ],
+   "recipe": "review.destination_menu",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:35:12Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Upload destination and sharing menu"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:29:32Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "history.inspector-more"
+   ],
+   "recipe": "outcomes.copy_image",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:26:23Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "More file actions: Copy as Markdown, Copy image, Save a copy…, Make an album / Add to unfinished album, Forget key…"
+  },
+  {
+   "interactions": [
+    "editor.upload",
+    "editor.mouse-draw",
+    "editor.text-typing"
+   ],
+   "recipe": "outcomes.edit_upload",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:28:13Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Upload (sends only the sanitised result)"
+  },
+  {
+   "interactions": [
+    "review.upload"
+   ],
+   "recipe": "outcomes.recording_upload",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:27:17Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Upload (export, then publish), Ctrl+Enter uploads the acknowledged revision, a plain Enter uploads only with Upload focused"
+  },
+  {
+   "interactions": [
+    "shell.command-upload-clipboard"
+   ],
+   "recipe": "outcomes.upload_clipboard",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:25:35Z",
+   "code": "tools/lab/surface_driver/recipes/outcomes.py@9dd586cceaa42f91870f0243942701d6dca21792",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Upload clipboard"
+  },
+  {
+   "interactions": [
+    "settings.text-second-language",
+    "settings.text-third-language"
+   ],
+   "recipe": "recognition.more_languages",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:31:36Z",
+   "code": "tools/lab/surface_driver/recipes/recognition.py@7990c0da39d1003a7dc90e6f69e4ff54ef1c1769",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Second language"
+  },
+  {
+   "interactions": [
+    "bar.hidden-overlay"
+   ],
+   "recipe": "recording.controls_shown_again",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:32:29Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Hidden bar stays out of a full-screen clip until raised"
+  },
+  {
+   "interactions": [
+    "confirm.review-discard",
+    "review.discard"
+   ],
+   "recipe": "review.discard",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:11:25Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Discard recording / Keep reviewing"
+  },
+  {
+   "interactions": [
+    "review.edit-step"
+   ],
+   "recipe": "review.edit_steps",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:05:19Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Step through edits"
+  },
+  {
+   "interactions": [
+    "review.picture-zoom"
+   ],
+   "recipe": "review.picture_zoom",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:10:38Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Zoom video: Fit · n% / 100%"
+  },
+  {
+   "interactions": [
+    "review.play"
+   ],
+   "recipe": "review.playback",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:04:16Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "review.snap-key"
+   ],
+   "recipe": "review.snap_toggle",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:10:06Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Snap: snapping on the timeline on / off (on by default, hold Ctrl during a drag to bypass)"
+  },
+  {
+   "interactions": [
+    "review.notice"
+   ],
+   "recipe": "review.stop_notice",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:12:20Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Notice explaining why recording stopped"
+  },
+  {
+   "interactions": [
+    "review.timeline"
+   ],
+   "recipe": "review.timeline",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:07:06Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Filmstrip timeline: click seeks, drag selects time, brackets trim, click a cut or cover bar to select it, drag a selected edge, paused hover skims"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:27:47Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "mcp.recording"
+   ],
+   "recipe": "recording.mcp_recording",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:29:38Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "get_recording_capabilities, prepare_recording, control_recording, get_recording, select_recording_region, set_recording_overlay, edit_recording, preview_recording"
+  },
+  {
+   "interactions": [
+    "bar.scaled-recording"
+   ],
+   "recipe": "recording.region_scaled",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:30:13Z",
+   "code": "tools/lab/surface_driver/recipes/recording.py@cd45691945a2000534f9f6293a282e12f445dfa1",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "On a display at 150 %, the recording of an area has every pixel that was on the screen, and a copy of it can be saved"
+  },
+  {
+   "interactions": [
+    "capture.recording-rate",
+    "capture.recording-microphone",
+    "capture.click-rings",
+    "review.include-microphone"
+   ],
+   "recipe": "recording_settings.used",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:36:57Z",
+   "code": "tools/lab/surface_driver/recipes/recording_settings.py@f21ce6eec852c61db81fed066f12764e5aaf7992",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Recording: Frame rate (30 or 60 frames per second)"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:35:37Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:33:26Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.placement-cancel"
+   ],
+   "recipe": "review.cancel_placement",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:30:55Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover (the placement banner)"
+  },
+  {
+   "interactions": [
+    "review.mask-delete"
+   ],
+   "recipe": "review.cover_delete",
+   "desktop": "ubuntu-gnome-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:32:05Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cut the selected time, or remove the selected cover (viewer and timeline)"
+  },
+  {
+   "interactions": [
+    "history.delete-local",
+    "confirm.delete-local"
+   ],
+   "recipe": "history_copy_delete.delete_local",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:29:05Z",
+   "code": "tools/lab/surface_driver/recipes/history_copy_delete.py@1b7b60f255addd2e990318b3b772a54efa8f6d5c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Delete… (or the Delete key) on an item put.gd can't delete online: files to the trash, asks first"
+  },
+  {
+   "interactions": [
+    "review.cancel-export"
+   ],
+   "recipe": "recording_sound.cancel_export",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:36:51Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel while a copy is exported (the recording and its edits stay)"
+  },
+  {
+   "interactions": [
+    "bar.microphone"
+   ],
+   "recipe": "recording_sound.microphone",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:34:19Z",
+   "code": "tools/lab/surface_driver/recipes/recording_sound.py@1aa8ba909d8c7d41dcbd68a52b2c9542b6a6e940",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Microphone, with its level while it is on"
+  },
+  {
+   "interactions": [
+    "review.placement-cancel"
+   ],
+   "recipe": "review.cancel_placement",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:30:24Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cancel placing a cover (the placement banner)"
+  },
+  {
+   "interactions": [
+    "review.mask-delete"
+   ],
+   "recipe": "review.cover_delete",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:31:27Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Cut the selected time, or remove the selected cover (viewer and timeline)"
+  },
+  {
+   "interactions": [
+    "review.destination-menu"
+   ],
+   "recipe": "review.destination_menu",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:32:14Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Upload destination and sharing menu"
+  },
+  {
+   "interactions": [
+    "confirm.review-discard",
+    "review.discard"
+   ],
+   "recipe": "review.discard",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:32:58Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Discard recording / Keep reviewing"
+  },
+  {
+   "interactions": [
+    "review.edit-step"
+   ],
+   "recipe": "review.edit_steps",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T10:29:46Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Step through edits"
+  },
+  {
+   "interactions": [
+    "review.play"
+   ],
+   "recipe": "review.playback",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:04:54Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "review.preview-error"
+   ],
+   "recipe": "review.preview_error",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:11:52Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Preview error state and Retry preview"
+  },
+  {
+   "interactions": [
+    "review.speed"
+   ],
+   "recipe": "review.speeds",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:06:26Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Speed 0.5× / 1× / 2× / 4× in the menu beside Play, L plays, and again plays faster"
+  },
+  {
+   "interactions": [
+    "review.trim-reset"
+   ],
+   "recipe": "review.trim_reset",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:07:29Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Reset trim (the Trim row of the Edits list)"
+  },
+  {
+   "interactions": [
+    "review.wheel-lanes"
+   ],
+   "recipe": "review.wheel_lanes",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:10:16Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Above Fit the wheel scrolls the timeline, over overflowing cover lanes the wheel and vertical scrollbar scroll N lanes, the draggable divider expands the timeline upward to stack lanes and the footer +n chip opens Edits without evicting visible lanes"
+  },
+  {
+   "interactions": [
+    "review.window-close"
+   ],
+   "recipe": "review.window_close",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:10:59Z",
+   "code": "tools/lab/surface_driver/recipes/review.py@20a63602a3e12e98e074be7d83b640b7c44b6587",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Close window asks to discard, Minimize / Maximize"
+  },
+  {
+   "key": "scroll.back-and-down",
+   "interactions": [],
+   "recipe": "scroll.back_and_forth",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v27.101.13227-nightly",
+   "commit": "459b37de52e99f52fdd1146972d19a6436568a41",
+   "at": "2027-01-01T11:13:07Z",
+   "code": "tools/lab/surface_driver/recipes/scroll.py@dc4ba5c6c1b4d7da85bd69f679d3f23687dfa76c",
+   "source": {
+    "files": "8d87a1673a43ca5e971db23bcfb29e5b4e217041575e2980beed2bb2f725a37c",
+    "commit": "b804c62f63d73eaaa504d5b3cc5cd4dd0f526b5c",
+    "changed": false
+   },
+   "sentence": "Scroll down, back up past the start, and down again"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "recording_settings.used",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "build": "v27.101.13227-nightly",
+   "at": "2027-01-01T10:06:10Z"
+  },
+  {
+   "recipe": "recording.tray_menu_status",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "build": "v27.101.13227-nightly",
+   "at": "2027-01-01T10:36:12Z"
+  },
+  {
+   "recipe": "recognition.engine",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v27.101.13227-nightly",
+   "at": "2027-01-01T10:29:59Z"
+  },
+  {
+   "recipe": "review.key_timeline",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v27.101.13227-nightly",
+   "at": "2027-01-01T11:08:00Z"
+  },
+  {
+   "recipe": "review.skim_toggle",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v27.101.13227-nightly",
+   "at": "2027-01-01T11:08:37Z"
+  }
+ ]
+}
