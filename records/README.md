@@ -9,6 +9,9 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-scroll-konsole-125-first-digits-v2](2027-01-01-scroll-konsole-125-first-digits-v2/README.md) | — | Konsole at 125 %: the first digits of a line after each wheel step |
+| [2027-01-01-scroll-calc-125-stops-after-a-page](2027-01-01-scroll-calc-125-stops-after-a-page/README.md) | — | Calc at 125 %: Auto-scroll stopped after the first page |
+| [2027-01-01-proton-session-name-4655](2027-01-01-proton-session-name-4655/README.md) | #4655 | The Proton session name in Settings, before and after |
 | [2027-01-01-map-results-a22cc3577c](2027-01-01-map-results-a22cc3577c/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
 | [2027-01-01-scroll-konsole-125-first-digits](2027-01-01-scroll-konsole-125-first-digits/README.md) | — | Konsole at 125 %: the first digits of a line after each wheel step |
 | [2027-01-01-pr4649-update-network-error-before-after](2027-01-01-pr4649-update-network-error-before-after/README.md) | #4647, #4649 | PR #4649 (#4647): Before and after screenshots for AppImage update network error wording |
