@@ -1,0 +1,8 @@
+# The first custom uploader on a new install is no longer called locked
+
+For https://github.com/putgd/put.gd-desktop/pull/4658. Ubuntu 26.04 GNOME on Wayland, in a disposable lab container, January 1, 2027. All content is made up; the address ends in `.test` and was never contacted.
+
+Steps in both pictures: start put.gd without any settings, turn off unlocking saved credentials at startup, and save a custom uploader with a secret header as the first destination without typing its value.
+
+- `before-new-uploader-called-locked.png`: 27.101.13239-nightly. It says "Locked in the system keychain", though nothing was ever saved, and "Add credentials…" is missing.
+- `after-new-uploader-needs-credentials.png`: the pull request's build, commit `f8c1aa01a0ef63b36d83ce77b97b397fb4f9f6bd`. It says "Needs credentials" and offers "Add credentials…".
