@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-omarchy-150-grey-block](2027-01-01-omarchy-150-grey-block/README.md) | — | Omarchy at 150 %: a grey block beside the text in a scrolling capture |
 | [2027-01-01-firstday-bcd-before](2027-01-01-firstday-bcd-before/README.md) | — | First-day History and connection test before-screenshots (27.101.13251-nightly) |
 | [2027-01-01-proton-helper-47e0c9c7](2027-01-01-proton-helper-47e0c9c7/README.md) | — | Proton helper 47e0c9c7: small desktop and resource check (P6) |
 | [2027-01-01-konsole-whole-screen-letters](2027-01-01-konsole-whole-screen-letters/README.md) | — | Whole-screen scrolling capture on KDE: pieces of letters missing |
