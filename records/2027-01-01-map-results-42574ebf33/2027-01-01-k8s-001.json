@@ -1,0 +1,944 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "editor.zoom"
+   ],
+   "recipe": "editor.zoom_pan",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:35:29Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Zoom menu: Fit, 50%, 100%, 200%, Zoom in, Zoom out"
+  },
+  {
+   "interactions": [
+    "editor.copy-all-text"
+   ],
+   "recipe": "editor_text.copy_all",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:36:28Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text: Copy all text of the picture"
+  },
+  {
+   "interactions": [
+    "editor.quick-redact"
+   ],
+   "recipe": "editor_text.quick_redact",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:36:40Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Quick redact: Email addresses in its menu covers an email address"
+  },
+  {
+   "interactions": [
+    "review.encrypt"
+   ],
+   "recipe": "encrypt_buttons.review",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:36:16Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can watch the clip"
+  },
+  {
+   "interactions": [
+    "cli.launcher-upload-encrypt",
+    "cli.open"
+   ],
+   "recipe": "encrypt_files.command",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:36:52Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "putgd --upload --encrypt -- FILES uploads them encrypted, as the file manager's entry does"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:37:06Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload encrypted with put.gd"
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:37:26Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  },
+  {
+   "interactions": [
+    "shell.drop-album"
+   ],
+   "recipe": "entries.album_drop",
+   "desktop": "debian-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:37:49Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drop pictures from a file manager on Album to add them to the album"
+  },
+  {
+   "interactions": [
+    "editor.copy-all-text"
+   ],
+   "recipe": "editor_text.copy_all",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:33Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text: Copy all text of the picture"
+  },
+  {
+   "interactions": [
+    "editor.quick-redact"
+   ],
+   "recipe": "editor_text.quick_redact",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:46Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Quick redact: Email addresses in its menu covers an email address"
+  },
+  {
+   "interactions": [
+    "editor.encrypt"
+   ],
+   "recipe": "encrypt_buttons.image",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:22Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can open the picture"
+  },
+  {
+   "interactions": [
+    "review.encrypt"
+   ],
+   "recipe": "encrypt_buttons.review",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:08Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can watch the clip"
+  },
+  {
+   "interactions": [
+    "cli.launcher-upload-encrypt",
+    "cli.open"
+   ],
+   "recipe": "encrypt_files.command",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:59Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "putgd --upload --encrypt -- FILES uploads them encrypted, as the file manager's entry does"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:50:15Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload encrypted with put.gd"
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:50:36Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  },
+  {
+   "interactions": [
+    "shell.command-album",
+    "tray.menu-album",
+    "tray.menu-album-images",
+    "shell.album-menu-images"
+   ],
+   "recipe": "entries.album_entries",
+   "desktop": "kubuntu-kde-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:51:11Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Album (Make an album): opens the album"
+  },
+  {
+   "interactions": [
+    "editor.quick-redact"
+   ],
+   "recipe": "editor_text.quick_redact",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:47Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Quick redact: Email addresses in its menu covers an email address"
+  },
+  {
+   "interactions": [
+    "editor.encrypt"
+   ],
+   "recipe": "encrypt_buttons.image",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:28Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can open the picture"
+  },
+  {
+   "interactions": [
+    "cli.launcher-upload-encrypt",
+    "cli.open"
+   ],
+   "recipe": "encrypt_files.command",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:50:06Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "putgd --upload --encrypt -- FILES uploads them encrypted, as the file manager's entry does"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:50:27Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload encrypted with put.gd"
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:51:07Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  },
+  {
+   "interactions": [
+    "shell.drop-album"
+   ],
+   "recipe": "entries.album_drop",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:52:04Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drop pictures from a file manager on Album to add them to the album"
+  },
+  {
+   "interactions": [
+    "shell.command-album",
+    "tray.menu-album",
+    "tray.menu-album-images",
+    "shell.album-menu-images"
+   ],
+   "recipe": "entries.album_entries",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:51:41Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "editor.tool-highlight"
+   ],
+   "recipe": "editor.tool_highlight",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:36:18Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Highlight tool"
+  },
+  {
+   "interactions": [
+    "editor.tool-pen"
+   ],
+   "recipe": "editor.tool_pen",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:35:46Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Pen tool (freehand)"
+  },
+  {
+   "interactions": [
+    "editor.tool-rectangle"
+   ],
+   "recipe": "editor.tool_rectangle",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:35:06Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Rectangle tool"
+  },
+  {
+   "interactions": [
+    "editor.window-close"
+   ],
+   "recipe": "editor.window_chrome",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:37:08Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Close window asks to discard, Minimize / Maximize"
+  },
+  {
+   "interactions": [
+    "editor.zoom"
+   ],
+   "recipe": "editor.zoom_pan",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:36:48Z",
+   "code": "tools/lab/surface_driver/recipes/editor.py@2e0b39a20b0cc9adde40628e427d7620a13dadc6",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Zoom menu: Fit, 50%, 100%, 200%, Zoom in, Zoom out"
+  },
+  {
+   "interactions": [
+    "editor.copy-all-text"
+   ],
+   "recipe": "editor_text.copy_all",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:37:42Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text: Copy all text of the picture"
+  },
+  {
+   "interactions": [
+    "editor.quick-redact"
+   ],
+   "recipe": "editor_text.quick_redact",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:38:00Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Quick redact: Email addresses in its menu covers an email address"
+  },
+  {
+   "interactions": [
+    "editor.encrypt"
+   ],
+   "recipe": "encrypt_buttons.image",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:37:26Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can open the picture"
+  },
+  {
+   "interactions": [
+    "editor.copy-all-text"
+   ],
+   "recipe": "editor_text.copy_all",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:43Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text: Copy all text of the picture"
+  },
+  {
+   "interactions": [
+    "editor.quick-redact"
+   ],
+   "recipe": "editor_text.quick_redact",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:50:01Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Quick redact: Email addresses in its menu covers an email address"
+  },
+  {
+   "interactions": [
+    "editor.encrypt"
+   ],
+   "recipe": "encrypt_buttons.image",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:25Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can open the picture"
+  },
+  {
+   "interactions": [
+    "review.encrypt"
+   ],
+   "recipe": "encrypt_buttons.review",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:05Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can watch the clip"
+  },
+  {
+   "interactions": [
+    "cli.launcher-upload-encrypt",
+    "cli.open"
+   ],
+   "recipe": "encrypt_files.command",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:50:22Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "putgd --upload --encrypt -- FILES uploads them encrypted, as the file manager's entry does"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:50:45Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload encrypted with put.gd"
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:51:14Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  },
+  {
+   "interactions": [
+    "shortcut.region-encrypted-check"
+   ],
+   "recipe": "encrypted_flows.region_encrypted_untested",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:51:28Z",
+   "code": "tools/lab/surface_driver/recipes/encrypted_flows.py@fe9cff74605878657be28d6ff0ccb571764d953b",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Capture region (encrypted) hotkey before Test upload and link opens Destinations at the destination's Encrypted links card"
+  },
+  {
+   "interactions": [
+    "editor.copy-all-text"
+   ],
+   "recipe": "editor_text.copy_all",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:52Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text: Copy all text of the picture"
+  },
+  {
+   "interactions": [
+    "editor.quick-redact"
+   ],
+   "recipe": "editor_text.quick_redact",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:50:11Z",
+   "code": "tools/lab/surface_driver/recipes/editor_text.py@29c3645bd90b9a4990d2fc14457cb970ffad1188",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Quick redact: Email addresses in its menu covers an email address"
+  },
+  {
+   "interactions": [
+    "editor.encrypt"
+   ],
+   "recipe": "encrypt_buttons.image",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:49:36Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can open the picture"
+  },
+  {
+   "interactions": [
+    "cli.launcher-upload-encrypt",
+    "cli.open"
+   ],
+   "recipe": "encrypt_files.command",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:50:31Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "putgd --upload --encrypt -- FILES uploads them encrypted, as the file manager's entry does"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:50:51Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload encrypted with put.gd"
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T01:51:19Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "encrypt_buttons.review",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v26.1231.13071-nightly",
+   "at": "2027-01-01T01:49:11Z"
+  },
+  {
+   "recipe": "encrypt_buttons.review",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "build": "v26.1231.13071-nightly",
+   "at": "2027-01-01T01:49:15Z"
+  },
+  {
+   "recipe": "entries.album_drop",
+   "desktop": "nixos-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "build": "v26.1231.13071-nightly",
+   "at": "2027-01-01T01:52:10Z"
+  }
+ ]
+}
