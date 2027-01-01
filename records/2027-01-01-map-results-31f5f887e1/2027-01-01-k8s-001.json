@@ -1,0 +1,2112 @@
+{
+ "schemaVersion": 2,
+ "campaign": "k8s",
+ "checks": [
+  {
+   "interactions": [
+    "editor.encrypt"
+   ],
+   "recipe": "encrypt_buttons.image",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:33:01Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can open the picture"
+  },
+  {
+   "interactions": [
+    "review.encrypt"
+   ],
+   "recipe": "encrypt_buttons.review",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:32:35Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can watch the clip"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:33:29Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload encrypted with put.gd"
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:34:01Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  },
+  {
+   "interactions": [
+    "shell.command-album",
+    "tray.menu-album",
+    "tray.menu-album-images",
+    "shell.album-menu-images"
+   ],
+   "recipe": "entries.album_entries",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:36:08Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Album (Make an album): opens the album"
+  },
+  {
+   "interactions": [
+    "shortcut.upload-files",
+    "tray.menu-upload-files",
+    "shell.upload-menu-files"
+   ],
+   "recipe": "entries.upload_files",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:34:53Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload files… (unbound by default)"
+  },
+  {
+   "interactions": [
+    "errors.filter"
+   ],
+   "recipe": "error_log.filters",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:37:40Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Kind of action, search and Open problems only"
+  },
+  {
+   "interactions": [
+    "errors.unlock"
+   ],
+   "recipe": "error_log.unlock",
+   "desktop": "aurora-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:38:22Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "cli.launcher-upload-encrypt",
+    "cli.open"
+   ],
+   "recipe": "encrypt_files.command",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:39:35Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "putgd --upload --encrypt -- FILES uploads them encrypted, as the file manager's entry does"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:40:00Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload encrypted with put.gd"
+  },
+  {
+   "interactions": [
+    "shell.drop-album"
+   ],
+   "recipe": "entries.album_drop",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:41:19Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drop pictures from a file manager on Album to add them to the album"
+  },
+  {
+   "interactions": [
+    "shell.command-album",
+    "tray.menu-album",
+    "tray.menu-album-images",
+    "shell.album-menu-images"
+   ],
+   "recipe": "entries.album_entries",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:40:51Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Album (Make an album): opens the album"
+  },
+  {
+   "interactions": [
+    "errors.clear"
+   ],
+   "recipe": "error_log.clear",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:43:13Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Clear… (resolved entries or all)"
+  },
+  {
+   "interactions": [
+    "errors.table"
+   ],
+   "recipe": "error_log.table",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:41:59Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Error log rows (time, action, item, destination, message, status)"
+  },
+  {
+   "interactions": [
+    "errors.copy-again"
+   ],
+   "recipe": "everyday.copy_again",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:43:53Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy again (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "history.copy-text"
+   ],
+   "recipe": "everyday.copy_text",
+   "desktop": "fedora-gnome-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:43:32Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text (from the local copy of a picture)"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:40:45Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:41:12Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  },
+  {
+   "interactions": [
+    "shell.drop-album"
+   ],
+   "recipe": "entries.album_drop",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:42:16Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "shortcut.upload-files",
+    "tray.menu-upload-files",
+    "shell.upload-menu-files"
+   ],
+   "recipe": "entries.upload_files",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:41:52Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "errors.clear"
+   ],
+   "recipe": "error_log.clear",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:46:14Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Clear… (resolved entries or all)"
+  },
+  {
+   "interactions": [
+    "errors.filter"
+   ],
+   "recipe": "error_log.filters",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:45:03Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Kind of action, search and Open problems only"
+  },
+  {
+   "interactions": [
+    "errors.table"
+   ],
+   "recipe": "error_log.table",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:43:17Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Error log rows (time, action, item, destination, message, status)"
+  },
+  {
+   "interactions": [
+    "errors.unlock"
+   ],
+   "recipe": "error_log.unlock",
+   "desktop": "fedora44-budgie-wayland",
+   "package": "rpm",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:46:50Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "shortcut.upload-files",
+    "tray.menu-upload-files",
+    "shell.upload-menu-files"
+   ],
+   "recipe": "entries.upload_files",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:00:44Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "errors.filter"
+   ],
+   "recipe": "error_log.filters",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:02:56Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Kind of action, search and Open problems only"
+  },
+  {
+   "interactions": [
+    "errors.copy-again"
+   ],
+   "recipe": "everyday.copy_again",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:05:02Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy again (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "history.copy-text"
+   ],
+   "recipe": "everyday.copy_text",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:03:18Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text (from the local copy of a picture)"
+  },
+  {
+   "interactions": [
+    "history.remove-only"
+   ],
+   "recipe": "everyday.remove_only",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:04:24Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Remove from History only… on an item whose destination was removed (asks first)"
+  },
+  {
+   "interactions": [
+    "errors.retry-local-copy"
+   ],
+   "recipe": "everyday.retry_local_copy",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:06:28Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Retry local copy (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "errors.show-in-history"
+   ],
+   "recipe": "everyday.show_in_history",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:05:49Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Show in History (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "history.show-qr"
+   ],
+   "recipe": "everyday.show_qr",
+   "desktop": "mint-cinnamon-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:03:48Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "QR code: a window with the link as a code"
+  },
+  {
+   "interactions": [
+    "errors.table"
+   ],
+   "recipe": "error_log.table",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:57:52Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "errors.copy-again"
+   ],
+   "recipe": "everyday.copy_again",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:58:30Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "history.filmstrip-action",
+    "history.filmstrip-details"
+   ],
+   "recipe": "everyday.filmstrip_buttons",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:58:15Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "errors.open-destination"
+   ],
+   "recipe": "everyday.open_destination",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:58:51Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "errors.remove-from-history"
+   ],
+   "recipe": "everyday.remove_from_history",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:59:02Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "history.remove-only"
+   ],
+   "recipe": "everyday.remove_only",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:58:04Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "errors.show-in-history"
+   ],
+   "recipe": "everyday.show_in_history",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:58:41Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "errors.test-again"
+   ],
+   "recipe": "everyday.test_again",
+   "desktop": "neon-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:58:25Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "shortcut.region-encrypted"
+   ],
+   "recipe": "encrypted_flows.shortcut_region_encrypted",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:47:52Z",
+   "code": "tools/lab/surface_driver/recipes/encrypted_flows.py@fe9cff74605878657be28d6ff0ccb571764d953b",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Capture region (encrypted) (unbound by default)"
+  },
+  {
+   "interactions": [
+    "shortcut.upload-encrypted"
+   ],
+   "recipe": "encrypted_flows.shortcut_upload_encrypted",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:49:06Z",
+   "code": "tools/lab/surface_driver/recipes/encrypted_flows.py@fe9cff74605878657be28d6ff0ccb571764d953b",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload encrypted files… (unbound by default)"
+  },
+  {
+   "interactions": [
+    "tray.menu-capture-region-encrypted"
+   ],
+   "recipe": "encrypted_flows.tray_region_encrypted",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:47:08Z",
+   "code": "tools/lab/surface_driver/recipes/encrypted_flows.py@fe9cff74605878657be28d6ff0ccb571764d953b",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Other captures ▸ Capture region (encrypted)"
+  },
+  {
+   "interactions": [
+    "tray.menu-upload-encrypted"
+   ],
+   "recipe": "encrypted_flows.tray_upload_encrypted",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:48:23Z",
+   "code": "tools/lab/surface_driver/recipes/encrypted_flows.py@fe9cff74605878657be28d6ff0ccb571764d953b",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Files & albums ▸ Upload encrypted files…"
+  },
+  {
+   "interactions": [
+    "shell.upload-menu-encrypted-check"
+   ],
+   "recipe": "encrypted_flows.upload_encrypted_untested",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:49:32Z",
+   "code": "tools/lab/surface_driver/recipes/encrypted_flows.py@fe9cff74605878657be28d6ff0ccb571764d953b",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload ▾: Upload encrypted files… before Test upload and link opens Destinations at the destination's Encrypted links card"
+  },
+  {
+   "interactions": [
+    "shell.region-menu-encrypted"
+   ],
+   "recipe": "encrypted_flows.window_region_encrypted",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:47:29Z",
+   "code": "tools/lab/surface_driver/recipes/encrypted_flows.py@fe9cff74605878657be28d6ff0ccb571764d953b",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Capture region ▾: Capture region (encrypted)"
+  },
+  {
+   "interactions": [
+    "shell.upload-menu-encrypted"
+   ],
+   "recipe": "encrypted_flows.window_upload_encrypted",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:48:45Z",
+   "code": "tools/lab/surface_driver/recipes/encrypted_flows.py@fe9cff74605878657be28d6ff0ccb571764d953b",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload ▾: Upload encrypted files…"
+  },
+  {
+   "interactions": [
+    "shell.drop-album"
+   ],
+   "recipe": "entries.album_drop",
+   "desktop": "neon-unstable-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:46:46Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drop pictures from a file manager on Album to add them to the album"
+  },
+  {
+   "interactions": [
+    "review.encrypt"
+   ],
+   "recipe": "encrypt_buttons.review",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:33:51Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Encrypt, beside Upload: only someone with the link can watch the clip"
+  },
+  {
+   "interactions": [
+    "cli.launcher-upload-encrypt",
+    "cli.open"
+   ],
+   "recipe": "encrypt_files.command",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:34:20Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "putgd --upload --encrypt -- FILES uploads them encrypted, as the file manager's entry does"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:34:50Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload encrypted with put.gd"
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:35:45Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  },
+  {
+   "interactions": [
+    "shell.region-menu-encrypted"
+   ],
+   "recipe": "encrypted_flows.window_region_encrypted",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:38:57Z",
+   "code": "tools/lab/surface_driver/recipes/encrypted_flows.py@fe9cff74605878657be28d6ff0ccb571764d953b",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Capture region ▾: Capture region (encrypted)"
+  },
+  {
+   "interactions": [
+    "shell.drop-album"
+   ],
+   "recipe": "entries.album_drop",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:38:25Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drop pictures from a file manager on Album to add them to the album"
+  },
+  {
+   "interactions": [
+    "shell.command-album",
+    "tray.menu-album",
+    "tray.menu-album-images",
+    "shell.album-menu-images"
+   ],
+   "recipe": "entries.album_entries",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:37:44Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Album (Make an album): opens the album"
+  },
+  {
+   "interactions": [
+    "shortcut.upload-files",
+    "tray.menu-upload-files",
+    "shell.upload-menu-files"
+   ],
+   "recipe": "entries.upload_files",
+   "desktop": "nixos-kde-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:36:44Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Upload files… (unbound by default)"
+  },
+  {
+   "interactions": [
+    "history.filmstrip-action",
+    "history.filmstrip-details"
+   ],
+   "recipe": "everyday.filmstrip_buttons",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:27:45Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Under the filmstrip of a narrow window: Copy link, or Retry upload on a failed item"
+  },
+  {
+   "interactions": [
+    "errors.open-destination"
+   ],
+   "recipe": "everyday.open_destination",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:29:06Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Open destination settings (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "errors.remove-from-history"
+   ],
+   "recipe": "everyday.remove_from_history",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:29:42Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Remove from History only (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "history.remove-only"
+   ],
+   "recipe": "everyday.remove_only",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:27:04Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Remove from History only… on an item whose destination was removed (asks first)"
+  },
+  {
+   "interactions": [
+    "errors.retry-deletion"
+   ],
+   "recipe": "everyday.retry_deletion",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:28:21Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Retry deletion (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "errors.retry-local-copy"
+   ],
+   "recipe": "everyday.retry_local_copy",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:28:41Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Retry local copy (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "history.show-qr"
+   ],
+   "recipe": "everyday.show_qr",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:26:30Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "QR code: a window with the link as a code"
+  },
+  {
+   "interactions": [
+    "cli.launcher-upload-encrypt",
+    "cli.open"
+   ],
+   "recipe": "encrypt_files.command",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:39:53Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "putgd --upload --encrypt -- FILES uploads them encrypted, as the file manager's entry does"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:40:09Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:40:31Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  },
+  {
+   "interactions": [
+    "shell.drop-album"
+   ],
+   "recipe": "entries.album_drop",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:41:58Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "shell.command-album",
+    "tray.menu-album",
+    "tray.menu-album-images",
+    "shell.album-menu-images"
+   ],
+   "recipe": "entries.album_entries",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:41:36Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "shortcut.upload-files",
+    "tray.menu-upload-files",
+    "shell.upload-menu-files"
+   ],
+   "recipe": "entries.upload_files",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:41:02Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "errors.table"
+   ],
+   "recipe": "error_log.table",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:42:46Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Error log rows (time, action, item, destination, message, status)"
+  },
+  {
+   "interactions": [
+    "errors.unlock"
+   ],
+   "recipe": "error_log.unlock",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:43:24Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The check passed."
+  },
+  {
+   "interactions": [
+    "history.copy-text"
+   ],
+   "recipe": "everyday.copy_text",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:26:16Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text (from the local copy of a picture)"
+  },
+  {
+   "interactions": [
+    "errors.remove-from-history"
+   ],
+   "recipe": "everyday.remove_from_history",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:29:41Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Remove from History only (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "history.remove-only"
+   ],
+   "recipe": "everyday.remove_only",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:27:09Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Remove from History only… on an item whose destination was removed (asks first)"
+  },
+  {
+   "interactions": [
+    "errors.retry-deletion"
+   ],
+   "recipe": "everyday.retry_deletion",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:27:54Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Retry deletion (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "errors.retry-local-copy"
+   ],
+   "recipe": "everyday.retry_local_copy",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:28:41Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Retry local copy (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "errors.save-diagnostics"
+   ],
+   "recipe": "everyday.save_diagnostics",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:29:03Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Save diagnostics for this error (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "errors.show-in-history"
+   ],
+   "recipe": "everyday.show_in_history",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:28:22Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Show in History (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "history.show-qr"
+   ],
+   "recipe": "everyday.show_qr",
+   "desktop": "ubuntu-budgie-wayland",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:26:35Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "QR code: a window with the link as a code"
+  },
+  {
+   "interactions": [
+    "cli.launcher-upload-encrypt",
+    "cli.open"
+   ],
+   "recipe": "encrypt_files.command",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:39:27Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "putgd --upload --encrypt -- FILES uploads them encrypted, as the file manager's entry does"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:39:46Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Right-click a file in the file manager → Upload encrypted with put.gd"
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:40:20Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  },
+  {
+   "interactions": [
+    "shell.drop-album"
+   ],
+   "recipe": "entries.album_drop",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:42:16Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Drop pictures from a file manager on Album to add them to the album"
+  },
+  {
+   "interactions": [
+    "shell.command-album",
+    "tray.menu-album",
+    "tray.menu-album-images",
+    "shell.album-menu-images"
+   ],
+   "recipe": "entries.album_entries",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:41:36Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "shortcut.upload-files",
+    "tray.menu-upload-files",
+    "shell.upload-menu-files"
+   ],
+   "recipe": "entries.upload_files",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:40:58Z",
+   "issue": 670,
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "errors.clear"
+   ],
+   "recipe": "error_log.clear",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:44:32Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Clear… (resolved entries or all)"
+  },
+  {
+   "interactions": [
+    "errors.filter"
+   ],
+   "recipe": "error_log.filters",
+   "desktop": "ubuntu-budgie-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:43:29Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "review.encrypt"
+   ],
+   "recipe": "encrypt_buttons.review",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:32:41Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_buttons.py@e4aee86b7ff2011ab0d7b9cbb0a22b29f9570b56",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "cli.launcher-upload-encrypt",
+    "cli.open"
+   ],
+   "recipe": "encrypt_files.command",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:32:58Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "putgd --upload --encrypt -- FILES uploads them encrypted, as the file manager's entry does"
+  },
+  {
+   "interactions": [
+    "event.file-manager-upload-encrypted"
+   ],
+   "recipe": "encrypt_files.file_manager",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:33:11Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "general.file-manager-folders"
+   ],
+   "recipe": "encrypt_files.folders",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:33:41Z",
+   "code": "tools/lab/surface_driver/recipes/encrypt_files.py@f7cb89ae0871ccba3e4552a709342bc604443eb1",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "File manager: Folders (upload as a ZIP, or each file)"
+  },
+  {
+   "interactions": [
+    "shell.drop-album"
+   ],
+   "recipe": "entries.album_drop",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:36:07Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test stopped before it could judge anything."
+  },
+  {
+   "interactions": [
+    "shell.command-album",
+    "tray.menu-album",
+    "tray.menu-album-images",
+    "shell.album-menu-images"
+   ],
+   "recipe": "entries.album_entries",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:35:52Z",
+   "code": "tools/lab/surface_driver/recipes/entries.py@46139a19e053ee78203c1cf883286ee6fe9fc5af",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Album (Make an album): opens the album"
+  },
+  {
+   "interactions": [
+    "errors.clear"
+   ],
+   "recipe": "error_log.clear",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:37:07Z",
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Clear… (resolved entries or all)"
+  },
+  {
+   "interactions": [
+    "errors.filter"
+   ],
+   "recipe": "error_log.filters",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:00:04Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "errors.table"
+   ],
+   "recipe": "error_log.table",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T03:59:03Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/error_log.py@18ff7cf87b5a8105bc2dd03d02ca34253004e420",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "errors.copy-again"
+   ],
+   "recipe": "everyday.copy_again",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:05:43Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "history.copy-text"
+   ],
+   "recipe": "everyday.copy_text",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:00:28Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Copy text (from the local copy of a picture)"
+  },
+  {
+   "interactions": [
+    "errors.open-destination"
+   ],
+   "recipe": "everyday.open_destination",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:06:46Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Open destination settings (a selected entry's next step)"
+  },
+  {
+   "interactions": [
+    "history.remove-only"
+   ],
+   "recipe": "everyday.remove_only",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:01:02Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Remove from History only… on an item whose destination was removed (asks first)"
+  },
+  {
+   "interactions": [
+    "errors.retry-deletion"
+   ],
+   "recipe": "everyday.retry_deletion",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "couldnt-run",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:04:58Z",
+   "issue": 856,
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "The test couldn’t find or reach something on the screen."
+  },
+  {
+   "interactions": [
+    "errors.save-diagnostics"
+   ],
+   "recipe": "everyday.save_diagnostics",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "result": "passed",
+   "build": "v26.1231.13071-nightly",
+   "commit": "4496b7189088f6efd816c70c5bc93f92381805a1",
+   "at": "2027-01-01T04:06:12Z",
+   "code": "tools/lab/surface_driver/recipes/everyday.py@a800b2a55eed077e7c08c771bb05768813f9a10e",
+   "source": {
+    "files": "04f25be2be77d4a118181c09c330468a7a6fbeaa3bd42429aabfd106c889475d",
+    "commit": "78cb2890b10c968c9b05245656af8e0ec9e32e54",
+    "changed": false
+   },
+   "sentence": "Save diagnostics for this error (a selected entry's next step)"
+  }
+ ],
+ "unexplained": [
+  {
+   "recipe": "everyday.copy_text",
+   "desktop": "omarchy-hyprland-wayland",
+   "package": "appimage",
+   "placement": "container",
+   "build": "v26.1231.13071-nightly",
+   "at": "2027-01-01T04:26:03Z"
+  },
+  {
+   "recipe": "entries.upload_files",
+   "desktop": "ubuntu-gnome-x11",
+   "package": "deb",
+   "placement": "container",
+   "build": "v26.1231.13071-nightly",
+   "at": "2027-01-01T03:34:35Z"
+  }
+ ]
+}
