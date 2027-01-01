@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-plasma-upload-3692](2027-01-01-plasma-upload-3692/README.md) | #3692 | Opening an upload from Show Desktop on Debian 13 KDE |
 | [2027-01-01-copy-text-spaces-4330](2027-01-01-copy-text-spaces-4330/README.md) | #4330 | Copy text keeps the space in SOUP IN |
 | [2027-01-01-site-68-stable-27101](2027-01-01-site-68-stable-27101/README.md) | #27101 | New in put.gd 27.101 |
 | [2027-01-01-map-results-e05c2b31ef](2027-01-01-map-results-e05c2b31ef/README.md) | — | Results of automated runs for map.put.gd, 2027-01-01 |
