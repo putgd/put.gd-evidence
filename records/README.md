@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-scroll-footer-beside-menu-4427-r2](2027-01-02-scroll-footer-beside-menu-4427-r2/README.md) | #4374, #4427 | Scrolling capture footer beside sticky side menu (#4427, #4374) |
 | [2027-01-02-fractional-region-crop-4745](2027-01-02-fractional-region-crop-4745/README.md) | #4745 | Fractional-scale region crop before and after (#4745) |
 | [2027-01-02-scroll-footer-beside-menu-4427](2027-01-02-scroll-footer-beside-menu-4427/README.md) | #4427 | Scrolling capture footer beside sticky side menu (#4427) |
 | [2027-01-02-4741-queued-image-memory](2027-01-02-4741-queued-image-memory/README.md) | #4741, #4742 | Before/after large multi-monitor desktop capture (#4741 / PR #4742) |
