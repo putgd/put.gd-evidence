@@ -12,3 +12,14 @@ I uploaded a synthetic picture to an isolated loopback receiver in disposable co
 | Kubuntu 26.04 Plasma X11 | AppImage | [Logo](kde-x11-app-banner.png) | [Logo](kde-x11-app-list.png) |
 
 The DEB screenshots use 27.101.13331 except for the X11 DEB list, which uses 27.102.13357-dev+g025198554e1d from the notification link check. GLX reported llvmpipe on X11 and Intel UHD Graphics 770 on the Wayland desktop. No encoding was involved.
+
+## Fix for [issue 4729](https://github.com/putgd/put.gd-desktop/issues/4729)
+
+In both sessions, the logo appeared and Raven grouped two notifications under put.gd.
+
+| Budgie | Banner | Raven |
+| --- | --- | --- |
+| X11 | [Logo](budgie-x11-fixed-banner.png) | [Two uploads](budgie-x11-fixed-list.png) |
+| Wayland | [Logo](budgie-wayland-fixed-banner.png) | [Two uploads](budgie-wayland-fixed-list.png) |
+
+These were local test AppImages assembled with the resident and CLI from 37137dff6898e0a2ac81aab4544a7337900bdd80 (27.102.13367-dev+g37137dff6898), built on Ubuntu 24.04. The runtime, bundled libraries and remaining helpers came from the stable image. On X11 the first click exposed a UI version mismatch in that assembly. With the matching branch UI included, the click opened the uploaded item in History as expected on this base. On Wayland the portal launched Firefox without a display. Once the test desktop supplied the display variables to Firefox, clicking the banner fetched the exact uploaded picture. On both desktops the button in a failed upload notification saved a local diagnostics archive.
