@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-map-results-8a3785fb3c](2027-01-02-map-results-8a3785fb3c/README.md) | — | Results of automated runs for map.put.gd, 2027-01-02 |
 | [2027-01-02-pr4727-c5f1b1f-installed-deb](2027-01-02-pr4727-c5f1b1f-installed-deb/README.md) | #4727 | Installed Ubuntu 26.04 `.deb` Verification for PR #4727 (Head `c5f1b1f7d6`) |
 | [2027-01-02-debian-scroll-pointer](2027-01-02-debian-scroll-pointer/README.md) | — | Two I-beams in a scrolling capture |
 | [2027-01-02-pr4726-r2-mixed-wording](2027-01-02-pr4726-r2-mixed-wording/README.md) | #4676, #4726 | PR #4726 (#4676) Round 2 — Updated Skipped-Item Wording on Kubuntu & Ubuntu GNOME |
