@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-stable-update-checks-13331](2027-01-02-stable-update-checks-13331/README.md) | #13331 | Stable update checks for 27.101.13331 |
 | [2027-01-02-4706-update-notification](2027-01-02-4706-update-notification/README.md) | — | Clicking the update notification on Plasma X11 |
 | [2027-01-01-site-27-101](2027-01-01-site-27-101/README.md) | #101 | put.gd 27.101 site and README pictures |
 | [2027-01-01-copy-text-after-i-4330](2027-01-01-copy-text-after-i-4330/README.md) | #4330 | Copy text keeps the space after I |
