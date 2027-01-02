@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-pr4726-r2-mixed-wording](2027-01-02-pr4726-r2-mixed-wording/README.md) | #4676, #4726 | PR #4726 (#4676) Round 2 — Updated Skipped-Item Wording on Kubuntu & Ubuntu GNOME |
+| [2027-01-02-plasma-outline-4697-utility](2027-01-02-plasma-outline-4697-utility/README.md) | #4697 | Plasma live region selection outline fix (#4697) |
 | [2027-01-02-prs-4726-4727-4728-installed-deb](2027-01-02-prs-4726-4727-4728-installed-deb/README.md) | #4676, #4677, #4678, #4726, #4727, #4728 | Installed Ubuntu 26.04 `.deb` Verification for PRs #4726 (#4676), #4727 (#4677), and #4728 (#4678) |
 | [2027-01-02-map-results-adcde719de](2027-01-02-map-results-adcde719de/README.md) | — | Results of automated runs for map.put.gd, 2027-01-02 |
 | [2027-01-02-plasma-live-region-4697](2027-01-02-plasma-live-region-4697/README.md) | #4697 | Plasma Wayland live region captures, issue #4697 |
