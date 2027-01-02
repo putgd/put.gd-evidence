@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-4706-x11-links](2027-01-02-4706-x11-links/README.md) | — | Clicking a notification on X11 |
 | [2027-01-02-kubuntu-2610-region-result](2027-01-02-kubuntu-2610-region-result/README.md) | — | Kubuntu 26.10 region capture before and after putgd/put.gd-desktop#4723 |
 | [2027-01-02-kubuntu-2610-selector](2027-01-02-kubuntu-2610-selector/README.md) | — | Selecting text on Kubuntu 26.10 closes the overlay without copying |
 | [2027-01-02-stable-update-checks-13331](2027-01-02-stable-update-checks-13331/README.md) | #13331 | Stable update checks for 27.101.13331 |
