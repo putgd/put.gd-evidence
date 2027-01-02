@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-4674-konsole-whole-screen](2027-01-02-4674-konsole-whole-screen/README.md) | #4674 | Whole-screen Konsole scrolling capture at 200 % (#4674) |
+| [2027-01-02-3759-live-chat](2027-01-02-3759-live-chat/README.md) | #3759 | Live side chat scrolling capture before and after #3759 |
 | [2027-01-02-kwin-region-odd-monitor-offset](2027-01-02-kwin-region-odd-monitor-offset/README.md) | — | Plasma Wayland shifts a region capture on an offset 150% screen |
 | [2027-01-02-4680-ring-fractional-scale](2027-01-02-4680-ring-fractional-scale/README.md) | #4680 | Selection and recording bounds ring at fractional display scales (#4680) |
 | [2027-01-02-pr4735-still-starting-notice](2027-01-02-pr4735-still-starting-notice/README.md) | #4709, #4735 | PR #4735 (#4709) — "put.gd is still starting" notice on GNOME Wayland |
