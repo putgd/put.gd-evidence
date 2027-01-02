@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-kwin-region-odd-monitor-offset](2027-01-02-kwin-region-odd-monitor-offset/README.md) | — | Plasma Wayland shifts a region capture on an offset 150% screen |
 | [2027-01-02-4680-ring-fractional-scale](2027-01-02-4680-ring-fractional-scale/README.md) | #4680 | Selection and recording bounds ring at fractional display scales (#4680) |
 | [2027-01-02-pr4735-still-starting-notice](2027-01-02-pr4735-still-starting-notice/README.md) | #4709, #4735 | PR #4735 (#4709) — "put.gd is still starting" notice on GNOME Wayland |
 | [2027-01-02-pr4734-s3-r2-link-example](2027-01-02-pr4734-s3-r2-link-example/README.md) | #4698, #4734 | PR #4734 (#4698) — S3 and R2 link example slash |
