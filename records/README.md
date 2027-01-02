@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-nightly-27.102.13383](2027-01-02-nightly-27.102.13383/README.md) | — | Nightly checks for v27.102.13383-nightly |
 | [2027-01-02-matrix-screenshots-805a4379d5](2027-01-02-matrix-screenshots-805a4379d5/README.md) | — | Matrix screenshots for v27.102.13383-nightly |
 | [2027-01-02-map-results-805a4379d5](2027-01-02-map-results-805a4379d5/README.md) | — | Results of automated runs for map.put.gd, 2027-01-02 |
 | [2027-01-02-map-results-8a3785fb3c](2027-01-02-map-results-8a3785fb3c/README.md) | — | Results of automated runs for map.put.gd, 2027-01-02 |
