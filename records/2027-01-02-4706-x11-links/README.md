@@ -26,3 +26,5 @@ In separate private D-Bus checks the server offering only body text received “
 The [27.101.13331 notification](plasma-update-before.png) brought [History](plasma-update-history.png) back instead of opening the release page. The published build used an unmanaged DEB and a private feed that advertised a fictitious 99.101.7. No update was installed.
 
 The branch was subsequently rebased to 9ef88954cd9e022496677ccc5df71e1ffc7cea44. Neither TrayController file nor NativeTray.cpp changed between those builds. The pictures above are from the pre-rebase build.
+
+For the [comparison banner](plasma-comparison-update.png), a test-only build of 025198554e1d let the update checker treat the development DEB as stable 27.101.13331 only for the loopback feed. That change stayed in the container. A real click opened [Firefox](plasma-comparison-firefox.png) at the exact GitHub release tag URL for v99.101.7, confirmed in browser history. GitHub returned the expected 404 for the invented tag. The welcome prompt covers part of the page.
