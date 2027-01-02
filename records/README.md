@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-01-site-27-101](2027-01-01-site-27-101/README.md) | #101 | put.gd 27.101 site and README pictures |
 | [2027-01-01-copy-text-after-i-4330](2027-01-01-copy-text-after-i-4330/README.md) | #4330 | Copy text keeps the space after I |
 | [2027-01-01-plasma-upload-3692](2027-01-01-plasma-upload-3692/README.md) | #3692 | Opening an upload from Show Desktop on Debian 13 KDE |
 | [2027-01-01-copy-text-spaces-4330](2027-01-01-copy-text-spaces-4330/README.md) | #4330 | Copy text keeps the space in SOUP IN |
