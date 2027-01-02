@@ -23,9 +23,9 @@
   "source-delivery.json": "990659f719956eb559f40c57460a0e2b26265c99cd78e1e8e4895feb99961b54"
  },
  "counts": {
-  "passed": 342,
+  "passed": 352,
   "failed": 13,
-  "not run or not finished": 45,
+  "not run or not finished": 35,
   "total": 400,
   "retired": 1
  },
@@ -36,9 +36,9 @@
    "not run or not finished": 26
   },
   "only possible after publishing": {
-   "passed": 0,
+   "passed": 10,
    "failed": 0,
-   "not run or not finished": 17
+   "not run or not finished": 7
   },
   "required before publishing": {
    "passed": 342,
@@ -5466,9 +5466,9 @@
     "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384"
    },
    "list": "only possible after publishing",
-   "status": "not run or not finished",
-   "evidence": "The only result so far is from 27.101.13313-nightly, commit 5459cf11; it does not count for the draft.",
-   "reason": "not run on the draft; it runs on the real cached package the same day the stable is published"
+   "status": "passed",
+   "evidence": "Installed into a Nix profile, putgd-8d5cb4bf6742. Its content hash and signature are the same as in the public cache putgd.cachix.org. It started fresh, captured the whole screen and a dragged region by shortcut, and saved a recording.",
+   "ranOnTheNightly": true
   },
   {
    "id": "B-nixld-nixos-plasma",
@@ -5499,9 +5499,9 @@
     "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384"
    },
    "list": "only possible after publishing",
-   "status": "not run or not finished",
-   "evidence": "The only result so far is from 27.101.13313-nightly, commit 5459cf11; it does not count for the draft.",
-   "reason": "not run on the draft; it runs on the real cached package the same day the stable is published"
+   "status": "passed",
+   "evidence": "Installed into a Nix profile, putgd-8d5cb4bf6742. Its content hash and signature are the same as in the public cache putgd.cachix.org. It started fresh, captured the whole screen and a dragged region by shortcut, and saved a recording.",
+   "ranOnTheNightly": true
   },
   {
    "id": "B-nixld-nixos-hyprland",
@@ -10566,8 +10566,21 @@
     "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384"
    },
    "list": "only possible after publishing",
-   "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "status": "passed",
+   "checks": {
+    "budgie": "PASS",
+    "debian": "PASS",
+    "gnome44": "PASS",
+    "kubuntu": "PASS",
+    "mint": "PASS",
+    "ubuntu": "PASS",
+    "archlinux": "PASS",
+    "debian13": "PASS",
+    "fedora44": "PASS",
+    "fedora45": "PASS",
+    "ubuntu24.04": "PASS",
+    "ubuntu26.04": "PASS"
+   }
   },
   {
    "id": "U-U2",
@@ -10580,8 +10593,15 @@
     "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384"
    },
    "list": "only possible after publishing",
-   "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "status": "passed",
+   "checks": {
+    "archlinux": "PASS",
+    "debian13": "PASS",
+    "fedora44": "PASS",
+    "fedora45": "PASS",
+    "ubuntu24.04": "PASS",
+    "ubuntu26.04": "PASS"
+   }
   },
   {
    "id": "U-U3",
@@ -10610,7 +10630,15 @@
    },
    "list": "only possible after publishing",
    "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "reason": "partly checked, all of it passed: what put.gd answers about the update is checked; nobody clicks in Settings",
+   "checks": {
+    "archlinux": "PASS",
+    "debian13": "PASS",
+    "fedora44": "PASS",
+    "fedora45": "PASS",
+    "ubuntu24.04": "PASS",
+    "ubuntu26.04": "PASS"
+   }
   },
   {
    "id": "U-U5",
@@ -10624,7 +10652,15 @@
    },
    "list": "only possible after publishing",
    "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "reason": "partly checked, all of it passed: settings, history, saved pictures and previews compared over the real repository update, with put.gd running through it; no uploaded entry and no click on its link",
+   "checks": {
+    "archlinux": "PASS",
+    "debian13": "PASS",
+    "fedora44": "PASS",
+    "fedora45": "PASS",
+    "ubuntu24.04": "PASS",
+    "ubuntu26.04": "PASS"
+   }
   },
   {
    "id": "U-U6",
@@ -10637,8 +10673,15 @@
     "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384"
    },
    "list": "only possible after publishing",
-   "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "status": "passed",
+   "checks": {
+    "archlinux": "PASS",
+    "debian13": "PASS",
+    "fedora44": "PASS",
+    "fedora45": "PASS",
+    "ubuntu24.04": "PASS",
+    "ubuntu26.04": "PASS"
+   }
   },
   {
    "id": "U-U7",
@@ -10652,7 +10695,15 @@
    },
    "list": "only possible after publishing",
    "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "reason": "partly checked, all of it passed: the update ran through the command behind the button, by zsync; no real click, no forced full download, no look at the old version's mount",
+   "checks": {
+    "budgie": "PASS",
+    "debian": "PASS",
+    "gnome44": "PASS",
+    "kubuntu": "PASS",
+    "mint": "PASS",
+    "ubuntu": "PASS"
+   }
   },
   {
    "id": "U-U8",
@@ -10665,8 +10716,15 @@
     "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384"
    },
    "list": "only possible after publishing",
-   "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "status": "passed",
+   "checks": {
+    "budgie": "PASS",
+    "debian": "PASS",
+    "gnome44": "PASS",
+    "kubuntu": "PASS",
+    "mint": "PASS",
+    "ubuntu": "PASS"
+   }
   },
   {
    "id": "U-U9",
@@ -10694,8 +10752,15 @@
     "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384"
    },
    "list": "only possible after publishing",
-   "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "status": "passed",
+   "checks": {
+    "budgie": "PASS",
+    "debian": "PASS",
+    "gnome44": "PASS",
+    "kubuntu": "PASS",
+    "mint": "PASS",
+    "ubuntu": "PASS"
+   }
   },
   {
    "id": "U-U11",
@@ -10709,7 +10774,15 @@
    },
    "list": "only possible after publishing",
    "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "reason": "partly checked, all of it passed: started from its login entry after the in-app update; not after appimageupdatetool",
+   "checks": {
+    "budgie": "PASS",
+    "debian": "PASS",
+    "gnome44": "PASS",
+    "kubuntu": "PASS",
+    "mint": "PASS",
+    "ubuntu": "PASS"
+   }
   },
   {
    "id": "U-U12",
@@ -10723,7 +10796,15 @@
    },
    "list": "only possible after publishing",
    "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "reason": "partly checked, all of it passed: refused for a folder that is not writable, and while an update waits for its restart; the other reasons not tried",
+   "checks": {
+    "budgie": "PASS",
+    "debian": "PASS",
+    "gnome44": "PASS",
+    "kubuntu": "PASS",
+    "mint": "PASS",
+    "ubuntu": "PASS"
+   }
   },
   {
    "id": "U-U13",
@@ -10752,7 +10833,15 @@
    },
    "list": "only possible after publishing",
    "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "reason": "partly checked, all of it passed: Check now finds the version; the notification itself is not looked at",
+   "checks": {
+    "budgie": "PASS",
+    "debian": "PASS",
+    "gnome44": "PASS",
+    "kubuntu": "PASS",
+    "mint": "PASS",
+    "ubuntu": "PASS"
+   }
   },
   {
    "id": "U-U15",
@@ -10766,7 +10855,16 @@
    },
    "list": "only possible after publishing",
    "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "checks": {
+    "budgie": "PASS",
+    "debian": "PASS",
+    "gnome44": "PASS",
+    "kubuntu": "PASS",
+    "mint": "PASS",
+    "ubuntu": "FAIL"
+   },
+   "evidence": "Ubuntu read 34.5 MiB before the update and 54.5 MiB after it, over this check's limit of half as much again. So both versions were started three more times each on three machines, in turn. In all 9 pairs the memory that belongs to put.gd alone (RssAnon) was about 22.3 MiB with 26.1221.9027 and 11.8 MiB with 27.101.13331. On the machine of the red reading, the part that comes from files varied by itself (30 to 42 MiB for the old version), because Linux can drop such pages at any time. That made the old version look small.",
+   "reason": "partly checked. One of six desktops went red on its first reading, and the cause was the measuring, see evidence. Measured without a desktop. The 40 MiB limit was checked on real desktops with the same file before publishing, not after an update"
   },
   {
    "id": "U-U16",
@@ -10779,8 +10877,15 @@
     "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384"
    },
    "list": "only possible after publishing",
-   "status": "not run or not finished",
-   "reason": "needs the published feeds, so only after publishing"
+   "status": "passed",
+   "checks": {
+    "budgie": "PASS",
+    "debian": "PASS",
+    "gnome44": "PASS",
+    "kubuntu": "PASS",
+    "mint": "PASS",
+    "ubuntu": "PASS"
+   }
   },
   {
    "id": "N-J-feeds",
@@ -10793,8 +10898,15 @@
     "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384"
    },
    "list": "only possible after publishing",
-   "status": "not run or not finished",
-   "reason": "needs the published repository, so only after publishing"
+   "status": "passed",
+   "checks": {
+    "archlinux": "PASS",
+    "debian13": "PASS",
+    "fedora44": "PASS",
+    "fedora45": "PASS",
+    "ubuntu24.04": "PASS",
+    "ubuntu26.04": "PASS"
+   }
   },
   {
    "id": "N-L-feeds",
@@ -10807,8 +10919,15 @@
     "gitCommit": "8d5cb4bf6742b4644ba65253d99169e339f80384"
    },
    "list": "only possible after publishing",
-   "status": "not run or not finished",
-   "reason": "needs the published repository, so only after publishing"
+   "status": "passed",
+   "checks": {
+    "archlinux": "PASS",
+    "debian13": "PASS",
+    "fedora44": "PASS",
+    "fedora45": "PASS",
+    "ubuntu24.04": "PASS",
+    "ubuntu26.04": "PASS"
+   }
   },
   {
    "id": "X-live",
@@ -23436,6 +23555,166 @@
    "kde-x11 recording.engine_ubuntu26": {
     "27.101.13331": "3 of 3 passed",
     "26.1221.9027": "3 of 3 passed"
+   }
+  }
+ },
+ "releaseDay": {
+  "log": "lines as the scripts printed them",
+  "lines": {
+   "feeds/archlinux": [
+    "PASS N-U1-archlinux 7 assets (1 s)",
+    "PASS N-U2-archlinux  (15 s)",
+    "PASS N-U5-archlinux settings, history, saved pictures and previews are the same after the update and a restart (1 s)",
+    "PASS N-U4-archlinux {\"error\": {\"code\": \"\", \"details\": {}, \"message\": \"\"}, \"ok\": true, \"result\": {\"action\": {\"channel\": \"stable\", \"command\": \"sudo pacman -Syu\", \"file\": \"/etc/pacman.d/putgd.conf\", \"kind\": \"software-update (0 s)",
+    "PASS N-J-archlinux  (0 s)",
+    "PASS N-L-archlinux installed from the repository alone (3 s)",
+    "PASS N-U6-archlinux not for Arch: the guide has no channel switch for it (0 s)"
+   ],
+   "feeds/debian13": [
+    "PASS N-U1-debian13 7 assets (1 s)",
+    "PASS N-U2-debian13  (21 s)",
+    "PASS N-U5-debian13 settings, history, saved pictures and previews are the same after the update and a restart (0 s)",
+    "PASS N-U4-debian13 {\"error\": {\"code\": \"\", \"details\": {}, \"message\": \"\"}, \"ok\": true, \"result\": {\"action\": {\"channel\": \"stable\", \"command\": \"sudo apt update && sudo apt upgrade\", \"file\": \"/etc/apt/sources.list.d/putgd.so (0 s)",
+    "PASS N-J-debian13  (0 s)",
+    "PASS N-L-debian13 installed from the repository alone (3 s)",
+    "PASS N-U6-debian13 27.101.13331 to 27.101.13321-nightly and back (8 s)"
+   ],
+   "feeds/fedora44": [
+    "PASS N-U1-fedora44 7 assets (0 s)",
+    "PASS N-U2-fedora44  (54 s)",
+    "PASS N-U5-fedora44 settings, history, saved pictures and previews are the same after the update and a restart (1 s)",
+    "PASS N-U4-fedora44 {\"error\": {\"code\": \"\", \"details\": {}, \"message\": \"\"}, \"ok\": true, \"result\": {\"action\": {\"channel\": \"stable\", \"command\": \"sudo dnf upgrade --refresh\", \"file\": \"/etc/yum.repos.d/putgd.repo\", \"kind\": \"so (0 s)",
+    "PASS N-J-fedora44  (0 s)",
+    "PASS N-L-fedora44 installed from the repository alone (13 s)",
+    "PASS N-U6-fedora44 27.101.13331 to 27.101.13321-nightly and back (25 s)"
+   ],
+   "feeds/fedora45": [
+    "PASS N-U1-fedora45 7 assets (1 s)",
+    "PASS N-U2-fedora45  (22 s)",
+    "PASS N-U5-fedora45 settings, history, saved pictures and previews are the same after the update and a restart (0 s)",
+    "PASS N-U4-fedora45 {\"error\": {\"code\": \"\", \"details\": {}, \"message\": \"\"}, \"ok\": true, \"result\": {\"action\": {\"channel\": \"stable\", \"command\": \"sudo dnf upgrade --refresh\", \"file\": \"/etc/yum.repos.d/putgd.repo\", \"kind\": \"so (0 s)",
+    "PASS N-J-fedora45  (0 s)",
+    "PASS N-L-fedora45 installed from the repository alone (5 s)",
+    "PASS N-U6-fedora45 27.101.13331 to 27.101.13321-nightly and back (12 s)"
+   ],
+   "feeds/ubuntu24.04": [
+    "PASS N-U1-ubuntu24.04 7 assets (1 s)",
+    "PASS N-U2-ubuntu24.04  (30 s)",
+    "PASS N-U5-ubuntu24.04 settings, history, saved pictures and previews are the same after the update and a restart (0 s)",
+    "PASS N-U4-ubuntu24.04 {\"error\": {\"code\": \"\", \"details\": {}, \"message\": \"\"}, \"ok\": true, \"result\": {\"action\": {\"channel\": \"stable\", \"command\": \"sudo apt update && sudo apt upgrade\", \"file\": \"/etc/apt/sources.list.d/putgd.so (0 s)",
+    "PASS N-J-ubuntu24.04  (0 s)",
+    "PASS N-L-ubuntu24.04 installed from the repository alone (5 s)",
+    "PASS N-U6-ubuntu24.04 27.101.13331 to 27.101.13321-nightly and back (10 s)"
+   ],
+   "feeds/ubuntu26.04": [
+    "PASS N-U1-ubuntu26.04 7 assets (1 s)",
+    "PASS N-U2-ubuntu26.04  (35 s)",
+    "PASS N-U5-ubuntu26.04 settings, history, saved pictures and previews are the same after the update and a restart (1 s)",
+    "PASS N-U4-ubuntu26.04 {\"error\": {\"code\": \"\", \"details\": {}, \"message\": \"\"}, \"ok\": true, \"result\": {\"action\": {\"channel\": \"stable\", \"command\": \"sudo apt update && sudo apt upgrade\", \"file\": \"/etc/apt/sources.list.d/putgd.so (0 s)",
+    "PASS N-J-ubuntu26.04  (0 s)",
+    "PASS N-L-ubuntu26.04 installed from the repository alone (7 s)",
+    "PASS N-U6-ubuntu26.04 27.101.13331 to 27.101.13321-nightly and back (21 s)"
+   ],
+   "appfeed/budgie": [
+    "PASS U-U1-appimage  (1 s)",
+    "PASS U-U14-check Check now finds 27.101.13331 (0 s)",
+    "PASS U-U12-folder folder not writable: update_image_not_writable (3 s)",
+    "PASS U-U7 downloaded 42 of 211 MB (6 s)",
+    "PASS U-U11 history and settings unchanged, backup gone (2 s)",
+    "PASS U-U15 65.7 MiB before the update, 55.3 MiB after it (without a desktop) (61 s)",
+    "PASS U-U8 wrote putgd-27.101.13331-x86_64.AppImage (6 s)",
+    "PASS U-U10-there 27.101.13331 to 27.101.13321-nightly, older: True; put.gd restarted itself (7 s)",
+    "PASS U-U10-back history unchanged (8 s)",
+    "PASS U-U16  (5 s)"
+   ],
+   "appfeed/debian": [
+    "PASS U-U1-appimage  (1 s)",
+    "PASS U-U14-check Check now finds 27.101.13331 (0 s)",
+    "PASS U-U12-folder folder not writable: update_image_not_writable (3 s)",
+    "PASS U-U7 downloaded 42 of 211 MB (6 s)",
+    "PASS U-U11 history and settings unchanged, backup gone (2 s)",
+    "PASS U-U15 62.9 MiB before the update, 53.2 MiB after it (without a desktop) (61 s)",
+    "PASS U-U8 wrote putgd-27.101.13331-x86_64.AppImage (6 s)",
+    "PASS U-U10-there 27.101.13331 to 27.101.13321-nightly, older: True; put.gd restarted itself (7 s)",
+    "PASS U-U10-back history unchanged (8 s)",
+    "PASS U-U16  (5 s)"
+   ],
+   "appfeed/gnome44": [
+    "PASS U-U1-appimage  (1 s)",
+    "PASS U-U14-check Check now finds 27.101.13331 (0 s)",
+    "PASS U-U12-folder folder not writable: update_image_not_writable (4 s)",
+    "PASS U-U7 downloaded 42 of 211 MB (10 s)",
+    "PASS U-U11 history and settings unchanged, backup gone (4 s)",
+    "PASS U-U15 41.0 MiB before the update, 52.8 MiB after it (without a desktop) (61 s)",
+    "PASS U-U8 wrote putgd-27.101.13331-x86_64.AppImage (12 s)",
+    "PASS U-U10-there 27.101.13331 to 27.101.13321-nightly, older: True; put.gd restarted itself (11 s)",
+    "PASS U-U10-back history unchanged (13 s)",
+    "PASS U-U16  (5 s)"
+   ],
+   "appfeed/kubuntu": [
+    "PASS U-U1-appimage  (1 s)",
+    "PASS U-U14-check Check now finds 27.101.13331 (0 s)",
+    "PASS U-U12-folder folder not writable: update_image_not_writable (3 s)",
+    "PASS U-U7 downloaded 42 of 211 MB (7 s)",
+    "PASS U-U11 history and settings unchanged, backup gone (2 s)",
+    "PASS U-U15 65.3 MiB before the update, 55.7 MiB after it (without a desktop) (61 s)",
+    "PASS U-U8 wrote putgd-27.101.13331-x86_64.AppImage (10 s)",
+    "PASS U-U10-there 27.101.13331 to 27.101.13321-nightly, older: True; put.gd restarted itself (7 s)",
+    "PASS U-U10-back history unchanged (9 s)",
+    "PASS U-U16  (5 s)"
+   ],
+   "appfeed/mint": [
+    "PASS U-U1-appimage  (1 s)",
+    "PASS U-U14-check Check now finds 27.101.13331 (0 s)",
+    "PASS U-U12-folder folder not writable: update_image_not_writable (3 s)",
+    "PASS U-U7 downloaded 42 of 211 MB (6 s)",
+    "PASS U-U11 history and settings unchanged, backup gone (2 s)",
+    "PASS U-U15 63.4 MiB before the update, 52.7 MiB after it (without a desktop) (61 s)",
+    "PASS U-U8 wrote putgd-27.101.13331-x86_64.AppImage (6 s)",
+    "PASS U-U10-there 27.101.13331 to 27.101.13321-nightly, older: True; put.gd restarted itself (7 s)",
+    "PASS U-U10-back history unchanged (8 s)",
+    "PASS U-U16  (5 s)"
+   ],
+   "appfeed/ubuntu": [
+    "PASS U-U1-appimage  (1 s)",
+    "PASS U-U14-check Check now finds 27.101.13331 (0 s)",
+    "PASS U-U12-folder folder not writable: update_image_not_writable (4 s)",
+    "PASS U-U7 downloaded 42 of 211 MB (10 s)",
+    "PASS U-U11 history and settings unchanged, backup gone (3 s)",
+    "FAIL U-U15 RuntimeError: 34.5 MiB before the update, 54.5 MiB after it (without a desktop)",
+    "PASS U-U8 wrote putgd-27.101.13331-x86_64.AppImage (11 s)",
+    "PASS U-U10-there 27.101.13331 to 27.101.13321-nightly, older: True; put.gd restarted itself (11 s)",
+    "PASS U-U10-back history unchanged (13 s)",
+    "PASS U-U16  (5 s)"
+   ]
+  },
+  "memory": {
+   "why": "both versions started three times each, in turn, on three machines; MiB 5, 30 and 45 seconds after the start",
+   "starts": {
+    "A": [
+     "start 1 26.1221.9027 5s VmRSS=45.3 RssAnon=5.4 RssFile=39.9 VmSwap=0.0 | 30s VmRSS=65.2 RssAnon=22.3 RssFile=42.9 VmSwap=0.0 | 45s VmRSS=65.2 RssAnon=22.3 RssFile=42.9 VmSwap=0.0",
+     "start 1 27.101.13331 5s VmRSS=46.9 RssAnon=5.6 RssFile=41.3 VmSwap=0.0 | 30s VmRSS=54.6 RssAnon=11.8 RssFile=42.9 VmSwap=0.0 | 45s VmRSS=54.6 RssAnon=11.8 RssFile=42.9 VmSwap=0.0",
+     "start 2 26.1221.9027 5s VmRSS=45.6 RssAnon=5.4 RssFile=40.2 VmSwap=0.0 | 30s VmRSS=65.5 RssAnon=22.3 RssFile=43.1 VmSwap=0.0 | 45s VmRSS=65.5 RssAnon=22.3 RssFile=43.1 VmSwap=0.0",
+     "start 2 27.101.13331 5s VmRSS=47.1 RssAnon=5.6 RssFile=41.5 VmSwap=0.0 | 30s VmRSS=55.1 RssAnon=11.8 RssFile=43.3 VmSwap=0.0 | 45s VmRSS=55.1 RssAnon=11.8 RssFile=43.3 VmSwap=0.0",
+     "start 3 26.1221.9027 5s VmRSS=45.3 RssAnon=5.4 RssFile=39.9 VmSwap=0.0 | 30s VmRSS=65.5 RssAnon=22.3 RssFile=43.2 VmSwap=0.0 | 45s VmRSS=65.5 RssAnon=22.3 RssFile=43.2 VmSwap=0.0",
+     "start 3 27.101.13331 5s VmRSS=47.2 RssAnon=5.6 RssFile=41.6 VmSwap=0.0 | 30s VmRSS=54.3 RssAnon=11.8 RssFile=42.5 VmSwap=0.0 | 45s VmRSS=54.3 RssAnon=11.8 RssFile=42.5 VmSwap=0.0"
+    ],
+    "C": [
+     "start 1 26.1221.9027 5s VmRSS=44.7 RssAnon=5.5 RssFile=39.2 VmSwap=0.0 | 30s VmRSS=65.3 RssAnon=22.3 RssFile=43.0 VmSwap=0.0 | 45s VmRSS=65.3 RssAnon=22.3 RssFile=43.0 VmSwap=0.0",
+     "start 1 27.101.13331 5s VmRSS=46.9 RssAnon=5.6 RssFile=41.3 VmSwap=0.0 | 30s VmRSS=55.1 RssAnon=11.8 RssFile=43.3 VmSwap=0.0 | 45s VmRSS=55.1 RssAnon=11.8 RssFile=43.3 VmSwap=0.0",
+     "start 2 26.1221.9027 5s VmRSS=44.8 RssAnon=5.4 RssFile=39.4 VmSwap=0.0 | 30s VmRSS=65.0 RssAnon=22.3 RssFile=42.7 VmSwap=0.0 | 45s VmRSS=65.0 RssAnon=22.3 RssFile=42.7 VmSwap=0.0",
+     "start 2 27.101.13331 5s VmRSS=47.0 RssAnon=5.6 RssFile=41.4 VmSwap=0.0 | 30s VmRSS=54.9 RssAnon=11.8 RssFile=43.1 VmSwap=0.0 | 45s VmRSS=54.9 RssAnon=11.8 RssFile=43.1 VmSwap=0.0",
+     "start 3 26.1221.9027 5s VmRSS=45.4 RssAnon=5.4 RssFile=39.9 VmSwap=0.0 | 30s VmRSS=65.0 RssAnon=22.3 RssFile=42.6 VmSwap=0.0 | 45s VmRSS=65.0 RssAnon=22.3 RssFile=42.6 VmSwap=0.0",
+     "start 3 27.101.13331 5s VmRSS=46.2 RssAnon=5.6 RssFile=40.6 VmSwap=0.0 | 30s VmRSS=54.7 RssAnon=11.8 RssFile=42.9 VmSwap=0.0 | 45s VmRSS=54.7 RssAnon=11.8 RssFile=42.9 VmSwap=0.0"
+    ],
+    "D": [
+     "start 1 26.1221.9027 5s VmRSS=45.5 RssAnon=5.3 RssFile=40.2 VmSwap=0.0 | 30s VmRSS=55.4 RssAnon=22.4 RssFile=33.0 VmSwap=0.0 | 45s VmRSS=52.7 RssAnon=22.4 RssFile=30.4 VmSwap=0.0",
+     "start 1 27.101.13331 5s VmRSS=44.9 RssAnon=5.6 RssFile=39.3 VmSwap=0.0 | 30s VmRSS=52.8 RssAnon=11.8 RssFile=41.0 VmSwap=0.0 | 45s VmRSS=52.8 RssAnon=11.8 RssFile=41.0 VmSwap=0.0",
+     "start 2 26.1221.9027 5s VmRSS=42.0 RssAnon=5.4 RssFile=36.6 VmSwap=0.0 | 30s VmRSS=64.3 RssAnon=22.3 RssFile=42.0 VmSwap=0.0 | 45s VmRSS=63.6 RssAnon=22.3 RssFile=41.2 VmSwap=0.0",
+     "start 2 27.101.13331 5s VmRSS=43.5 RssAnon=5.6 RssFile=37.9 VmSwap=0.0 | 30s VmRSS=52.6 RssAnon=11.8 RssFile=40.8 VmSwap=0.0 | 45s VmRSS=52.6 RssAnon=11.8 RssFile=40.8 VmSwap=0.0",
+     "start 3 26.1221.9027 5s VmRSS=42.9 RssAnon=5.4 RssFile=37.6 VmSwap=0.0 | 30s VmRSS=64.3 RssAnon=22.3 RssFile=41.9 VmSwap=0.0 | 45s VmRSS=64.3 RssAnon=22.3 RssFile=41.9 VmSwap=0.0",
+     "start 3 27.101.13331 5s VmRSS=43.7 RssAnon=5.6 RssFile=38.1 VmSwap=0.0 | 30s VmRSS=52.2 RssAnon=11.8 RssFile=40.4 VmSwap=0.0 | 45s VmRSS=52.2 RssAnon=11.8 RssFile=40.4 VmSwap=0.0"
+    ]
    }
   }
  }

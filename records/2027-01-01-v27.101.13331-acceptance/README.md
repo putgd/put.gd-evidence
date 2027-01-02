@@ -44,7 +44,7 @@ What each one means is under [Not green at the last run](#not-green-at-the-last-
 | Rows | Passed | Failed | Not run or not finished |
 | --- | --- | --- | --- |
 | Required before publishing | 342 | 13 | 2 |
-| Only possible after publishing | 0 | 0 | 17 |
+| Only possible after publishing | 10 | 0 | 7 |
 | No working route | 0 | 0 | 26 |
 
 One more row is retired. Behind the rows are 871 desktop checks. At their last run 856 were green and 15 were not.
@@ -92,9 +92,36 @@ On a busy machine the recording checks can go red. These three were repeated wit
 
 All seven packages passed a fresh install, an update from 26.1221.9027 and a removal on the last run. On the draft, Ubuntu 24.04, Arch and the AppImage had failed at first. The check asked put.gd something while it was still starting, and asked only once. The corrected check waits up to 15 seconds ([test-harness#192](https://github.com/putgd/test-harness/pull/192)). All seven packages then ran again with it. Every attempt is in `results.json`.
 
+## Release day
+
+The packages went live at 23:34 UTC. The 17 rows that are only possible after publishing then ran against the real feeds and repositories, from 26.1221.9027 to 27.101.13331. 10 passed, 0 failed and 7 are not run or not finished. A partly checked row counts as not finished, even when everything that ran was green.
+
+| Row | What | Status | What is missing |
+| --- | --- | --- | --- |
+| `B-flake-nixos-plasma` | Flake in a Nix profile: revision, fresh start, smoke test | passed |  |
+| `B-flake-nixos-hyprland` | Flake in a Nix profile: revision, fresh start, smoke test | passed |  |
+| `U-U1` | U1. Feeds, mirror and repositories agree | passed |  |
+| `U-U2` | U2. apt and dnf update through pkg.put.gd | passed |  |
+| `U-U4` | U4. Settings on a repository install | not run or not finished | partly checked, all of it passed: what put.gd answers about the update is checked; nobody clicks in Settings |
+| `U-U5` | U5. settings and history after a repository update | not run or not finished | partly checked, all of it passed: settings, history, saved pictures and previews compared over the real repository update, with put.gd running through it; no uploaded entry and no click on its link |
+| `U-U6` | U6. DEB/RPM channel switch | passed |  |
+| `U-U7` | U7. AppImage in-app update | not run or not finished | partly checked, all of it passed: the update ran through the command behind the button, by zsync; no real click, no forced full download, no look at the old version's mount |
+| `U-U8` | U8. appimageupdatetool | passed |  |
+| `U-U10` | U10. AppImage channel switch | passed |  |
+| `U-U11` | U11. start at login after an update | not run or not finished | partly checked, all of it passed: started from its login entry after the in-app update; not after appimageupdatetool |
+| `U-U12` | U12. refused updates | not run or not finished | partly checked, all of it passed: refused for a folder that is not writable, and while an update waits for its restart; the other reasons not tried |
+| `U-U14` | U14. update notifications | not run or not finished | partly checked, all of it passed: Check now finds the version; the notification itself is not looked at |
+| `U-U15` | U15. idle memory after the update | not run or not finished | partly checked. One of six desktops went red on its first reading, and the cause was the measuring, see evidence. Measured without a desktop. The 40 MiB limit was checked on real desktops with the same file before publishing, not after an update. Ubuntu read 34.5 MiB before the update and 54.5 MiB after it, over this check's limit of half as much again. So both versions were started three more times each on three machines, in turn. In all 9 pairs the memory that belongs to put.gd alone (RssAnon) was about 22.3 MiB with 26.1221.9027 and 11.8 MiB with 27.101.13331. On the machine of the red reading, the part that comes from files varied by itself (30 to 42 MiB for the old version), because Linux can drop such pages at any time. That made the old version look small. |
+| `U-U16` | U16. clean-up | passed |  |
+| `N-J-feeds` | J. Package manager view | passed |  |
+| `N-L-feeds` | L. Fresh install from pkg.put.gd | passed |  |
+
+- **Repositories:** the update, a fresh install from pkg.put.gd, and settings, history and saved pictures over the update passed on all six packages. Switching to nightly and back passed on five. It doesn't apply to Arch.
+- **NixOS:** the package from the public cache passed on Plasma and Hyprland: install, fresh start, capture by shortcut and recording. Its content hash and signature match the cache.
+- **AppImage:** updating itself, appimageupdatetool, switching channels and cleaning up passed on Kubuntu, GNOME on Fedora 44, Mint, Debian, Ubuntu and Budgie. Aurora wasn't tried.
+
 ## Not run
 
-- **17 rows are only possible after publishing:** updating through the package repositories and inside the AppImage, switching channels, update messages, installing from pkg.put.gd, and the two NixOS packages. They hadn't run when this was written.
 - **26 rows have no working way to check them in containers.** Each one says why in `results.json`, and what covers it instead. None counts as passed.
 - Real upload services weren't tried on the draft. They were tried on the final nightly, 27.101.13313-nightly. Backblaze B2 passed on its second try, and the other seven passed on the first.
 
