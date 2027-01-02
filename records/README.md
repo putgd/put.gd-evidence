@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-wall-every-screen](2027-01-02-wall-every-screen/README.md) | — | Display wall multi-screen spatial layout |
+| [2027-01-02-desktop-capture-queued-image-limit](2027-01-02-desktop-capture-queued-image-limit/README.md) | — | Capture desktop reaches the default queued-image limit on large desktops |
 | [2027-01-02-4674-konsole-whole-screen](2027-01-02-4674-konsole-whole-screen/README.md) | #4674 | Whole-screen Konsole scrolling capture at 200 % (#4674) |
 | [2027-01-02-3759-live-chat](2027-01-02-3759-live-chat/README.md) | #3759 | Live side chat scrolling capture before and after #3759 |
 | [2027-01-02-kwin-region-odd-monitor-offset](2027-01-02-kwin-region-odd-monitor-offset/README.md) | — | Plasma Wayland shifts a region capture on an offset 150% screen |
