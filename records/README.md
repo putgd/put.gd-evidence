@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-plasma-live-region-4697](2027-01-02-plasma-live-region-4697/README.md) | #4697 | Plasma Wayland live region captures, issue #4697 |
 | [2027-01-02-budgie-notification-logo](2027-01-02-budgie-notification-logo/README.md) | — | Budgie shows an envelope for put.gd AppImage notifications |
 | [2027-01-02-4706-x11-links](2027-01-02-4706-x11-links/README.md) | — | Clicking a notification on X11 |
 | [2027-01-02-kubuntu-2610-region-result](2027-01-02-kubuntu-2610-region-result/README.md) | — | Kubuntu 26.10 region capture before and after putgd/put.gd-desktop#4723 |
