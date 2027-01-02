@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-pr4727-c5f1b1f-installed-deb](2027-01-02-pr4727-c5f1b1f-installed-deb/README.md) | #4727 | Installed Ubuntu 26.04 `.deb` Verification for PR #4727 (Head `c5f1b1f7d6`) |
 | [2027-01-02-debian-scroll-pointer](2027-01-02-debian-scroll-pointer/README.md) | — | Two I-beams in a scrolling capture |
 | [2027-01-02-pr4726-r2-mixed-wording](2027-01-02-pr4726-r2-mixed-wording/README.md) | #4676, #4726 | PR #4726 (#4676) Round 2 — Updated Skipped-Item Wording on Kubuntu & Ubuntu GNOME |
 | [2027-01-02-plasma-outline-4697-utility](2027-01-02-plasma-outline-4697-utility/README.md) | #4697 | Plasma live region selection outline fix (#4697) |
