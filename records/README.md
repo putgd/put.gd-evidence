@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-pr4735-still-starting-notice](2027-01-02-pr4735-still-starting-notice/README.md) | #4709, #4735 | PR #4735 (#4709) — "put.gd is still starting" notice on GNOME Wayland |
 | [2027-01-02-pr4734-s3-r2-link-example](2027-01-02-pr4734-s3-r2-link-example/README.md) | #4698, #4734 | PR #4734 (#4698) — S3 and R2 link example slash |
 | [2027-01-02-nightly-27.102.13383](2027-01-02-nightly-27.102.13383/README.md) | — | Nightly checks for v27.102.13383-nightly |
 | [2027-01-02-matrix-screenshots-805a4379d5](2027-01-02-matrix-screenshots-805a4379d5/README.md) | — | Matrix screenshots for v27.102.13383-nightly |
