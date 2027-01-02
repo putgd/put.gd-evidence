@@ -9,6 +9,7 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-plasma-region-175-percent](2027-01-02-plasma-region-175-percent/README.md) | — | A Plasma region includes one extra row and column at 175% |
 | [2027-01-02-wall-every-screen](2027-01-02-wall-every-screen/README.md) | — | Display wall multi-screen spatial layout |
 | [2027-01-02-desktop-capture-queued-image-limit](2027-01-02-desktop-capture-queued-image-limit/README.md) | — | Capture desktop reaches the default queued-image limit on large desktops |
 | [2027-01-02-4674-konsole-whole-screen](2027-01-02-4674-konsole-whole-screen/README.md) | #4674 | Whole-screen Konsole scrolling capture at 200 % (#4674) |
