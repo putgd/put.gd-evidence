@@ -9,6 +9,8 @@ for local bulk artifacts and [verification](https://github.com/putgd/put.gd-desk
 
 | Record | Issue / PR | Summary |
 | --- | --- | --- |
+| [2027-01-02-matrix-screenshots-d95f57dfa1](2027-01-02-matrix-screenshots-d95f57dfa1/README.md) | — | Matrix screenshots for v27.102.13383-nightly |
+| [2027-01-02-map-results-d95f57dfa1](2027-01-02-map-results-d95f57dfa1/README.md) | — | Results of automated runs for map.put.gd, 2027-01-02 |
 | [2027-01-02-plasma-region-175-percent](2027-01-02-plasma-region-175-percent/README.md) | — | A Plasma region includes one extra row and column at 175% |
 | [2027-01-02-wall-every-screen](2027-01-02-wall-every-screen/README.md) | — | Display wall multi-screen spatial layout |
 | [2027-01-02-desktop-capture-queued-image-limit](2027-01-02-desktop-capture-queued-image-limit/README.md) | — | Capture desktop reaches the default queued-image limit on large desktops |
