@@ -1,6 +1,6 @@
 # Stable update checks for 27.101.13331
 
-On 2 January 2027 UTC, the stable feed offered 27.101.13331 (8d5cb4bf6742b4644ba65253d99169e339f80384) to 26.1221.9027 (0dddb5d091ae16a0d9a7a04959e8435c7e762d68). These results cover the follow-up checks only. All desktops were disposable Kubernetes containers on X11. GLX reported llvmpipe software rendering. These checks did not use an encoder.
+On 2 January 2027 UTC, the stable feed offered 27.101.13331 (8d5cb4bf6742b4644ba65253d99169e339f80384) to 26.1221.9027 (0dddb5d091ae16a0d9a7a04959e8435c7e762d68). These results cover the follow-up checks only. The first round ran in disposable Kubernetes containers on X11. GLX reported llvmpipe software rendering. The Wayland follow-up is below. These checks did not use an encoder.
 
 | Row | Result | Desktop | Observation |
 | --- | --- | --- | --- |
@@ -63,3 +63,16 @@ On Kubuntu 26.04 Plasma X11, the updated AppImage started through the login entr
 | Fresh | 6,588 | 6,568–6,812 | 13,629 |
 
 The difference was 124 KiB. Neither resident mapped libssl, libcrypto or Qt6Network at the end of sampling.
+
+## U14 · Wayland follow-up
+
+The scheduled check and banner click passed on both GNOME and Plasma Wayland in Ubuntu and Kubuntu 26.04 containers. With 26.1221.9027 the live feed offered 27.101.13331 and Firefox opened [its release page](https://github.com/putgd/put.gd-desktop/releases/tag/v27.101.13331). With 27.101.13331 a private feed named a fictitious 99.101.7. Firefox opened the matching GitHub tag URL, which returned the expected 404. No fictitious release was installed. The Firefox welcome prompt covers part of each page. Browser history confirmed each exact address.
+
+| Desktop | Live feed | Private comparison |
+| --- | --- | --- |
+| GNOME | [Banner](wayland-gnome-live.png) · [Firefox](wayland-gnome-live-click.png) | [Banner](wayland-gnome-private.png) · [Firefox](wayland-gnome-private-click.png) |
+| Plasma | [Banner](wayland-plasma-live-ff-notice.png) · [Firefox](wayland-plasma-live-ff-click.png) | [Banner](wayland-plasma-private-ff-notice.png) · [Firefox](wayland-plasma-private-ff-click.png) |
+
+On Plasma the first clicks passed the correct URLs to Chrome, which stopped at its first-run dialog. We cancelled it and repeated both checks with Firefox. [Live banner](wayland-plasma-live.png) · [Chrome](wayland-plasma-live-chrome.png) · [Private banner](wayland-plasma-private.png) · [Chrome](wayland-plasma-private-chrome.png)
+
+GLX reported Intel HD Graphics 530 except on the Plasma private-feed desktop, where it reported AMD Radeon 740M. This describes the GLX probe only. No encoding was involved.
